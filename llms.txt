@@ -1,0 +1,444 @@
+# Glassy Skills & Workflows
+
+> Dual-audience workflow library for Glassy. This local catalog contains drafts. Read each card's TESTED.md and do not describe source review as a successful execution. Check the running Glassy /api/capabilities before acting.
+
+## Selection
+- Route by current goal, environment, starting material, time, agent/people permissions, approval boundary, and stated access needs.
+- Use the card's default unless a stated condition changes the route. Do not infer identity or learning styles.
+- Use prompt.md when an agent participates. Read the artifact back and record cleanup.
+
+## Cards
+
+### capture-to-lesson
+- Path: skills/content-publishing/capture-to-lesson/SKILL.md
+- Family: content-publishing
+- Status: draft
+- Works with: cloud, self-host
+- Requires: none
+- Capabilities: notes, documents, voice, search
+- Evidence: skills/content-publishing/capture-to-lesson/TESTED.md
+- Prompt: skills/content-publishing/capture-to-lesson/prompt.md
+- Use when: Turn one finished piece of work into a lesson someone else can follow — the whole loop, written out, with captions for any media, and each image labelled as the real thing or a plan. Use when you have done something twice and want to hand it on without re-explaining it.
+
+### draft-to-decision
+- Path: skills/content-publishing/draft-to-decision/SKILL.md
+- Family: content-publishing
+- Status: draft
+- Works with: cloud, self-host
+- Requires: none
+- Capabilities: notes, documents, decisions, search
+- Evidence: skills/content-publishing/draft-to-decision/TESTED.md
+- Prompt: skills/content-publishing/draft-to-decision/prompt.md
+- Use when: Review a draft against a stated purpose and turn it into a decision you made — publish, revise, hold, or drop — with the changes you accepted written down. Use when a draft exists and the open question is what happens to it.
+
+### idea-to-draft
+- Path: skills/content-publishing/idea-to-draft/SKILL.md
+- Family: content-publishing
+- Status: draft
+- Works with: cloud, self-host
+- Requires: none
+- Capabilities: notes, documents, search
+- Evidence: skills/content-publishing/idea-to-draft/TESTED.md
+- Prompt: skills/content-publishing/idea-to-draft/prompt.md
+- Use when: Turn a half-formed idea into a structured draft that keeps your own argument and carries a source trail — every claim pointing at material you opened. Use when you have an idea and scattered source material and want a draft that is still yours.
+
+### reusable-asset-shelf
+- Path: skills/content-publishing/reusable-asset-shelf/SKILL.md
+- Family: content-publishing
+- Status: draft
+- Works with: cloud, self-host
+- Requires: none
+- Capabilities: notes, documents, search
+- Evidence: skills/content-publishing/reusable-asset-shelf/TESTED.md
+- Prompt: skills/content-publishing/reusable-asset-shelf/prompt.md
+- Use when: Keep the assets you reuse — images, templates, boilerplate, layouts — on one shelf, each with a manifest recording where it came from, who it may go to, and a checksum so you can tell a changed file from the one you approved. Use when you are about to make the same piece again and want the right starting point.
+
+### review-before-publishing
+- Path: skills/content-publishing/review-before-publishing/SKILL.md
+- Family: content-publishing
+- Status: draft
+- Works with: cloud, self-host
+- Requires: none
+- Capabilities: notes, documents, publish, search
+- Evidence: skills/content-publishing/review-before-publishing/TESTED.md
+- Prompt: skills/content-publishing/review-before-publishing/prompt.md
+- Use when: Check the exact artifact and the exact side effects before anything goes out — open the thing as a reader will see it, list what publishing changes, get your yes, then read it back afterwards. Use when a piece is finished and you are about to send it.
+
+### review-my-draft
+- Path: skills/content-publishing/review-my-draft/SKILL.md
+- Family: content-publishing
+- Status: draft
+- Works with: cloud, self-host
+- Requires: agent-optional
+- Capabilities: documents, notes, decisions, search
+- Evidence: skills/content-publishing/review-my-draft/TESTED.md
+- Prompt: skills/content-publishing/review-my-draft/prompt.md
+- Use when: Get a purpose-led critique of your draft without surrendering your voice. Use when you want review before rewriting.
+
+### ask-the-group
+- Path: skills/household-family/ask-the-group/SKILL.md
+- Family: household-family
+- Status: draft
+- Works with: self-host
+- Requires: seat-pack, agent-reach
+- Capabilities: people, decisions, groups, reviews, today
+- Evidence: skills/household-family/ask-the-group/TESTED.md
+- Prompt: skills/household-family/ask-the-group/prompt.md
+- Use when: Ask a group a real question and choose how the answer will be decided. Use when a household, club, or team needs a recorded group decision.
+
+### assign-it-and-let-today-carry-it
+- Path: skills/household-family/assign-it-and-let-today-carry-it/SKILL.md
+- Family: household-family
+- Status: draft
+- Works with: self-host
+- Requires: seat-pack, agent-reach
+- Capabilities: people, assignments, checklists, today, reminders
+- Evidence: skills/household-family/assign-it-and-let-today-carry-it/TESTED.md
+- Prompt: skills/household-family/assign-it-and-let-today-carry-it/prompt.md
+- Use when: Give a checklist job a person, due time, and reminder, then verify completion in the shared work. Use when a real owner and due date would make the difference.
+
+### give-an-agent-reach
+- Path: skills/household-family/give-an-agent-reach/SKILL.md
+- Family: household-family
+- Status: draft
+- Works with: self-host
+- Requires: seat-pack, admin, agent
+- Capabilities: people, agents, reach, admin, activity, decisions
+- Evidence: skills/household-family/give-an-agent-reach/TESTED.md
+- Prompt: skills/household-family/give-an-agent-reach/prompt.md
+- Use when: Choose whether an agent may share, assign, notify, and ask a group, or also help administer People. Use when an agent needs group capabilities without becoming a person.
+
+### invite-people-with-a-starting-setup
+- Path: skills/household-family/invite-people-with-a-starting-setup/SKILL.md
+- Family: household-family
+- Status: draft
+- Works with: self-host
+- Requires: seat-pack, admin
+- Capabilities: people, invites, groups, setups, boards
+- Evidence: skills/household-family/invite-people-with-a-starting-setup/TESTED.md
+- Prompt: skills/household-family/invite-people-with-a-starting-setup/prompt.md
+- Use when: Invite people to a self-hosted Glassy with deliberate options, groups, and an optional starting look and board. Use when several people will work in the same appliance.
+
+### shared-screen
+- Path: skills/household-family/shared-screen/SKILL.md
+- Family: household-family
+- Status: draft
+- Works with: self-host
+- Requires: seat-pack, admin, shared-device
+- Capabilities: people, shared-screen, boards, pin, activity
+- Evidence: skills/household-family/shared-screen/TESTED.md
+- Prompt: skills/household-family/shared-screen/prompt.md
+- Use when: Put one intentionally shared board on a common display with limited tick/add actions. Use when a household or team needs a visible common list without opening the whole workspace.
+
+### two-homes-one-operating-picture
+- Path: skills/household-family/two-homes-one-operating-picture/SKILL.md
+- Family: household-family
+- Status: draft
+- Works with: cloud, self-host
+- Requires: two-instances, cloud-sync
+- Capabilities: cloud-sync, notes, documents, calendar, reviews, search
+- Evidence: skills/household-family/two-homes-one-operating-picture/TESTED.md
+- Prompt: skills/household-family/two-homes-one-operating-picture/prompt.md
+- Use when: Choose which notes, documents, calendars, and decisions travel between your home and hosted Glassy while local keys and limits stay local. Use when you work in both places.
+
+### weekly-group-check-in
+- Path: skills/household-family/weekly-group-check-in/SKILL.md
+- Family: household-family
+- Status: draft
+- Works with: self-host
+- Requires: seat-pack, direct-sharing
+- Capabilities: people, checkins, boards, calendar, notifications
+- Evidence: skills/household-family/weekly-group-check-in/TESTED.md
+- Prompt: skills/household-family/weekly-group-check-in/prompt.md
+- Use when: Ask a group the same question on a schedule and gather answers on one shared board. Use when a household, club, or team needs a recurring pulse without another status meeting.
+
+### course-from-your-notes
+- Path: skills/learning/course-from-your-notes/SKILL.md
+- Family: learning
+- Status: draft
+- Works with: cloud, self-host
+- Requires: agent-optional
+- Capabilities: search, documents, notes, graph
+- Evidence: skills/learning/course-from-your-notes/TESTED.md
+- Prompt: skills/learning/course-from-your-notes/prompt.md
+- Use when: Build a small course outline and first lesson from your own linked notes. Use when your archive contains a subject you want to teach or revisit.
+
+### recall-that-comes-back
+- Path: skills/learning/recall-that-comes-back/SKILL.md
+- Family: learning
+- Status: draft
+- Works with: cloud, self-host
+- Requires: none
+- Capabilities: notes, search, reminders, calendar
+- Evidence: skills/learning/recall-that-comes-back/TESTED.md
+- Prompt: skills/learning/recall-that-comes-back/prompt.md
+- Use when: Create a deliberate review loop using look-backs, notes, and reminders. Use when you want to revisit material instead of letting it disappear.
+
+### meeting-to-movement
+- Path: skills/meetings-decisions/meeting-to-movement/SKILL.md
+- Family: meetings-decisions
+- Status: draft
+- Works with: cloud, self-host
+- Requires: agent-optional
+- Capabilities: notes, decisions, calendar, people
+- Evidence: skills/meetings-decisions/meeting-to-movement/TESTED.md
+- Prompt: skills/meetings-decisions/meeting-to-movement/prompt.md
+- Use when: Turn meeting notes into decisions, owners, and a reviewable next step. Use when a meeting ends with talk but no movement.
+
+### run-a-decision-queue
+- Path: skills/meetings-decisions/run-a-decision-queue/SKILL.md
+- Family: meetings-decisions
+- Status: draft
+- Works with: cloud, self-host
+- Requires: agent
+- Capabilities: decisions, notes, calendar, search, activity
+- Evidence: skills/meetings-decisions/run-a-decision-queue/TESTED.md
+- Prompt: skills/meetings-decisions/run-a-decision-queue/prompt.md
+- Use when: Run the decisions waiting on you as one queue — each with real choices and what each choice leads to — so you answer them once instead of piecemeal. Use when decisions pile up, when you have several agents asking, or when a question arrives without a clear alternative.
+
+### capture-without-sorting
+- Path: skills/personal-knowledge/capture-without-sorting/SKILL.md
+- Family: personal-knowledge
+- Status: draft
+- Works with: cloud, self-host
+- Requires: none
+- Capabilities: notes, capture, voice, search
+- Evidence: skills/personal-knowledge/capture-without-sorting/TESTED.md
+- Prompt: skills/personal-knowledge/capture-without-sorting/prompt.md
+- Use when: Capture notes, pages, and voice memos without filing them, then find them again by description. Use when saving scattered thoughts and references for later.
+
+### clear-the-desk
+- Path: skills/personal-knowledge/clear-the-desk/SKILL.md
+- Family: personal-knowledge
+- Status: draft
+- Works with: cloud, self-host
+- Requires: none
+- Capabilities: notes, documents, keep, tags, archive, search
+- Evidence: skills/personal-knowledge/clear-the-desk/TESTED.md
+- Prompt: skills/personal-knowledge/clear-the-desk/prompt.md
+- Use when: Clear a cluttered Glassy workspace by giving every note, document, and saved link one disposition — keep, file away, or delete — and a written record of what you decided. Use when the workspace has become a pile, when you cannot tell what you are looking at, or when you want a smaller working set. Not for filing new captures (see capture-without-sorting) and not for connecting notes to each other (see knowledge-gardening-with-the-graph).
+
+### find-it-when-you-forgot-the-title
+- Path: skills/personal-knowledge/find-it-when-you-forgot-the-title/SKILL.md
+- Family: personal-knowledge
+- Status: draft
+- Works with: cloud, self-host
+- Requires: none
+- Capabilities: search, notes, documents, keep, vault, voice, tags
+- Evidence: skills/personal-knowledge/find-it-when-you-forgot-the-title/TESTED.md
+- Prompt: skills/personal-knowledge/find-it-when-you-forgot-the-title/prompt.md
+- Use when: Find a note, document, saved link, vault file, or voice memo you saved when you only remember what it was about — not what it was called — and prove it is the right one before you rely on it. Use when you know the material exists but cannot recall its name, when a search came back empty and you suspect the search, not the material, or when you need to reach something you filed under a tag you no longer remember using. Not for organising what you find afterwards.
+
+### knowledge-gardening-with-the-graph
+- Path: skills/personal-knowledge/knowledge-gardening-with-the-graph/SKILL.md
+- Family: personal-knowledge
+- Status: draft
+- Works with: cloud, self-host
+- Requires: none
+- Capabilities: graph, notes, documents, links, backlinks, search
+- Evidence: skills/personal-knowledge/knowledge-gardening-with-the-graph/TESTED.md
+- Prompt: skills/personal-knowledge/knowledge-gardening-with-the-graph/prompt.md
+- Use when: Tend a Glassy knowledge base using its link graph — find the notes that anchor everything and the material nothing connects to, then add links deliberately and watch the shape change. Use when your notes exist but nothing relates to anything, when you want to build or repair maps of content, or when you want to see how connected your library really is. Not for clearing a pile and not for capturing new material.
+
+### move-in-with-your-notes
+- Path: skills/personal-knowledge/move-in-with-your-notes/SKILL.md
+- Family: personal-knowledge
+- Status: draft
+- Works with: cloud, self-host
+- Requires: none
+- Capabilities: notes, documents, keep, search, import, export
+- Evidence: skills/personal-knowledge/move-in-with-your-notes/TESTED.md
+- Prompt: skills/personal-knowledge/move-in-with-your-notes/prompt.md
+- Use when: Bring existing notes into Glassy — from a JSON export, loose Markdown files, a browser bookmark file, or an Obsidian vault you already use — keeping tags and dates, and recording exactly what arrived. Use when starting Glassy with an existing library, moving between Glassy instances, or deciding what to keep in Obsidian and what to work on in Glassy. Not for capturing new material and not for reorganising what is already in Glassy.
+
+### reading-pile-you-can-see
+- Path: skills/personal-knowledge/reading-pile-you-can-see/SKILL.md
+- Family: personal-knowledge
+- Status: draft
+- Works with: cloud, self-host
+- Requires: none
+- Capabilities: keep, notes, tags, collections, feed, search
+- Evidence: skills/personal-knowledge/reading-pile-you-can-see/TESTED.md
+- Prompt: skills/personal-knowledge/reading-pile-you-can-see/prompt.md
+- Use when: Turn a pile of saved links into something you can see and work through — one reading pile with states you can read at a glance, a short next-three list, and a record of what you finished. Use when you have saved a lot of things and cannot tell what is still unread, when you want a reading list rather than a bookmark dump, or when you need to hand someone else a readable list. Not for capturing new links as they happen and not for tidying an existing note library.
+
+### remember-what-matters
+- Path: skills/personal-knowledge/remember-what-matters/SKILL.md
+- Family: personal-knowledge
+- Status: draft
+- Works with: cloud, self-host
+- Requires: none
+- Capabilities: notes, documents, memory, digest, search, tags
+- Evidence: skills/personal-knowledge/remember-what-matters/TESTED.md
+- Prompt: skills/personal-knowledge/remember-what-matters/prompt.md
+- Use when: Decide what is worth keeping in Glassy and what is only a log — write durable preferences and rules into a note you own, keep session history in dated digests, and give an agent a small set of memories that survive the end of a conversation. Use when you want an agent to work the way you want it to, when you keep re-explaining yourself, or when your notes have become a log of days instead of a record of what you decided.
+
+### morning-page-refreshes
+- Path: skills/projects-tasks/morning-page-refreshes/SKILL.md
+- Family: projects-tasks
+- Status: draft
+- Works with: cloud, self-host
+- Requires: none
+- Capabilities: notes, calendar, search
+- Evidence: skills/projects-tasks/morning-page-refreshes/TESTED.md
+- Prompt: skills/projects-tasks/morning-page-refreshes/prompt.md
+- Use when: Refresh a single morning page each day from what is actually true now — today's calendar, what changed since yesterday, and the decisions still waiting on you. Use when you want one page to start the day from, instead of rereading a calendar and a list of notes separately. Not a brief written by your agent about its own work, and not a weekly plan.
+
+### one-board-for-one-project
+- Path: skills/projects-tasks/one-board-for-one-project/SKILL.md
+- Family: projects-tasks
+- Status: draft
+- Works with: cloud, self-host
+- Requires: agent
+- Capabilities: notes, checklists, canvas, decisions, search
+- Evidence: skills/projects-tasks/one-board-for-one-project/TESTED.md
+- Prompt: skills/projects-tasks/one-board-for-one-project/prompt.md
+- Use when: Build one linked project board over real notes, checklists, and decisions. Use when a project is scattered and you want one current picture.
+
+### plan-your-week
+- Path: skills/projects-tasks/plan-your-week/SKILL.md
+- Family: projects-tasks
+- Status: draft
+- Works with: cloud, self-host
+- Requires: none
+- Capabilities: notes, calendar, search
+- Evidence: skills/projects-tasks/plan-your-week/TESTED.md
+- Prompt: skills/projects-tasks/plan-your-week/prompt.md
+- Use when: Turn a crowded week into three outcomes, next actions, and a weekly review. Use when planning a week, sorting commitments, or deciding what matters next.
+
+### solo-founder-command
+- Path: skills/projects-tasks/solo-founder-command/SKILL.md
+- Family: projects-tasks
+- Status: draft
+- Works with: cloud, self-host
+- Requires: agent-optional
+- Capabilities: notes, canvas, decisions, calendar, search
+- Evidence: skills/projects-tasks/solo-founder-command/TESTED.md
+- Prompt: skills/projects-tasks/solo-founder-command/prompt.md
+- Use when: Create one founder view of launch state, decisions, and next actions. Use when one person coordinates the work and agents gather the evidence.
+
+### question-to-brief
+- Path: skills/research-synthesis/question-to-brief/SKILL.md
+- Family: research-synthesis
+- Status: draft
+- Works with: cloud, self-host
+- Requires: agent-optional
+- Capabilities: search, notes, documents, capture
+- Evidence: skills/research-synthesis/question-to-brief/TESTED.md
+- Prompt: skills/research-synthesis/question-to-brief/prompt.md
+- Use when: Turn a real question and existing material into a sourced brief with open questions. Use when you need an answer trail, not forty tabs.
+
+### daily-agent-brief
+- Path: skills/working-with-agents/daily-agent-brief/SKILL.md
+- Family: working-with-agents
+- Status: draft
+- Works with: cloud, self-host
+- Requires: agent
+- Capabilities: notes, search, recall, decisions, notifications, activity
+- Evidence: skills/working-with-agents/daily-agent-brief/TESTED.md
+- Prompt: skills/working-with-agents/daily-agent-brief/prompt.md
+- Use when: Start the day with one short brief from your agent — what changed, what is waiting on you, what it needs — instead of reading everything yourself. Use when you want a morning or start-of-session summary, or when you cannot tell what your agents have been doing.
+
+### event-starts-an-agent
+- Path: skills/working-with-agents/event-starts-an-agent/SKILL.md
+- Family: working-with-agents
+- Status: draft
+- Works with: self-host
+- Requires: agent connection,  calendar automation enabled
+- Capabilities: calendar, agents, notes
+- Evidence: skills/working-with-agents/event-starts-an-agent/TESTED.md
+- Prompt: skills/working-with-agents/event-starts-an-agent/prompt.md
+- Use when: Attach an agent to a calendar event so the agent starts when the event starts, and read the run afterwards as a session with a receipt. Use when a meeting, appointment, deadline, or recurring slot should trigger work automatically instead of you remembering to ask. Not a card for running an agent right now by hand, and not for work that should fire on a due date rather than at a start time.
+
+### give-your-agent-a-desk
+- Path: skills/working-with-agents/give-your-agent-a-desk/SKILL.md
+- Family: working-with-agents
+- Status: draft
+- Works with: cloud, self-host
+- Requires: agent
+- Capabilities: agent-identity, agent-keys, notes, documents, search, recall, activity
+- Evidence: skills/working-with-agents/give-your-agent-a-desk/TESTED.md
+- Prompt: skills/working-with-agents/give-your-agent-a-desk/prompt.md
+- Use when: Give an AI agent its own name, its own space, and its own memory inside your Glassy, then confirm its work is recorded under that name. Use when setting up an agent for the first time, when agent work appears under your own name, or when you want an agent to resume a task instead of starting from nothing.
+
+### hand-off-with-a-receipt
+- Path: skills/working-with-agents/hand-off-with-a-receipt/SKILL.md
+- Family: working-with-agents
+- Status: draft
+- Works with: cloud, self-host
+- Requires: agent
+- Capabilities: notes, documents, decisions, search, activity
+- Evidence: skills/working-with-agents/hand-off-with-a-receipt/TESTED.md
+- Prompt: skills/working-with-agents/hand-off-with-a-receipt/prompt.md
+- Use when: Finish a job with a written receipt — what was done, what was verified, what was not, and what is still open — so the work can be checked instead of trusted. Use when an agent has been working and you need to know what it actually did, or when handing work to a person or another agent.
+
+### house-rules-for-an-agent
+- Path: skills/working-with-agents/house-rules-for-an-agent/SKILL.md
+- Family: working-with-agents
+- Status: draft
+- Works with: cloud, self-host
+- Requires: agent
+- Capabilities: notes, search, recall, agent-keys
+- Evidence: skills/working-with-agents/house-rules-for-an-agent/TESTED.md
+- Prompt: skills/working-with-agents/house-rules-for-an-agent/prompt.md
+- Use when: Write down the rules an agent works by — where it files things, what it asks about, what it never does alone — so it stops needing you for small things. Use when an agent keeps asking the same questions, files work in the wrong place, or you want its standing instructions written once instead of repeated.
+
+### know-the-limits-before-acting
+- Path: skills/working-with-agents/know-the-limits-before-acting/SKILL.md
+- Family: working-with-agents
+- Status: draft
+- Works with: cloud, self-host
+- Requires: none
+- Capabilities: notes, search
+- Evidence: skills/working-with-agents/know-the-limits-before-acting/TESTED.md
+- Prompt: skills/working-with-agents/know-the-limits-before-acting/prompt.md
+- Use when: Check what a Glassy instance actually offers before an agent acts on it — which tools exist, what the key may do, what the plan allows, and what is degraded right now. Use at the start of any agent session, and whenever an action is refused, before trying a different spelling of the same request. Not a card about deciding how much access an agent should have in principle.
+
+### one-agent-per-job
+- Path: skills/working-with-agents/one-agent-per-job/SKILL.md
+- Family: working-with-agents
+- Status: draft
+- Works with: cloud, self-host
+- Requires: agent
+- Capabilities: agent-keys, notes, search, decisions, activity
+- Evidence: skills/working-with-agents/one-agent-per-job/TESTED.md
+- Prompt: skills/working-with-agents/one-agent-per-job/prompt.md
+- Use when: Decide whether one general agent or several specialists is right for your work, by running the same job both ways and comparing. Use when you are tempted to set up a team of agents, when one agent is overloaded, or when you want to check that a second agent actually earns its keep.
+
+### publish-without-a-surprise
+- Path: skills/working-with-agents/publish-without-a-surprise/SKILL.md
+- Family: working-with-agents
+- Status: draft
+- Works with: cloud, self-host
+- Requires: agent
+- Capabilities: publish, decisions, notes, documents, agent-keys
+- Evidence: skills/working-with-agents/publish-without-a-surprise/TESTED.md
+- Prompt: skills/working-with-agents/publish-without-a-surprise/prompt.md
+- Use when: Publish work without an agent surprising anyone — on our cloud an agent's publish waits for your yes, and on a paid plan you can let one trusted key publish on its own. Use when deciding what may go public, when an agent wants to publish, or when you want to trust one agent with publishing.
+
+### the-trust-ladder
+- Path: skills/working-with-agents/the-trust-ladder/SKILL.md
+- Family: working-with-agents
+- Status: draft
+- Works with: cloud, self-host
+- Requires: agent
+- Capabilities: agent-keys, notes, documents, decisions, publish
+- Evidence: skills/working-with-agents/the-trust-ladder/TESTED.md
+- Prompt: skills/working-with-agents/the-trust-ladder/prompt.md
+- Use when: Give an agent the least access it needs and no more, then widen it one rung at a time when the work proves it. Use when deciding what an agent may read, write, ask, or publish, or when you want to lower an agent's access without losing its memory.
+
+### work-here-answer-there
+- Path: skills/working-with-agents/work-here-answer-there/SKILL.md
+- Family: working-with-agents
+- Status: draft
+- Works with: cloud, self-host
+- Requires: agent, cloud-sync
+- Capabilities: notes, documents, decisions, cloud-sync, search
+- Evidence: skills/working-with-agents/work-here-answer-there/TESTED.md
+- Prompt: skills/working-with-agents/work-here-answer-there/prompt.md
+- Use when: Answer an agent's publish question on either your home or hosted Glassy and have the originating instance carry out your choice. Use when Cloud Sync links the two and the agent has prepared something private to publish.
+
+## Adjacent collections
+- helpers/README.md — reusable procedures for capability checks, evidence, safety, accessibility, and cleanup
+- integrations/catalog.json — source-backed integration support and prerequisites
+- kits/README.md — composed user-context routes

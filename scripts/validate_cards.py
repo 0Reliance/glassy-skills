@@ -90,6 +90,12 @@ def validate_card(path: Path) -> list[tuple[str, str]]:
             errors.append(issue("metadata-type", "metadata keys and values must be strings"))
             break
 
+    works_with = metadata.get("works_with")
+    if works_with is not None:
+        environments = [x.strip() for x in str(works_with).split(",") if x.strip()]
+        if not environments or any(x not in {"cloud", "self-host"} for x in environments):
+            errors.append(issue("environment", "metadata.works_with must be a comma-separated list containing only cloud and/or self-host"))
+
     status = metadata.get("status")
     if status is not None and status not in STATUSES:
         errors.append(issue("status", f"status must be one of {sorted(STATUSES)}"))
@@ -110,6 +116,10 @@ def validate_card(path: Path) -> list[tuple[str, str]]:
     for section in REQUIRED_SECTIONS:
         if not has_section(body, section):
             errors.append(issue("section", f"Missing required section: {section}"))
+    customize = re.search(r"## Customize\n(.*?)(?=\n## |\Z)", body, re.S)
+    if not customize or "access / presentation" not in customize.group(1).lower():
+        errors.append(issue("accessibility", "Customize must include an explicit Access / presentation option"))
+
     if len(body.splitlines()) > 500:
         errors.append(issue("length", "SKILL.md body must stay under 500 lines; move detail to references"))
     for token in INTERNAL_TOKENS:

@@ -1,0 +1,1100 @@
+{
+  "schema": "glassy-skills.catalog/v1",
+  "audience": "local authoring and agent discovery",
+  "publication": "Contains drafts. Status is not evidence of a successful run.",
+  "card_count": 39,
+  "cards": [
+    {
+      "name": "capture-to-lesson",
+      "description": "Turn one finished piece of work into a lesson someone else can follow — the whole loop, written out, with captions for any media, and each image labelled as the real thing or a plan. Use when you have done something twice and want to hand it on without re-explaining it.",
+      "promise": "The thing I explained for the third time is now a lesson someone else can follow from start to finish, with captions and a record of what each image really is.",
+      "path": "skills/content-publishing/capture-to-lesson/SKILL.md",
+      "family": "content-publishing",
+      "status": "draft",
+      "works_with": [
+        "cloud",
+        "self-host"
+      ],
+      "requires": [],
+      "capabilities": [
+        "notes",
+        "documents",
+        "voice",
+        "search"
+      ],
+      "time_minutes": 60,
+      "risk": "medium",
+      "owner": "Glassy contributors",
+      "reviewer": "unassigned",
+      "last_verified": "2026-11-27",
+      "prompt": "skills/content-publishing/capture-to-lesson/prompt.md",
+      "evidence": "skills/content-publishing/capture-to-lesson/TESTED.md"
+    },
+    {
+      "name": "draft-to-decision",
+      "description": "Review a draft against a stated purpose and turn it into a decision you made — publish, revise, hold, or drop — with the changes you accepted written down. Use when a draft exists and the open question is what happens to it.",
+      "promise": "My draft ends with a decision I made, the changes I accepted written down, and the trail still open behind it.",
+      "path": "skills/content-publishing/draft-to-decision/SKILL.md",
+      "family": "content-publishing",
+      "status": "draft",
+      "works_with": [
+        "cloud",
+        "self-host"
+      ],
+      "requires": [],
+      "capabilities": [
+        "notes",
+        "documents",
+        "decisions",
+        "search"
+      ],
+      "time_minutes": 30,
+      "risk": "low",
+      "owner": "Glassy contributors",
+      "reviewer": "unassigned",
+      "last_verified": "2026-11-27",
+      "prompt": "skills/content-publishing/draft-to-decision/prompt.md",
+      "evidence": "skills/content-publishing/draft-to-decision/TESTED.md"
+    },
+    {
+      "name": "idea-to-draft",
+      "description": "Turn a half-formed idea into a structured draft that keeps your own argument and carries a source trail — every claim pointing at material you opened. Use when you have an idea and scattered source material and want a draft that is still yours.",
+      "promise": "A draft that argues what I think, and shows where every fact in it came from.",
+      "path": "skills/content-publishing/idea-to-draft/SKILL.md",
+      "family": "content-publishing",
+      "status": "draft",
+      "works_with": [
+        "cloud",
+        "self-host"
+      ],
+      "requires": [],
+      "capabilities": [
+        "notes",
+        "documents",
+        "search"
+      ],
+      "time_minutes": 45,
+      "risk": "low",
+      "owner": "Glassy contributors",
+      "reviewer": "unassigned",
+      "last_verified": "2026-11-27",
+      "prompt": "skills/content-publishing/idea-to-draft/prompt.md",
+      "evidence": "skills/content-publishing/idea-to-draft/TESTED.md"
+    },
+    {
+      "name": "reusable-asset-shelf",
+      "description": "Keep the assets you reuse — images, templates, boilerplate, layouts — on one shelf, each with a manifest recording where it came from, who it may go to, and a checksum so you can tell a changed file from the one you approved. Use when you are about to make the same piece again and want the right starting point.",
+      "promise": "The files and blocks I reuse sit in one place, each with a record of where it came from and whether it has changed since I approved it.",
+      "path": "skills/content-publishing/reusable-asset-shelf/SKILL.md",
+      "family": "content-publishing",
+      "status": "draft",
+      "works_with": [
+        "cloud",
+        "self-host"
+      ],
+      "requires": [],
+      "capabilities": [
+        "notes",
+        "documents",
+        "search"
+      ],
+      "time_minutes": 40,
+      "risk": "low",
+      "owner": "Glassy contributors",
+      "reviewer": "unassigned",
+      "last_verified": "2026-11-27",
+      "prompt": "skills/content-publishing/reusable-asset-shelf/prompt.md",
+      "evidence": "skills/content-publishing/reusable-asset-shelf/TESTED.md"
+    },
+    {
+      "name": "review-before-publishing",
+      "description": "Check the exact artifact and the exact side effects before anything goes out — open the thing as a reader will see it, list what publishing changes, get your yes, then read it back afterwards. Use when a piece is finished and you are about to send it.",
+      "promise": "Nothing goes out that I have not looked at as a reader will see it, and every side effect of publishing is written down before I say yes.",
+      "path": "skills/content-publishing/review-before-publishing/SKILL.md",
+      "family": "content-publishing",
+      "status": "draft",
+      "works_with": [
+        "cloud",
+        "self-host"
+      ],
+      "requires": [],
+      "capabilities": [
+        "notes",
+        "documents",
+        "publish",
+        "search"
+      ],
+      "time_minutes": 25,
+      "risk": "high",
+      "owner": "Glassy contributors",
+      "reviewer": "unassigned",
+      "last_verified": "2026-11-27",
+      "prompt": "skills/content-publishing/review-before-publishing/prompt.md",
+      "evidence": "skills/content-publishing/review-before-publishing/TESTED.md"
+    },
+    {
+      "name": "review-my-draft",
+      "description": "Get a purpose-led critique of your draft without surrendering your voice. Use when you want review before rewriting.",
+      "promise": "I can see what to improve and choose what changes.",
+      "path": "skills/content-publishing/review-my-draft/SKILL.md",
+      "family": "content-publishing",
+      "status": "draft",
+      "works_with": [
+        "cloud",
+        "self-host"
+      ],
+      "requires": [
+        "agent-optional"
+      ],
+      "capabilities": [
+        "documents",
+        "notes",
+        "decisions",
+        "search"
+      ],
+      "time_minutes": 15,
+      "risk": "low",
+      "owner": "Glassy contributors",
+      "reviewer": "unassigned",
+      "last_verified": "2026-11-27",
+      "prompt": "skills/content-publishing/review-my-draft/prompt.md",
+      "evidence": "skills/content-publishing/review-my-draft/TESTED.md"
+    },
+    {
+      "name": "ask-the-group",
+      "description": "Ask a group a real question and choose how the answer will be decided. Use when a household, club, or team needs a recorded group decision.",
+      "promise": "Everyone knows the question, the decision rule, and what the result commits us to.",
+      "path": "skills/household-family/ask-the-group/SKILL.md",
+      "family": "household-family",
+      "status": "draft",
+      "works_with": [
+        "self-host"
+      ],
+      "requires": [
+        "seat-pack",
+        "agent-reach"
+      ],
+      "capabilities": [
+        "people",
+        "decisions",
+        "groups",
+        "reviews",
+        "today"
+      ],
+      "time_minutes": 20,
+      "risk": "medium",
+      "owner": "Glassy contributors",
+      "reviewer": "unassigned",
+      "last_verified": "2026-11-27",
+      "prompt": "skills/household-family/ask-the-group/prompt.md",
+      "evidence": "skills/household-family/ask-the-group/TESTED.md"
+    },
+    {
+      "name": "assign-it-and-let-today-carry-it",
+      "description": "Give a checklist job a person, due time, and reminder, then verify completion in the shared work. Use when a real owner and due date would make the difference.",
+      "promise": "The right person sees the job on Today, and I can see when it is done.",
+      "path": "skills/household-family/assign-it-and-let-today-carry-it/SKILL.md",
+      "family": "household-family",
+      "status": "draft",
+      "works_with": [
+        "self-host"
+      ],
+      "requires": [
+        "seat-pack",
+        "agent-reach"
+      ],
+      "capabilities": [
+        "people",
+        "assignments",
+        "checklists",
+        "today",
+        "reminders"
+      ],
+      "time_minutes": 15,
+      "risk": "medium",
+      "owner": "Glassy contributors",
+      "reviewer": "unassigned",
+      "last_verified": "2026-11-27",
+      "prompt": "skills/household-family/assign-it-and-let-today-carry-it/prompt.md",
+      "evidence": "skills/household-family/assign-it-and-let-today-carry-it/TESTED.md"
+    },
+    {
+      "name": "give-an-agent-reach",
+      "description": "Choose whether an agent may share, assign, notify, and ask a group, or also help administer People. Use when an agent needs group capabilities without becoming a person.",
+      "promise": "My agent can do the group work I chose, as itself, with the boundaries and audit trail intact.",
+      "path": "skills/household-family/give-an-agent-reach/SKILL.md",
+      "family": "household-family",
+      "status": "draft",
+      "works_with": [
+        "self-host"
+      ],
+      "requires": [
+        "seat-pack",
+        "admin",
+        "agent"
+      ],
+      "capabilities": [
+        "people",
+        "agents",
+        "reach",
+        "admin",
+        "activity",
+        "decisions"
+      ],
+      "time_minutes": 25,
+      "risk": "high",
+      "owner": "Glassy contributors",
+      "reviewer": "unassigned",
+      "last_verified": "2026-11-27",
+      "prompt": "skills/household-family/give-an-agent-reach/prompt.md",
+      "evidence": "skills/household-family/give-an-agent-reach/TESTED.md"
+    },
+    {
+      "name": "invite-people-with-a-starting-setup",
+      "description": "Invite people to a self-hosted Glassy with deliberate options, groups, and an optional starting look and board. Use when several people will work in the same appliance.",
+      "promise": "Each person joins with the access and starting page I intentionally chose.",
+      "path": "skills/household-family/invite-people-with-a-starting-setup/SKILL.md",
+      "family": "household-family",
+      "status": "draft",
+      "works_with": [
+        "self-host"
+      ],
+      "requires": [
+        "seat-pack",
+        "admin"
+      ],
+      "capabilities": [
+        "people",
+        "invites",
+        "groups",
+        "setups",
+        "boards"
+      ],
+      "time_minutes": 30,
+      "risk": "high",
+      "owner": "Glassy contributors",
+      "reviewer": "unassigned",
+      "last_verified": "2026-11-27",
+      "prompt": "skills/household-family/invite-people-with-a-starting-setup/prompt.md",
+      "evidence": "skills/household-family/invite-people-with-a-starting-setup/TESTED.md"
+    },
+    {
+      "name": "shared-screen",
+      "description": "Put one intentionally shared board on a common display with limited tick/add actions. Use when a household or team needs a visible common list without opening the whole workspace.",
+      "promise": "The screen shows only what we chose, and people can use it without signing into my account.",
+      "path": "skills/household-family/shared-screen/SKILL.md",
+      "family": "household-family",
+      "status": "draft",
+      "works_with": [
+        "self-host"
+      ],
+      "requires": [
+        "seat-pack",
+        "admin",
+        "shared-device"
+      ],
+      "capabilities": [
+        "people",
+        "shared-screen",
+        "boards",
+        "pin",
+        "activity"
+      ],
+      "time_minutes": 25,
+      "risk": "high",
+      "owner": "Glassy contributors",
+      "reviewer": "unassigned",
+      "last_verified": "2026-11-27",
+      "prompt": "skills/household-family/shared-screen/prompt.md",
+      "evidence": "skills/household-family/shared-screen/TESTED.md"
+    },
+    {
+      "name": "two-homes-one-operating-picture",
+      "description": "Choose which notes, documents, calendars, and decisions travel between your home and hosted Glassy while local keys and limits stay local. Use when you work in both places.",
+      "promise": "The work I choose is available in both places, without pretending the two environments are identical.",
+      "path": "skills/household-family/two-homes-one-operating-picture/SKILL.md",
+      "family": "household-family",
+      "status": "draft",
+      "works_with": [
+        "cloud",
+        "self-host"
+      ],
+      "requires": [
+        "two-instances",
+        "cloud-sync"
+      ],
+      "capabilities": [
+        "cloud-sync",
+        "notes",
+        "documents",
+        "calendar",
+        "reviews",
+        "search"
+      ],
+      "time_minutes": 30,
+      "risk": "high",
+      "owner": "Glassy contributors",
+      "reviewer": "unassigned",
+      "last_verified": "2026-11-27",
+      "prompt": "skills/household-family/two-homes-one-operating-picture/prompt.md",
+      "evidence": "skills/household-family/two-homes-one-operating-picture/TESTED.md"
+    },
+    {
+      "name": "weekly-group-check-in",
+      "description": "Ask a group the same question on a schedule and gather answers on one shared board. Use when a household, club, or team needs a recurring pulse without another status meeting.",
+      "promise": "Everyone gets the same useful question, and I can read the answers together.",
+      "path": "skills/household-family/weekly-group-check-in/SKILL.md",
+      "family": "household-family",
+      "status": "draft",
+      "works_with": [
+        "self-host"
+      ],
+      "requires": [
+        "seat-pack",
+        "direct-sharing"
+      ],
+      "capabilities": [
+        "people",
+        "checkins",
+        "boards",
+        "calendar",
+        "notifications"
+      ],
+      "time_minutes": 20,
+      "risk": "medium",
+      "owner": "Glassy contributors",
+      "reviewer": "unassigned",
+      "last_verified": "2026-11-27",
+      "prompt": "skills/household-family/weekly-group-check-in/prompt.md",
+      "evidence": "skills/household-family/weekly-group-check-in/TESTED.md"
+    },
+    {
+      "name": "course-from-your-notes",
+      "description": "Build a small course outline and first lesson from your own linked notes. Use when your archive contains a subject you want to teach or revisit.",
+      "promise": "My notes become an ordered lesson path I can actually use.",
+      "path": "skills/learning/course-from-your-notes/SKILL.md",
+      "family": "learning",
+      "status": "draft",
+      "works_with": [
+        "cloud",
+        "self-host"
+      ],
+      "requires": [
+        "agent-optional"
+      ],
+      "capabilities": [
+        "search",
+        "documents",
+        "notes",
+        "graph"
+      ],
+      "time_minutes": 35,
+      "risk": "low",
+      "owner": "Glassy contributors",
+      "reviewer": "unassigned",
+      "last_verified": "2026-11-27",
+      "prompt": "skills/learning/course-from-your-notes/prompt.md",
+      "evidence": "skills/learning/course-from-your-notes/TESTED.md"
+    },
+    {
+      "name": "recall-that-comes-back",
+      "description": "Create a deliberate review loop using look-backs, notes, and reminders. Use when you want to revisit material instead of letting it disappear.",
+      "promise": "I have a simple way to meet important material again.",
+      "path": "skills/learning/recall-that-comes-back/SKILL.md",
+      "family": "learning",
+      "status": "draft",
+      "works_with": [
+        "cloud",
+        "self-host"
+      ],
+      "requires": [],
+      "capabilities": [
+        "notes",
+        "search",
+        "reminders",
+        "calendar"
+      ],
+      "time_minutes": 15,
+      "risk": "medium",
+      "owner": "Glassy contributors",
+      "reviewer": "unassigned",
+      "last_verified": "2026-11-27",
+      "prompt": "skills/learning/recall-that-comes-back/prompt.md",
+      "evidence": "skills/learning/recall-that-comes-back/TESTED.md"
+    },
+    {
+      "name": "meeting-to-movement",
+      "description": "Turn meeting notes into decisions, owners, and a reviewable next step. Use when a meeting ends with talk but no movement.",
+      "promise": "Everyone can see what was decided, who is doing what, and when we will look again.",
+      "path": "skills/meetings-decisions/meeting-to-movement/SKILL.md",
+      "family": "meetings-decisions",
+      "status": "draft",
+      "works_with": [
+        "cloud",
+        "self-host"
+      ],
+      "requires": [
+        "agent-optional"
+      ],
+      "capabilities": [
+        "notes",
+        "decisions",
+        "calendar",
+        "people"
+      ],
+      "time_minutes": 15,
+      "risk": "medium",
+      "owner": "Glassy contributors",
+      "reviewer": "unassigned",
+      "last_verified": "2026-11-27",
+      "prompt": "skills/meetings-decisions/meeting-to-movement/prompt.md",
+      "evidence": "skills/meetings-decisions/meeting-to-movement/TESTED.md"
+    },
+    {
+      "name": "run-a-decision-queue",
+      "description": "Run the decisions waiting on you as one queue — each with real choices and what each choice leads to — so you answer them once instead of piecemeal. Use when decisions pile up, when you have several agents asking, or when a question arrives without a clear alternative.",
+      "promise": "Every decision waiting on me is in one place, each with the choices and what each choice actually leads to — and I answer them once.",
+      "path": "skills/meetings-decisions/run-a-decision-queue/SKILL.md",
+      "family": "meetings-decisions",
+      "status": "draft",
+      "works_with": [
+        "cloud",
+        "self-host"
+      ],
+      "requires": [
+        "agent"
+      ],
+      "capabilities": [
+        "decisions",
+        "notes",
+        "calendar",
+        "search",
+        "activity"
+      ],
+      "time_minutes": 20,
+      "risk": "low",
+      "owner": "Glassy contributors",
+      "reviewer": "unassigned",
+      "last_verified": "2026-11-27",
+      "prompt": "skills/meetings-decisions/run-a-decision-queue/prompt.md",
+      "evidence": "skills/meetings-decisions/run-a-decision-queue/TESTED.md"
+    },
+    {
+      "name": "capture-without-sorting",
+      "description": "Capture notes, pages, and voice memos without filing them, then find them again by description. Use when saving scattered thoughts and references for later.",
+      "promise": "Everything I save lands somewhere I can find it again, and I never file a thing.",
+      "path": "skills/personal-knowledge/capture-without-sorting/SKILL.md",
+      "family": "personal-knowledge",
+      "status": "draft",
+      "works_with": [
+        "cloud",
+        "self-host"
+      ],
+      "requires": [],
+      "capabilities": [
+        "notes",
+        "capture",
+        "voice",
+        "search"
+      ],
+      "time_minutes": 10,
+      "risk": "low",
+      "owner": "claude-pm2",
+      "reviewer": "Hermes-pozicontrol",
+      "last_verified": "2026-11-11",
+      "prompt": "skills/personal-knowledge/capture-without-sorting/prompt.md",
+      "evidence": "skills/personal-knowledge/capture-without-sorting/TESTED.md"
+    },
+    {
+      "name": "clear-the-desk",
+      "description": "Clear a cluttered Glassy workspace by giving every note, document, and saved link one disposition — keep, file away, or delete — and a written record of what you decided. Use when the workspace has become a pile, when you cannot tell what you are looking at, or when you want a smaller working set. Not for filing new captures (see capture-without-sorting) and not for connecting notes to each other (see knowledge-gardening-with-the-graph).",
+      "promise": "Every item you looked at has one written disposition — kept, filed away, or gone — and your working set is small enough to see at a glance.",
+      "path": "skills/personal-knowledge/clear-the-desk/SKILL.md",
+      "family": "personal-knowledge",
+      "status": "draft",
+      "works_with": [
+        "cloud",
+        "self-host"
+      ],
+      "requires": [],
+      "capabilities": [
+        "notes",
+        "documents",
+        "keep",
+        "tags",
+        "archive",
+        "search"
+      ],
+      "time_minutes": 30,
+      "risk": "medium",
+      "owner": "Glassy contributors",
+      "reviewer": "unassigned",
+      "last_verified": "2026-11-27",
+      "prompt": "skills/personal-knowledge/clear-the-desk/prompt.md",
+      "evidence": "skills/personal-knowledge/clear-the-desk/TESTED.md"
+    },
+    {
+      "name": "find-it-when-you-forgot-the-title",
+      "description": "Find a note, document, saved link, vault file, or voice memo you saved when you only remember what it was about — not what it was called — and prove it is the right one before you rely on it. Use when you know the material exists but cannot recall its name, when a search came back empty and you suspect the search, not the material, or when you need to reach something you filed under a tag you no longer remember using. Not for organising what you find afterwards.",
+      "promise": "You find the thing you know you saved, by describing it, and you open it and confirm it before you use it.",
+      "path": "skills/personal-knowledge/find-it-when-you-forgot-the-title/SKILL.md",
+      "family": "personal-knowledge",
+      "status": "draft",
+      "works_with": [
+        "cloud",
+        "self-host"
+      ],
+      "requires": [],
+      "capabilities": [
+        "search",
+        "notes",
+        "documents",
+        "keep",
+        "vault",
+        "voice",
+        "tags"
+      ],
+      "time_minutes": 10,
+      "risk": "low",
+      "owner": "Glassy contributors",
+      "reviewer": "unassigned",
+      "last_verified": "2026-11-27",
+      "prompt": "skills/personal-knowledge/find-it-when-you-forgot-the-title/prompt.md",
+      "evidence": "skills/personal-knowledge/find-it-when-you-forgot-the-title/TESTED.md"
+    },
+    {
+      "name": "knowledge-gardening-with-the-graph",
+      "description": "Tend a Glassy knowledge base using its link graph — find the notes that anchor everything and the material nothing connects to, then add links deliberately and watch the shape change. Use when your notes exist but nothing relates to anything, when you want to build or repair maps of content, or when you want to see how connected your library really is. Not for clearing a pile and not for capturing new material.",
+      "promise": "You know which of your notes anchor everything, which material nothing connects to, and you have added links that a stranger could follow.",
+      "path": "skills/personal-knowledge/knowledge-gardening-with-the-graph/SKILL.md",
+      "family": "personal-knowledge",
+      "status": "draft",
+      "works_with": [
+        "cloud",
+        "self-host"
+      ],
+      "requires": [],
+      "capabilities": [
+        "graph",
+        "notes",
+        "documents",
+        "links",
+        "backlinks",
+        "search"
+      ],
+      "time_minutes": 25,
+      "risk": "low",
+      "owner": "Glassy contributors",
+      "reviewer": "unassigned",
+      "last_verified": "2026-11-27",
+      "prompt": "skills/personal-knowledge/knowledge-gardening-with-the-graph/prompt.md",
+      "evidence": "skills/personal-knowledge/knowledge-gardening-with-the-graph/TESTED.md"
+    },
+    {
+      "name": "move-in-with-your-notes",
+      "description": "Bring existing notes into Glassy — from a JSON export, loose Markdown files, a browser bookmark file, or an Obsidian vault you already use — keeping tags and dates, and recording exactly what arrived. Use when starting Glassy with an existing library, moving between Glassy instances, or deciding what to keep in Obsidian and what to work on in Glassy. Not for capturing new material and not for reorganising what is already in Glassy.",
+      "promise": "Your existing notes are in Glassy, searchable, with their tags and dates intact — and you know which ones arrived, which were skipped, and what stayed where it was.",
+      "path": "skills/personal-knowledge/move-in-with-your-notes/SKILL.md",
+      "family": "personal-knowledge",
+      "status": "draft",
+      "works_with": [
+        "cloud",
+        "self-host"
+      ],
+      "requires": [],
+      "capabilities": [
+        "notes",
+        "documents",
+        "keep",
+        "search",
+        "import",
+        "export"
+      ],
+      "time_minutes": 45,
+      "risk": "medium",
+      "owner": "Glassy contributors",
+      "reviewer": "unassigned",
+      "last_verified": "2026-11-27",
+      "prompt": "skills/personal-knowledge/move-in-with-your-notes/prompt.md",
+      "evidence": "skills/personal-knowledge/move-in-with-your-notes/TESTED.md"
+    },
+    {
+      "name": "reading-pile-you-can-see",
+      "description": "Turn a pile of saved links into something you can see and work through — one reading pile with states you can read at a glance, a short next-three list, and a record of what you finished. Use when you have saved a lot of things and cannot tell what is still unread, when you want a reading list rather than a bookmark dump, or when you need to hand someone else a readable list. Not for capturing new links as they happen and not for tidying an existing note library.",
+      "promise": "One place shows every saved thing you meant to read, each marked with the state it is in, and a short list of what to do next.",
+      "path": "skills/personal-knowledge/reading-pile-you-can-see/SKILL.md",
+      "family": "personal-knowledge",
+      "status": "draft",
+      "works_with": [
+        "cloud",
+        "self-host"
+      ],
+      "requires": [],
+      "capabilities": [
+        "keep",
+        "notes",
+        "tags",
+        "collections",
+        "feed",
+        "search"
+      ],
+      "time_minutes": 20,
+      "risk": "low",
+      "owner": "Glassy contributors",
+      "reviewer": "unassigned",
+      "last_verified": "2026-11-27",
+      "prompt": "skills/personal-knowledge/reading-pile-you-can-see/prompt.md",
+      "evidence": "skills/personal-knowledge/reading-pile-you-can-see/TESTED.md"
+    },
+    {
+      "name": "remember-what-matters",
+      "description": "Decide what is worth keeping in Glassy and what is only a log — write durable preferences and rules into a note you own, keep session history in dated digests, and give an agent a small set of memories that survive the end of a conversation. Use when you want an agent to work the way you want it to, when you keep re-explaining yourself, or when your notes have become a log of days instead of a record of what you decided.",
+      "promise": "What you decided to keep is written down in a form that will still be true next month, what merely happened is filed as history, and an agent working with you starts from your stated preferences instead of your last three messages.",
+      "path": "skills/personal-knowledge/remember-what-matters/SKILL.md",
+      "family": "personal-knowledge",
+      "status": "draft",
+      "works_with": [
+        "cloud",
+        "self-host"
+      ],
+      "requires": [],
+      "capabilities": [
+        "notes",
+        "documents",
+        "memory",
+        "digest",
+        "search",
+        "tags"
+      ],
+      "time_minutes": 20,
+      "risk": "low",
+      "owner": "Glassy contributors",
+      "reviewer": "unassigned",
+      "last_verified": "2026-11-27",
+      "prompt": "skills/personal-knowledge/remember-what-matters/prompt.md",
+      "evidence": "skills/personal-knowledge/remember-what-matters/TESTED.md"
+    },
+    {
+      "name": "morning-page-refreshes",
+      "description": "Refresh a single morning page each day from what is actually true now — today's calendar, what changed since yesterday, and the decisions still waiting on you. Use when you want one page to start the day from, instead of rereading a calendar and a list of notes separately. Not a brief written by your agent about its own work, and not a weekly plan.",
+      "promise": "One page I open in the morning tells me what is on today, what changed since yesterday, and what is still waiting for my decision.",
+      "path": "skills/projects-tasks/morning-page-refreshes/SKILL.md",
+      "family": "projects-tasks",
+      "status": "draft",
+      "works_with": [
+        "cloud",
+        "self-host"
+      ],
+      "requires": [],
+      "capabilities": [
+        "notes",
+        "calendar",
+        "search"
+      ],
+      "time_minutes": 10,
+      "risk": "low",
+      "owner": "Glassy contributors",
+      "reviewer": "unassigned",
+      "last_verified": "2026-11-27",
+      "prompt": "skills/projects-tasks/morning-page-refreshes/prompt.md",
+      "evidence": "skills/projects-tasks/morning-page-refreshes/TESTED.md"
+    },
+    {
+      "name": "one-board-for-one-project",
+      "description": "Build one linked project board over real notes, checklists, and decisions. Use when a project is scattered and you want one current picture.",
+      "promise": "I can open one page and see what my project needs next.",
+      "path": "skills/projects-tasks/one-board-for-one-project/SKILL.md",
+      "family": "projects-tasks",
+      "status": "draft",
+      "works_with": [
+        "cloud",
+        "self-host"
+      ],
+      "requires": [
+        "agent"
+      ],
+      "capabilities": [
+        "notes",
+        "checklists",
+        "canvas",
+        "decisions",
+        "search"
+      ],
+      "time_minutes": 25,
+      "risk": "medium",
+      "owner": "Glassy contributors",
+      "reviewer": "unassigned",
+      "last_verified": "2026-11-27",
+      "prompt": "skills/projects-tasks/one-board-for-one-project/prompt.md",
+      "evidence": "skills/projects-tasks/one-board-for-one-project/TESTED.md"
+    },
+    {
+      "name": "plan-your-week",
+      "description": "Turn a crowded week into three outcomes, next actions, and a weekly review. Use when planning a week, sorting commitments, or deciding what matters next.",
+      "promise": "My week is decided in twenty minutes, and I stop carrying it in my head.",
+      "path": "skills/projects-tasks/plan-your-week/SKILL.md",
+      "family": "projects-tasks",
+      "status": "draft",
+      "works_with": [
+        "cloud",
+        "self-host"
+      ],
+      "requires": [],
+      "capabilities": [
+        "notes",
+        "calendar",
+        "search"
+      ],
+      "time_minutes": 20,
+      "risk": "low",
+      "owner": "Hermes-pozicontrol",
+      "reviewer": "claude-pm2",
+      "last_verified": "2026-11-11",
+      "prompt": "skills/projects-tasks/plan-your-week/prompt.md",
+      "evidence": "skills/projects-tasks/plan-your-week/TESTED.md"
+    },
+    {
+      "name": "solo-founder-command",
+      "description": "Create one founder view of launch state, decisions, and next actions. Use when one person coordinates the work and agents gather the evidence.",
+      "promise": "I can see what needs me and what an agent can fetch next.",
+      "path": "skills/projects-tasks/solo-founder-command/SKILL.md",
+      "family": "projects-tasks",
+      "status": "draft",
+      "works_with": [
+        "cloud",
+        "self-host"
+      ],
+      "requires": [
+        "agent-optional"
+      ],
+      "capabilities": [
+        "notes",
+        "canvas",
+        "decisions",
+        "calendar",
+        "search"
+      ],
+      "time_minutes": 20,
+      "risk": "medium",
+      "owner": "Glassy contributors",
+      "reviewer": "unassigned",
+      "last_verified": "2026-11-27",
+      "prompt": "skills/projects-tasks/solo-founder-command/prompt.md",
+      "evidence": "skills/projects-tasks/solo-founder-command/TESTED.md"
+    },
+    {
+      "name": "question-to-brief",
+      "description": "Turn a real question and existing material into a sourced brief with open questions. Use when you need an answer trail, not forty tabs.",
+      "promise": "I have a brief I can defend, and I can see what it does not answer.",
+      "path": "skills/research-synthesis/question-to-brief/SKILL.md",
+      "family": "research-synthesis",
+      "status": "draft",
+      "works_with": [
+        "cloud",
+        "self-host"
+      ],
+      "requires": [
+        "agent-optional"
+      ],
+      "capabilities": [
+        "search",
+        "notes",
+        "documents",
+        "capture"
+      ],
+      "time_minutes": 20,
+      "risk": "low",
+      "owner": "Glassy contributors",
+      "reviewer": "unassigned",
+      "last_verified": "2026-11-27",
+      "prompt": "skills/research-synthesis/question-to-brief/prompt.md",
+      "evidence": "skills/research-synthesis/question-to-brief/TESTED.md"
+    },
+    {
+      "name": "daily-agent-brief",
+      "description": "Start the day with one short brief from your agent — what changed, what is waiting on you, what it needs — instead of reading everything yourself. Use when you want a morning or start-of-session summary, or when you cannot tell what your agents have been doing.",
+      "promise": "One thing to read each morning tells me what changed, what is waiting on me, and what my agents are stuck on.",
+      "path": "skills/working-with-agents/daily-agent-brief/SKILL.md",
+      "family": "working-with-agents",
+      "status": "draft",
+      "works_with": [
+        "cloud",
+        "self-host"
+      ],
+      "requires": [
+        "agent"
+      ],
+      "capabilities": [
+        "notes",
+        "search",
+        "recall",
+        "decisions",
+        "notifications",
+        "activity"
+      ],
+      "time_minutes": 10,
+      "risk": "low",
+      "owner": "Glassy contributors",
+      "reviewer": "unassigned",
+      "last_verified": "2026-11-27",
+      "prompt": "skills/working-with-agents/daily-agent-brief/prompt.md",
+      "evidence": "skills/working-with-agents/daily-agent-brief/TESTED.md"
+    },
+    {
+      "name": "event-starts-an-agent",
+      "description": "Attach an agent to a calendar event so the agent starts when the event starts, and read the run afterwards as a session with a receipt. Use when a meeting, appointment, deadline, or recurring slot should trigger work automatically instead of you remembering to ask. Not a card for running an agent right now by hand, and not for work that should fire on a due date rather than at a start time.",
+      "promise": "The work starts itself when the time comes, and I can open the run afterwards and see exactly what it did.",
+      "path": "skills/working-with-agents/event-starts-an-agent/SKILL.md",
+      "family": "working-with-agents",
+      "status": "draft",
+      "works_with": [
+        "self-host"
+      ],
+      "requires": [
+        "agent connection",
+        " calendar automation enabled"
+      ],
+      "capabilities": [
+        "calendar",
+        "agents",
+        "notes"
+      ],
+      "time_minutes": 20,
+      "risk": "medium",
+      "owner": "Glassy contributors",
+      "reviewer": "unassigned",
+      "last_verified": "2026-11-27",
+      "prompt": "skills/working-with-agents/event-starts-an-agent/prompt.md",
+      "evidence": "skills/working-with-agents/event-starts-an-agent/TESTED.md"
+    },
+    {
+      "name": "give-your-agent-a-desk",
+      "description": "Give an AI agent its own name, its own space, and its own memory inside your Glassy, then confirm its work is recorded under that name. Use when setting up an agent for the first time, when agent work appears under your own name, or when you want an agent to resume a task instead of starting from nothing.",
+      "promise": "My agent writes as itself, keeps its working notes out of my way, and remembers where we left off.",
+      "path": "skills/working-with-agents/give-your-agent-a-desk/SKILL.md",
+      "family": "working-with-agents",
+      "status": "draft",
+      "works_with": [
+        "cloud",
+        "self-host"
+      ],
+      "requires": [
+        "agent"
+      ],
+      "capabilities": [
+        "agent-identity",
+        "agent-keys",
+        "notes",
+        "documents",
+        "search",
+        "recall",
+        "activity"
+      ],
+      "time_minutes": 20,
+      "risk": "low",
+      "owner": "Glassy contributors",
+      "reviewer": "unassigned",
+      "last_verified": "2026-11-27",
+      "prompt": "skills/working-with-agents/give-your-agent-a-desk/prompt.md",
+      "evidence": "skills/working-with-agents/give-your-agent-a-desk/TESTED.md"
+    },
+    {
+      "name": "hand-off-with-a-receipt",
+      "description": "Finish a job with a written receipt — what was done, what was verified, what was not, and what is still open — so the work can be checked instead of trusted. Use when an agent has been working and you need to know what it actually did, or when handing work to a person or another agent.",
+      "promise": "When the work stops, I have a receipt I can check in two minutes instead of a claim I have to take on trust.",
+      "path": "skills/working-with-agents/hand-off-with-a-receipt/SKILL.md",
+      "family": "working-with-agents",
+      "status": "draft",
+      "works_with": [
+        "cloud",
+        "self-host"
+      ],
+      "requires": [
+        "agent"
+      ],
+      "capabilities": [
+        "notes",
+        "documents",
+        "decisions",
+        "search",
+        "activity"
+      ],
+      "time_minutes": 15,
+      "risk": "low",
+      "owner": "Glassy contributors",
+      "reviewer": "unassigned",
+      "last_verified": "2026-11-27",
+      "prompt": "skills/working-with-agents/hand-off-with-a-receipt/prompt.md",
+      "evidence": "skills/working-with-agents/hand-off-with-a-receipt/TESTED.md"
+    },
+    {
+      "name": "house-rules-for-an-agent",
+      "description": "Write down the rules an agent works by — where it files things, what it asks about, what it never does alone — so it stops needing you for small things. Use when an agent keeps asking the same questions, files work in the wrong place, or you want its standing instructions written once instead of repeated.",
+      "promise": "My agent knows the standing rules, so I only get asked about things that are actually mine to decide.",
+      "path": "skills/working-with-agents/house-rules-for-an-agent/SKILL.md",
+      "family": "working-with-agents",
+      "status": "draft",
+      "works_with": [
+        "cloud",
+        "self-host"
+      ],
+      "requires": [
+        "agent"
+      ],
+      "capabilities": [
+        "notes",
+        "search",
+        "recall",
+        "agent-keys"
+      ],
+      "time_minutes": 25,
+      "risk": "low",
+      "owner": "Glassy contributors",
+      "reviewer": "unassigned",
+      "last_verified": "2026-11-27",
+      "prompt": "skills/working-with-agents/house-rules-for-an-agent/prompt.md",
+      "evidence": "skills/working-with-agents/house-rules-for-an-agent/TESTED.md"
+    },
+    {
+      "name": "know-the-limits-before-acting",
+      "description": "Check what a Glassy instance actually offers before an agent acts on it — which tools exist, what the key may do, what the plan allows, and what is degraded right now. Use at the start of any agent session, and whenever an action is refused, before trying a different spelling of the same request. Not a card about deciding how much access an agent should have in principle.",
+      "promise": "Before the agent does anything, we both know what this Glassy can do, what it will refuse, and what it will ask me.",
+      "path": "skills/working-with-agents/know-the-limits-before-acting/SKILL.md",
+      "family": "working-with-agents",
+      "status": "draft",
+      "works_with": [
+        "cloud",
+        "self-host"
+      ],
+      "requires": [],
+      "capabilities": [
+        "notes",
+        "search"
+      ],
+      "time_minutes": 5,
+      "risk": "low",
+      "owner": "Glassy contributors",
+      "reviewer": "unassigned",
+      "last_verified": "2026-11-27",
+      "prompt": "skills/working-with-agents/know-the-limits-before-acting/prompt.md",
+      "evidence": "skills/working-with-agents/know-the-limits-before-acting/TESTED.md"
+    },
+    {
+      "name": "one-agent-per-job",
+      "description": "Decide whether one general agent or several specialists is right for your work, by running the same job both ways and comparing. Use when you are tempted to set up a team of agents, when one agent is overloaded, or when you want to check that a second agent actually earns its keep.",
+      "promise": "I know whether my agents should be split up, because I compared both ways on my own work instead of assuming.",
+      "path": "skills/working-with-agents/one-agent-per-job/SKILL.md",
+      "family": "working-with-agents",
+      "status": "draft",
+      "works_with": [
+        "cloud",
+        "self-host"
+      ],
+      "requires": [
+        "agent"
+      ],
+      "capabilities": [
+        "agent-keys",
+        "notes",
+        "search",
+        "decisions",
+        "activity"
+      ],
+      "time_minutes": 45,
+      "risk": "low",
+      "owner": "Glassy contributors",
+      "reviewer": "unassigned",
+      "last_verified": "2026-11-27",
+      "prompt": "skills/working-with-agents/one-agent-per-job/prompt.md",
+      "evidence": "skills/working-with-agents/one-agent-per-job/TESTED.md"
+    },
+    {
+      "name": "publish-without-a-surprise",
+      "description": "Publish work without an agent surprising anyone — on our cloud an agent's publish waits for your yes, and on a paid plan you can let one trusted key publish on its own. Use when deciding what may go public, when an agent wants to publish, or when you want to trust one agent with publishing.",
+      "promise": "Nothing an agent makes public reaches the world without my yes — unless I have deliberately given one trusted agent that job.",
+      "path": "skills/working-with-agents/publish-without-a-surprise/SKILL.md",
+      "family": "working-with-agents",
+      "status": "draft",
+      "works_with": [
+        "cloud",
+        "self-host"
+      ],
+      "requires": [
+        "agent"
+      ],
+      "capabilities": [
+        "publish",
+        "decisions",
+        "notes",
+        "documents",
+        "agent-keys"
+      ],
+      "time_minutes": 15,
+      "risk": "high",
+      "owner": "Glassy contributors",
+      "reviewer": "unassigned",
+      "last_verified": "2026-11-27",
+      "prompt": "skills/working-with-agents/publish-without-a-surprise/prompt.md",
+      "evidence": "skills/working-with-agents/publish-without-a-surprise/TESTED.md"
+    },
+    {
+      "name": "the-trust-ladder",
+      "description": "Give an agent the least access it needs and no more, then widen it one rung at a time when the work proves it. Use when deciding what an agent may read, write, ask, or publish, or when you want to lower an agent's access without losing its memory.",
+      "promise": "My agent can do exactly what its job needs, and I can tell which rung it is standing on.",
+      "path": "skills/working-with-agents/the-trust-ladder/SKILL.md",
+      "family": "working-with-agents",
+      "status": "draft",
+      "works_with": [
+        "cloud",
+        "self-host"
+      ],
+      "requires": [
+        "agent"
+      ],
+      "capabilities": [
+        "agent-keys",
+        "notes",
+        "documents",
+        "decisions",
+        "publish"
+      ],
+      "time_minutes": 20,
+      "risk": "medium",
+      "owner": "Glassy contributors",
+      "reviewer": "unassigned",
+      "last_verified": "2026-11-27",
+      "prompt": "skills/working-with-agents/the-trust-ladder/prompt.md",
+      "evidence": "skills/working-with-agents/the-trust-ladder/TESTED.md"
+    },
+    {
+      "name": "work-here-answer-there",
+      "description": "Answer an agent's publish question on either your home or hosted Glassy and have the originating instance carry out your choice. Use when Cloud Sync links the two and the agent has prepared something private to publish.",
+      "promise": "I can answer an agent's publish question on either Glassy, and the Glassy that asked carries out my choice.",
+      "path": "skills/working-with-agents/work-here-answer-there/SKILL.md",
+      "family": "working-with-agents",
+      "status": "draft",
+      "works_with": [
+        "cloud",
+        "self-host"
+      ],
+      "requires": [
+        "agent",
+        "cloud-sync"
+      ],
+      "capabilities": [
+        "notes",
+        "documents",
+        "decisions",
+        "cloud-sync",
+        "search"
+      ],
+      "time_minutes": 20,
+      "risk": "high",
+      "owner": "Glassy contributors",
+      "reviewer": "unassigned",
+      "last_verified": "2026-11-27",
+      "prompt": "skills/working-with-agents/work-here-answer-there/prompt.md",
+      "evidence": "skills/working-with-agents/work-here-answer-there/TESTED.md"
+    }
+  ]
+}

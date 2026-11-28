@@ -23,6 +23,7 @@ def card_text(name="capture-without-sorting", requires="none", status="draft"):
   reviewer: reviewer
   last_verified: \"2026-11-27\""""
     body = "\n\n".join(f"## {section}\n\nContent." for section in SECTIONS)
+    body = body.replace("## Customize\n\nContent.", "## Customize\n\n- **Access / presentation:** plain text and shorter chunks are available.")
     return f"---\nname: {name}\ndescription: Capture thoughts and find them again. Use when saving notes for later.\n---\n{body}\n", metadata
 
 
@@ -80,6 +81,16 @@ class ValidatorTests(unittest.TestCase):
         path = write_card(self.root)
         path.write_text(path.read_text() + "\n[Missing](missing.md)\n")
         self.assertIn("link", {code for code, _ in validate_card(path)})
+
+    def test_invalid_environment_fails(self):
+        path = write_card(self.root)
+        path.write_text(path.read_text().replace("works_with: cloud,self-host", "works_with: an entire prose sentence"))
+        self.assertIn("environment", {code for code, _ in validate_card(path)})
+
+    def test_accessibility_option_required(self):
+        path = write_card(self.root)
+        path.write_text(path.read_text().replace("- **Access / presentation:** plain text and shorter chunks are available.", "No explicit option."))
+        self.assertIn("accessibility", {code for code, _ in validate_card(path)})
 
     def test_non_draft_requires_evidence(self):
         path = write_card(self.root, status="published")

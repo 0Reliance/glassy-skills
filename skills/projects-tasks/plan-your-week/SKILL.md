@@ -75,6 +75,7 @@ one named thing dropped · a review line you can search for later.
 - **The day** — Sunday evening, Monday morning, Friday afternoon, or a shift-change day: pick one and keep it.
 - **Agent or not** — with an agent, ask it to fill *Fixed commitments* from the calendar and *Waiting on*
   from the week's notes, then check both. Without one, read the calendar yourself.
+- **Access / presentation:** state any current typing, reading, vision, hearing, motor, attention, or language needs. Offer plain text, shorter chunks, fewer choices, or a non-visual/non-speaking alternative where relevant; keep the same artifact and check it with the person using it.
 
 ## Done when
 

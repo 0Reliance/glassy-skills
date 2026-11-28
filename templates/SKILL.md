@@ -66,6 +66,7 @@ Name every file/note/document/board/event/check-in that should exist and where t
 
 - Give three to five meaningful choices, with defaults.
 - Separate content choices from safety boundaries.
+- **Access / presentation:** name the current stated needs and the equivalent text, non-speaking, reduced-choice, or other presentation route. Keep the promised artifact unchanged.
 
 ## Done when
 

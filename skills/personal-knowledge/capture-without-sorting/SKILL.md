@@ -61,6 +61,7 @@ One note · one page with a reason · one voice or text note · three tags · th
 - **The three tags** — `read` / `do` / `keep` work; pick words you would say out loud.
 - **The weekly pass** — same day each week; ten minutes.
 - **With an agent** — ask it to open `read` and `do`, list what is present with its dates, and ask which items still matter. It reports; you decide.
+- **Access / presentation:** state any current typing, reading, vision, hearing, motor, attention, or language needs. Offer plain text, shorter chunks, fewer choices, or a non-visual/non-speaking alternative where relevant; keep the same artifact and check it with the person using it.
 
 ## Done when
 
