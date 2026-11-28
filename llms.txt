@@ -1,6 +1,12 @@
 # Glassy Skills & Workflows
 
-> Dual-audience workflow library for Glassy. This local catalog contains drafts. Read each card's TESTED.md and do not describe source review as a successful execution. Check the running Glassy /api/capabilities before acting.
+> Dual-audience workflow library for Glassy. This preview catalog contains drafts. Read each card's TESTED.md and do not describe source review as a successful execution. Check the running Glassy /api/capabilities before acting.
+
+## Start
+- Human guide: docs/start-here.md
+- Workflow chooser: docs/choose-a-workflow.md
+- Agent use: docs/with-an-agent.md
+- Evidence: docs/evidence.md
 
 ## Selection
 - Route by current goal, environment, starting material, time, agent/people permissions, approval boundary, and stated access needs.

@@ -1,0 +1,35 @@
+# Media
+
+The repository uses a small set of real Glassy media so the examples show the product instead of describing it in the abstract.
+
+## Files
+
+| File | Use |
+|---|---|
+| [`brand/glassy-wordmark.svg`](brand/glassy-wordmark.svg) | Glassy wordmark in the README header |
+| [`showcase/sunday-plan.webp`](showcase/sunday-plan.webp) | Weekly-planning example |
+| [`showcase/solo-founder.webp`](showcase/solo-founder.webp) | Project-command example |
+| [`showcase/course-from-notes.webp`](showcase/course-from-notes.webp) | Learning/course example |
+
+## Provenance
+
+- The wordmark is the upstream Glassy product brand asset (**P1**).
+- The board captures are project-owned, agent-authored Glassy boards (**P2**). They are not stock images.
+- No third-party imagery is used in this collection.
+
+The machine-readable source path, checksum, dimensions, processing note, and intended use for each file live in [`MANIFEST.json`](MANIFEST.json).
+
+## Processing and review
+
+The board captures were:
+
+1. cropped to remove the internal capture footer and unused board margin;
+2. resized to 1600 px wide;
+3. saved as WebP for a small repository footprint;
+4. visually screened for account chips, email addresses, credentials, personal names, and internal host data.
+
+The screenshots illustrate a possible result. They are not evidence that a reader’s environment will produce the same result, and they are not testimonials.
+
+## Rights
+
+The media belongs to the Glassy project. Public-repository publication requires the owner’s release decision; see [`../LICENSE`](../LICENSE). Do not add third-party or personal imagery without a documented permission class and owner review.

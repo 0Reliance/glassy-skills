@@ -57,18 +57,17 @@ def read_card(path: Path, root: Path) -> dict:
 def render(cards: list[dict]) -> dict[str, str]:
     catalog = {
         "schema": "glassy-skills.catalog/v1",
-        "audience": "local authoring and agent discovery",
-        "publication": "Contains drafts. Status is not evidence of a successful run.",
+        "audience": "public preview and agent discovery",
+        "publication": "Preview library. Contains drafts; status is not evidence of a successful run.",
         "card_count": len(cards),
         "cards": cards,
     }
     lines = [
-        "# Glassy Skills & Workflows — local index",
+        "# Workflow library",
         "",
-        "> **Authoring catalog:** includes drafts. A card's evidence record says what has and has not run.",
-        "> Nothing here is marked published merely because it exists in this workspace.",
+        "> **Preview catalog.** Every card is in draft while its evidence is collected. Open the card's `TESTED.md` to see what has run and what has not.",
         "",
-        f"**{len(cards)} workflows**, grouped by human need. Choose with [START-HERE.md](START-HERE.md).",
+        f"**{len(cards)} workflows**, grouped by what you want to finish. New here? Start with [START-HERE.md](START-HERE.md) or the [guide](docs/README.md).",
         "",
     ]
     families = sorted({c["family"] for c in cards})
@@ -91,7 +90,13 @@ def render(cards: list[dict]) -> dict[str, str]:
     llms = [
         "# Glassy Skills & Workflows",
         "",
-        "> Dual-audience workflow library for Glassy. This local catalog contains drafts. Read each card's TESTED.md and do not describe source review as a successful execution. Check the running Glassy /api/capabilities before acting.",
+        "> Dual-audience workflow library for Glassy. This preview catalog contains drafts. Read each card's TESTED.md and do not describe source review as a successful execution. Check the running Glassy /api/capabilities before acting.",
+        "",
+        "## Start",
+        "- Human guide: docs/start-here.md",
+        "- Workflow chooser: docs/choose-a-workflow.md",
+        "- Agent use: docs/with-an-agent.md",
+        "- Evidence: docs/evidence.md",
         "",
         "## Selection",
         "- Route by current goal, environment, starting material, time, agent/people permissions, approval boundary, and stated access needs.",

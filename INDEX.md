@@ -1,9 +1,8 @@
-# Glassy Skills & Workflows — local index
+# Workflow library
 
-> **Authoring catalog:** includes drafts. A card's evidence record says what has and has not run.
-> Nothing here is marked published merely because it exists in this workspace.
+> **Preview catalog.** Every card is in draft while its evidence is collected. Open the card's `TESTED.md` to see what has run and what has not.
 
-**39 workflows**, grouped by human need. Choose with [START-HERE.md](START-HERE.md).
+**39 workflows**, grouped by what you want to finish. New here? Start with [START-HERE.md](START-HERE.md) or the [guide](docs/README.md).
 
 ## Content Publishing
 

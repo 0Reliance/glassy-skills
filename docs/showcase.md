@@ -1,0 +1,47 @@
+# Examples
+
+These are real Glassy boards from the project library. They show one possible result for three different kinds of work. Your material, names, and layout will be different.
+
+The boards are examples, not templates or testimonials. The workflow cards explain how to make your own.
+
+## A weekly plan that has a shape
+
+![A Glassy board titled Twenty minutes, Sunday — and the week plans itself](../assets/showcase/sunday-plan.webp)
+
+**What it shows:** five blocks, three outcomes, one non-negotiable, and the small recurring pieces that keep the week honest.
+
+**What it replaces:** a calendar full of commitments with no decision about what the week is for.
+
+**Use it with:** [Plan your week](../skills/projects-tasks/plan-your-week/SKILL.md)
+
+---
+
+## One project picture
+
+![A Glassy board titled One person, three agents, shipping](../assets/showcase/solo-founder.webp)
+
+**What it shows:** milestones, decisions, backlog, the launch countdown, and the one piece of work that moves first.
+
+**What it replaces:** a project whose state lives in your head, in chat, and in three different notes.
+
+**Use it with:** [Solo founder command](../skills/projects-tasks/solo-founder-command/SKILL.md) or [One board for one project](../skills/projects-tasks/one-board-for-one-project/SKILL.md)
+
+---
+
+## A course from notes you already keep
+
+![A Glassy board titled Your archive is already a curriculum](../assets/showcase/course-from-notes.webp)
+
+**What it shows:** lessons planned, lessons written, module progress, and the source notes behind the outline.
+
+**What it replaces:** a vague intention to “turn this into a course someday.”
+
+**Use it with:** [Course from your notes](../skills/learning/course-from-your-notes/SKILL.md)
+
+---
+
+## About the media
+
+The images are project-owned Glassy board captures. They have been cropped to remove the internal capture footer, resized for the repository, and screened for account chips, email addresses, credentials, personal names, and internal host data. The source file, checksums, dimensions, and processing record are in [`assets/MANIFEST.json`](../assets/MANIFEST.json).
+
+[Media provenance](../assets/README.md) · [Browse workflows](../INDEX.md)

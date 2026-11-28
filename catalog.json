@@ -1,7 +1,7 @@
 {
   "schema": "glassy-skills.catalog/v1",
-  "audience": "local authoring and agent discovery",
-  "publication": "Contains drafts. Status is not evidence of a successful run.",
+  "audience": "public preview and agent discovery",
+  "publication": "Preview library. Contains drafts; status is not evidence of a successful run.",
   "card_count": 39,
   "cards": [
     {

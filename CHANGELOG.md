@@ -1,5 +1,13 @@
 # Changelog
 
+## Local v0.2 — 2026-11-28
+
+- Premium user-facing front door: branded wordmark, three real board examples, outcome-based routing, starter paths, and visible evidence status.
+- Added the public guide set: start, chooser, workflow anatomy, agent hand-off, evidence, examples, FAQ, and glossary.
+- Added project-owned media derivatives with checksums, provenance, alt text, and public-safe processing notes.
+- Added a public-surface validator and six tests, including internal-token, voice, link, alt-text, hash, and preview-boundary checks.
+- All workflows remain draft and local. Public repository creation, license choice, and publication remain owner decisions.
+
 ## Local v0.1 — 2026-11-28
 
 - Completed 39 workflow cards, 39 agent prompts, 39 evidence records, 14 universal helpers, 31 source-backed integrations, and 10 context kits.

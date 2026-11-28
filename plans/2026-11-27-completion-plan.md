@@ -32,3 +32,7 @@
 ## Completion record — 2026-11-28
 
 All collection and static acceptance criteria are complete. The final maintainer review and verification evidence are in `reviews/2026-11-28-completion-review.md`. Two final independent reviewers failed before reading the repository because of provider quota; this is recorded rather than represented as approval. All 39 workflows remain draft, and public release remains outside this package's scope.
+
+## Public surface v0.2 — 2026-11-28
+
+Added a premium user-facing repository surface: branded README, outcome-based routing, starter guide, workflow chooser, workflow anatomy, safe agent hand-off, evidence guide, real examples, FAQ, glossary, three owned board images with provenance, and a public-surface validator. The surface passes its link, voice, product-truth, alt-text, media-hash, and preview-boundary checks. Public repository creation, a release license, and publication remain owner decisions.

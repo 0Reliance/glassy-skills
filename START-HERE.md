@@ -46,6 +46,8 @@ A preference for text, video, or voice is a presentation choice, not evidence th
 - [Context kits](kits/README.md) compose a few workflows into a route for your current situation.
 - [Universal helpers](helpers/README.md) supply reusable steps such as capability checks, read-back, decision receipts, memory hygiene, and cleanup.
 - [Integrations](integrations/README.md) identify source-backed connections, their direction, prerequisites, and limits.
-- [The workflow index](INDEX.md) is the local catalog of every card and its evidence status.
+- [The workflow index](INDEX.md) is the full preview catalog of every card and its evidence status.
+
+The shorter guided walkthrough is [docs/start-here.md](docs/start-here.md).
 
 A kit or integration does not change a card's evidence status. Drafts remain drafts until their own evaluation runs.

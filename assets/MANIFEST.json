@@ -1,0 +1,80 @@
+{
+  "schema": "glassy-skills.media/v1",
+  "collection": "Workflow examples",
+  "provenance": "P2 \u2014 Glassy project-owned, agent-authored boards. No third-party imagery.",
+  "rights": "Glassy project media. Public-repository use requires the owner release decision.",
+  "processing": "Bottom capture footer and unused board margin removed; resized to 1600 px wide; final 1600x500; WebP quality 84.",
+  "review": "Visually screened for account chips, email addresses, credentials, personal names, and internal host data. Owner publication review still required.",
+  "assets": [
+    {
+      "slug": "sunday-plan",
+      "title": "Sunday plan",
+      "alt": "A Glassy board titled Twenty minutes, Sunday \u2014 and the week plans itself, showing five weekly blocks, three outcomes, and one non-negotiable.",
+      "caption": "A weekly plan built from real notes: five blocks, three outcomes, and one thing that is not negotiable.",
+      "demonstrates": "Planning a week as a visible board instead of a list that goes stale.",
+      "workflow": "skills/projects-tasks/plan-your-week/SKILL.md",
+      "file": "assets/showcase/sunday-plan.webp",
+      "source": "glassy-boards/masters/glassy-board-sunday-plan-20261117.png",
+      "source_provenance": "P2",
+      "source_bytes": 609044,
+      "source_sha256": "fddee583e26c529ab6747c205d6ac7ccbecbfbee4b6881b1fdf997dffde5732d",
+      "output_bytes": 26462,
+      "output_sha256": "6e6ef4e722317e9ae119abe28aefc31bac32988df01de5c17bf145af1292098e",
+      "output_dimensions": [
+        1600,
+        500
+      ],
+      "processing": "cropped bottom capture footer and unused board margin; resized to 1600 px wide; final 1600x500; WebP quality 84"
+    },
+    {
+      "slug": "solo-founder",
+      "title": "Solo founder command",
+      "alt": "A Glassy board titled One person, three agents, shipping, showing two of five milestones done, three decisions, five backlog items, and twelve days until launch.",
+      "caption": "The whole launch in one view: milestones, decisions, backlog, and what is shipping next.",
+      "demonstrates": "A single project picture for someone coordinating work with agent support.",
+      "workflow": "skills/projects-tasks/solo-founder-command/SKILL.md",
+      "file": "assets/showcase/solo-founder.webp",
+      "source": "glassy-boards/masters/glassy-board-solo-founder-command-20261117.png",
+      "source_provenance": "P2",
+      "source_bytes": 601759,
+      "source_sha256": "e8a08b0daff820a5b1c8af432c1f2a371dcd0c02ed5b295b82c48e31d5f5b87d",
+      "output_bytes": 26750,
+      "output_sha256": "4e62aa2f791b74680fb649690bf7ef91ca7e616fca385af08ec6cba8fc5f5725",
+      "output_dimensions": [
+        1600,
+        500
+      ],
+      "processing": "cropped bottom capture footer and unused board margin; resized to 1600 px wide; final 1600x500; WebP quality 84"
+    },
+    {
+      "slug": "course-from-notes",
+      "title": "A course from your notes",
+      "alt": "A Glassy board titled Your archive is already a curriculum, showing six lessons, four written, one of three modules complete, and 47 source notes.",
+      "caption": "Your archive, turned into a curriculum: six lessons planned, four written, 47 notes behind it.",
+      "demonstrates": "Turning existing notes into a course outline and a first teachable lesson.",
+      "workflow": "skills/learning/course-from-your-notes/SKILL.md",
+      "file": "assets/showcase/course-from-notes.webp",
+      "source": "glassy-boards/masters/glassy-board-a-course-from-your-notes-20261117.png",
+      "source_provenance": "P2",
+      "source_bytes": 572172,
+      "source_sha256": "76cb2ff56771f1def9670b2fe7bf9e997788e6abf3fa99752a0ca1efdd11ea14",
+      "output_bytes": 23634,
+      "output_sha256": "f483dad9570bd30bd533051e8ec9b864f7935071bf0d06344774ff68f227abd7",
+      "output_dimensions": [
+        1600,
+        500
+      ],
+      "processing": "cropped bottom capture footer and unused board margin; resized to 1600 px wide; final 1600x500; WebP quality 84"
+    }
+  ],
+  "brand": [
+    {
+      "file": "assets/brand/glassy-wordmark.svg",
+      "title": "Glassy wordmark",
+      "provenance": "P1 \u2014 upstream Glassy product brand asset",
+      "source": "glassy-www/public/brand/glassy-wordmark.svg",
+      "sha256": "db65fef301209b7a92901cb98c75c743e74ca824df06ee46e9867f11ff4dcd1c",
+      "use": "README header only; do not alter the mark or gradient"
+    }
+  ]
+}

@@ -1,36 +1,60 @@
 # Contributing
 
-## Add or change a workflow
+Thank you for helping make Glassy easier to use. The best contribution starts with a real task, a real correction, or a real artifact. A feature list is not enough.
 
-1. Start from a real task, user need, or demonstrated artifact. Name the job and the situation.
-2. Copy `templates/SKILL.md` into `skills/<family>/<slug>/SKILL.md`.
-3. Declare environment, capabilities, prerequisites, evidence status, and ownership in metadata.
-4. Give the shortest safe default route. Add variants only when context changes the actual work.
-5. Name artifacts, recovery, accessibility, privacy, and approval boundaries.
-6. Add `prompt.md` whenever an agent participates.
-7. Add `TESTED.md` with product/source basis and explicit NOT RUN lanes. A source-reviewed draft remains `draft`.
-8. Run the evaluation process on the named surfaces before promoting the status.
+## Before you write
+
+- Choose one job. If the card needs “and”, it may be two workflows.
+- Write for a stranger with a fresh workspace and no private context.
+- Start with the shortest safe route that produces the promised artifact.
+- Name what exists at the end and how the reader can check it.
+- Add an agent prompt only when an agent participates.
+- Never include real personal data, account chips, API keys, private notes, internal hostnames, or fleet details.
+- Keep drafts visibly draft. Source review is not execution proof.
+
+## Add a workflow
+
+1. Start from a real task or a demonstrated artifact. Name the situation and the outcome.
+2. Copy [`templates/SKILL.md`](templates/SKILL.md) to `skills/<family>/<slug>/SKILL.md`.
+3. Fill every required section. Use the route table for context that changes the work, not for a tour of features.
+4. Declare environment, capabilities, prerequisites, status, ownership, and last verification in metadata.
+5. Add `prompt.md` when an agent participates. The prompt must include the goal, context, capabilities, artifacts, approval boundary, verification, and stop conditions.
+6. Add `TESTED.md`. Record what was run, what was not, the product baseline, artifacts, permissions, cleanup, and remaining risk. “Not run” stays visible.
+7. Test the card on the named surfaces before promoting its status.
+8. Run the checks below and commit the regenerated catalogs with the card change.
 
 ## Add a helper
 
-Use `helpers/` for a reusable procedure that composes into multiple workflows. Give it inputs, procedure, output, check, and a common mistake. Do not manufacture a full skill when a helper is enough.
+Helpers are reusable procedures that support several workflows. Put them in `helpers/` with Purpose, When to use, Inputs, Procedure, Output, Check, and Common mistake. A helper is not a standalone workflow and must not claim its own outcome.
 
 ## Add an integration
 
-Use `integrations/catalog.json` and `integrations/README.md`. Identify direction, environment, prerequisites, current source, and limits. Do not list a service merely because it could theoretically connect. “Approved” here means source-backed Glassy support, not a personal endorsement.
+Use [`integrations/catalog.json`](integrations/catalog.json) and [`integrations/README.md`](integrations/README.md). State the direction, environment, prerequisites, current source, and limits. “Supported” means source-backed product support, not a personal endorsement or proof that your instance is configured.
 
 ## Add a kit
 
-Compose existing cards under `kits/<slug>/README.md`. Link rather than copy. Select for current goals and constraints, never fixed identity types.
+Compose existing cards under `kits/<slug>/README.md`. Link rather than copy. Select for a current goal and constraints, never for a fixed identity type. State the combined artifact and the first proof.
+
+## Add public media
+
+1. Use project-owned media or a documented permission class.
+2. Remove account chips, email addresses, credentials, personal names, private note titles, internal hostnames, and internal capture footers.
+3. Resize for the repository and record the source, checksum, dimensions, processing, and intended use in `assets/MANIFEST.json`.
+4. Alt text must describe what the image shows. Decorative images are not used here.
+5. Record the public-use review in `assets/README.md`.
 
 ## Verify
 
 ```bash
 python3 scripts/validate_cards.py
+python3 scripts/validate_helpers.py
 python3 -m unittest discover -s scripts -p 'test_*.py' -v
 python3 scripts/build_catalog.py
 python3 scripts/build_catalog.py --check
+python3 scripts/check_public_surface.py
 python3 scripts/check_repo.py
 ```
 
-Commit generated catalogs with the card changes. Public creation, publication, and external submissions require Eric's explicit approval.
+## Review boundary
+
+A maintainer reviews the card, its evidence, and the public surface before publication. Contributions do not publish automatically. Public creation, publication, and external submissions require the owner’s explicit approval.

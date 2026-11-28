@@ -8,6 +8,7 @@ import re
 import sys
 
 from build_catalog import main as build_catalog_main
+from check_public_surface import check_public_surface
 from validate_cards import validate_card
 
 LINK_RE = re.compile(r"!?\[[^\]]*\]\(([^)]+)\)")
@@ -96,6 +97,9 @@ def main(root: Path | None = None) -> int:
               f"{len(entries)} entries" if not integration_errors else str(integration_errors))
     except Exception as exc:
         check("integration schema", False, str(exc))
+
+    public_errors = check_public_surface(root)
+    check("public user surface", not public_errors, str(public_errors[:10]))
 
     print(f"\nWhole-repo checks: {'PASS' if not failures else 'FAIL'} · failures={len(failures)}")
     return 1 if failures else 0

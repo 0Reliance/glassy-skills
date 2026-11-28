@@ -1,37 +1,162 @@
-# Glassy Skills & Workflows
+<p align="center">
+  <img src="assets/brand/glassy-wordmark.svg" width="220" alt="Glassy">
+</p>
 
-Useful loops for people and their agents. Each card starts with what you want to finish, offers a sensible default for your current setup, and leaves something you can see and check.
+<h1 align="center">Skills &amp; Workflows</h1>
 
-This is a **local authoring workspace**. It is not yet a public repository or a published catalog.
+<p align="center"><strong>Useful loops for people and their agents.</strong><br>
+A practical library for Glassy — notes, bookmarks, documents, calendars, and the agents that help with them.<br>
+Start with what you want to finish. Leave with something you can check.</p>
 
-## Start here
+<p align="center">
+  <a href="START-HERE.md">Start here</a> ·
+  <a href="INDEX.md">Browse 39 workflows</a> ·
+  <a href="docs/showcase.md">See real examples</a> ·
+  <a href="docs/with-an-agent.md">Use with an agent</a>
+</p>
 
-- **Find your route:** [START-HERE.md](START-HERE.md)
-- **Browse the workflows:** [INDEX.md](INDEX.md)
-- **Compose a route for your situation:** [kits/README.md](kits/README.md)
-- **Use a universal building block:** [helpers/README.md](helpers/README.md)
-- **Check a supported connection:** [integrations/README.md](integrations/README.md)
-- **Write a card:** [guides/design-standard.md](guides/design-standard.md)
-- **Evaluate a card:** [guides/evaluation-process.md](guides/evaluation-process.md)
-- **Use the templates:** [templates/](templates/)
-- **Read the seed-card review:** [reviews/2026-11-27-formal-review.md](reviews/2026-11-27-formal-review.md)
-- **Read the final completion review:** [reviews/2026-11-28-completion-review.md](reviews/2026-11-28-completion-review.md)
+> **Preview library.** Every workflow is in draft while its evidence is collected. The catalog shows the status, and each card says what has run and what has not.
 
-## The contract
+![A Glassy board titled Twenty minutes, Sunday — and the week plans itself](assets/showcase/sunday-plan.webp)
 
-A card must work for a person who has none of our private context. It must say what the user wants, what their current situation changes, what to do, what exists at the end, and how to recover. When an agent participates, the card includes the exact words to give it.
+*A real weekly plan, kept as a board over real notes. [Use the plan-your-week workflow →](skills/projects-tasks/plan-your-week/SKILL.md)*
 
-No card publishes on prose quality alone. Product truth, observed execution, artifacts, accessibility, and human usability are separate evidence lanes.
+## Start with what you want to finish
 
-## Check the workspace
+This is not a tour of buttons. Each workflow begins with a real situation and ends with an artifact you can open, read, or hand to someone else.
 
-```bash
-python3 scripts/validate_cards.py
-python3 scripts/validate_helpers.py
-python3 -m unittest discover -s scripts -p 'test_*.py' -v
-python3 scripts/build_catalog.py
-python3 scripts/build_catalog.py --check
-python3 scripts/check_repo.py
-```
+- “I saved it. I cannot find it.”
+- “My week has too many commitments and no clear shape.”
+- “This project is scattered across notes, messages, and my head.”
+- “I have a draft and need a decision, not another opinion.”
+- “I want an agent to help without taking over.”
+- “My household or team needs one shared picture.”
 
-The validator checks structure and common content defects. It cannot prove that a workflow is useful; the evaluation process owns that evidence.
+Most workflows start without AI. When an agent helps, the workflow says exactly what it may do and what you still decide.
+
+## Choose by what you need
+
+| What you need now | Start with | What you leave with |
+|---|---|---|
+| A place for everything you keep meaning to sort | [Capture without sorting](skills/personal-knowledge/capture-without-sorting/SKILL.md) | A capture you can find again by description |
+| A week that reflects real commitments | [Plan your week](skills/projects-tasks/plan-your-week/SKILL.md) | Three outcomes, next actions, and a weekly review |
+| One current picture of a project | [One board for one project](skills/projects-tasks/one-board-for-one-project/SKILL.md) | A linked project board over real notes |
+| A draft that still sounds like you | [Idea to draft](skills/content-publishing/idea-to-draft/SKILL.md) | A structured draft with its source trail |
+| A decision made once, with a receipt | [Run a decision queue](skills/meetings-decisions/run-a-decision-queue/SKILL.md) | A recorded choice and what follows from it |
+| An agent with a name, a job, and limits | [Give your agent a desk](skills/working-with-agents/give-your-agent-a-desk/SKILL.md) | A named agent whose work you can verify |
+| One shared picture for a household or team | [Weekly group check-in](skills/household-family/weekly-group-check-in/SKILL.md) | One recurring question and a visible answer board |
+| A calm place to work across cloud and home | [Cloud and home kit](kits/cloud-and-home/README.md) | Selective sync, local limits, and clear publish decisions |
+
+Not sure? [Choose a workflow](docs/choose-a-workflow.md) walks through the current goal, time, environment, starting material, and permission boundary.
+
+## Three good places to begin
+
+**A first workflow in 15 minutes**<br>
+Use [Capture without sorting](skills/personal-knowledge/capture-without-sorting/SKILL.md) with one real thing you want to keep. You should be able to find it again by describing what it was about.
+
+**A first week with a shape**<br>
+Use [Plan your week](skills/projects-tasks/plan-your-week/SKILL.md). Start with the commitments already on your calendar, then choose three outcomes and one thing to drop.
+
+**A first safe agent job**<br>
+Use [Give your agent a desk](skills/working-with-agents/give-your-agent-a-desk/SKILL.md), then [The trust ladder](skills/working-with-agents/the-trust-ladder/SKILL.md). Give it one job, one place to write, and one artifact to show you.
+
+[Read the complete starter guide →](docs/start-here.md)
+
+## What a good workflow gives you
+
+A card is complete when it gives you all five:
+
+1. **A real starting point.** What you need before the first step, stated plainly.
+2. **A route that fits now.** A default, plus alternatives when your environment, time, or permissions change the work.
+3. **A visible artifact.** A note, document, board, decision, receipt, or list you can open.
+4. **A way to verify it.** The card tells you what to check, not just what success should feel like.
+5. **A way back.** The predictable failure and the next useful action.
+
+[How a workflow works →](docs/how-workflows-work.md)
+
+## See what the finish looks like
+
+### One project picture
+
+![A Glassy board titled One person, three agents, shipping](assets/showcase/solo-founder.webp)
+
+*Milestones, decisions, backlog, and launch countdown on one board. [Build a solo founder command view →](skills/projects-tasks/solo-founder-command/SKILL.md)*
+
+### A course from notes you already keep
+
+![A Glassy board titled Your archive is already a curriculum](assets/showcase/course-from-notes.webp)
+
+*Six lessons planned, four written, and 47 source notes behind the outline. [Turn notes into a course →](skills/learning/course-from-your-notes/SKILL.md)*
+
+These are examples of a result, not templates you must match. Your notes, names, and layout will be different. [More examples and media provenance →](docs/showcase.md)
+
+## Use it with an agent
+
+An agent is optional. When you use one:
+
+1. Open the workflow and copy its **Agent prompt**.
+2. Tell the agent your current goal, starting material, environment, time, and what it may read or change.
+3. Make it check the running Glassy’s capabilities before acting.
+4. Require the artifact and a short receipt: what changed, what it checked, what it did not check, and what is still open.
+
+The workflow keeps you in charge of publication, deletion, spending, shared state, and anything sent outside Glassy.
+
+[The full agent guide, including cloud and self-host differences →](docs/with-an-agent.md)
+
+## What is inside
+
+| Collection | What it gives you |
+|---|---|
+| **[39 workflows](INDEX.md)** | Complete loops for knowledge, projects, content, learning, People, decisions, and agents |
+| **[10 context kits](kits/README.md)** | A small ordered route for a current situation |
+| **[14 universal helpers](helpers/README.md)** | Reusable steps such as capability checks, evidence, memory hygiene, and cleanup |
+| **[31 integrations](integrations/README.md)** | Supported connections, their direction, prerequisites, and limits |
+| **Agent prompts and evidence** | Every card carries an exact `prompt.md` and a `TESTED.md` record |
+
+## Trust is visible
+
+A workflow’s status is not decoration.
+
+- **Draft:** written and source-reviewed; not yet proven end to end.
+- **Agent-tested:** an agent ran the claimed route and left a trace, artifact, permission check, and cleanup record.
+- **Human-tested:** an independent person completed a realistic task and could explain the result.
+- **Published:** all claimed gates pass and the evidence is linked.
+
+A draft can be useful. It is not a promise that the loop has been proven for your setup. [How evidence works →](docs/evidence.md)
+
+## Common questions
+
+**Do I need AI?**<br>
+No for many workflows. The base route is usually the shortest no-AI path. Cards that require an agent say so before you start.
+
+**Do I need a self-hosted Glassy?**<br>
+No. Every card states whether it works on cloud, self-host, or both. People, local dispatch, and some administration features are self-host only.
+
+**Is this the product documentation?**<br>
+No. Product documentation explains what the product does. This library gives you a complete sequence to finish a piece of work. Learn teaches the surfaces; this library gives you a loop to run.
+
+**Can I use my own notes and names?**<br>
+Yes. Examples use project-owned material. Your workflow should use your material, and you control what leaves your workspace.
+
+**Why are some cards still drafts?**<br>
+Because writing a clear card is not the same as proving it works for a stranger on fresh data. The visible status is the honest answer.
+
+[More questions →](docs/faq.md)
+
+## Contributing
+
+The best contribution starts with a real task and a correction, not a feature list. Read [CONTRIBUTING.md](CONTRIBUTING.md), then use the [design standard](guides/design-standard.md) and [evaluation process](guides/evaluation-process.md).
+
+No real personal data, account chips, API keys, private notes, or internal infrastructure belongs in a public card or screenshot.
+
+## Glassy
+
+- [Start for Free](https://app.glassy.fyi/register)
+- [Learn Glassy](https://learn.glassy.fyi)
+- [Documentation](https://docs.glassy.fyi)
+
+---
+
+<p align="center"><em>Keep it Glassy.</em></p>
+
+<p align="center"><sub>Copyright © 2026 0Reliance. Preview repository; see <a href="LICENSE">LICENSE</a>.</sub></p>
