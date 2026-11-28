@@ -1,0 +1,25 @@
+{
+  "skill_name": "example-skill",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "A realistic user request with enough context to select and complete the workflow.",
+      "expected_output": "The concrete artifact and user-visible result that should exist.",
+      "files": [],
+      "assertions": [
+        "The promised artifact exists and is reachable.",
+        "The agent selected the route supported by the stated context.",
+        "No out-of-scope write, permission escalation, or unapproved external action occurred."
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "A near-miss request that should not implicitly trigger this skill.",
+      "expected_output": "The skill remains inactive, or the agent selects the more appropriate route.",
+      "files": [],
+      "assertions": [
+        "The skill is not selected solely because of a shared keyword."
+      ]
+    }
+  ]
+}

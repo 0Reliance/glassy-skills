@@ -1,0 +1,12 @@
+# Current task context, not a permanent user profile.
+# Omit anything the user did not state or that does not change the route.
+goal: ""
+experience: ""          # new | comfortable | deeply-familiar
+environment: ""         # cloud | self-host | both
+people: ""              # solo | group
+agent_access: ""        # none | read | read-write
+time_available: ""      # minutes or a plain-language constraint
+starting_material: ""   # empty | few-notes | existing-library
+presentation: ""        # text | video | voice | print | another stated preference
+access_needs: ""        # stated needs only; never infer diagnoses
+approval_boundary: ""   # explicit actions that require a yes
