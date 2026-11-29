@@ -146,3 +146,8 @@ Nothing created in any Glassy. The board test wrote scratch files under `/tmp` o
 Build it once on a test Glassy (cloud) with an agent from `example.md`: set up, start the
 heating problem, log the 3 November call, tidy the 10 November voice memo, draft the 14 November
 letter, and answer open questions 1 to 5 and 7.
+
+
+## Studio run, 2026-11-29 (Glassy 2.67.4, studio :3012, agent "Claude", made-up data, cleaned up after)
+- Open question answered: `glassy_list_documents` returns each document's `tags` (there is still no tag filter), so the agent can find problem documents by tag from the list.
+- Not run: the problem document, contact notes, letter draft, board.

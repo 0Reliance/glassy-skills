@@ -10,7 +10,7 @@ they made, decide what stays, and stop their memories drifting.
 
 **You end with:** one review document in your working space listing each agent's work from the month
 with a proposed keep, archive or delete beside each item; your answers to a short set of decisions;
-those answers carried out; a tidy list for each agent's memories; and a short session record signed
+those answers carried out; a tidy list for your own memories, and a note asking each other agent to review its own; and a short session record signed
 by this agent.
 
 **Private by default:** the review names your notes and documents and quotes what agents remember
@@ -37,7 +37,7 @@ should match what you decided on review day.
 ### 1. Goal
 
 In one sitting, show the person what every agent wrote since the last review, carry out only the
-keep, archive and delete choices they make, and give each agent a tidy list for its memories.
+keep, archive and delete choices they make, and tidy your own memories (each other agent tidies its own).
 
 ### 2. What you may read
 
@@ -52,10 +52,10 @@ keep, archive and delete choices they make, and give each agent a tidy list for 
 - On a Glassy you run only: `glassy_admin_audit` (`limit`) for the activity log, and, with Obsidian
   connected, `glassy_vault_read` with `path` for vault files an agent appended to. Check whether these
   answer before relying on them; if they are refused, carry on without them and say so.
-- Memories: `glassy_recall` with `scope: "all-agents"`, a `query`, and a generous `limit`. That scope
-  reaches every agent on the Glassy, so keep only memories from agents whose key belongs to this
-  person. Leave the others unread (do not list, quote or summarise them) and say in the review
-  document that you left them out.
+- Memories: your own only, with `glassy_recall` and `scope: "mine"`, a `query` and a generous
+  `limit`. Do not use `scope: "all-agents"`: on Glassy 2.67.4 its results do not say which agent
+  stored each memory, so you cannot keep the person's agents apart from anyone else's. Each other
+  agent reviews its own memories by running this skill itself; say so in the review document.
 - Last month's review: `glassy_list_documents`, then the newest document tagged `agent-review`.
 
 Read only. Reading never changes anything, so no step in this section needs a question.
@@ -128,12 +128,11 @@ withdraw it with `glassy_withdraw_review` (`id`).
    summary, proposal, reason. Lead with one line: how many agents, how many items, how many
    proposed for deletion. Read it back with `glassy_read_document` before asking anything.
 5. **Ask, wait, act** as in section 4, one agent at a time.
-6. **Gather memories.** `glassy_recall` with `scope: "all-agents"` needs a `query`, so run several:
-   each agent's name, "prefers", "always", "never", "project", and the main topics of this month's
-   work. Group what comes back by agent where the result says who stored it. Keep only memories
-   from agents whose key belongs to this person; if the result does not say who stored a memory, or
-   the agent is not this person's, leave it unread and say so in the review document.
-7. **Make each agent's tidy list.** Mark each memory: keep; rewrite (give the new wording, as a rule);
+6. **Gather your own memories.** `glassy_recall` with `scope: "mine"` needs a `query`, so run
+   several: "prefers", "always", "never", "project", and the main topics of this month's work. For
+   each other agent, add a line in the review document: "<agent> reviews its own memories: ask it to
+   run agent-review-day."
+7. **Make your tidy list.** Mark each memory: keep; rewrite (give the new wording, as a rule);
    merge (two that say the same thing); remove (stale, about finished work, a transcript rather than
    a rule, or contradicting what the person decided today). Put the lists in the review document
    under a "Memories" heading per agent. If a memory holds a password, key, ID number, or full card or account number, put
@@ -166,7 +165,7 @@ Stop and report to the person when:
 - an item belongs to another person, or a change would reach another person.
 
 Report in this order: the review document's title and where it is; what was kept, archived and
-deleted, as counts; each agent's memory tidy list and whether it was applied or handed off; what is
+deleted, as counts; your memory tidy list and whether it was applied, and which agents were asked to review their own; what is
 still waiting on the person; and what you could not see or check.
 
 ## Rules

@@ -125,3 +125,9 @@ Nothing created.
 Build it once on a test Glassy (cloud) with an agent, file the five made-up wins from
 `example.md` (one by voice memo text, one by link), draft the yearly review stories, compare them
 line by line with the wins, and answer open questions 1, 2, 4, 5 and 9.
+
+
+## Studio run, 2026-11-29 (Glassy 2.67.4, studio :3012, agent "Claude", made-up data, cleaned up after)
+- `glassy_add_capture` with `tags: ["career-win-proof"]` saved and tagged a proof link (an agent can tag it; whether a person can tag a bookmark by hand is still unchecked).
+- `glassy_capture_voice` with tags works (checked in overwhelm-triage's run).
+- Not run: the win notes, the stories document, the board.

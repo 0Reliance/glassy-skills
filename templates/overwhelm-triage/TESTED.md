@@ -123,3 +123,9 @@ Nothing created.
 
 Build it once on a test Glassy (cloud) with an agent, sort the made-up Head emptied note from
 `example.md`, run the next-day case, and answer open questions 1 to 5.
+
+
+## Studio run, 2026-11-29 (Glassy 2.67.4, studio :3012, agent "Claude", made-up data, cleaned up after)
+- `glassy_capture_voice` with `tags: ["overwhelm-triage-dump"]` saved and tagged the head-empty; `glassy_search` with `sources: ["voice"]` found it at once.
+- Open question answered: a search hit carries only the first ~300 characters of a transcript, so the prompt's fallback (ask the person to paste the words when the excerpt is cut) is needed.
+- Not run: the sort, the board, the next-day step.

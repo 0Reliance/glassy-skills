@@ -96,3 +96,8 @@ Nothing created yet. A test run leaves a review document, a digest, up to two me
 ## Next gate
 
 One agent run on a test Glassy with the made-up data above, answering open questions 1, 3 and 5 from what the tools return.
+
+
+## Studio run, 2026-11-29 (Glassy 2.67.4, studio :3012, agent "Claude", made-up data, cleaned up after)
+- Finding: `glassy_recall` with `scope: "all-agents"` returns memories with no field naming the agent that stored them. The skill could not keep the person's agents apart from other people's, so it now reviews only its own memories (`scope: "mine"`) and asks each other agent to run the skill for its own.
+- Not run: the full review.

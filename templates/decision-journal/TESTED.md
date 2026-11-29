@@ -100,3 +100,9 @@ Nothing created.
 
 Build it once on a test Glassy (cloud) with an agent, log the three made-up entries from
 `example.md`, review the due one, and answer open questions 1 to 4.
+
+
+## Studio run, 2026-11-29 (Glassy 2.67.4, studio :3012, agent "Claude", made-up data, cleaned up after)
+- Set-up and one entry run through MCP as prompt.md says: the document read back byte-identical (Markdown kept); the entry note and the board (canvas, inline script) were accepted with no warnings.
+- `glassy_create_event` without `confirm` returned "Proposal (not written)", as the prompt expects.
+- Not seen: the board rendered in the app (the studio needs a person's sign-in to view it); the review step.
