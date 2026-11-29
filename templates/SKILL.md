@@ -29,11 +29,11 @@ Name a situation and goal, not a demographic stereotype. State who should use a 
 
 List cloud/self-host support, AI/agent requirements, group/seat needs, and the cheapest base path.
 
-## Surfaces
+## Where in Glassy
 
 Name the Glassy surfaces used. Do not turn this into a menu tour.
 
-## Choose your route
+## Choose your way
 
 | If this is true now | Use this path |
 |---|---|
@@ -58,7 +58,7 @@ Name the Glassy surfaces used. Do not turn this into a menu tour.
 4. **Verify.** Read the actual artifact, not the success message.
 5. **Close.** Record or present the result.
 
-## Artifacts
+## You end with
 
 Name every file/note/document/board/event/check-in that should exist and where the user can find it.
 

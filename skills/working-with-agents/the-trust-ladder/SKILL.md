@@ -23,7 +23,7 @@ metadata:
 
 **Works with** — our cloud, your machine, or your own server. A named agent key is the unit of access. Every rung below is visible in the agent's key list. **Publishing differs by plan and by instance** — read your manifest before you promise a publishing rung. Cheapest base path: read-only, which is a real rung, not a placeholder.
 
-**Surfaces** — Agent keys settings · Agents page · Decisions · the capability manifest
+**Where in Glassy** — Agent keys settings · Agents page · Decisions · the capability manifest
 
 ## The four rungs
 
@@ -38,7 +38,7 @@ metadata:
 
 **Default:** the lowest rung that lets the job finish. Rung 1 for research, rung 2 for writing, rung 3 for anything where it must choose between real alternatives, rung 4 only for an agent whose publishing you have already watched once.
 
-## Choose your route
+## Choose your way
 
 | If this is true now | Use this path |
 |---|---|
@@ -67,7 +67,7 @@ metadata:
 6. **Check the boundary held.** Look at the agent's activity: what it wrote, what it asked, what it did not do. *Artifact: one activity check.*
 7. **Widen one rung only if the task failed for lack of access** — not because the agent asked nicely. Write down why, so the next rung has a reason attached. *Artifact: one written reason, if you widened.*
 
-## Artifacts
+## You end with
 
 One sentence naming the job · one key at a chosen rung · one boundary note · one completed task · one activity check · one written reason for any widening.
 

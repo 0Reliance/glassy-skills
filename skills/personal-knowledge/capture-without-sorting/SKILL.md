@@ -23,9 +23,9 @@ metadata:
 
 **Works with** — our cloud, your machine, or your own server. No agent is needed. No AI is needed for the base loop; meaning search needs an available search model, and the card includes a word-search fallback.
 
-**Surfaces** — Notes · Glassy Capture · Voice Studio · Search
+**Where in Glassy** — Notes · Glassy Capture · Voice Studio · Search
 
-## Choose your route
+## Choose your way
 
 | If this is true now | Use this path |
 |---|---|
@@ -52,7 +52,7 @@ metadata:
 5. **Search → later, find each of the three.** Describe the note and voice note the way you would to a friend; find the page by the line you wrote. If Glassy says meaning search is unavailable, search the exact words you wrote or the tag instead; that is degraded search, not proof that nothing exists. *Artifact: three found items.*
 6. **Once a week, open `read` and `do`,** and move one thing from each list into the week you are actually living. `keep` is allowed to sit still.
 
-## Artifacts
+## You end with
 
 One note · one page with a reason · one voice or text note · three tags · three items you found again without relying only on their titles.
 

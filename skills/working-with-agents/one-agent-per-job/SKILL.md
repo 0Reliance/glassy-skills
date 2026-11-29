@@ -23,7 +23,7 @@ metadata:
 
 **Works with** — our cloud, your machine, or your own server. The comparison needs two setups running the same kind of work, so it takes more than one sitting. How many agent keys you may hold at once is set by your plan and published in the manifest — check it before you plan a set. Cheapest base path: one general agent plus a written list of the work you would have split.
 
-**Surfaces** — Agent keys settings · Agents page · Notes · Decisions · agent activity · the capability manifest
+**Where in Glassy** — Agent keys settings · Agents page · Notes · Decisions · agent activity · the capability manifest
 
 ## The comparison, in one line
 
@@ -45,7 +45,7 @@ metadata:
 
 **Default:** one general agent. Split when a job is blocked, or when access differs — not because several sounds more capable.
 
-## Choose your route
+## Choose your way
 
 | If this is true now | Use this path |
 |---|---|
@@ -75,7 +75,7 @@ metadata:
 7. **Decide, and record the reason.** Keep the general agent, keep the split, or keep the split for that job only. A recorded reason means the next time this comes up you are not deciding from scratch. *Artifact: one recorded decision and reason.*
 8. **Keep or remove the extra key.** An unused key still holds a slot and still has a scope. If it is not earning its place, turn it off. *Artifact: one removed or retained key.*
 
-## Artifacts
+## You end with
 
 One job sentence · one proposed split · two outputs of the same job · two sets of three scores · one written comparison · one recorded decision with its reason · one extra key turned off or kept.
 

@@ -25,10 +25,10 @@ Anyone building a review habit around notes or saved material. This is not an au
 ## Works with
 Cloud or self-host, with no agent required. Reminders need the relevant notification/calendar setup and user permission.
 
-## Surfaces
+## Where in Glassy
 Today · Notes · Search · Reminders · Calendar
 
-## Choose your route
+## Choose your way
 | Situation | Route |
 |---|---|
 | No reminders configured | Use a recurring review note and Today look-backs |
@@ -51,7 +51,7 @@ Today · Notes · Search · Reminders · Calendar
 5. **Adjust → keep, reschedule, or archive each item.** No streaks, no shame mechanics.
 6. **Verify → confirm the review note and any reminder actually exist.** Record the next occasion.
 
-## Artifacts
+## You end with
 Review note or tagged items · three checkable prompts · chosen next-review occasion · optional verified reminder.
 
 ## Customize

@@ -25,10 +25,10 @@ A researcher, student, builder, or curious person with a concrete question and s
 ## Works with
 Cloud or self-host, with or without an agent. AI can help synthesize, but the human checks sources and citations.
 
-## Surfaces
+## Where in Glassy
 Search · Notes · Documents · Capture
 
-## Choose your route
+## Choose your way
 | Situation | Route |
 |---|---|
 | No agent/AI | Gather and annotate sources manually, then write the brief |
@@ -51,7 +51,7 @@ Search · Notes · Documents · Capture
 5. **Verify → reopen each citation and compare what it supports.** Remove unsupported claims.
 6. **Close → name the next research or decision step.**
 
-## Artifacts
+## You end with
 Sourced brief · source list with links/references · open-questions section · retrieval limitations and next step.
 
 ## Customize

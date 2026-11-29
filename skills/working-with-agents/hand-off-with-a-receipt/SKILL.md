@@ -23,9 +23,9 @@ metadata:
 
 **Works with** — our cloud, your machine, or your own server. The receipt is one note, written by the agent or by you. Nothing extra is required beyond being able to write a note and read back what you wrote. Cheapest base path: five lines in one note.
 
-**Surfaces** — Notes · Documents · Decisions · agent activity · Search
+**Where in Glassy** — Notes · Documents · Decisions · agent activity · Search
 
-## Choose your route
+## Choose your way
 
 | If this is true now | Use this path |
 |---|---|
@@ -61,7 +61,7 @@ metadata:
 7. **You → decide what happens next.** Accept it, send it back with a correction, or keep it as a working note. Accepting is a decision; record it where the agent will see it. *Artifact: one recorded decision.*
 8. **Agent → file the receipt where it belongs.** A receipt for work you accepted is history; move it to the archive so it stays findable without crowding your working space. *Artifact: one filed receipt.*
 
-## Artifacts
+## You end with
 
 One sentence naming what finished · one receipt note with five parts · one read-back · one recorded outcome per decision you made · one recorded decision to accept, correct, or continue · one filed receipt once accepted.
 

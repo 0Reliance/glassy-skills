@@ -25,9 +25,9 @@ and no moment where any of it was decided. If you need a project dashboard rathe
 **Works with** — our cloud, your machine, or your own server. **No AI or connected agent is needed**
 for the base loop. A calendar connected to Glassy is optional.
 
-**Surfaces** — Notes (text note) · Calendar · Search
+**Where in Glassy** — Notes (text note) · Calendar · Search
 
-## Choose your route
+## Choose your way
 
 | If this is true now | Use this path |
 |---|---|
@@ -63,7 +63,7 @@ for the base loop. A calendar connected to Glassy is optional.
 7. **On your chosen review day, open the note.** Mark what happened and write one line on what moved and what did not. Leave the note in place; next week's plan starts by looking at it.
    *Artifact: a week you can read back.*
 
-## Artifacts
+## You end with
 
 A text note for the week · a short list of real commitments · three outcomes with next actions ·
 one named thing dropped · a review line you can search for later.

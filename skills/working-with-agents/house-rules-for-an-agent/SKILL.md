@@ -23,9 +23,9 @@ metadata:
 
 **Works with** — our cloud, your machine, or your own server. The rules can be one note you write by hand; nothing here needs an agent to be useful. An agent that can read notes and search is enough to follow them. Cheapest base path: one note, five lines.
 
-**Surfaces** — Notes · Search · the agent's own space · Decisions
+**Where in Glassy** — Notes · Search · the agent's own space · Decisions
 
-## Choose your route
+## Choose your way
 
 | If this is true now | Use this path |
 |---|---|
@@ -55,7 +55,7 @@ metadata:
 7. **Run one real task.** Watch for the correction you wrote the rule for. *Artifact: one task that followed the rules.*
 8. **Change one rule at a time.** When something goes wrong again, edit the rule that was missing rather than adding a second one. *Artifact: one edited rule.*
 
-## Artifacts
+## You end with
 
 One list of corrections in your own words · one rules note under a page, with the four standard rules included · one read-back from the agent · one task that followed the rules · one rule you edited afterwards.
 

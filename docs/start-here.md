@@ -29,7 +29,7 @@ The [workflow chooser](choose-a-workflow.md) has the longer list.
 
 ## 3. Take the default route
 
-Every card has a **Choose your route** table and a stated default.
+Every card has a **Choose your way** table and a stated default.
 
 Use the default unless one fact changes the work:
 

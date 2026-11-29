@@ -25,10 +25,10 @@ A teacher, student, coach, or self-directed learner with several notes on one su
 ## Works with
 Cloud or self-host, with or without an agent. Existing graph links help but are not required.
 
-## Surfaces
+## Where in Glassy
 Search · Notes · Documents · Knowledge graph
 
-## Choose your route
+## Choose your way
 | Situation | Route |
 |---|---|
 | Few notes | Create a three-part mini-course |
@@ -51,7 +51,7 @@ Search · Notes · Documents · Knowledge graph
 5. **Recall → add three questions whose answers can be checked in the sources.** Do not call this a personalized spaced-repetition schedule.
 6. **Verify → follow the source links and try the practice prompt.** Record what is missing for the next lesson.
 
-## Artifacts
+## You end with
 Course document · linked source list · first lesson · practice and recall prompts · next-lesson gap note.
 
 ## Customize

@@ -25,10 +25,10 @@ A group with a concrete job that already has a willing owner. Do not use assignm
 ## Works with
 Self-hosted Glassy with People. Use the supported agent/assignment route; do not assume a People-screen creation button exists. Sharing and acceptance rules still apply.
 
-## Surfaces
+## Where in Glassy
 Checklists · People · Today · Reminders · Activity
 
-## Choose your route
+## Choose your way
 | Situation | Route |
 |---|---|
 | I own the note and share directly | Assign to the intended person; the needed edit access comes with the job |
@@ -52,7 +52,7 @@ Checklists · People · Today · Reminders · Activity
 6. **Complete → ticking the source item finishes the assignment.** Read the same item; do not maintain a separate done flag.
 7. **Verify → read the assignment, access, and completion state.** If you take the job back, confirm any access granted with it is removed.
 
-## Artifacts
+## You end with
 One accepted assignment · due time/reminder · deliberate note access · visible completion in Today and the source checklist.
 
 ## Customize

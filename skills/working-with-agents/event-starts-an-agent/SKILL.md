@@ -23,9 +23,9 @@ metadata:
 
 **Works with** — your own Glassy server. Event-triggered dispatch is a self-host capability with three prerequisites, all of them yours to set: the instance's agent gateway flag on (`ENABLE_AGENT_GATEWAY=true`), its calendar automation flag on (`ENABLE_CALENDAR_AUTOMATION=true`), and one dispatch connection whose transport answers. Every automation flag defaults to off, so an untouched instance skips the dispatch silently rather than failing loudly. A hosted instance refuses the local agent transports outright, so there is no cloud-only path to this card.
 
-**Surfaces** — Calendar (the event editor) · Settings → Connections & data → Agent dispatch · Agents (the session timeline) · the activity feed
+**Where in Glassy** — Calendar (the event editor) · Settings → Connections & data → Agent dispatch · Agents (the session timeline) · the activity feed
 
-## Choose your route
+## Choose your way
 
 | If this is true now | Use this path |
 |---|---|
@@ -57,7 +57,7 @@ metadata:
 8. **Read what the run did.** The session's events show the turn starting and finishing, the tools it called, any approval it asked for, and any error. The successful start of a session is not the successful completion of the work.
 9. **Close the loop.** If the run produced something for you, open it and use it. If it errored, the error event names why, and you fix the cause before the next occurrence rather than waiting for another failure.
 
-## Artifacts
+## You end with
 
 The dispatch connection entry · the event carrying the agent task · the session and its event list · the activity feed entry · the once-per-occurrence dispatch record · whatever the run produced, in the place you told it to put it.
 

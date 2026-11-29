@@ -31,11 +31,11 @@ If you are saving new material and want it findable without filing, use **captur
 
 Cloud or self-host. **No agent and no AI is needed** for the base loop. The card uses four things that exist on every instance: Notes, Archive, Trash, and tags. Deleting has account-level consequences, so archiving is the default here and deleting is a decision you make out loud.
 
-## Surfaces
+## Where in Glassy
 
 Notes · Keep (saved links) · Documents · Archive · Trash · Tags · Search
 
-## Choose your route
+## Choose your way
 
 | If this is true now | Use this path |
 |---|---|
@@ -64,7 +64,7 @@ Notes · Keep (saved links) · Documents · Archive · Trash · Tags · Search
 7. **Write the sweep down.** Make a note titled "Desk sweep — <date>" with three lines: kept, filed away, deleted — and one line for anything you want to reconsider. *Artifact: the sweep record.*
 8. **Check the result by looking.** Open Notes, confirm the working set, then open one kept item and one archived item. A success message is not the check. *Artifact: a desk you have seen, not one you were told about.*
 
-## Artifacts
+## You end with
 
 A dated sweep note (kept, filed away, deleted, and anything to reconsider) · the kept set visible under one tag or up to three pins · archived items still searchable · deleted items in Trash with the auto-empty behaviour understood.
 

@@ -9,11 +9,11 @@ A workflow is a complete loop for one job. It is written for a person with a fre
 | **Promise** | What will be true when this is finished? |
 | **For** | Who is this for, and when should they use a different card? |
 | **Works with** | Cloud, self-host, AI, agent, and People prerequisites |
-| **Surfaces** | Which parts of Glassy the loop uses |
-| **Choose your route** | Which path fits the current situation, and what is the default |
+| **Where in Glassy** | Which parts of Glassy the loop uses |
+| **Choose your way** | Which path fits the current situation, and what is the default |
 | **Before you start** | The smallest set of prerequisites |
 | **The loop** | Ordered actions, each with its artifact |
-| **Artifacts** | What should exist at the end, and where |
+| **You end with** | What should exist at the end, and where |
 | **Customize** | Choices that change the work without changing the promise |
 | **Done when** | A result you can independently check |
 | **Variants** | Useful forks that are not in the route table |

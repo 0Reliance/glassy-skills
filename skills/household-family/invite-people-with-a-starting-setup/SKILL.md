@@ -25,10 +25,10 @@ An admin setting up a household, club, team, or small organization on one self-h
 ## Works with
 A self-hosted Glassy with enough licensed seats and an admin. People appears once multiple seats or members exist. Each invite is single-use and time-limited.
 
-## Surfaces
+## Where in Glassy
 People · Invites · Groups · Starting setups · Shared screens
 
-## Choose your route
+## Choose your way
 | Situation | Route |
 |---|---|
 | First person joins | Create one invite with only the needed options |
@@ -53,7 +53,7 @@ People · Invites · Groups · Starting setups · Shared screens
 6. **Verify → confirm their options, groups, setup, and welcome note.** Check the seat count and activity record.
 7. **Close → withdraw unused invites and record what remains.** Do not delete accounts to make the test tidy.
 
-## Artifacts
+## You end with
 Named group/groups · optional reusable starting setup · one invite · one correctly joined member · current seat/audit evidence.
 
 ## Customize

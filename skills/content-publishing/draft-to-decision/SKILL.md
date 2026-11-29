@@ -23,9 +23,9 @@ metadata:
 
 **Works with** — our cloud, your machine, or your own server. **No agent or AI is needed** for the base loop; a reviewer can be a person, an agent, or both. Where an agent raises the decision, the choices and their consequences are shown to you before you answer.
 
-**Surfaces** — Notes · Documents · Decisions · Search · agent activity
+**Where in Glassy** — Notes · Documents · Decisions · Search · agent activity
 
-## Choose your route
+## Choose your way
 
 | If this is true now | Use this path |
 |---|---|
@@ -57,7 +57,7 @@ metadata:
 8. **Record the outcome.** What was actually done because of the decision, next to the decision. A decision without an outcome comes back. *Artifact: one recorded outcome.*
 9. **Read the artifact back.** Open the draft. Confirm it still says what you approved and that the trail is still attached. *Artifact: one read-back.*
 
-## Artifacts
+## You end with
 
 One sentence of purpose · three or fewer observations · checked claims · findings sorted into error, unsupported and preference · one decision with a consequence line · an accepted-changes list · one question or one recorded decision · one recorded outcome · one read-back.
 

@@ -25,10 +25,10 @@ An admin deciding how a named agent may help several people on one self-hosted G
 ## Works with
 Self-hosted Glassy with People. Reach can be granted to a member’s named key; admin reach only to an admin’s own key. The agent never signs in as a person.
 
-## Surfaces
+## Where in Glassy
 People · Agents · Agent keys · Activity · Decisions
 
-## Choose your route
+## Choose your way
 | Situation | Route |
 |---|---|
 | Agent needs share/assign/ask/notify/check-in | Grant reach only |
@@ -52,7 +52,7 @@ People · Agents · Agent keys · Activity · Decisions
 6. **Audit → read the activity entry.** It names the agent and on whose behalf it acted; the agent never becomes a member or sets a PIN.
 7. **Review/revoke → remove reach when the work ends and verify the refusal.** Admin reach ends if the key owner stops being admin; an explicitly removed base reach stays removed until re-granted.
 
-## Artifacts
+## You end with
 Named key with deliberate reach · one allowed fixture action · one refused out-of-scope action · audit record · revocation evidence.
 
 ## Customize

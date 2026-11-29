@@ -6,8 +6,8 @@ from scripts.validate_cards import validate_card
 
 
 SECTIONS = (
-    "Promise", "For", "Works with", "Surfaces", "Choose your route", "Before you start",
-    "The loop", "Artifacts", "Customize", "Done when", "Variants", "If it didn't work", "Do not",
+    "Promise", "For", "Works with", "Where in Glassy", "Choose your way", "Before you start",
+    "The loop", "You end with", "Customize", "Done when", "Variants", "If it didn't work", "Do not",
 )
 
 
@@ -53,7 +53,7 @@ class ValidatorTests(unittest.TestCase):
 
     def test_invalid_name_and_missing_route_fail(self):
         path = write_card(self.root, name="bad_name")
-        text = path.read_text().replace("## Choose your route", "## Removed route")
+        text = path.read_text().replace("## Choose your way", "## Removed way")
         path.write_text(text)
         codes = {code for code, _ in validate_card(path)}
         self.assertIn("name-format", codes)

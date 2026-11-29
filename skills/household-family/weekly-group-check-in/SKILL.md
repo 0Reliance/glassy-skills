@@ -25,10 +25,10 @@ A group admin or coordinator who repeatedly collects availability, plans, wins, 
 ## Works with
 Self-hosted Glassy with People. The creator must be allowed to share directly; acceptance-required or no-sharing settings do not support this loop.
 
-## Surfaces
+## Where in Glassy
 People · Check-ins · Today · Shared board · Notifications
 
-## Choose your route
+## Choose your way
 | Situation | Route |
 |---|---|
 | One recurring group question | Create one scheduled check-in |
@@ -52,7 +52,7 @@ People · Check-ins · Today · Shared board · Notifications
 6. **Act → turn one answer into an accepted assignment or group decision when needed.** Do not treat a check-in answer as consent by default.
 7. **Verify → confirm the schedule, audience, first answers, and board.** Clean up the test check-in only through the intended owner path.
 
-## Artifacts
+## You end with
 One scheduled check-in · one audience · a shared answer board · first-run answers · one chosen follow-up if needed.
 
 ## Customize

@@ -23,9 +23,9 @@ metadata:
 
 **Works with** — any Glassy, hosted or self-hosted. The manifest is published by the instance and is the authoritative answer about that instance. **No agent and no AI is needed** to read it: a person can check the same facts in Settings → Connections & data.
 
-**Surfaces** — Settings → Connections & data → Agent access · the instance's capabilities manifest · the agent's own status resource · the Agents timeline
+**Where in Glassy** — Settings → Connections & data → Agent access · the instance's capabilities manifest · the agent's own status resource · the Agents timeline
 
-## Choose your route
+## Choose your way
 
 | If this is true now | Use this path |
 |---|---|
@@ -55,7 +55,7 @@ metadata:
 7. **Act inside those answers.** Now write, search, ask, or notify. If the task needs something the preflight said was absent or withheld, stop and tell the person — that is a route change, not a phrasing problem.
 8. **Re-check only when something changed.** A new key, a changed plan, a different instance, a refused call: re-read the affected part rather than the whole manifest.
 
-## Artifacts
+## You end with
 
 The four written answers (tools, key rights, plan limits, degradation state) · the manifest facts they came from · the agent's verified or self-declared identity · the instance's local-only capability list where it applies.
 

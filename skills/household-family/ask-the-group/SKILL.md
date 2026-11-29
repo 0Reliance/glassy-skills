@@ -25,10 +25,10 @@ A group facing one real choice with clear consequences. If you want a recurring 
 ## Works with
 Self-hosted Glassy with People and the supported agent question route. Do not assume a People-screen creation button exists; the documented agent path is the dependable route to test.
 
-## Surfaces
+## Where in Glassy
 People · Decisions · Today · Groups · Activity
 
-## Choose your route
+## Choose your way
 | Situation | Route |
 |---|---|
 | First acceptable answer should settle it | Anyone / first-answer rule |
@@ -53,7 +53,7 @@ People · Decisions · Today · Groups · Activity
 6. **Resolve → let the selected rule determine the result.** Do not change the rule because you dislike the answer.
 7. **Close → record the outcome and the action taken.** Read the decision and linked artifact back.
 
-## Artifacts
+## You end with
 Group question · audience and decision rule · choices with consequences · recorded result · outcome/action receipt.
 
 ## Customize
