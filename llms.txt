@@ -202,6 +202,17 @@
 - Prompt: skills/meetings-decisions/run-a-decision-queue/prompt.md
 - Use when: Run the decisions waiting on you as one queue — each with real choices and what each choice leads to — so you answer them once instead of piecemeal. Use when decisions pile up, when you have several agents asking, or when a question arrives without a clear alternative.
 
+### bring-questions-keep-answers
+- Path: skills/personal-knowledge/bring-questions-keep-answers/SKILL.md
+- Family: personal-knowledge
+- Status: draft
+- Works with: cloud, self-host
+- Requires: agent-optional
+- Capabilities: documents, notes, search, calendar, review
+- Evidence: skills/personal-knowledge/bring-questions-keep-answers/TESTED.md
+- Prompt: skills/personal-knowledge/bring-questions-keep-answers/prompt.md
+- Use when: Get ready for a doctor's or other health appointment by collecting your questions and what has changed into one document, then write down what was said next to each question while it is fresh. Use when you have an appointment coming up, when you keep forgetting your questions once you are in the room, or when you came out of an appointment unsure what you were told to do. Not for keeping a full health record or tracking symptoms day to day.
+
 ### capture-without-sorting
 - Path: skills/personal-knowledge/capture-without-sorting/SKILL.md
 - Family: personal-knowledge

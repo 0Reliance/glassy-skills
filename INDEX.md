@@ -2,7 +2,7 @@
 
 > **Preview catalog.** Every card is in draft while its evidence is collected. Open the card's `TESTED.md` to see what has run and what has not.
 
-**39 workflows**, grouped by what you want to finish. New here? Start with [START-HERE.md](START-HERE.md) or the [guide](docs/README.md).
+**40 workflows**, grouped by what you want to finish. New here? Start with [START-HERE.md](START-HERE.md) or the [guide](docs/README.md).
 
 ## Content Publishing
 
@@ -45,6 +45,7 @@
 
 | Workflow | Use it for | Environment | Needs | Status |
 |---|---|---|---|---|
+| [bring-questions-keep-answers](skills/personal-knowledge/bring-questions-keep-answers/SKILL.md) | You walk into the appointment with your most important questions at the top of one page, and you walk out with what was said written next to each question and a short list of what to do next. | cloud, self-host | agent-optional | draft |
 | [capture-without-sorting](skills/personal-knowledge/capture-without-sorting/SKILL.md) | Everything I save lands somewhere I can find it again, and I never file a thing. | cloud, self-host | none | draft |
 | [clear-the-desk](skills/personal-knowledge/clear-the-desk/SKILL.md) | Every item you looked at has one written disposition — kept, filed away, or gone — and your working set is small enough to see at a glance. | cloud, self-host | none | draft |
 | [find-it-when-you-forgot-the-title](skills/personal-knowledge/find-it-when-you-forgot-the-title/SKILL.md) | You find the thing you know you saved, by describing it, and you open it and confirm it before you use it. | cloud, self-host | none | draft |

@@ -10,7 +10,7 @@ Start with what you want to finish. Leave with something you can check.</p>
 
 <p align="center">
   <a href="START-HERE.md">Start here</a> ·
-  <a href="INDEX.md">Browse 39 workflows</a> ·
+  <a href="INDEX.md">Browse 40 workflows</a> ·
   <a href="docs/showcase.md">See real examples</a> ·
   <a href="docs/with-an-agent.md">Use with an agent</a>
 </p>
@@ -107,7 +107,7 @@ The workflow keeps you in charge of publication, deletion, spending, shared stat
 
 | Collection | What it gives you |
 |---|---|
-| **[39 workflows](INDEX.md)** | Complete loops for knowledge, projects, content, learning, People, decisions, and agents |
+| **[40 workflows](INDEX.md)** | Complete loops for knowledge, projects, content, learning, People, decisions, and agents |
 | **[10 context kits](kits/README.md)** | A small ordered route for a current situation |
 | **[14 universal helpers](helpers/README.md)** | Reusable steps such as capability checks, evidence, memory hygiene, and cleanup |
 | **[31 integrations](integrations/README.md)** | Supported connections, their direction, prerequisites, and limits |
