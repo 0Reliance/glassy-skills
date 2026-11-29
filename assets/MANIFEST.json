@@ -281,6 +281,42 @@
         1317
       ],
       "processing": "rendered from the template page with made-up example data; empty margin trimmed; WebP quality 84"
+    },
+    {
+      "slug": "ai-provider-switch",
+      "title": "Agents and drills (desktop)",
+      "alt": "The \"Agents and drills\" board from the AI provider switch template, filled with made-up example data, at desktop width.",
+      "caption": "The board this template gives you, shown with its made-up example data.",
+      "demonstrates": "What the AI provider switch board looks like in use.",
+      "workflow": "templates/ai-provider-switch/README.md",
+      "file": "assets/templates/ai-provider-switch.webp",
+      "source": "templates/ai-provider-switch/board.html with made-up example data, rendered in Chrome at desktop width on 2026-11-29",
+      "source_provenance": "P2",
+      "output_bytes": 48406,
+      "output_sha256": "14d9391d622a562e6f77609cc1f13c517dadd1326fa160ed08aa57345989fdb0",
+      "output_dimensions": [
+        1280,
+        701
+      ],
+      "processing": "rendered from the template page with made-up example data; empty margin trimmed; WebP quality 84"
+    },
+    {
+      "slug": "ai-provider-switch-phone",
+      "title": "Agents and drills (phone)",
+      "alt": "The \"Agents and drills\" board from the AI provider switch template, filled with made-up example data, at phone width.",
+      "caption": "The board this template gives you, shown with its made-up example data.",
+      "demonstrates": "What the AI provider switch board looks like in use.",
+      "workflow": "templates/ai-provider-switch/README.md",
+      "file": "assets/templates/ai-provider-switch-phone.webp",
+      "source": "templates/ai-provider-switch/board.html with made-up example data, rendered in Chrome at phone width on 2026-11-29",
+      "source_provenance": "P2",
+      "output_bytes": 47328,
+      "output_sha256": "f3aacf10fb08dcd4b116e02a9132baeda1baa39d50756b1555dd6a1d4e00b4c0",
+      "output_dimensions": [
+        390,
+        1323
+      ],
+      "processing": "rendered from the template page with made-up example data; empty margin trimmed; WebP quality 84"
     }
   ],
   "brand": [

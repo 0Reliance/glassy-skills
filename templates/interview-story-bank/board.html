@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stories by question type</title>
+<style>
+  :root { --ink:#1f2328; --soft:#59636e; --line:#d8dee4; --card:#ffffff; --page:#f6f8fa;
+          --fill:#dafbe1; --fill-ink:#116329; --warn:#9a3412; --warn-bg:#fff4ed; }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink:#e6edf3; --soft:#9198a1; --line:#30363d; --card:#161b22; --page:#0d1117;
+            --fill:#12361e; --fill-ink:#7ee2a0; --warn:#fdba74; --warn-bg:#2d1a0e; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; padding:24px; font:15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; color:var(--ink); background:var(--page); }
+  h1 { font-size:22px; margin:0 0 4px; }
+  h2 { font-size:15px; margin:0 0 10px; }
+  .lede { color:var(--soft); margin:0 0 20px; }
+  .stats { display:flex; flex-wrap:wrap; gap:12px; margin-bottom:16px; }
+  .stat { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:10px 14px; min-width:150px; }
+  .stat b { display:block; font-size:22px; }
+  .stat.warn { background:var(--warn-bg); border-color:var(--warn); }
+  .stat.warn b { color:var(--warn); }
+  section { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px 16px; margin-bottom:16px; }
+  .kinds { display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:16px; margin-bottom:16px; }
+  .kinds section { margin:0; }
+  .kinds section.empty { border-style:dashed; }
+  ul { list-style:none; margin:0; padding:0; }
+  li { padding:8px 0; border-top:1px solid var(--line); }
+  li:first-child { border-top:0; }
+  a { color:inherit; font-weight:600; text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  .title { font-weight:600; }
+  .when { display:block; color:var(--soft); font-size:13px; }
+  .gap { color:var(--warn); font-weight:600; }
+  .none { color:var(--soft); margin:0; }
+  .none b { display:block; color:var(--ink); }
+  .ok { color:var(--fill-ink); font-weight:600; }
+  .start { background:var(--card); border:1px dashed var(--line); border-radius:10px; padding:16px; margin-bottom:16px; }
+  .start ol { margin:8px 0 0; padding-left:20px; list-style:decimal; }
+  .start li { border-top:0; padding:2px 0; }
+  .foot { color:var(--soft); font-size:12px; margin-top:16px; }
+  @media (max-width: 480px) { body { padding:14px; } .stat { min-width:0; flex:1 1 40%; } }
+</style>
+</head>
+<body>
+<h1>Stories by question type</h1>
+<p class="lede">Your stories, sorted by the kinds of question people ask, and the kinds that still need one.</p>
+<div id="board"></div>
+<p class="foot" id="foot"></p>
+
+<script>
+  // Your agent rewrites these lists when a story or a Before this interview note changes.
+  // storyBank: the Story bank document id. kinds: the kinds of question, in this order.
+  // stories: one line per story in the Story bank. kinds: the kinds it answers. words: its length.
+  //   gaps: how many [ask: ...] are still open in it. win / winId: the win note it came from.
+  // preps: one line per note tagged interview-prep. date: YYYY-MM-DD. noStory: how many expected
+  //   questions have no story yet.
+  const updated = "";
+  const storyBank = "";
+  const kinds = ["A hard problem", "Working with others", "A mistake", "Leading", "Learning fast"];
+  const stories = [
+    // { title: "Cutting the wait for a first reply", kinds: ["A hard problem", "Working with others"], words: 106, gaps: 0, win: "Win: Shorter wait for first replies", winId: "NOTE_ID" },
+  ];
+  const preps = [
+    // { id: "NOTE_ID", title: "Team lead, customer support", date: "2026-12-08", noStory: 1 },
+  ];
+
+  const HINTS = {
+    "A hard problem": "Look for a win where something was stuck or broken and you helped sort it.",
+    "Working with others": "Look for a win where you worked with a team or helped someone else.",
+    "A mistake": "Something you got wrong, what you did next and what you do now. Add it to your career evidence locker as a win first.",
+    "Leading": "Look for a win where you organised people or made a call, with or without the title.",
+    "Learning fast": "Look for a win where you picked something up quickly."
+  };
+
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[c]));
+  }
+  // Today as YYYY-MM-DD in the viewer's own time zone (never a UTC date).
+  function todayLocal() {
+    const d = new Date();
+    return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+  }
+  function daysFrom(today, ymd) {
+    const a = today.split("-").map(Number), b = String(ymd || "").split("-").map(Number);
+    if (b.length < 3 || b.some(isNaN)) return null;
+    return Math.round((Date.UTC(b[0], b[1] - 1, b[2]) - Date.UTC(a[0], a[1] - 1, a[2])) / 86400000);
+  }
+  function aloud(words) {
+    const n = Number(words) || 0;
+    if (!n) return "";
+    if (n < 140) return n + " words, under 1 min aloud";
+    const min = Math.round(n / 140);
+    return n + " words, about " + min + " min aloud" + (n > 300 ? " (may run past two minutes)" : "");
+  }
+  function storyLink(title) {
+    return storyBank
+      ? '<a href="/#/documents/' + encodeURIComponent(storyBank) + '">' + esc(title) + '</a>'
+      : '<span class="title">' + esc(title) + '</span>';
+  }
+
+  const board = document.getElementById("board");
+  const allKinds = kinds.slice();
+  for (const s of stories) for (const k of (s.kinds || [])) if (!allKinds.includes(k)) allKinds.push(k);
+  const covered = allKinds.filter(k => stories.some(s => (s.kinds || []).includes(k)));
+  const gaps = stories.reduce((n, s) => n + (Number(s.gaps) || 0), 0);
+  const today = todayLocal();
+
+  let html = "";
+  if (!stories.length) {
+    html += '<div class="start"><strong>No stories here yet.</strong>' +
+      '<ol><li>Pick three to eight wins from your career evidence locker (notes tagged <code>career-win</code>) that you would be glad to talk about.</li>' +
+      '<li>Ask your agent to draft a story from each into your Story bank: situation, what I did, result, what I learned, and the kinds of question it answers.</li>' +
+      '<li>Fill any <code>[ask: ...]</code> gaps, then ask your agent to update this board.</li></ol></div>';
+  } else {
+    html += '<div class="stats">' +
+      '<div class="stat"><b>' + stories.length + '</b>stories (aim for 5 to 8)</div>' +
+      '<div class="stat"><b>' + covered.length + ' of ' + allKinds.length + '</b>kinds of question with a story</div>' +
+      '<div class="stat' + (gaps ? ' warn' : '') + '"><b>' + gaps + '</b>gaps still to fill</div>' +
+      '</div>';
+  }
+
+  html += '<div class="kinds">';
+  for (const k of allKinds) {
+    const mine = stories.filter(s => (s.kinds || []).includes(k));
+    if (!mine.length) {
+      html += '<section class="empty"><h2>' + esc(k) + '</h2><p class="none"><b>No story yet</b>' +
+        esc(HINTS[k] || "Look in your wins for one that fits.") + '</p></section>';
+      continue;
+    }
+    html += '<section><h2>' + esc(k) + ' (' + mine.length + ')</h2><ul>' + mine.map(s =>
+      '<li>' + storyLink(s.title) +
+      '<span class="when">' + esc(aloud(s.words)) +
+      (s.gaps ? (s.words ? ' · ' : '') + '<span class="gap">' + s.gaps + (s.gaps === 1 ? ' gap' : ' gaps') + ' to fill</span>' : '') +
+      '</span>' +
+      (s.win ? '<span class="when">From ' + (s.winId ? '<a href="/#/notes/' + encodeURIComponent(s.winId) + '">' + esc(s.win) + '</a>' : esc(s.win)) + '</span>' : '') +
+      '</li>'
+    ).join("") + '</ul></section>';
+  }
+  html += '</div>';
+
+  const dated = preps.map(p => Object.assign({}, p, { d: daysFrom(today, p.date) }));
+  const coming = dated.filter(p => p.d !== null && p.d >= 0).sort((a, b) => a.d - b.d);
+  const earlier = dated.filter(p => p.d !== null && p.d < 0).sort((a, b) => b.d - a.d).slice(0, 3);
+  const undated = dated.filter(p => p.d === null);
+  function prepLine(p, when) {
+    return '<li><a href="/#/notes/' + encodeURIComponent(p.id) + '">' + esc(p.title) + '</a>' +
+      '<span class="when">' + esc(when) +
+      (p.noStory ? ' · <span class="gap">' + p.noStory + (p.noStory === 1 ? ' question' : ' questions') + ' with no story yet</span>'
+                 : ' · <span class="ok">a story for every question</span>') + '</span></li>';
+  }
+  html += '<section><h2>Coming up</h2>';
+  if (!coming.length && !undated.length) {
+    html += '<p class="none">Nothing coming up. When an interview, application or conversation is booked, ask your agent for a Before this interview note.</p>';
+  } else {
+    html += '<ul>' +
+      coming.map(p => prepLine(p, p.date + (p.d === 0 ? " · today" : p.d === 1 ? " · tomorrow" : " · in " + p.d + " days"))).join("") +
+      undated.map(p => prepLine(p, "no date yet")).join("") + '</ul>';
+  }
+  html += '</section>';
+  if (earlier.length) {
+    html += '<section><h2>Earlier</h2><ul>' +
+      earlier.map(p => prepLine(p, p.date + " · the date has passed")).join("") + '</ul></section>';
+  }
+
+  board.innerHTML = html;
+  document.getElementById("foot").textContent =
+    "About 140 words is one minute aloud at an easy pace. Dates use this device's own date." +
+    (updated ? " Lists last updated " + updated + "; a story added since then shows after the next update." : "");
+</script>
+</body>
+</html>

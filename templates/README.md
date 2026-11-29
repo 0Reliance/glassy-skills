@@ -6,12 +6,20 @@ Ready structures you keep in your Glassy: notes, a document and usually a board,
 
 | Template | For |
 |---|---|
+| [Access map](access-map/README.md) | You are not sure how many accounts you have, which one is the key to the others, or which one would lock you out of the rest if you lost it. |
+| [AI provider switch](ai-provider-switch/README.md) | You want to know you could move your work to a different AI agent in an afternoon, whether your AI company goes down, raises its prices, or you simply want to change. |
 | [Career evidence locker](career-evidence-locker/README.md) | A review, an application or a conversation about pay or a new role is coming, sooner or later, and you want to be able to say what you did, what changed because of it and how you know, without relying on memory. |
-| [Continuity file](continuity-file/README.md) | You want things to keep going if you are out of reach for a while (in hospital, travelling, out of contact), or if your phone, an account or your AI tool stops working. |
+| [Continuity file](continuity-file/README.md) | You want things to keep going if you are out of reach for a while (in hospital, travelling, out of contact), or if your phone, an account or your AI tool (if you use one) stops working. |
 | [Decision journal](decision-journal/README.md) | You are making a decision you will want to look back on, and you want a record of your reasons and expectations from before you knew the outcome. |
+| [First 90 days](first-90-days/README.md) | You are starting something new and want to find your feet on purpose: know who to ask, keep track of what you promised, and by day 90 have one thing that is yours. |
+| [Interview story bank](interview-story-bank/README.md) | An interview, an application or a conversation about a role is coming up, and you want a handful of true stories ready to tell, each matched to the kinds of question you are likely to be asked. |
+| [Learn anything map](learn-anything-map/README.md) | You are teaching yourself a new field and want what you learn to add up to something you can see, instead of a pile of pages you read once. |
 | [Overwhelm triage](overwhelm-triage/README.md) | Everything feels urgent at once, and you freeze instead of starting. |
 | [Paper trail](paper-trail/README.md) | You have a problem with an organisation that is not being sorted, and you want a record that shows exactly what was said, promised and done, so you are taken seriously. |
 | [Paperwork inbox](paperwork-inbox/README.md) | Letters, bills, notices and forms are piling up, and not knowing what is in them, or what is due, has become a weight. |
+| [Renewals watch](renewals-watch/README.md) | Subscriptions, contracts, insurance, memberships, warranties and passports renew or run out, and you keep finding out after the money has gone or the date has passed. |
+| [Return path](return-path/README.md) | You have been away from your own admin and projects for a while, and coming back feels like a wall. |
+| [Second opinion](second-opinion/README.md) | You are about to take a big step (a move, a purchase, a job change, a commitment) and you want to see the strongest honest case against your plan, from your own notes and sources, before you commit. |
 
 ## Wherever you run Glassy
 

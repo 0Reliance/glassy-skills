@@ -63,6 +63,8 @@ permission to act for me; it is my own notes.
 | | | |
 
 ## 4. Accounts and how each is recovered
+<!-- If you keep an access map (templates/access-map), list only your key accounts here (email,
+     phone, password manager) and link to the map for the rest. -->
 <!-- Start with your email account and your phone number: most other accounts are recovered
      through them. Then your password manager, bank and money accounts (by name only), work
      accounts, your Glassy, your AI tool, and anything that renews.
@@ -99,7 +101,8 @@ permission to act for me; it is my own notes.
 - **My latest export:** an export of my Glassy, made on <date>, kept at <place>
 - **For a Glassy I run:** where its backups are kept, how often they are made, and who set it up
   and can help. The steps to back up and restore are in the self-host guide:
-  https://github.com/0Reliance/glassy-selfhost/blob/main/docs/backups.md
+  https://github.com/0Reliance/glassy-selfhost/blob/main/docs/backups.md, and moving to a new
+  machine: https://github.com/0Reliance/glassy-selfhost/blob/main/docs/remove-or-move.md
 - **How to tell it is back:** this file and the board "Continuity at a glance" open, and the
   drill note shows my last drill.
 

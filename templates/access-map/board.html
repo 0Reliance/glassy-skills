@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Access map</title>
+<style>
+  :root { --ink:#1f2328; --soft:#59636e; --line:#d8dee4; --warn:#9a3412; --warn-bg:#fff4ed; --ok:#1a7f37; --card:#ffffff; --page:#f6f8fa; --key:#eef4ff; --key-line:#b6c8ef; }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink:#e6edf3; --soft:#9198a1; --line:#30363d; --warn:#fdba74; --warn-bg:#2d1a0e; --ok:#3fb950; --card:#161b22; --page:#0d1117; --key:#111d33; --key-line:#2f4a7a; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; padding:24px; font:15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; color:var(--ink); background:var(--page); }
+  h1 { font-size:22px; margin:0 0 4px; }
+  .lede { color:var(--soft); margin:0 0 16px; }
+  h2 { font-size:15px; margin:0 0 10px; }
+  .cols { display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:16px; margin-bottom:16px; }
+  section { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px 16px; margin-bottom:16px; }
+  .cols section { margin-bottom:0; }
+  section.warn { background:var(--warn-bg); border-color:var(--warn); }
+  section.warn h2 { color:var(--warn); }
+  section.key { background:var(--key); border-color:var(--key-line); }
+  ul { list-style:none; margin:0; padding:0; }
+  li { padding:8px 0; border-top:1px solid var(--line); }
+  li:first-child { border-top:0; }
+  a { color:inherit; font-weight:600; text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  .when { display:block; color:var(--soft); font-size:13px; }
+  .flag { color:var(--warn); font-weight:600; }
+  .empty { color:var(--soft); font-size:14px; margin:0; }
+  .good { color:var(--ok); font-size:14px; margin:0; }
+  .tag { display:inline-block; font-size:12px; color:var(--soft); border:1px solid var(--line); border-radius:999px; padding:0 8px; margin-left:6px; font-weight:400; }
+  .start { background:var(--card); border:1px dashed var(--line); border-radius:10px; padding:16px; }
+  .start ol { margin:8px 0 0; padding-left:20px; }
+  .foot { color:var(--soft); font-size:12px; margin-top:16px; }
+  @media (max-width: 480px) { body { padding:14px; } .cols { grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+<h1>Access map</h1>
+<p class="lede">Which accounts are the keys to the others, and which ones could lock you out if you lost them.</p>
+<div id="board"></div>
+<p class="foot" id="foot"></p>
+
+<script>
+  // Your agent fills this list from the notes tagged "access-map", one entry per account note.
+  // This page holds names and yes/no only: never where backup codes are kept, never a number.
+  const updated = "";   // the day this list was last filled in (YYYY-MM-DD, your own date)
+  const accounts = [
+    // { id: "<note id>", name: "Main email", key: true,
+    //   recoveredBy: ["Phone: mobile"],   // names of other account notes, or other ways back such as "the bank, at a branch"
+    //   needs: ["Phone: mobile"],          // accounts the second step comes from, by name
+    //   twoStep: "on",                     // "on", "off" or "" when not sure
+    //   codes: true,                       // true when "Backup codes are kept at" names a place
+    //   help: true },                      // true when "Who could help" names someone
+  ];
+
+  const board = document.getElementById("board");
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[c]));
+  }
+  function link(a) {
+    return a.id ? '<a href="/#/notes/' + encodeURIComponent(a.id) + '">' + esc(a.name) + '</a>' : esc(a.name);
+  }
+  function names(list) { return list.map(esc).join(", "); }
+
+  const byName = {};
+  accounts.forEach(a => {
+    a.recoveredBy = (a.recoveredBy || []).filter(Boolean);
+    a.needs = (a.needs || []).filter(Boolean);
+    byName[a.name] = a;
+  });
+  const isAccount = n => Object.prototype.hasOwnProperty.call(byName, n);
+  // A way back in that is not another account here (a branch, a help desk, a shop) is never lost with one.
+  const outsideWay = a => a.recoveredBy.some(r => !isAccount(r));
+
+  // Everything that would have no way back if this one account were lost.
+  // An account has no way back when it has no backup codes kept and no way outside the map, and
+  // either every account that recovers it is lost, or the second step comes from a lost account.
+  function lockedOutIfLost(start) {
+    const lost = new Set([start]);
+    let grew = true;
+    while (grew) {
+      grew = false;
+      accounts.forEach(d => {
+        if (lost.has(d.name) || d.codes || outsideWay(d)) return;
+        const routesGone = d.recoveredBy.length > 0 && d.recoveredBy.every(r => lost.has(r));
+        const stepGone = d.needs.some(n => lost.has(n));
+        if (routesGone || stepGone) { lost.add(d.name); grew = true; }
+      });
+    }
+    lost.delete(start);
+    return accounts.filter(a => lost.has(a.name));
+  }
+
+  if (!accounts.length) {
+    board.innerHTML =
+      '<div class="start"><strong>Nothing here yet.</strong>' +
+      '<ol><li>Make a note for your main email: what recovers it, whether two-step sign-in is on, and where its backup codes are kept (the place, never the codes).</li>' +
+      '<li>Do the same for your phone and, if you use one, your password manager.</li>' +
+      '<li>Add one account that is recovered through your email.</li>' +
+      '<li>Ask your agent to update this board.</li></ol></div>';
+  } else {
+    const dependents = {};
+    accounts.forEach(a => { dependents[a.name] = []; });
+    accounts.forEach(d => {
+      new Set(d.recoveredBy.concat(d.needs)).forEach(k => { if (isAccount(k) && k !== d.name) dependents[k].push(d); });
+    });
+    const keys = accounts.filter(a => a.key || dependents[a.name].length);
+    const keyNames = new Set(keys.map(k => k.name));
+
+    // Could lock you out
+    const flags = [];
+    accounts.forEach(a => {
+      const out = lockedOutIfLost(a.name);
+      if (!a.recoveredBy.length && !a.codes && out.length) {
+        flags.push('<li>' + link(a) + '<span class="when">Nothing is written down that recovers it, and ' +
+          out.length + (out.length === 1 ? ' account depends' : ' accounts depend') + ' on it: ' + names(out.map(o => o.name)) + '</span></li>');
+      }
+    });
+    accounts.forEach(a => {
+      if (a.codes || outsideWay(a) || !a.recoveredBy.length) return;
+      const bare = a.recoveredBy.filter(r => { const x = byName[r]; return !x.recoveredBy.length && !x.codes; });
+      if (bare.length === a.recoveredBy.length) {
+        flags.push('<li>' + link(a) + '<span class="when">Recovered only by ' + names(bare) +
+          ', and nothing is written down that recovers ' + (bare.length === 1 ? 'that one' : 'those') + '</span></li>');
+      }
+    });
+    const seenLoops = new Set();
+    accounts.forEach(a => {
+      if (a.codes || outsideWay(a) || a.recoveredBy.length !== 1) return;
+      const path = [a.name];
+      let cur = byName[a.recoveredBy[0]];
+      while (cur && !cur.codes && !outsideWay(cur) && cur.recoveredBy.length === 1 && path.indexOf(cur.name) === -1) {
+        path.push(cur.name); cur = byName[cur.recoveredBy[0]];
+      }
+      if (cur && cur.name === a.name && path.length > 1) {
+        const id = path.slice().sort().join("|");
+        if (!seenLoops.has(id)) {
+          seenLoops.add(id);
+          flags.push('<li>' + names(path) + '<span class="when">These recover only each other: lose one and the others may go with it</span></li>');
+        }
+      }
+    });
+    accounts.forEach(a => {
+      if (a.codes || outsideWay(a)) return;
+      a.needs.filter(isAccount).forEach(n => {
+        flags.push('<li>' + link(a) + '<span class="when">The second step comes from ' + esc(n) +
+          ', and no place for backup codes is written down</span></li>');
+      });
+    });
+
+    // Gaps: worth filling in, but not a lock-out on their own
+    const gaps = [];
+    accounts.forEach(a => {
+      const why = [];
+      if (!a.recoveredBy.length && !lockedOutIfLost(a.name).length) why.push("nothing written down that recovers it");
+      if (!a.twoStep) why.push("two-step sign-in: not sure");
+      else if (a.twoStep === "on" && !a.codes) why.push("two-step sign-in is on, no place for backup codes written down");
+      if (!a.help) why.push("nobody written down who could help");
+      if (why.length) gaps.push('<li>' + link(a) + '<span class="when">' + esc(why.join("; ")) + '</span></li>');
+    });
+
+    // The chain: each key, and what depends on it
+    const keyCards = keys.map(k => {
+      const deps = dependents[k.name];
+      const out = lockedOutIfLost(k.name);
+      const own = k.recoveredBy.length || k.codes
+        ? 'Its own way back: ' + names(k.recoveredBy.concat(k.codes ? ["backup codes (place written down)"] : []))
+        : '<span class="flag">Its own way back: nothing written down</span>';
+      const items = deps.map(d => {
+        const how = [];
+        if (d.recoveredBy.indexOf(k.name) !== -1) how.push("recovered through it");
+        if (d.needs.indexOf(k.name) !== -1) how.push("second step comes from it");
+        return '<li>' + link(d) + (keyNames.has(d.name) ? '<span class="tag">a key too</span>' : '') +
+          '<span class="when">' + esc(how.join("; ")) + '</span></li>';
+      });
+      const lostLine = out.length
+        ? '<p class="flag">If you lost it: ' + out.length + (out.length === 1 ? ' account' : ' accounts') + ' with no other way back (' + names(out.map(o => o.name)) + ')</p>'
+        : '<p class="good">If you lost it: every account here still has another way back.</p>';
+      return '<section class="key"><h2>' + link(k) + '</h2><p class="empty">' + own + '</p>' + lostLine +
+        (items.length ? '<ul>' + items.join("") + '</ul>' : '<p class="empty">Nothing here depends on it yet.</p>') + '</section>';
+    });
+
+    const loose = accounts.filter(a => !keyNames.has(a.name) && !a.recoveredBy.concat(a.needs).some(n => keyNames.has(n)));
+    const looseHtml = loose.length
+      ? '<section><h2>Not linked to a key (' + loose.length + ')</h2><ul>' +
+        loose.map(a => '<li>' + link(a) + '<span class="when">' +
+          (a.recoveredBy.length ? 'Recovered by: ' + names(a.recoveredBy) : 'Nothing written down that recovers it') + '</span></li>').join("") +
+        '</ul></section>'
+      : "";
+
+    board.innerHTML =
+      '<section class="' + (flags.length ? "warn" : "") + '"><h2>Could lock you out (' + flags.length + ')</h2>' +
+        (flags.length ? '<ul>' + flags.join("") + '</ul>' : '<p class="good">Nothing found: every account has another way back.</p>') + '</section>' +
+      '<h2>Keys, and what depends on each (' + keys.length + ')</h2>' +
+      (keyCards.length ? '<div class="cols">' + keyCards.join("") + '</div>' : '<p class="empty">No keys yet. Start with your main email and your phone.</p>') +
+      looseHtml +
+      '<section><h2>Worth filling in (' + gaps.length + ')</h2>' +
+        (gaps.length ? '<ul>' + gaps.join("") + '</ul>' : '<p class="good">Every account has its details written down.</p>') + '</section>';
+  }
+
+  document.getElementById("foot").textContent =
+    accounts.length + (accounts.length === 1 ? " account" : " accounts") + " on this map." +
+    (updated ? " List last filled in " + updated + "; a change to a note since then shows after the next update." : "");
+</script>
+</body>
+</html>

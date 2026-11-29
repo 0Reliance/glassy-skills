@@ -143,3 +143,4 @@ Build it once on a test Glassy (cloud) with an agent from the made-up file in `e
 drill once, and answer open questions 1 and 2. Then run the share case on a test Glassy you run
 with two people, and answer question 3.
 - Board seen, 2026-11-29: the page with its made-up example data rendered cleanly in Chrome at desktop (1280 px) and phone (390 px) width; pictures in `assets/templates/`. The studio accepted it as a board (REST, canvas note, 201) and it was removed after. Not seen: the board inside Glassy's own frame, which needs a person's sign-in on the studio.
+- 2026-11-29: glassy-selfhost docs/remove-or-move.md is now published (glassy #414 merged and synced); section 6 links it again.

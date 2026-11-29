@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Learning board</title>
+<style>
+  :root { --ink:#1f2328; --soft:#59636e; --line:#d8dee4; --card:#ffffff; --page:#f6f8fa;
+          --bar:#b6e3ff; --bar-ink:#0a3069; --mark:#9a6700; --mark-bg:#fff8c5; }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink:#e6edf3; --soft:#9198a1; --line:#30363d; --card:#161b22; --page:#0d1117;
+            --bar:#0c2d6b; --bar-ink:#a5d6ff; --mark:#e3b341; --mark-bg:#2b2111; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; padding:24px; font:15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; color:var(--ink); background:var(--page); }
+  h1 { font-size:22px; margin:0 0 4px; }
+  h2 { font-size:15px; margin:0 0 10px; }
+  .lede { color:var(--soft); margin:0 0 20px; }
+  .stats { display:flex; flex-wrap:wrap; gap:12px; margin-bottom:16px; }
+  .stat { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:10px 14px; min-width:140px; }
+  .stat b { display:block; font-size:22px; }
+  section { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px 16px; margin-bottom:16px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:16px; margin-bottom:16px; }
+  .grid section { margin:0; }
+  .row { display:flex; align-items:center; gap:10px; padding:6px 0; border-top:1px solid var(--line); }
+  .row:first-of-type { border-top:0; }
+  .row .name { flex:0 0 40%; min-width:0; overflow-wrap:anywhere; }
+  .row .track { flex:1; background:var(--page); border-radius:6px; height:22px; position:relative; }
+  .row .fill { background:var(--bar); height:100%; border-radius:6px; min-width:4px; }
+  .row .n { flex:0 0 2.5em; text-align:right; font-weight:700; }
+  ol, ul { margin:0; padding-left:20px; }
+  li { padding:4px 0; }
+  a { color:inherit; font-weight:600; text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  .why, .meta { display:block; color:var(--soft); font-size:13px; font-weight:400; }
+  .unlinked li { background:var(--mark-bg); border-left:3px solid var(--mark); list-style:none; margin:0 0 6px -20px; padding:6px 10px; border-radius:6px; }
+  details { margin-top:4px; }
+  summary { cursor:pointer; color:var(--soft); font-size:13px; }
+  .start { background:var(--card); border:1px dashed var(--line); border-radius:10px; padding:16px; }
+  .start ol { margin:8px 0 0; }
+  .empty { color:var(--soft); margin:0; }
+  .foot { color:var(--soft); font-size:12px; margin-top:16px; }
+  @media (max-width: 480px) {
+    body { padding:14px; }
+    .row .name { flex-basis:50%; }
+  }
+</style>
+</head>
+<body>
+<h1 id="title">Learning board</h1>
+<p class="lede">What you know in each area, what you are learning next, and which ideas are not connected yet.</p>
+<div id="board"></div>
+<p class="foot" id="foot"></p>
+
+<script>
+  // Your agent rewrites these lines each time it updates the board.
+  // field: the field, as on the Map. updated: the date of the update, in your own time zone.
+  // mapId: the Map document's id. areas: the Map's areas, in the Map's order.
+  // ideas: one line per note tagged learn-idea for this field (id, title, area, where).
+  // next: the three ideas under "What is next" on the Map. unlinked: the ids of ideas with no
+  // links yet. stuck: how many questions are under "Questions I am stuck on".
+  const field = "";
+  const updated = "";
+  const mapId = "";
+  const areas = [
+    // "Sounds and spelling", "Verbs", "Building sentences", "Everyday words",
+  ];
+  const ideas = [
+    // { id: "NOTE_ID", title: "Ser and estar", area: "Verbs", where: "I can explain it" },
+  ];
+  const next = [
+    // { title: "Numbers to 100", why: "Everyday words has nothing yet" },
+  ];
+  const unlinked = [
+    // "NOTE_ID",
+  ];
+  const stuck = 0;
+
+  const board = document.getElementById("board");
+  if (field) {
+    document.getElementById("title").textContent = "Learning board: " + field;
+    document.title = "Learning board: " + field;
+  }
+
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[c]));
+  }
+  function link(i) {
+    return '<a href="/#/notes/' + encodeURIComponent(i.id) + '">' + esc(i.title) + '</a>';
+  }
+  const mapLink = mapId
+    ? '<a href="/#/documents/' + encodeURIComponent(mapId) + '">the Map</a>'
+    : 'the Map';
+
+  if (!ideas.length) {
+    board.innerHTML =
+      '<div class="start"><strong>No ideas here yet.</strong>' +
+      '<ol><li>Start ' + mapLink + ': the field, its main areas as you see them today, and three ideas to learn next.</li>' +
+      '<li>After you learn something, write it as a note in your own words, tag it <code>learn-idea</code>, and add a [[link]] to a related idea or to the saved page you learned it from.</li>' +
+      '<li>Ask your agent to update this board, and the idea will show here under its area.</li></ol></div>';
+  } else {
+    const names = areas.slice();
+    for (const i of ideas) {
+      const a = i.area || "Not sorted yet";
+      if (!names.includes(a)) names.push(a);
+    }
+    const byArea = names.map(a => ({ name: a, list: ideas.filter(i => (i.area || "Not sorted yet") === a) }));
+    const most = Math.max(1, ...byArea.map(a => a.list.length));
+    const lonely = ideas.filter(i => unlinked.includes(i.id));
+
+    let html = '<div class="stats">' +
+      '<div class="stat"><b>' + ideas.length + '</b>ideas in your own words</div>' +
+      '<div class="stat"><b>' + byArea.filter(a => a.list.length).length + ' of ' + byArea.length + '</b>areas with an idea</div>' +
+      '<div class="stat"><b>' + lonely.length + '</b>with no links yet</div>' +
+      '<div class="stat"><b>' + stuck + '</b>questions on ' + mapLink + '</div>' +
+      '</div>';
+
+    html += '<section><h2>Ideas per area</h2>';
+    for (const a of byArea) {
+      const w = Math.round(a.list.length / most * 100);
+      html += '<div class="row"><span class="name">' + esc(a.name) + '</span>' +
+        '<span class="track"><span class="fill" style="display:block;width:' + w + '%"></span></span>' +
+        '<span class="n">' + a.list.length + '</span></div>';
+      if (a.list.length) {
+        html += '<details><summary>Show the ' + a.list.length + ' in ' + esc(a.name) + '</summary><ul>' +
+          a.list.map(i => '<li>' + link(i) + (i.where ? '<span class="meta">' + esc(i.where) + '</span>' : '') + '</li>').join("") +
+          '</ul></details>';
+      }
+    }
+    html += '</section>';
+
+    html += '<div class="grid">';
+    html += '<section><h2>Learning next</h2>' + (next.length
+      ? '<ol>' + next.slice(0, 3).map(n => '<li>' + esc(n.title) + (n.why ? '<span class="why">' + esc(n.why) + '</span>' : '') + '</li>').join("") + '</ol>'
+      : '<p class="empty">Nothing chosen yet. Add three ideas under What is next on ' + mapLink + '.</p>') + '</section>';
+    html += '<section><h2>No links yet</h2>' + (lonely.length
+      ? '<ul class="unlinked">' + lonely.map(i => '<li>' + link(i) + '<span class="meta">' + esc(i.area || "Not sorted yet") + ': which idea does it relate to?</span></li>').join("") + '</ul>'
+      : '<p class="empty">Every idea links to at least one other idea or saved page.</p>') + '</section>';
+    html += '</div>';
+    board.innerHTML = html;
+  }
+
+  document.getElementById("foot").textContent =
+    "Counts come from your idea notes and the links between them." +
+    (updated ? " Last updated " + updated + "; an idea added since then shows after the next update." : "");
+</script>
+</body>
+</html>

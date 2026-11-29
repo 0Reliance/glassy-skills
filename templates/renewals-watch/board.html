@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Renewals: next 60 days</title>
+<style>
+  :root { --ink:#1f2328; --soft:#59636e; --line:#d8dee4; --card:#ffffff; --page:#f6f8fa;
+          --soon:#9a3412; --soon-bg:#fff4ed; --past:#6639ba; --past-bg:#f6f2ff; }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink:#e6edf3; --soft:#9198a1; --line:#30363d; --card:#161b22; --page:#0d1117;
+            --soon:#fdba74; --soon-bg:#2d1a0e; --past:#c4a8ff; --past-bg:#1f1830; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; padding:24px; font:15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; color:var(--ink); background:var(--page); }
+  h1 { font-size:22px; margin:0 0 4px; }
+  .lede { color:var(--soft); margin:0 0 16px; }
+  .status { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:10px 14px; margin:0 0 16px; }
+  section { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px 16px; margin:0 0 16px; }
+  section.past { background:var(--past-bg); border-color:var(--past); }
+  section.past h2 { color:var(--past); }
+  h2 { font-size:15px; margin:0 0 10px; }
+  ul { list-style:none; margin:0; padding:0; }
+  li { padding:10px 0; border-top:1px solid var(--line); }
+  li:first-child { border-top:0; }
+  li.soon { background:var(--soon-bg); margin:0 -8px; padding:10px 8px; border-radius:6px; }
+  li.soon .when { color:var(--soon); font-weight:600; }
+  .name { font-weight:600; }
+  .when { display:block; font-size:14px; }
+  .meta { display:block; color:var(--soft); font-size:13px; }
+  .empty { color:var(--soft); font-size:14px; margin:0; }
+  .start { background:var(--card); border:1px dashed var(--line); border-radius:10px; padding:16px; }
+  .start ol { margin:8px 0 0; padding-left:20px; }
+  a { color:inherit; font-weight:600; }
+  .foot { color:var(--soft); font-size:12px; margin-top:16px; }
+  @media (max-width: 480px) { body { padding:14px; } h1 { font-size:19px; } }
+</style>
+</head>
+<body>
+<h1>Renewals: next 60 days</h1>
+<p class="lede">What renews or runs out soon, soonest first.</p>
+<div id="board"></div>
+<p class="foot" id="foot"></p>
+
+<script>
+  // One line per line of the "Renewals" note. Your agent rewrites this list whenever the note
+  // changes. Never put a card, account or ID number here.
+  // name: as in the note. kind: "renews" or "ends". date: YYYY-MM-DD, the next date.
+  // cost: in your own words. how: how to cancel or renew. forWho: "" when it is for you.
+  // reminder: "set", "not wanted" or "".
+  const listId = "";      // the id of the "Renewals" note, so the board can link to it
+  const updated = "";     // the date the agent last rewrote this list, YYYY-MM-DD
+  const entries = [
+    // { name: "Home insurance (Harbour Mutual)", kind: "renews", date: "2026-12-31",
+    //   cost: "about 310 a year", how: "phone them, or renew online", forWho: "", reminder: "set" },
+  ];
+
+  const WINDOW = 60;   // days ahead the board shows
+  const SOON = 14;     // days ahead that are marked as within two weeks
+
+  const board = document.getElementById("board");
+  // The viewer's local date, never a UTC date.
+  const now = new Date();
+  const today = now.getFullYear() + "-" + String(now.getMonth() + 1).padStart(2, "0") + "-" +
+                String(now.getDate()).padStart(2, "0");
+
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[c]));
+  }
+
+  // Whole days between two YYYY-MM-DD dates, counted on the calendar, not by the clock.
+  function dayNumber(date) {
+    const [y, m, d] = date.split("-").map(Number);
+    return Date.UTC(y, m - 1, d) / 86400000;
+  }
+  function daysFrom(date) { return dayNumber(date) - dayNumber(today); }
+
+  function valid(e) { return /^\d{4}-\d{2}-\d{2}$/.test(e.date || ""); }
+
+  function whenText(e) {
+    const d = daysFrom(e.date);
+    const word = e.kind === "ends" ? "Ends" : "Renews";
+    if (d < 0) return word + " " + e.date + ": the date has passed (" + (-d) + (d === -1 ? " day" : " days") + " ago)";
+    if (d === 0) return word + " today, " + e.date;
+    return word + " " + e.date + " (in " + d + (d === 1 ? " day" : " days") + ")";
+  }
+
+  function metaText(e) {
+    return [e.cost ? "Cost: " + e.cost : "",
+            e.how ? "How: " + e.how : "",
+            e.forWho ? "For " + e.forWho : "",
+            e.reminder === "set" ? "Reminder set" : (e.reminder === "not wanted" ? "No reminder" : "")]
+      .filter(Boolean).join(" · ");
+  }
+
+  function item(e, soon) {
+    const meta = metaText(e);
+    return '<li' + (soon ? ' class="soon"' : '') + '><span class="name">' + esc(e.name) + '</span>' +
+           '<span class="when">' + esc(whenText(e)) + '</span>' +
+           (meta ? '<span class="meta">' + esc(meta) + '</span>' : '') + '</li>';
+  }
+
+  const listLink = listId
+    ? '<a href="/#/notes/' + encodeURIComponent(listId) + '">Open the Renewals list</a>'
+    : 'the note <strong>Renewals</strong>';
+
+  if (!entries.length) {
+    board.innerHTML =
+      '<div class="start"><strong>Nothing on the list yet.</strong>' +
+      '<ol><li>Think of one thing that renews or runs out: a subscription, an insurance policy, a membership, a warranty, a passport.</li>' +
+      '<li>Add one line for it to ' + listLink + ': the name, the date it renews or ends, roughly what it costs, and how you would cancel or renew it.</li>' +
+      '<li>Ask your agent to update this board. Then the next one, or stop there for today.</li></ol></div>';
+  } else {
+    const dated = entries.filter(valid).sort((a, b) => a.date.localeCompare(b.date));
+    const undated = entries.filter(e => !valid(e));
+    const passed = dated.filter(e => daysFrom(e.date) < 0);
+    const ahead = dated.filter(e => daysFrom(e.date) >= 0 && daysFrom(e.date) <= WINDOW);
+    const later = dated.filter(e => daysFrom(e.date) > WINDOW);
+    const soonCount = ahead.filter(e => daysFrom(e.date) <= SOON).length;
+
+    const status = ahead.length
+      ? ahead.length + (ahead.length === 1 ? " thing renews or ends" : " things renew or end") +
+        " in the next " + WINDOW + " days" + (soonCount ? ", " + soonCount + " of them within two weeks." : ".")
+      : "Nothing renews or ends in the next " + WINDOW + " days.";
+
+    let html = '<div class="status"><strong>' + esc(status) + '</strong></div>';
+
+    if (passed.length) {
+      html += '<section class="past"><h2>The date has passed (' + passed.length + ')</h2>' +
+              '<p class="empty">Check what happened, then write the next date in the list, or take the line out if it has stopped.</p>' +
+              '<ul>' + passed.map(e => item(e, false)).join("") + '</ul></section>';
+    }
+
+    html += '<section><h2>Next ' + WINDOW + ' days (' + ahead.length + ')</h2>' +
+            (ahead.length ? '<ul>' + ahead.map(e => item(e, daysFrom(e.date) <= SOON)).join("") + '</ul>'
+                          : '<p class="empty">Nothing renews or ends in the next ' + WINDOW + ' days.</p>') +
+            '</section>';
+
+    if (undated.length) {
+      html += '<section><h2>No date yet (' + undated.length + ')</h2>' +
+              '<p class="empty">Add the date in the list, as year-month-day.</p>' +
+              '<ul>' + undated.map(e => '<li><span class="name">' + esc(e.name) + '</span></li>').join("") + '</ul></section>';
+    }
+
+    if (later.length) {
+      html += '<p class="empty">' + later.length + (later.length === 1 ? " more comes" : " more come") +
+              ' later than ' + WINDOW + ' days from now, the next on ' + esc(later[0].date) + '.</p>';
+    }
+    board.innerHTML = html;
+  }
+
+  document.getElementById("foot").innerHTML =
+    "Full list: " + listLink + ". Dates are checked against today each time you open this board." +
+    (updated ? " List last copied here " + esc(updated) + "; lines added since then show after the next update." : "");
+</script>
+</body>
+</html>
