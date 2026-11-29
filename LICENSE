@@ -1,27 +1,24 @@
-MIT License
+Glassy Skills & Workflows
+Copyright (c) 2026 Poziverse, LLC
 
-Copyright (c) 2026 0Reliance
+This repository is shared with everyone under two licences, by kind of file.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+1. Words: Creative Commons Attribution 4.0 International (CC BY 4.0)
+   https://creativecommons.org/licenses/by/4.0/legalcode
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+   Covers the workflow cards, templates, kits, helpers, agent skills, prompts,
+   examples, guides and documentation (the Markdown files). You may use, copy,
+   change and share them, for any purpose, as long as you give credit: name
+   "Glassy Skills & Workflows by Poziverse, LLC", link to
+   https://github.com/0Reliance/glassy-skills, and say if you changed anything.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+2. Code: MIT License (full text in LICENSE-CODE)
 
----
+   Covers the board pages (board.html), the scripts in scripts/ and the
+   generated data files (capabilities.json, catalog.json, llms.txt).
 
-"Software" here means the text, prompts, templates, board pages and scripts in
-this repository. It does not cover the Glassy name, the Glassy wordmark, or the
-pictures in assets/; see assets/LICENSE.md for those.
+Not covered by either licence: the Glassy name, the Glassy wordmark and the
+pictures in assets/. See assets/LICENSE.md.
+
+Glassy itself is not covered by this repository's licences; it has its own
+licence, at https://www.glassy.fyi/legal/terms.

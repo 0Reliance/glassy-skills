@@ -181,10 +181,10 @@ No real personal data, account chips, API keys, private notes, or internal infra
 - [Documentation](https://docs.glassy.fyi)
 - [Films on YouTube](https://www.youtube.com/@ZeroReliance)
 - [Self-host Glassy](https://github.com/0Reliance/glassy-selfhost): run it on your own machine
-- [Glassy Companion](https://github.com/0Reliance/glassy-companion): the browser extension for saving pages
+- [Glassy Capture](https://github.com/0Reliance/glassy-companion): the browser extension for saving pages
 
 ---
 
 <p align="center"><em>Keep it Glassy.</em></p>
 
-<p align="center"><sub>Copyright © 2026 0Reliance. Text and code under the <a href="LICENSE">MIT licence</a>; the Glassy name, wordmark and media are not covered (see <a href="assets/LICENSE.md">assets/LICENSE.md</a>).</sub></p>
+<p align="center"><sub>Copyright © 2026 Poziverse, LLC. Shared with everyone: words under <a href="LICENSE">CC BY 4.0</a>, code under <a href="LICENSE-CODE">MIT</a>. The Glassy name, wordmark and pictures are not covered (see <a href="assets/LICENSE.md">assets/LICENSE.md</a>).</sub></p>
