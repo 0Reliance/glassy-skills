@@ -61,4 +61,4 @@ A maintainer reviews the card, its evidence, and the public surface before publi
 
 ## Licence
 
-By contributing you agree that your contribution is shared under the repository's [MIT licence](LICENSE). Pictures follow [assets/LICENSE.md](assets/LICENSE.md).
+By contributing you agree that your contribution is shared under the repository's licences: [CC BY 4.0](LICENSE) for words and [MIT](LICENSE-CODE) for code. Pictures follow [assets/LICENSE.md](assets/LICENSE.md).

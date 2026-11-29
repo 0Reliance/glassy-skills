@@ -54,4 +54,4 @@ Yes. Start with a real task and a correction, not a feature list. Read [CONTRIBU
 
 ## Is this repository licensed for reuse?
 
-Yes. The text, prompts, templates, board pages and scripts are under the [MIT licence](../LICENSE): use them, change them and share them, keeping the copyright notice. The Glassy name, the wordmark and the pictures are not covered; see [assets/LICENSE.md](../assets/LICENSE.md).
+Yes, for any purpose. The words (cards, templates, prompts, guides) are under [CC BY 4.0](../LICENSE): use, change and share them, and give credit to "Glassy Skills & Workflows by Poziverse, LLC" with a link here. The board pages and scripts are under the [MIT licence](../LICENSE-CODE). The Glassy name, the wordmark and the pictures are not covered; see [assets/LICENSE.md](../assets/LICENSE.md).
