@@ -1,0 +1,344 @@
+{
+  "schema": "glassy-skills.capabilities/v1",
+  "read_from": "glassy server/mcp (tools/*.mjs, index.js CLOUD_GATED_TOOL_NAMES)",
+  "count": 55,
+  "tools": [
+    {
+      "tool": "glassy_admin_audit",
+      "file": "adminAudit.mjs",
+      "does": "Read the activity log for the people on this Glassy, newest first: who did what, each as a plain sentence.",
+      "where": "self-host only"
+    },
+    {
+      "tool": "glassy_admin_devices",
+      "file": "adminDevices.mjs",
+      "does": "Run shared devices and shared screens as an admin would: make a device one people sign in to with a PIN, put a board on a shared screen, list both and turn either off.",
+      "where": "self-host only"
+    },
+    {
+      "tool": "glassy_admin_groups",
+      "file": "adminGroups.mjs",
+      "does": "Run the groups on this Glassy as an admin would: list them, make, rename and remove groups, and set exactly who is in each.",
+      "where": "self-host only"
+    },
+    {
+      "tool": "glassy_admin_invites",
+      "file": "adminInvites.mjs",
+      "does": "Invite people to this Glassy as members, with starting options, groups and a starting setup, and list or withdraw open invites.",
+      "where": "self-host only"
+    },
+    {
+      "tool": "glassy_admin_people",
+      "file": "adminPeople.mjs",
+      "does": "Run the people on this Glassy: list them, change a person\u2019s name, options or colour, make an admin a member, take someone out, close or reopen the account of someone who left and bring them back.",
+      "where": "self-host only"
+    },
+    {
+      "tool": "glassy_admin_seats",
+      "file": "adminSeats.mjs",
+      "does": "Read the seats on this Glassy: how many are in use, the cap (null when there is none), how many are free and how many are held for open invites.",
+      "where": "self-host only"
+    },
+    {
+      "tool": "glassy_admin_settings",
+      "file": "adminSettings.mjs",
+      "does": "Read or set the name of the group on this Glassy, the way an admin names it in People.",
+      "where": "self-host only"
+    },
+    {
+      "tool": "glassy_admin_setups",
+      "file": "adminSetups.mjs",
+      "does": "Run starting setups as an admin would: save a person\u2019s look, and optionally one board, as a named setup, give a setup to someone, list and delete setups.",
+      "where": "self-host only"
+    },
+    {
+      "tool": "glassy_assign",
+      "file": "assign.mjs",
+      "does": "Assign a note, board or checklist item to people.",
+      "where": "self-host only"
+    },
+    {
+      "tool": "glassy_bookmark_delete",
+      "file": "bookmarkDelete.mjs",
+      "does": "Delete a bookmark from the user's GlassyKeep library.",
+      "where": "cloud and self-host"
+    },
+    {
+      "tool": "glassy_bookmark_update",
+      "file": "bookmarkUpdate.mjs",
+      "does": "Update a bookmark in the person\u2019s GlassyKeep library (title, description, tags and the other listed fields).",
+      "where": "cloud and self-host"
+    },
+    {
+      "tool": "glassy_add_capture",
+      "file": "capture.mjs",
+      "does": "Save a web page as a bookmark in the person\u2019s GlassyKeep library, with an optional title, note and tags.",
+      "where": "cloud and self-host"
+    },
+    {
+      "tool": "glassy_capture_voice",
+      "file": "captureVoice.mjs",
+      "does": "Save a voice memo to Glassy as a voice recording from its transcript (required), with an optional summary and tags.",
+      "where": "cloud and self-host"
+    },
+    {
+      "tool": "glassy_checkin",
+      "file": "checkin.mjs",
+      "does": "Set up a recurring check-in.",
+      "where": "self-host only"
+    },
+    {
+      "tool": "glassy_create_digest",
+      "file": "createDigest.mjs",
+      "does": "Post an end-of-session digest: a note, tagged \"digest\" and signed with your name, that says what you did and what it means.",
+      "where": "cloud and self-host"
+    },
+    {
+      "tool": "glassy_create_event",
+      "file": "createEvent.mjs",
+      "does": "Create a calendar event.",
+      "where": "cloud and self-host"
+    },
+    {
+      "tool": "glassy_delete_event",
+      "file": "deleteEvent.mjs",
+      "does": "Delete a calendar event.",
+      "where": "cloud and self-host"
+    },
+    {
+      "tool": "glassy_create_document",
+      "file": "documentCreate.mjs",
+      "does": "Create a document: long-form writing such as a report, plan, journal or draft.",
+      "where": "cloud and self-host"
+    },
+    {
+      "tool": "glassy_delete_document",
+      "file": "documentDelete.mjs",
+      "does": "Delete a document.",
+      "where": "cloud and self-host"
+    },
+    {
+      "tool": "glassy_update_document",
+      "file": "documentUpdate.mjs",
+      "does": "Update a document by id or ref.",
+      "where": "cloud and self-host"
+    },
+    {
+      "tool": "glassy_find_free_slots",
+      "file": "findFreeSlots.mjs",
+      "does": "Find free time windows in a range across the person\u2019s visible calendars, optionally of a minimum length.",
+      "where": "cloud and self-host"
+    },
+    {
+      "tool": "glassy_get_folders",
+      "file": "getFolders.mjs",
+      "does": "List the person\u2019s bookmark collections and document folders, with item counts.",
+      "where": "cloud and self-host"
+    },
+    {
+      "tool": "glassy_get_review",
+      "file": "getReview.mjs",
+      "does": "Poll a review request you asked for: returns status, the context and choice_notes you supplied, plus the owner's answer_choice, answer_comment, answered_by and answered_at.",
+      "where": "cloud and self-host"
+    },
+    {
+      "tool": "glassy_get_schedule",
+      "file": "getSchedule.mjs",
+      "does": "Get the person\u2019s calendar events in a time range: a preset (`range`: `today`, `this_week`, `next_week`) or a window of your own (`from` and `to`, ISO dates, with no `range`).",
+      "where": "cloud and self-host"
+    },
+    {
+      "tool": "glassy_get_tags",
+      "file": "getTags.mjs",
+      "does": "List every tag in use across notes, bookmarks, documents and voice recordings, with its count and the kinds of item it appears on.",
+      "where": "cloud and self-host"
+    },
+    {
+      "tool": "glassy_get_backlinks",
+      "file": "graphBacklinks.mjs",
+      "does": "List what links TO a note, document, bookmark or vault file (inbound [[wikilinks]]).",
+      "where": "cloud and self-host"
+    },
+    {
+      "tool": "glassy_get_central_notes",
+      "file": "graphCentral.mjs",
+      "does": "Rank the most central items by link degree and PageRank: the maps of content, index notes and hubs, across notes, documents, bookmarks and vault files.",
+      "where": "cloud and self-host"
+    },
+    {
+      "tool": "glassy_graph_context",
+      "file": "graphContext.mjs",
+      "does": "Get the link neighbourhood of a note, document, bookmark or vault file up to N hops, following links and backlinks.",
+      "where": "cloud and self-host"
+    },
+    {
+      "tool": "glassy_get_forward_links",
+      "file": "graphForwardLinks.mjs",
+      "does": "List what a note, document, bookmark or vault file links TO (outbound [[wikilinks]]), and whether each link resolves.",
+      "where": "cloud and self-host"
+    },
+    {
+      "tool": "glassy_get_orphans",
+      "file": "graphOrphans.mjs",
+      "does": "List indexed items with no inbound or outbound [[wikilinks]] (orphans), across notes, documents, bookmarks and vault files.",
+      "where": "cloud and self-host"
+    },
+    {
+      "tool": "glassy_find_paths",
+      "file": "graphPaths.mjs",
+      "does": "Find how two items are connected through [[wikilinks]]: returns all shortest link paths between them.",
+      "where": "cloud and self-host"
+    },
+    {
+      "tool": "glassy_graph_stats",
+      "file": "graphStats.mjs",
+      "does": "Get a snapshot of the link graph: node count, edge count, density, average degree, orphan count and the top hub, across notes, documents, bookmarks and vault files.",
+      "where": "cloud and self-host"
+    },
+    {
+      "tool": "glassy_list_documents",
+      "file": "listDocuments.mjs",
+      "does": "List documents (long-form writing: plans, reports, journals, drafts), newest first, with excerpts.",
+      "where": "cloud and self-host"
+    },
+    {
+      "tool": "glassy_list_members",
+      "file": "listMembers.mjs",
+      "does": "List the people on this Glassy: each person\u2019s name, whether they are an admin, and colour (and, for an admin\u2019s key, their options: shareMode direct, approval or off; supervised; sharedDevice), and the groups (Everyone and any an admin made).",
+      "where": "self-host only"
+    },
+    {
+      "tool": "glassy_list_notes",
+      "file": "listNotes.mjs",
+      "does": "List notes, newest first, with filters (type, tag, archived and the other listed fields) and pagination.",
+      "where": "cloud and self-host"
+    },
+    {
+      "tool": "glassy_note_create",
+      "file": "note.mjs",
+      "does": "Create a note: a short capture, a checklist or a board (a canvas note), recorded as written by you.",
+      "where": "cloud and self-host"
+    },
+    {
+      "tool": "glassy_note_delete",
+      "file": "noteDelete.mjs",
+      "does": "Delete a note.",
+      "where": "cloud and self-host"
+    },
+    {
+      "tool": "glassy_note_update",
+      "file": "noteUpdate.mjs",
+      "does": "Update a note by id or ref.",
+      "where": "cloud and self-host"
+    },
+    {
+      "tool": "glassy_notify",
+      "file": "notify.mjs",
+      "does": "Send the owner a low-stakes awareness notification (at most ${MAX_PER_WINDOW} a minute on a self-hosted Glassy; fewer on a free cloud account).",
+      "where": "cloud and self-host"
+    },
+    {
+      "tool": "glassy_obsidian_query",
+      "file": "obsidian.mjs",
+      "does": "Search only the Obsidian vault files Glassy has indexed, by meaning and by words.",
+      "where": "self-host with Obsidian connected"
+    },
+    {
+      "tool": "glassy_obsidian_proxy",
+      "file": "obsidianProxy.mjs",
+      "does": "Forward a tool call to the person\u2019s live Obsidian vault through the Local REST API plugin (v4.0+), for Obsidian features the other tools don\u2019t cover.",
+      "where": "self-host with Obsidian connected"
+    },
+    {
+      "tool": "glassy_read_document",
+      "file": "readDocument.mjs",
+      "does": "Read one document in full by id or by its 8-character ref (bare or \"doc:\"-prefixed): content, tags, folder and who wrote it.",
+      "where": "cloud and self-host"
+    },
+    {
+      "tool": "glassy_read_note",
+      "file": "readNote.mjs",
+      "does": "Read one note in full by id or by its 8-character ref (bare or \"note:\"-prefixed): content, tags, who wrote and last edited it, and its flags.",
+      "where": "cloud and self-host"
+    },
+    {
+      "tool": "glassy_recall",
+      "file": "recall.mjs",
+      "does": "Retrieve your durable memories (stored with glassy_remember), ranked by meaning and by the query\u2019s words; scope \"all-agents\" reads every agent\u2019s memories on this Glassy.",
+      "where": "cloud and self-host"
+    },
+    {
+      "tool": "glassy_get_recent",
+      "file": "recent.mjs",
+      "does": "Get the person\u2019s most recent bookmarks and notes, newest first (source_type bookmarks, notes or all).",
+      "where": "cloud and self-host"
+    },
+    {
+      "tool": "glassy_remember",
+      "file": "remember.mjs",
+      "does": "Store a durable memory for yourself: a preference, a ritual, project state, anything that must survive the end of your context.",
+      "where": "cloud and self-host"
+    },
+    {
+      "tool": "glassy_report_review_outcome",
+      "file": "reportReviewOutcome.mjs",
+      "does": "Record what you did after the owner answered a review request \u2014 the closed-loop half of the review queue.",
+      "where": "cloud and self-host"
+    },
+    {
+      "tool": "glassy_request_review",
+      "file": "requestReview.mjs",
+      "does": "Ask the owner a question about your work and get a click back.",
+      "where": "cloud and self-host"
+    },
+    {
+      "tool": "glassy_search",
+      "file": "search.mjs",
+      "does": "Search everything in the person\u2019s Glassy (notes, documents, bookmarks, Obsidian vault files, voice transcripts) by meaning and by words.",
+      "where": "cloud and self-host"
+    },
+    {
+      "tool": "glassy_share",
+      "file": "share.mjs",
+      "does": "Share an item with a person, a group or everyone, in one call.",
+      "where": "self-host only"
+    },
+    {
+      "tool": "glassy_update_event",
+      "file": "updateEvent.mjs",
+      "does": "Update a calendar event (partial patch): reschedule with start_at/end_at, or edit title, description or location.",
+      "where": "cloud and self-host"
+    },
+    {
+      "tool": "glassy_upload_image",
+      "file": "uploadImage.mjs",
+      "does": "Upload an image and get `url` (put it in a note\u2019s images) and `canvasUrl` (use it as an <img src> inside a board made with glassy_note_create type \"canvas\"; /uploads paths stay blank inside a board).",
+      "where": "self-host only"
+    },
+    {
+      "tool": "glassy_vault_append",
+      "file": "vaultAppend.mjs",
+      "does": "Append markdown to an existing file in the person\u2019s live Obsidian vault.",
+      "where": "self-host with Obsidian connected"
+    },
+    {
+      "tool": "glassy_vault_read",
+      "file": "vaultRead.mjs",
+      "does": "Read the current markdown of a file in the person\u2019s live Obsidian vault, by vault-relative path.",
+      "where": "self-host with Obsidian connected"
+    },
+    {
+      "tool": "glassy_withdraw_review",
+      "file": "withdrawReview.mjs",
+      "does": "Withdraw an open review request you asked for, when the question no longer stands.",
+      "where": "cloud and self-host"
+    }
+  ],
+  "glassy_version_read": "v2.67.4 (glassy main 58f8f75)",
+  "how_to_regenerate": "python3 scripts/capmap.py <path to a glassy checkout>",
+  "notes": [
+    "On our cloud 42 tools are served: the 13 marked self-host only are refused there with a message naming where they work.",
+    "The four Obsidian tools are served everywhere but need a connected Obsidian vault, which in practice means a Glassy you run.",
+    "A board is a canvas note: type \"canvas\" with one self-contained HTML page as content. Every absolute URL must be on the instance canvas allowlist or the board refuses to render."
+  ]
+}
