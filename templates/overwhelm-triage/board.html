@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Today, and what can wait</title>
+<style>
+  :root { --ink:#1f2328; --soft:#59636e; --line:#d8dee4; --card:#ffffff; --page:#f6f8fa; --calm:#1f6f5c; --calm-bg:#eef7f4; }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink:#e6edf3; --soft:#9198a1; --line:#30363d; --card:#161b22; --page:#0d1117; --calm:#7ee0c3; --calm-bg:#10241f; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; padding:24px; font:16px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; color:var(--ink); background:var(--page); }
+  h1 { font-size:22px; margin:0 0 4px; }
+  .lede { color:var(--soft); margin:0 0 20px; }
+  .cols { display:grid; grid-template-columns:repeat(auto-fit, minmax(240px, 1fr)); gap:16px; }
+  section { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px 16px; }
+  section.today { background:var(--calm-bg); border-color:var(--calm); }
+  h2 { font-size:16px; margin:0 0 10px; }
+  section.today h2 { color:var(--calm); }
+  h3 { font-size:14px; margin:14px 0 6px; color:var(--soft); font-weight:600; }
+  ul { list-style:none; margin:0; padding:0; }
+  li { padding:8px 0; border-top:1px solid var(--line); }
+  li:first-child { border-top:0; }
+  .when { display:block; color:var(--soft); font-size:13px; }
+  .empty { color:var(--soft); font-size:15px; margin:0; }
+  details { margin-top:14px; }
+  summary { cursor:pointer; color:var(--soft); font-size:14px; }
+  details p { color:var(--soft); font-size:14px; margin:6px 0; }
+  .start { background:var(--card); border:1px dashed var(--line); border-radius:10px; padding:16px; }
+  .start ol { margin:8px 0 0; padding-left:20px; }
+  a { color:inherit; font-weight:600; }
+  .foot { color:var(--soft); font-size:12px; margin-top:16px; }
+</style>
+</head>
+<body>
+<h1>Today, and what can wait</h1>
+<p class="lede">Only today's short list. Everything else has a place.</p>
+<div id="board"></div>
+<p class="foot" id="foot"></p>
+
+<script>
+  // Your agent rewrites the lines below from the note "Triage list" (tag overwhelm-triage).
+  // listNote: the Triage list note id, so the board can link to it.
+  // today: the things under Today. day: the date under the Today heading (YYYY-MM-DD).
+  // later: the things under Can wait. look: the date to look again (YYYY-MM-DD).
+  // Done, Dropped and Someone else's are not shown here on purpose.
+  const updated = "";
+  const listNote = "";
+  const today = [
+    // { text: "Water the plants", day: "2026-11-28" },
+  ];
+  const later = [
+    // { text: "Fix the bike light", look: "2026-11-30" },
+  ];
+
+  const board = document.getElementById("board");
+  const d = new Date();
+  const now = d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[c]));
+  }
+  function li(text, note) {
+    return '<li>' + esc(text) + (note ? '<span class="when">' + esc(note) + '</span>' : '') + '</li>';
+  }
+  const listLink = listNote
+    ? '<a href="/#/notes/' + encodeURIComponent(listNote) + '">Open the Triage list</a>'
+    : 'Open the note "Triage list"';
+
+  if (!today.length && !later.length) {
+    board.innerHTML =
+      '<div class="start"><strong>Nothing sorted yet.</strong>' +
+      '<ol><li>Empty your head: type it all into a note, or record a voice memo.</li>' +
+      '<li>Sort each thing: today (three at most), can wait (with a date), drop, or someone else\'s (with who).</li>' +
+      '<li>Ask your agent to update this board, or keep the Triage list by hand.</li></ol></div>';
+  } else {
+    const fresh = today.filter(t => t.day >= now);
+    const before = today.filter(t => t.day < now);
+    const ready = later.filter(l => l.look <= now).sort((a, b) => a.look.localeCompare(b.look));
+    const waiting = later.filter(l => l.look > now).sort((a, b) => a.look.localeCompare(b.look));
+
+    let t = '<section class="today"><h2>Today</h2>';
+    t += fresh.length
+      ? '<ul>' + fresh.map(x => li(x.text)).join("") + '</ul>'
+      : '<p class="empty">A fresh day. Nothing chosen yet. Pick up to three when you are ready.</p>';
+    if (before.length) {
+      t += '<details><summary>Still here from before</summary>' +
+           '<p>Not late. Keep any for today, move it to Can wait, or let it go.</p>' +
+           '<ul>' + before.map(x => li(x.text)).join("") + '</ul></details>';
+    }
+    t += '</section>';
+
+    let w = '<section><h2>Can wait</h2>';
+    if (ready.length) {
+      w += '<h3>Ready to look at again</h3><ul>' + ready.map(x => li(x.text)).join("") + '</ul>';
+    }
+    if (waiting.length) {
+      w += (ready.length ? '<h3>Later</h3>' : '') +
+           '<ul>' + waiting.map(x => li(x.text, "Look again " + x.look)).join("") + '</ul>';
+    }
+    if (!ready.length && !waiting.length) {
+      w += '<p class="empty">Nothing waiting.</p>';
+    }
+    w += '</section>';
+
+    board.innerHTML = '<div class="cols">' + t + w + '</div>';
+  }
+
+  document.getElementById("foot").innerHTML =
+    "Done something? Cross it off in the Triage list, or tell your agent. " + listLink + "." +
+    (updated ? " Board last updated " + esc(updated) + "." : "");
+</script>
+</body>
+</html>

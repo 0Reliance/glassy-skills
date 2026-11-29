@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wins by theme and month</title>
+<style>
+  :root { --ink:#1f2328; --soft:#59636e; --line:#d8dee4; --card:#ffffff; --page:#f6f8fa;
+          --fill:#dafbe1; --fill-ink:#116329; --warn:#9a3412; --warn-bg:#fff4ed; }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink:#e6edf3; --soft:#9198a1; --line:#30363d; --card:#161b22; --page:#0d1117;
+            --fill:#12361e; --fill-ink:#7ee2a0; --warn:#fdba74; --warn-bg:#2d1a0e; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; padding:24px; font:15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; color:var(--ink); background:var(--page); }
+  h1 { font-size:22px; margin:0 0 4px; }
+  h2 { font-size:15px; margin:0 0 10px; }
+  .lede { color:var(--soft); margin:0 0 20px; }
+  .stats { display:flex; flex-wrap:wrap; gap:12px; margin-bottom:16px; }
+  .stat { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:10px 14px; min-width:150px; }
+  .stat b { display:block; font-size:22px; }
+  .stat.warn { background:var(--warn-bg); border-color:var(--warn); }
+  .stat.warn b { color:var(--warn); }
+  section { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px 16px; margin-bottom:16px; }
+  .scroll { overflow-x:auto; }
+  table { border-collapse:collapse; width:100%; font-size:13px; }
+  th, td { border-top:1px solid var(--line); padding:6px 6px; text-align:center; white-space:nowrap; }
+  th:first-child, td:first-child { text-align:left; }
+  thead th { border-top:0; color:var(--soft); font-weight:600; }
+  td.n { background:var(--fill); color:var(--fill-ink); font-weight:700; }
+  .themes { display:grid; grid-template-columns:repeat(auto-fit, minmax(240px, 1fr)); gap:16px; }
+  .themes section { margin:0; }
+  ul { list-style:none; margin:0; padding:0; }
+  li { padding:8px 0; border-top:1px solid var(--line); }
+  li:first-child { border-top:0; }
+  a { color:inherit; font-weight:600; text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  .when { display:block; color:var(--soft); font-size:13px; }
+  .noproof { color:var(--warn); font-weight:600; }
+  .start { background:var(--card); border:1px dashed var(--line); border-radius:10px; padding:16px; }
+  .start ol { margin:8px 0 0; padding-left:20px; }
+  .foot { color:var(--soft); font-size:12px; margin-top:16px; }
+</style>
+</head>
+<body>
+<h1>Wins by theme and month</h1>
+<p class="lede">What you did well, grouped so you can find the right story when you need it.</p>
+<div id="board"></div>
+<p class="foot" id="foot"></p>
+
+<script>
+  // One line per note tagged career-win. Your agent rewrites this list when you add or change a
+  // win. id: the note id. month: YYYY-MM. theme: the win's theme. where: job, course or
+  // volunteer role. proof: true once the win has proof.
+  const updated = "";
+  const wins = [
+    // { id: "NOTE_ID", title: "Shorter wait for first replies", month: "2026-03", theme: "Customers", where: "Job: support team", proof: true },
+  ];
+
+  const board = document.getElementById("board");
+  const MONTHS = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[c]));
+  }
+  function label(ym) {
+    const m = /^(\d{4})-(\d{2})/.exec(ym || "");
+    return m ? MONTHS[Number(m[2]) - 1] + " " + m[1] : "No month";
+  }
+  // The last twelve months, ending with this month, as YYYY-MM.
+  function lastTwelve() {
+    const d = new Date();
+    let y = d.getFullYear(), m = d.getMonth() + 1;
+    const out = [];
+    for (let i = 0; i < 12; i++) {
+      out.unshift(y + "-" + String(m).padStart(2, "0"));
+      m -= 1; if (m === 0) { m = 12; y -= 1; }
+    }
+    return out;
+  }
+
+  if (!wins.length) {
+    board.innerHTML =
+      '<div class="start"><strong>No wins here yet.</strong>' +
+      '<ol><li>Next time something goes well, write a note the same week: what happened, your part, the result, and any proof. A saved link or a 20-second voice memo is enough to start.</li>' +
+      '<li>Tag the note <code>career-win</code> and give it a theme, such as Customers or Fixing a problem.</li>' +
+      '<li>Ask your agent to update this board, and the win will show here under its theme and month.</li></ol></div>';
+  } else {
+    const months = lastTwelve();
+    const themes = Array.from(new Set(wins.map(w => w.theme || "No theme"))).sort();
+    const noProof = wins.filter(w => !w.proof);
+    const inYear = wins.filter(w => months.includes((w.month || "").slice(0, 7)));
+
+    let html = '<div class="stats">' +
+      '<div class="stat"><b>' + wins.length + '</b>wins in all</div>' +
+      '<div class="stat"><b>' + inYear.length + '</b>in the last twelve months</div>' +
+      '<div class="stat' + (noProof.length ? ' warn' : '') + '"><b>' + noProof.length + '</b>still need proof</div>' +
+      '</div>';
+
+    html += '<section><h2>Last twelve months</h2><div class="scroll"><table><thead><tr><th>Theme</th>' +
+      months.map(m => '<th>' + esc(label(m).slice(0, 3)) + '</th>').join("") + '<th>All</th></tr></thead><tbody>';
+    for (const t of themes) {
+      const mine = wins.filter(w => (w.theme || "No theme") === t);
+      html += '<tr><td>' + esc(t) + '</td>' + months.map(m => {
+        const n = mine.filter(w => (w.month || "").slice(0, 7) === m).length;
+        return n ? '<td class="n">' + n + '</td>' : '<td></td>';
+      }).join("") + '<td>' + mine.length + '</td></tr>';
+    }
+    html += '</tbody></table></div></section>';
+
+    html += '<div class="themes">';
+    for (const t of themes) {
+      const mine = wins.filter(w => (w.theme || "No theme") === t)
+                       .sort((a, b) => String(b.month || "").localeCompare(String(a.month || "")));
+      html += '<section><h2>' + esc(t) + ' (' + mine.length + ')</h2><ul>' + mine.map(w =>
+        '<li><a href="/#/notes/' + encodeURIComponent(w.id) + '">' + esc(w.title) + '</a>' +
+        '<span class="when">' + esc(label(w.month)) + (w.where ? ' · ' + esc(w.where) : '') +
+        (w.proof ? '' : ' · <span class="noproof">no proof yet</span>') + '</span></li>'
+      ).join("") + '</ul></section>';
+    }
+    html += '</div>';
+    board.innerHTML = html;
+  }
+
+  document.getElementById("foot").textContent =
+    "The twelve months run up to the month you open this board." +
+    (updated ? " List last updated " + updated + "; a win added since then shows after the next update." : "");
+</script>
+</body>
+</html>
