@@ -5,6 +5,10 @@ from, what it asks, any deadline, and what you will do about it. Each note sits 
 piles (act, file, waiting on someone), and a 15-minute pass once a week clears the board. The
 paper stops being a pile you avoid and becomes a short list you can finish.
 
+![The "Paperwork inbox" board, filled with made-up example data](../../assets/templates/paperwork-inbox.webp)
+
+*The board, with made-up example data. [On a phone](../../assets/templates/paperwork-inbox-phone.webp).*
+
 **For:** letters, bills, notices and forms are piling up, and not knowing what is in them, or what
 is due, has become a weight.
 

@@ -106,3 +106,4 @@ Build it once on a test Glassy (cloud) with an agent, log the three made-up entr
 - Set-up and one entry run through MCP as prompt.md says: the document read back byte-identical (Markdown kept); the entry note and the board (canvas, inline script) were accepted with no warnings.
 - `glassy_create_event` without `confirm` returned "Proposal (not written)", as the prompt expects.
 - Not seen: the board rendered in the app (the studio needs a person's sign-in to view it); the review step.
+- Board seen, 2026-11-29: the page with its made-up example data rendered cleanly in Chrome at desktop (1280 px) and phone (390 px) width; pictures in `assets/templates/`. The studio accepted it as a board (REST, canvas note, 201) and it was removed after. Not seen: the board inside Glassy's own frame, which needs a person's sign-in on the studio.

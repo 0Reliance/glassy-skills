@@ -4,6 +4,10 @@ For the days when everything feels urgent and you cannot start anything. You get
 your head, sort each thing into one of four piles, and then look only at a short list for today.
 Tomorrow you start again, and nothing is lost.
 
+![The "Today, and what can wait" board, filled with made-up example data](../../assets/templates/overwhelm-triage.webp)
+
+*The board, with made-up example data. [On a phone](../../assets/templates/overwhelm-triage-phone.webp).*
+
 **For:** everything feels urgent at once, and you freeze instead of starting.
 
 **You end with:**

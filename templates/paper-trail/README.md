@@ -5,6 +5,10 @@ organisation: a landlord, an employer, an insurer, a school, a utility, a seller
 holds what you want, what happened and when, and what each side promised by when, so that when
 you write, call or complain, you can point to dates and words instead of memory.
 
+![The "Paper trail: open promises" board, filled with made-up example data](../../assets/templates/paper-trail.webp)
+
+*The board, with made-up example data. [On a phone](../../assets/templates/paper-trail-phone.webp).*
+
 **For:** you have a problem with an organisation that is not being sorted, and you want a record
 that shows exactly what was said, promised and done, so you are taken seriously.
 

@@ -4,6 +4,10 @@ A place in your Glassy to write down what you decided, why, and what you expecte
 to come back on a set date and see how it went. Over time it shows you how your decisions turn
 out, which is hard to remember honestly after the fact.
 
+![The "Decisions to revisit" board, filled with made-up example data](../../assets/templates/decision-journal.webp)
+
+*The board, with made-up example data. [On a phone](../../assets/templates/decision-journal-phone.webp).*
+
 **For:** you are making a decision you will want to look back on, and you want a record of your
 reasons and expectations from before you knew the outcome.
 

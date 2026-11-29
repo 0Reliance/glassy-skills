@@ -7,6 +7,10 @@ kept, which accounts you have and how each one is recovered, and how to bring ba
 your agents (if you use any). A board shows what is coming due and where the gaps are, and a short drill four times a
 year checks that it is all still true.
 
+![The "Continuity at a glance" board, filled with made-up example data](../../assets/templates/continuity-file.webp)
+
+*The board, with made-up example data. [On a phone](../../assets/templates/continuity-file-phone.webp).*
+
 **For:** you want things to keep going if you are out of reach for a while (in hospital, travelling,
 out of contact), or if your phone, an account or your AI tool (if you use one) stops working.
 

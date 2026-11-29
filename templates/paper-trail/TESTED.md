@@ -151,3 +151,4 @@ letter, and answer open questions 1 to 5 and 7.
 ## Studio run, 2026-11-29 (Glassy 2.67.4, studio :3012, agent "Claude", made-up data, cleaned up after)
 - Open question answered: `glassy_list_documents` returns each document's `tags` (there is still no tag filter), so the agent can find problem documents by tag from the list.
 - Not run: the problem document, contact notes, letter draft, board.
+- Board seen, 2026-11-29: the page with its made-up example data rendered cleanly in Chrome at desktop (1280 px) and phone (390 px) width; pictures in `assets/templates/`. The studio accepted it as a board (REST, canvas note, 201) and it was removed after. Not seen: the board inside Glassy's own frame, which needs a person's sign-in on the studio.

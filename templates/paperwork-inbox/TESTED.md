@@ -132,3 +132,4 @@ questions 3, 5 and 8.
 - One `glassy_request_review` for a whole pass, listing two proposed reminders in `context` with choices `["add all","none","I'll pick in chat"]` and `linked_type: "document"`, was accepted and showed as one open question; withdrawn at once.
 - `glassy_create_event` proposal behaviour confirmed (see decision-journal).
 - Not run: the paperwork notes, the board, the last-four rule on a real transcript.
+- Board seen, 2026-11-29: the page with its made-up example data rendered cleanly in Chrome at desktop (1280 px) and phone (390 px) width; pictures in `assets/templates/`. The studio accepted it as a board (REST, canvas note, 201) and it was removed after. Not seen: the board inside Glassy's own frame, which needs a person's sign-in on the studio.

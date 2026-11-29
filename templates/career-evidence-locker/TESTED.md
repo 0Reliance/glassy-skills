@@ -131,3 +131,4 @@ line by line with the wins, and answer open questions 1, 2, 4, 5 and 9.
 - `glassy_add_capture` with `tags: ["career-win-proof"]` saved and tagged a proof link (an agent can tag it; whether a person can tag a bookmark by hand is still unchecked).
 - `glassy_capture_voice` with tags works (checked in overwhelm-triage's run).
 - Not run: the win notes, the stories document, the board.
+- Board seen, 2026-11-29: the page with its made-up example data rendered cleanly in Chrome at desktop (1280 px) and phone (390 px) width; pictures in `assets/templates/`. The studio accepted it as a board (REST, canvas note, 201) and it was removed after. Not seen: the board inside Glassy's own frame, which needs a person's sign-in on the studio.

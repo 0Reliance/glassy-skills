@@ -4,6 +4,10 @@ A place in your Glassy to catch what you did well while you still remember it, s
 promotion, job-search or pay-talk time you have real stories with proof instead of a blank page.
 Paid work, school and volunteer roles all count.
 
+![The "Wins by theme and month" board, filled with made-up example data](../../assets/templates/career-evidence-locker.webp)
+
+*The board, with made-up example data. [On a phone](../../assets/templates/career-evidence-locker-phone.webp).*
+
 **For:** a review, an application or a conversation about pay or a new role is coming, sooner or
 later, and you want to be able to say what you did, what changed because of it and how you know,
 without relying on memory.
