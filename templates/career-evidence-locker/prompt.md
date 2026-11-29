@@ -47,8 +47,8 @@ space except, if you need it, a memory of the board's id with `glassy_remember`.
    "not yet". Do not fill a gap yourself.
 5. `glassy_note_create` with `title: "Win: <a few words>"`, the win note from TEMPLATE.md filled in
    with my words, `content_format: "markdown"`, `tags: ["career-win"]`, `place: "shared"`. Put the
-   memo title or the link under **Proof**. Set **Proof** at the top to `yes` only if there is
-   something under **Proof**.
+   memo title or the link under **Proof**. Set **Proof** at the top to `yes` only if **Proof**
+   names where the proof is (a memo, a link, a file or a place); a "not yet" line means `no`.
 6. Rewrite the board (below).
 
 **Keep the board current:** fill the `wins` list in the board page with every note tagged
@@ -84,17 +84,20 @@ send the whole page with `glassy_note_update` (`id`: the board's note id, `conte
 
 ## What you ask first
 
-Use `glassy_request_review` and wait for the answer before any of these:
+Ask me and wait for the answer before any of these. Ask in chat when I am here; when I am away,
+use `glassy_request_review`, with `linked_type` and `linked_id` set to the item it is about.
 - **Reading the draft stories.** After you write the document, ask once with
   `linked_type: "document"` and `linked_id` the document, `question: "Is anything in these stories
   wrong, overstated or not yours to say?"`, `choices: ["looks right", "needs changes"]`, and
   `choice_notes` saying what each does. Do not call the draft finished until I answer.
 - **Anything about another person.** If a win names someone, ask before writing their name or
   anything about them; offer to write their role instead.
-- **A calendar event** to build the stories before a known date, if I mention one. Ask with
-  choices such as `["add event", "no event"]`; on "add event", call `glassy_create_event` without
-  `confirm` to get the proposal, then again with `confirm: true`, `all_day: true`, `start_at` the
-  date, and no other people.
+- **A calendar event** to build the stories before a known date, if I mention one, with no other
+  people on it. First call `glassy_create_event` without `confirm`: that returns a proposal and
+  writes nothing. Use `title: "Prepare my stories"` (no amounts, numbers or other detail in the
+  title), `all_day: true`, `start_at` the date. Show me the proposed date and title, in chat or in
+  the review request's `context` with choices such as `["add event", "no event"]`. Only after my
+  yes, call it again with the same values and `confirm: true`.
 - **Deleting or archiving** a win, the board or a stories document. Prefer archiving
   (`archived: true`) to deleting, and only when I ask.
 - **Changing what I wrote** in a win, other than adding an answer I gave you.
@@ -126,6 +129,7 @@ choice. Tell me:
 - anything you could not check, and why;
 - anything waiting for my answer under Decisions on Today.
 
-Never put passwords, ID numbers or card numbers in a win, and tell me if something I give you
+Never put passwords, ID numbers, or full card or account numbers in a win; for a reference that
+works like an account number, keep the last four digits at most. Tell me if something I give you
 contains one so I can take it out. If a win holds what looks like an employer's or school's
 confidential detail, point it out and offer to keep only where the proof is.

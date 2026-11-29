@@ -185,7 +185,7 @@ about it were rising.
 **What I did:** I sorted the twenty most common questions and wrote a ready answer for each. The
 team lead agreed we would try them for a month, and four of us used them.
 **Result:** The team's average wait for a first reply went from about 7 hours to about 3 hours
-over April.
+over April. [ask: did complaints about the wait go down too?]
 **Proof:** The April monthly report; a thank-you message from the team lead, 2 May.
 **From:** Win: Shorter wait for first replies (2026-03)
 
@@ -205,7 +205,7 @@ set.
 **From:** Win: Course project passed with merit (2026-06)
 
 ## Gaps to fill before you use this
-- "Cutting the wait": the win does not say whether complaints went down. [ask: do you know?]
+- "Cutting the wait": the win does not say whether complaints about the wait went down.
 - The library rota win has no proof yet; ask the coordinator before using it anywhere.
 
 ## Wins left out

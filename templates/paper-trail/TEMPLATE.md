@@ -18,15 +18,14 @@ shows everything about one problem.
 # Paper trail: <organisation>, <the problem in a few words>
 
 **Organisation:** <name, and the part of it you deal with, e.g. "repairs team">
-**Their reference for this:** <case, complaint or account reference they gave you, or "none yet">
+**Their reference for this:** <case or complaint reference they gave you; for an account number, the last four digits at most; or "none yet">
 **Started:** <date the problem began>
 **Status:** open
 <!-- open / waiting for them / waiting for me / settled / closed -->
 
 ## What I want
 <!-- One or two sentences. Specific enough that you would know when you have it, and by when.
-     "The heating repaired by 1 December and the cost of the heater I bought paid back."
-     If you would accept less, write that too, for yourself. -->
+     "The heating repaired by 1 December and the cost of the heater I bought paid back." -->
 
 ## The problem in short
 <!-- Three to five lines in your own words: what is wrong, since when, and what you have
@@ -57,7 +56,7 @@ shows everything about one problem.
 
 ## Evidence I hold
 <!-- What you have and where it is: emails (in which inbox, dated), letters (which folder),
-     photos, receipts, bank statements. Do not paste ID numbers, bank or card numbers here. -->
+     photos, receipts, bank statements. Do not paste ID numbers, or full card or account numbers here. -->
 -
 
 ## Letters I sent

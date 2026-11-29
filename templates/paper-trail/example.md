@@ -235,7 +235,7 @@ days after they received it; it was delivered to them on 8 November, so the pers
 19 November. An email on 19 November was answered with "we will reply within 48 hours", which did
 not happen.
 
-**Overdue from them**
+**Date passed, from them**
 
 | What | Was due | Problem |
 |---|---|---|
@@ -253,7 +253,7 @@ not happen.
 
 **Problems**
 
-| Problem | Status | Last contact | Their broken promises |
+| Problem | Status | Last contact | Promises not kept |
 |---|---|---|---|
 | Northgate Lettings, heating not working | waiting for them | 2026-11-24 (4 days ago) | 2 |
 | Brightline Home Goods, kettle refund | waiting for them | 2026-11-19 (9 days ago) | 0 |

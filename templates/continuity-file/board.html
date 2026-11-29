@@ -66,13 +66,16 @@
   const DRILL_DAYS = 92;
   const SOON_DAYS = 30;
   const board = document.getElementById("board");
-  const today = new Date().toISOString().slice(0, 10);
+  const now = new Date();
+  const today = now.getFullYear() + "-" + String(now.getMonth() + 1).padStart(2, "0") + "-" +
+                String(now.getDate()).padStart(2, "0");
 
   function esc(s) {
     return String(s).replace(/[&<>"']/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[c]));
   }
   function addDays(iso, n) {
-    const d = new Date(iso + "T00:00:00Z"); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10);
+    const d = new Date(iso + "T00:00:00Z"); d.setUTCDate(d.getUTCDate() + n);
+    return d.getUTCFullYear() + "-" + String(d.getUTCMonth() + 1).padStart(2, "0") + "-" + String(d.getUTCDate()).padStart(2, "0");
   }
   function section(cls, heading, body) {
     return '<section class="' + cls + '"><h2>' + heading + '</h2>' + body + '</section>';
@@ -118,7 +121,7 @@
     due.filter(d => !d.stepIn).forEach(d => gaps.push('<li>' + esc(d.what) + '<span class="when">Nobody can step in</span></li>'));
     if (!people.length) gaps.push('<li>People to call<span class="when">Nobody listed yet</span></li>');
     if (!lastDrill) gaps.push('<li>Drill<span class="when">Never run</span></li>');
-    else if (addDays(lastDrill, DRILL_DAYS) < today) gaps.push('<li>Drill<span class="when">Overdue: last run ' + esc(lastDrill) + '</span></li>');
+    else if (addDays(lastDrill, DRILL_DAYS) < today) gaps.push('<li>Drill<span class="when">Drill due: last run ' + esc(lastDrill) + '</span></li>');
     if (!copyOutside) gaps.push('<li>Copy outside Glassy<span class="when">None made yet</span></li>');
     else if (fileChanged && copyOutside < fileChanged) gaps.push('<li>Copy outside Glassy<span class="when">Dated ' + esc(copyOutside) + ', but the file changed on ' + esc(fileChanged) + '</span></li>');
 

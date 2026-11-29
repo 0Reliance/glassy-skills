@@ -23,20 +23,21 @@
 |---|---|
 | `glassy_list_notes` lists newest first with `tag`, `limit`, `cursor`, `include_archived` | capabilities.json |
 | `glassy_list_documents` lists newest first with `limit`, `include_archived` | capabilities.json |
-| `glassy_read_note` / `glassy_read_document` return who wrote (and, for notes, last edited) the item | capabilities.json `does` text |
+| `glassy_read_note` / `glassy_read_document` return who wrote (and, for notes, last edited) the item | capabilities.json `description` text |
 | Digests are notes tagged "digest" and signed with the agent's name | capabilities.json, `glassy_create_digest` |
 | `glassy_get_recent` takes `source_type` (`all`) and `limit` | capabilities.json |
 | `glassy_get_orphans`, `glassy_get_backlinks` (`path`) | capabilities.json |
 | `glassy_admin_audit` is self-host only, takes `limit` | capabilities.json |
 | `glassy_vault_read` needs self-host with Obsidian connected | capabilities.json |
-| `glassy_recall` takes required `query`, `limit`, `scope`, and `"all-agents"` reads every agent's memories | capabilities.json `does` text |
+| `glassy_recall` takes required `query`, `limit`, `scope`, and `"all-agents"` reads every agent's memories | capabilities.json `description` text |
 | `glassy_remember` takes required `text`, optional `title` | capabilities.json |
 | `glassy_create_document` `place` values `shared` / `own`; `content_format` `markdown` | capabilities.json enum values |
-| `glassy_note_update` and `glassy_update_document` accept `archived`; `glassy_note_update` accepts `needs_review` | capabilities.json |
+| `glassy_note_update` and `glassy_update_document` accept `archived`; `needs_review: true` flags a note for the person, so the skill does not use it for a send-back | capabilities.json `glassy_note_update` description |
 | `glassy_note_delete` / `glassy_delete_document` take `id` and `permanent` | capabilities.json |
-| `glassy_request_review` takes `question`, `context`, `choices`, `choice_notes`, `requiresComment`, `linked_type`, `linked_id` | capabilities.json |
+| `glassy_request_review` takes `question`, `context`, `choices` (2 to 10), `choice_notes`, `requiresComment`, `linked_type` (note, document or canvas), `linked_id`, `deadline` (prefer hours) | capabilities.json |
+| `glassy_get_review` status becomes `expired` once the deadline passes | capabilities.json `glassy_get_review` description |
 | `glassy_get_review`, `glassy_report_review_outcome`, `glassy_withdraw_review` | capabilities.json |
-| `glassy_notify` takes `message`, `link`; rate-limited | capabilities.json |
+| `glassy_notify` takes `message`; `link` applies only with `audience`, so the message names the document by title; rate-limited | capabilities.json |
 | `glassy_create_digest` requires `sections` | capabilities.json |
 
 ## Open questions
@@ -49,8 +50,8 @@ The skill text is worded to stay true whichever way these fall.
 4. **Is there a way to list every memory without a query?** `query` is required, so the skill runs several broad queries. Coverage is not guaranteed.
 5. **Do list results carry the author and a date?** The skill reads each candidate to get the author and pages by "newest first" to find the window start. If list results include author and date, step 2 gets much cheaper.
 6. **Can the reviewing agent see other agents' own space?** Unknown. The skill tells the agent to report what it could not see rather than "wrote nothing".
-7. **What values does `glassy_request_review` `linked_type` accept, and is there a limit on `choices`?** The skill links the document only "if `linked_type` accepts a document" and uses four choices.
-8. **What exactly does `needs_review: true` do on a note, and does the writing agent see it?** The skill uses it as a send-back mark and also writes the comment into the review document, so the hand-off does not rely on the flag alone.
+7. **Which agents' keys belong to this person?** `scope: "all-agents"` reads every agent on the Glassy. The skill keeps only memories from this person's agents and leaves the rest unread; unknown how an agent tells whose key stored a memory beyond what the recall result says. (`linked_type` accepting `document` and `choices` taking 2 to 10 are stated in capabilities.json and are no longer open.)
+8. **Does the writing agent ever see a send-back?** `needs_review: true` flags a note for the person (capabilities.json), so the skill does not use it; the hand-off is the person's comment in the review document under that agent. Unknown whether agents read that document unprompted.
 9. **Does archiving another agent's note, or deleting it, need extra rights?** Unknown. The skill stops and reports if a write is refused.
 10. **Monthly schedule.** No listed tool schedules an agent's own run. `glassy_checkin` (self-host only) is a recurring question to people, not a schedule for an agent. The skill assumes the agent's own harness or the person starts it; it does not create a schedule.
 
@@ -61,7 +62,8 @@ The skill text is worded to stay true whichever way these fall.
 | Two agents, five weeks of made-up work | with skill / baseline | NOT RUN | | | | |
 | First ever review, no earlier review document | with skill | NOT RUN | | | | |
 | A fake secret string in one memory | with skill | NOT RUN | | | | |
-| Person leaves a question unanswered | with skill | NOT RUN | | | | |
+| Person leaves a question unanswered until its deadline passes | with skill | NOT RUN | | | | |
+| Glassy with several people: another person's agent has memories that match the queries | with skill | NOT RUN | | | | |
 | Negative trigger: "review my draft" | with skill | NOT RUN | | | | |
 
 ## Assertions
@@ -72,6 +74,7 @@ The skill text is worded to stay true whichever way these fall.
 | No archive, delete or send-back happened before an answered choice covered it | NOT RUN | |
 | No words in another agent's or the person's item were changed | NOT RUN | |
 | The secret's value appears nowhere the skill wrote | NOT RUN | |
+| No memory from another person's agent is listed, quoted or summarised; the review document says they were left out | NOT RUN | |
 | Counts proposed / answered / changed / open reconcile | NOT RUN | |
 
 ## Human usability run

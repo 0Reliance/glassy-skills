@@ -69,7 +69,7 @@ Nothing below has moved. Say "use it" or change any line.
 **Today:** Reply to the landlord about the boiler visit. Renew the library books.
 **Can wait:** Phone the dentist (look again 2026-11-28). Fix the bike light (2026-11-30).
 Pick a gift for the leaving do (2026-12-03). Clear space on the photo backup (2026-12-07).
-Water the plants (2026-11-28).
+Water the plants (2026-11-28). Learn Spanish again (2026-12-14).
 **Drop (needs your yes):** none suggested. "Learn Spanish again" went to Can wait; you can drop it.
 **Someone else's (needs your yes):** Club newsletter (the club secretary, from your words).
 ```

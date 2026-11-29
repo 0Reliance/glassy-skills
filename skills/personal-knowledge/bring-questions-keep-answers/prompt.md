@@ -43,11 +43,11 @@ Rules for the content:
 - Do not add explanations of conditions, medicines or results, and do not suggest what I should do medically. If I ask you what something means, say that the clinic is the right place to ask, and add it to "Still unclear".
 - Write about another person only what I tell you they agreed to.
 
-## 4. What you ask first with `glassy_request_review`
+## 4. What you ask first
 
-Ask me first, and wait for my answer (`glassy_get_review` with the `id`), before you:
+Ask me first and wait for my answer before you do any of these. Ask in chat when I am here; when I am away, use `glassy_request_review` and read the answer with `glassy_get_review` (`id`).
 
-- **Add the appointment to my calendar.** `question`: "Add this appointment to your calendar?", `choices`: ["Add it", "Not now"], `linked_type`: "document", `linked_id`: the document's id. Only after "Add it": `glassy_create_event` with `title`: "Appointment – <who I am seeing>", `start_at`, `end_at` if known, `location` if I gave one, and a `description` naming the appointment document by title. Leave out medical details from the event.
+- **Add the appointment to my calendar.** First call `glassy_create_event` without `confirm`: that returns a proposal and writes nothing. Use `title`: "Appointment" plus the place (for example "Appointment – Riverside Clinic"), unless I choose another title; `start_at`, `end_at` if known, `location` if I gave one, and a `description` naming the appointment document by title. Leave medical details, the specialist and the condition out of the event. Show me the proposed date, time and title: in chat, or in the review request's `context` with `question`: "Add this appointment to your calendar?", `choices`: ["Add it", "Not now"], `linked_type`: "document", `linked_id`: the document's id. Only after "Add it", call `glassy_create_event` again with the same values and `confirm: true`.
 - **Remove questions from my questions note** after they are moved into the document. Show me which lines; only after I agree, `glassy_note_update` with `id` and the new `content`.
 - **Change anything I wrote**, other than filling in the empty After section.
 - **Share, publish, delete or archive** anything, or write anything about another person.

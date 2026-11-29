@@ -44,8 +44,10 @@
   // listNote: the Triage list note id, so the board can link to it.
   // today: the things under Today. day: the date under the Today heading (YYYY-MM-DD).
   // later: the things under Can wait. look: the date to look again (YYYY-MM-DD).
+  // limit: how many things go on Today, from "How many on Today" in your document.
   // Done, Dropped and Someone else's are not shown here on purpose.
   const updated = "";
+  const limit = 3;
   const listNote = "";
   const today = [
     // { text: "Water the plants", day: "2026-11-28" },
@@ -72,7 +74,7 @@
     board.innerHTML =
       '<div class="start"><strong>Nothing sorted yet.</strong>' +
       '<ol><li>Empty your head: type it all into a note, or record a voice memo.</li>' +
-      '<li>Sort each thing: today (three at most), can wait (with a date), drop, or someone else\'s (with who).</li>' +
+      '<li>Sort each thing: today (' + limit + ' at most), can wait (with a date), drop, or someone else\'s (with who).</li>' +
       '<li>Ask your agent to update this board, or keep the Triage list by hand.</li></ol></div>';
   } else {
     const fresh = today.filter(t => t.day >= now);
@@ -83,10 +85,10 @@
     let t = '<section class="today"><h2>Today</h2>';
     t += fresh.length
       ? '<ul>' + fresh.map(x => li(x.text)).join("") + '</ul>'
-      : '<p class="empty">A fresh day. Nothing chosen yet. Pick up to three when you are ready.</p>';
+      : '<p class="empty">A fresh day. Nothing chosen yet. Pick up to ' + limit + ' when you are ready.</p>';
     if (before.length) {
       t += '<details><summary>Still here from before</summary>' +
-           '<p>Not late. Keep any for today, move it to Can wait, or let it go.</p>' +
+           '<p>Nothing is lost. Keep any for today, move it to Can wait, or let it go.</p>' +
            '<ul>' + before.map(x => li(x.text)).join("") + '</ul></details>';
     }
     t += '</section>';

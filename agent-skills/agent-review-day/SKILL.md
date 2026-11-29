@@ -15,7 +15,8 @@ by this agent.
 
 **Private by default:** the review names your notes and documents and quotes what agents remember
 about you. It lists titles and one-line summaries, never whole items, and it never copies another
-person's private items into it. Never put passwords, ID numbers or card numbers in it.
+person's private items into it. Never put passwords, ID numbers, or full card or account numbers in
+it; for a reference that works like an account number, keep the last four digits at most.
 
 **Works with:** our cloud and a Glassy you run. On a Glassy you run, the activity log gives a faster
 list of who did what; files an agent added to an Obsidian vault can only be reviewed on a Glassy you
@@ -51,7 +52,10 @@ keep, archive and delete choices they make, and give each agent a tidy list for 
 - On a Glassy you run only: `glassy_admin_audit` (`limit`) for the activity log, and, with Obsidian
   connected, `glassy_vault_read` with `path` for vault files an agent appended to. Check whether these
   answer before relying on them; if they are refused, carry on without them and say so.
-- Memories: `glassy_recall` with `scope: "all-agents"`, a `query`, and a generous `limit`.
+- Memories: `glassy_recall` with `scope: "all-agents"`, a `query`, and a generous `limit`. That scope
+  reaches every agent on the Glassy, so keep only memories from agents whose key belongs to this
+  person. Leave the others unread (do not list, quote or summarise them) and say in the review
+  document that you left them out.
 - Last month's review: `glassy_list_documents`, then the newest document tagged `agent-review`.
 
 Read only. Reading never changes anything, so no step in this section needs a question.
@@ -67,37 +71,42 @@ Read only. Reading never changes anything, so no step in this section needs a qu
     `id` and `archived: true`;
   - delete: `glassy_note_delete` or `glassy_delete_document` with `id`, and `permanent: false` unless
     the person chose permanent deletion in so many words;
-  - send back to its agent: `glassy_note_update` with `id` and `needs_review: true`, and the person's
-    comment written into the review document under that agent.
+  - send back to its agent: no change to the item; write the person's comment into the review
+    document under that agent. That comment is the hand-off. (`needs_review` flags a note for the
+    person, not for an agent, so do not use it for this.)
 - **Your own memory**, in your own space: `glassy_remember` with `text` and `title`. Keep at most two
   memories for this job: when the last review ran and which document it is, and any standing rule the
   person gave (for example "always keep meeting notes"). Write each as a rule, not as an event.
 - **The session record** at the end: `glassy_create_digest` with `title` and `sections`.
-- **One notice** that the review is ready: `glassy_notify` with `message` and `link` to the review
-  document. The notice says where to look, never what is in it.
+- **One notice** that the review is ready: `glassy_notify` with a `message` that names the review
+  document by title (`link` only works with `audience`, which this job never uses). The notice says
+  where to look, never what is in it.
 
 You write nothing else. You never edit the words of an item another agent or the person wrote.
 
-### 4. What you ask first, with `glassy_request_review`
+### 4. What you ask first
 
 Ask before every archive, delete or send-back, before any change to another agent's memory, and
-before anything shared, published, scheduled or about another person. Do the harmless half first:
+before anything shared, published, scheduled or about another person. Ask in chat when the person
+is here; when they are away, use `glassy_request_review` as below. Do the harmless half first:
 write the review document, then ask about it.
 
 Ask **one question per agent**, not one per item, unless the person picks item by item:
 
 - `question`: "Carry out my proposals for <agent>'s <n> items from <month>?"
 - `context`: the counts (keep, archive, delete), the three items you are least sure about and why.
-- `choices`: `["Do all of it", "Keep and archive only, no deletes", "Go item by item", "Leave everything as it is"]`
+- `choices` (2 to 10): `["Do all of it", "Keep and archive only, no deletes", "Go item by item", "Leave everything as it is"]`
 - `choice_notes`: one line per choice, keyed to that exact label, saying what it commits to.
 - `requiresComment`: `["Go item by item"]`
-- `linked_type` / `linked_id`: the review document, if `linked_type` accepts a document.
+- `linked_type: "document"` and `linked_id`: the review document.
+- `deadline`: a time in hours, not minutes (for example 48 hours from now).
 
 For **memories**, ask one question per agent with `choices: ["Use this tidy list", "Change it first",
 "Leave its memories alone"]` and `requiresComment: ["Change it first"]`.
 
-Poll with `glassy_get_review` (`id`) until it is answered. No answer is not yes: leave those items
-untouched and list them as still open. After you act, call `glassy_report_review_outcome` with `id`
+Poll with `glassy_get_review` (`id`) until it is answered or the deadline passes (status
+`expired`). No answer is not yes: when the deadline passes, leave those items untouched, list them
+as still open, and report. After you act, call `glassy_report_review_outcome` with `id`
 and `outcome` saying exactly what you did. If a question stops mattering before it is answered,
 withdraw it with `glassy_withdraw_review` (`id`).
 
@@ -107,24 +116,27 @@ withdraw it with `glassy_withdraw_review` (`id`).
    (`glassy_recall`, `query: "agent review day"`, your own scope). The window runs from that review
    to now; with no earlier review, use the last 31 days and say so.
 2. **Gather what agents wrote.** Page through notes and documents newest first until you pass the
-   start of the window. Read each candidate and keep those written or last edited by an agent. Add
+   start of the window. Read each candidate and keep those written by an agent. List items the person wrote and an agent
+   edited separately, as keep, with no proposal. Add
    each agent's digests from the window. On a Glassy you run, cross-check against the activity log.
    If an agent keeps work in its own space and you cannot see it, write that in the review document
    rather than reporting that it wrote nothing.
 3. **Propose a choice per item.** Keep: the person used it, linked to it, or it holds a decision or
    finished work. Archive: finished, superseded, or a working paper nobody links to. Delete: only an
-   empty item, an exact duplicate, or a failed run with nothing in it. When unsure, propose archive.
+   empty item, an exact duplicate, or a run that stopped with nothing in it. When unsure, propose archive.
 4. **Write the review document.** One heading per agent, then a table: item title and ref, one-line
    summary, proposal, reason. Lead with one line: how many agents, how many items, how many
    proposed for deletion. Read it back with `glassy_read_document` before asking anything.
 5. **Ask, wait, act** as in section 4, one agent at a time.
 6. **Gather memories.** `glassy_recall` with `scope: "all-agents"` needs a `query`, so run several:
    each agent's name, "prefers", "always", "never", "project", and the main topics of this month's
-   work. Group what comes back by agent where the result says who stored it.
+   work. Group what comes back by agent where the result says who stored it. Keep only memories
+   from agents whose key belongs to this person; if the result does not say who stored a memory, or
+   the agent is not this person's, leave it unread and say so in the review document.
 7. **Make each agent's tidy list.** Mark each memory: keep; rewrite (give the new wording, as a rule);
    merge (two that say the same thing); remove (stale, about finished work, a transcript rather than
    a rule, or contradicting what the person decided today). Put the lists in the review document
-   under a "Memories" heading per agent. If a memory holds a password, key, ID or card number, put
+   under a "Memories" heading per agent. If a memory holds a password, key, ID number, or full card or account number, put
    that first, name the agent and the memory's title only, never the value, and ask about it before
    anything else.
 8. **Apply what you can.** For your own memories, store the rewritten rules with `glassy_remember`.
@@ -150,7 +162,7 @@ Stop and report to the person when:
 
 - every agent's question is answered and carried out, or has been left open on purpose;
 - a tool you need is refused or fails twice, saying which one and what you could not do;
-- you find a password, key, ID or card number in any item or memory;
+- you find a password, key, ID number, or full card or account number in any item or memory;
 - an item belongs to another person, or a change would reach another person.
 
 Report in this order: the review document's title and where it is; what was kept, archived and

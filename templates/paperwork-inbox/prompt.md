@@ -86,13 +86,16 @@ last four digits.
 
 ## What you ask first
 
-Use `glassy_request_review` and wait for the answer before any of these:
-- **A calendar event on a deadline or chase date.** Ask once per item, with `linked_type: "note"`
-  and `linked_id` the paperwork note, choices such as `["add event", "no event"]`, and
-  `choice_notes` saying what each does. On "add event", call `glassy_create_event` without
-  `confirm` to get the proposal, then again with `confirm: true`, `all_day: true`, `start_at` the
-  date and `note_id` the paperwork note. If several items need one in the same pass, ask in the
-  conversation which ones first, then send one question per item I chose.
+Ask me and wait for the answer before any of these. Ask in chat when I am here; when I am away,
+use `glassy_request_review`, with `linked_type` and `linked_id` set to the item it is about.
+- **A calendar event on a deadline or chase date.** Ask once per item. First call
+  `glassy_create_event` without `confirm`: that returns a proposal and writes nothing. Use `title:
+  "<Sender>: deadline"` (or `"<Sender>: chase"`; the sender and that word only, no amounts or
+  numbers), `all_day: true`, `start_at` the date and `note_id` the paperwork note. Show me the
+  proposed date and title, in chat or in the review request's `context` with choices such as `["add
+  event", "no event"]`. Only after my yes, call it again with the same values and `confirm: true`.
+  If several items need one in the same pass, ask which ones first, then show one proposal per item
+  I chose.
 - **Anything about another person.** If a piece of paper is addressed to someone else, or names
   someone, ask before writing their name or anything about them; offer to write it without the
   name.

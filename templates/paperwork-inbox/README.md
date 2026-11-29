@@ -47,10 +47,9 @@ knowing what you have to do and when.
 
 ## With an agent
 
-You can hand your agent a description of a photo of the paper, a voice memo, or a quick typed
-summary, and it writes the note for you. It proposes the pile and reads the deadline from what you
-gave it, and marks both as proposed until you say yes. It also helps with the weekly pass and keeps
-the board current.
+You can hand your agent a photo you describe, a voice memo, or a typed summary, and it writes the
+note for you. It proposes the pile and reads the deadline from what you gave it, and marks both as
+proposed until you say yes. It also helps with the weekly pass and keeps the board current.
 
 Your agent never pays anything, never replies to a letter, and never contacts anyone for you. It
 writes notes in your Glassy and asks you before anything else.
@@ -62,10 +61,10 @@ benefits, work. Everything here stays in your own working space. On a Glassy wit
 nobody else sees these notes, the document or the board unless you share them. Your Glassy's own
 search and assistant can find them, as they can your other notes.
 
-Never put passwords, ID numbers or card numbers in it. That includes account numbers, policy and
-reference numbers that work like an account number, PINs and security codes. When you need to
-tell two accounts apart, write the last four digits at most: "account ending 4821". Keep photos of
-the paper out of these notes too: a photo shows the full numbers even when the note does not.
+Never put passwords, ID numbers, or full card or account numbers in it; for a reference that works
+like an account number, keep the last four digits at most. That includes policy numbers, PINs and
+security codes. When you need to tell two accounts apart, write "account ending 4821". Keep photos
+of the paper out of these notes too: a photo shows the full numbers even when the note does not.
 
 **Not advice:** This organises your own information and questions. It is not medical, legal or
 financial advice. When a letter is about a debt, a court, tax, benefits, your housing or your

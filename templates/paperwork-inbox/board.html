@@ -119,7 +119,7 @@
     });
     const filed = sorted.filter(e => e.pile === "file").map(e => item(e, e.next ? e.next : "To put away", false));
 
-    const actMissing = sorted.filter(e => e.pile === "act" && (!e.next || !e.deadline)).length;
+    const actMissing = sorted.filter(e => e.pile === "act" && (!e.next || !e.by)).length;
     const waitMissing = sorted.filter(e => e.pile === "waiting" && !e.chase).length;
     const clear = !toSort.length && !actMissing && !waitMissing;
     const status = clear

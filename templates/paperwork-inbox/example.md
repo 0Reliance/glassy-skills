@@ -177,7 +177,7 @@ Account ending 0937.
 **What the person said** (made up):
 
 > "Letter from Lakeside Tax Office, came Thursday. It says they need me to confirm my address and
-> my reference is [a long reference number ending 3365], and it has to be done by the end of January. There's a code on
+> my reference is 0000 0000 3365, and it has to be done by the end of January. There's a code on
 > the second page I don't understand."
 
 **The note the agent wrote.** It kept only the last four digits of the reference, marked the pile

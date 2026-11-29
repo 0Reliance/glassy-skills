@@ -111,7 +111,7 @@ Write for an hour on Monday, Tuesday, Thursday and Friday mornings, and not on t
 - Write only at weekends.
 
 ## Why I chose this
-I was missing about half the days anyway and feeling behind. Fewer, fixed days seemed easier
+I was missing about half the days anyway. Fewer, fixed days seemed easier
 to keep.
 
 ## What I expect to happen

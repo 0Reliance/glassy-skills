@@ -48,8 +48,8 @@ space except, if you need it, a memory of the board's and the document's ids wit
    in above the review line, `content_format: "markdown"`, `tags: ["decision-journal"]`,
    `place: "shared"`.
 3. Rewrite the board: fill the `entries` list in the board page with every decision note (id,
-   title, review date, reviewed or not), set `updated` to today's date, and send the whole page
-   with `glassy_note_update` (`id`: the board's note id, `content`: the page).
+   title, review date, reviewed or not, and the date it was reviewed), set `updated` to today's
+   date, and send the whole page with `glassy_note_update` (`id`: the board's note id, `content`: the page).
 
 **Review (when I ask, or when I ask what is due):**
 1. List the decision notes whose review date has come and whose status is not `reviewed`.
@@ -64,12 +64,14 @@ space except, if you need it, a memory of the board's and the document's ids wit
 
 ## What you ask first
 
-Use `glassy_request_review` and wait for the answer before any of these:
-- **A calendar event on a review date.** Ask once per decision, with `linked_type: "note"` and
-  `linked_id` the decision note, choices such as `["add event", "no event"]`, and `choice_notes`
-  saying what each does. On "add event", call `glassy_create_event` without `confirm` to get the
-  proposal, then again with `confirm: true`, `all_day: true`, `start_at` the review date and
-  `note_id` the decision note.
+Ask me and wait for the answer before any of these. Ask in chat when I am here; when I am away,
+use `glassy_request_review` (with `linked_type: "note"` and `linked_id` the note it is about).
+- **A calendar event on a review date.** Ask once per decision. First call `glassy_create_event`
+  without `confirm`: that returns a proposal and writes nothing. Use `title: "Decision review"` (no
+  detail of the decision in the title), `all_day: true`, `start_at` the review date and `note_id`
+  the decision note. Show me the proposed date and title, in chat or in the review request's
+  `context` with choices such as `["add event", "no event"]`. Only after my yes, call it again with
+  the same values and `confirm: true`.
 - **Anything about another person.** If an entry names someone, ask before writing their name or
   anything about them; offer to write it without the name.
 - **Sharing or publishing** any part of the journal. Never set `is_public`.
@@ -96,5 +98,6 @@ choice. Tell me:
 - anything you could not check, and why;
 - anything waiting for my answer under Decisions on Today.
 
-Never put passwords, ID numbers or card numbers in the journal, and tell me if an entry I give
+Never put passwords, ID numbers, or full card or account numbers in the journal; for a reference
+that works like an account number, keep the last four digits at most. Tell me if an entry I give
 you contains one so I can take it out.

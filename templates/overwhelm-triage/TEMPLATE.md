@@ -26,9 +26,9 @@ Three.
 <!-- Change the number if a different one suits you. Fewer is fine. -->
 
 ## The next day
-What is left on Today is not late. I keep it, move it to Can wait, or go through it again.
-Things in Can wait come back on their date as "ready to look at again". They do not jump onto
-Today by themselves.
+What is left on Today stays; nothing is lost. I keep it, move it to Can wait, or go through it
+again. Things in Can wait come back on their date as "ready to look at again". They do not jump
+onto Today by themselves.
 
 ## If an agent helps
 It suggests; I decide. It never drops a thing or hands one to someone else without my yes.
@@ -75,7 +75,19 @@ It suggests; I decide. It never drops a thing or hands one to someone else witho
 ```
 
 When the date in **Today** is not today's date, the things under it are "still here from before".
-Keep them (change the date), move them to Can wait, or go through them again.
+Change the Today date to today's, and keep those things under a line `Still here from <their
+date>:` inside Today, below anything new for today:
+
+```markdown
+## Today (<today's date>)
+- [ ] <new for today>
+
+Still here from <the earlier date>:
+- [ ] <thing left from that day>
+```
+
+Then choose for each: keep it for today (move it up, above the line), move it to Can wait, or go
+through it again. When none are left, remove the line.
 
 When an agent suggests a sort, it adds this section at the top until you answer, then removes it:
 
@@ -102,5 +114,5 @@ When an agent suggests a sort, it adds this section at the top until you answer,
      Do not sort here. Leave it as you wrote it. -->
 ```
 
-If you recorded a voice memo in Glassy instead, that memo is your Head emptied. You do not need
+If you saved a voice memo in Glassy instead, that memo is your Head emptied. You do not need
 both.

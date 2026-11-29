@@ -63,7 +63,9 @@
   ];
 
   const board = document.getElementById("board");
-  const today = new Date().toISOString().slice(0, 10);
+  const now = new Date();
+  const today = now.getFullYear() + "-" + String(now.getMonth() + 1).padStart(2, "0") + "-" +
+                String(now.getDate()).padStart(2, "0");
   const byId = {};
   matters.forEach(m => { byId[m.id] = m; });
 
@@ -111,7 +113,7 @@
   } else {
     const open = promises.filter(p => p.status === "open").sort(byDue);
     const theirs = open.filter(p => p.who === "them");
-    const overdue = theirs.filter(p => p.due && p.due < today)
+    const passed = theirs.filter(p => p.due && p.due < today)
       .map(p => item(p, "Was due " + p.due + " (" + daysSince(p.due) + " days ago)", true));
     const coming = theirs.filter(p => !p.due || p.due >= today)
       .map(p => item(p, p.due ? "Due " + p.due : "No date given: ask for one", false));
@@ -130,16 +132,16 @@
     }).join("");
 
     board.innerHTML = '<div class="cols">' +
-      column("due", "Overdue from them", overdue, "Nothing overdue from them.") +
+      column("due", "Date passed, from them", passed, "Nothing from them with a date that has passed.") +
       column("", "Coming up from them", coming, "Nothing waiting from them.") +
       column("mine", "Due from me", mine, "Nothing due from you.") +
       '</div>' +
       '<section><h2>Problems (' + matters.length + ')</h2>' +
-      '<table><thead><tr><th>Problem</th><th>Status</th><th>Last contact</th><th>Their broken promises</th></tr></thead><tbody>' + rows + '</tbody></table></section>';
+      '<table><thead><tr><th>Problem</th><th>Status</th><th>Last contact</th><th>Promises not kept</th></tr></thead><tbody>' + rows + '</tbody></table></section>';
   }
 
   document.getElementById("foot").textContent =
-    "Overdue is worked out from today's date each time you open this board; the problem documents hold the record." +
+    "Passed dates are worked out from today's date each time you open this board; the problem documents hold the record." +
     (updated ? " Lists last updated " + updated + "; a contact added since then shows after the next update." : "");
 </script>
 </body>

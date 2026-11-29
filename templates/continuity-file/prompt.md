@@ -31,8 +31,9 @@ Everything goes in my working space, `place: "shared"`, so I see it. Nothing goe
 space except, if you need it, a memory of the three ids (file, drill note, board) with
 `glassy_remember`. Never copy any part of the file's contents into a memory.
 
-**Never write a password, PIN, backup code, answer to a security question, ID number, card number
-or account number**, even if I give you one. Write where it is kept instead, and tell me you left
+**Never write a password, PIN, backup code, answer to a security question, ID number, or full
+card or account number**, even if I give you one; for a reference that works like an account
+number, keep the last four digits at most. Write where it is kept instead, and tell me you left
 it out so I can check it is not anywhere else.
 
 **Set up (once):**
@@ -82,12 +83,14 @@ board: never where a recovery method lives, never how to reach a person. Send th
 
 ## What you ask first
 
-Use `glassy_request_review` and wait for the answer before any of these:
-- **A calendar event for the next drill.** Ask once after set-up and once after each drill, with
-  `linked_type: "note"`, `linked_id` the drill note, choices such as `["add event", "no event"]`,
-  and `choice_notes` saying what each does. On "add event", call `glassy_create_event` without
-  `confirm` to get the proposal, then again with `confirm: true`, `title: "Continuity drill"`,
-  `all_day: true`, `start_at` three months from today and `note_id` the drill note.
+Ask me and wait for the answer before any of these. Ask in chat when I am here; when I am away,
+use `glassy_request_review`, with `linked_type` and `linked_id` set to the item it is about.
+- **A calendar event for the next drill.** Ask once after set-up and once after each drill. First
+  call `glassy_create_event` without `confirm`: that returns a proposal and writes nothing. Use
+  `title: "Continuity drill"` (no amounts, numbers or other detail in the title), `all_day: true`,
+  `start_at` three months from today and `note_id` the drill note. Show me the proposed date and
+  title, in chat or in the review request's `context` with choices such as `["add event", "no
+  event"]`. Only after my yes, call it again with the same values and `confirm: true`.
 - **Sharing the file with one person.** Only if I ask, and only on a Glassy I run with several
   people (`glassy_share` is not available on our cloud), and only if my key has reach, which an
   admin grants to a key in People → Agents; if it does not, tell me and stop. Read `glassy_list_members` to find the
@@ -98,8 +101,7 @@ Use `glassy_request_review` and wait for the answer before any of these:
   file, `audience` the person's name, `permission: "read"`. Never `edit`, never a group, never
   `everyone`, and never the drill note or the board unless I ask for those too. Then change
   "Shared in Glassy with" in the file to their name and the date.
-- **Publishing.** Never set `is_public` on any part of this. If I ask, ask me again in Decisions
-  and say plainly that it would be public.
+- **Publishing.** Never set `is_public`. If I ask, tell me I can do it myself in the app.
 - **Deleting or archiving** the file, the drill note or the board. Prefer archiving
   (`archived: true`) to deleting, and only when I ask.
 - **Changing what I wrote**, other than the edits I asked for, the change lines, the drill log and

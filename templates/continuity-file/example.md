@@ -62,7 +62,7 @@ permission to act for me; it is my own notes.
 | Email: main personal address | Most other accounts | Backup codes in the grey folder; recovery phone number is my mobile | Friend A (named as recovery contact) | |
 | Phone number: mobile | Sign-in texts for bank and email | The phone company's shop with ID; account details in the grey folder | | Gap: nobody can help with this one |
 | Password manager | Every saved password | Recovery kit printed, in the grey folder | Friend A (emergency access set up in the app) | |
-| Main bank | Rent, bills | The bank's app on my phone; branch with ID | | Gap: banks rarely let anyone else in; see part 8 |
+| Main bank | Rent, bills | The bank's app on my phone; branch with ID | | Gap: ask the bank whether anyone else can help; see part 8 |
 | Glassy (our cloud) | This file, my notes and agents | Signs in with my main email | Friend A, through the email | |
 | AI tool | My research agent | Signs in with my main email | Friend A, through the email | |
 
@@ -78,20 +78,20 @@ If my email is locked: use a backup code from the grey folder, then check the pa
 the bank still let me in. Friend A is the named recovery contact and can start recovery from their
 side.
 
-### My AI tool
+### My AI tool (if you use one)
 My research agent stops. Nothing urgent depends on it: the weekly reading list can wait or be done
 by hand from my saved links in Glassy. Friend A can help set it up again once my email works.
 
 ## 6. Restoring my Glassy
 - **Where it runs:** our cloud
 - **How I sign in, and how that sign-in is recovered:** see the Glassy row in part 4
-- **My latest export:** made on 2026-09-14 from Settings → Connections & data → Import & export,
-  kept on the small drive in the grey folder
+- **My latest export:** an export of my Glassy, made on 2026-09-14, kept on the small drive in the
+  grey folder
 - **For a Glassy I run:** does not apply
 - **How to tell it is back:** this file and the board "Continuity at a glance" open, and the
   drill note shows my last drill.
 
-## 7. Reconnecting my agents
+## 7. Reconnecting my agents (if you use one)
 
 | Agent (key name) | Its job | Where it runs, which AI tool | What stops while it is off |
 |---|---|---|---|
@@ -101,10 +101,10 @@ To reconnect an agent:
 1. In Glassy, make a new named key for it. A key is shown once and never again, so an old key
    cannot be looked up; make a new one.
 2. Give the new key to the agent's tool.
-3. Turn off the old key in the agent keys settings.
+3. Turn off the old key, in Glassy where you made the key.
 4. Ask the agent to read this file and the board and say what it sees.
 
-What each agent kept in its own space is listed in Settings → Agent access (MCP).
+What each agent kept in its own space is listed in Glassy where you made its key.
 
 ## 8. What I would like while I am away
 - Post: Friend A opens anything from the bank, the insurer or the tax office and tells me, or

@@ -34,21 +34,19 @@ that shows exactly what was said, promised and done, so you are taken seriously.
 ## How it works
 
 1. **Start a document for the problem.** Write what you want in one or two sentences, as
-   specifically as you can ("the heating repaired and the cost of the heater I had to buy
-   paid back", not "sort it out"), and the problem in a few lines. Add anything that already happened to the
-   timeline, with dates.
-2. **After every contact, write a note the same day.** Date and time, how (call, meeting,
-   letter, email), who you dealt with and their role, what you said, what they said, what was
-   promised and by when, and what happens next. Write down when you wrote the note too: "straight
-   after the call" carries more weight than "a week later from memory". If you cannot write, record
-   a voice memo straight after: you talking, not a recording of the call.
+   specifically as you can ("the heating repaired and the cost of the heater I had to buy paid
+   back", not "sort it out"), and the problem in a few lines. Add anything that already happened to
+   the timeline, with dates.
+2. **After every contact, write a note the same day.** Date and time, how (call, meeting, letter,
+   email), who you dealt with and their role, what you said, what they said, what was promised and
+   by when, and what happens next. Note when you wrote it, for example "straight after the call". If
+   you cannot write, record a voice memo straight after: you talking, not a recording of the call.
 3. **Copy each promise onto the problem document**, with who promised it (them or you) and the
    date. If they gave no date, write "no date given" and ask for one next time.
-4. **Look at the board** before you contact them again. It shows what is overdue from them and
-   what is due from you.
-5. **When you write to them**, base the letter only on what is in your record. After a phone
-   call, a short email confirming what was said ("as we discussed on 6 November, you said...")
-   turns a call into something in writing.
+4. **Look at the board** before you contact them again. It shows what from them has passed its
+   date and what is due from you.
+5. **When you write to them**, base the letter only on what is in your record. If you confirm a call
+   by email, log it under Letters I sent.
 
 Keep originals where they are (emails in your inbox, letters in a folder) and note in the record
 where each one is.
@@ -65,13 +63,14 @@ draft for you to check and send yourself.
 
 ## Private by default
 
-A dispute record can hold your address, money, health or work details, and the names of people
-you dealt with. Everything here stays in your own working space. On a Glassy with several people,
-nobody else sees these notes, documents or the board unless you share them. Write what happened
-and what was said, not judgements about the people involved. The organisation's own reference
-number for your case is useful to keep; your own ID numbers, bank details and card numbers are
-not. If a letter needs one, add it yourself when you send it. Never put passwords, ID numbers or
-card numbers in it.
+A dispute record can hold your address, money, health or work details, and the names of people you
+dealt with. Everything here stays in your own working space. On a Glassy with several people, nobody
+else sees these notes, documents or the board unless you share them. Write what happened and what
+was said, not judgements about the people involved. Their case or complaint reference is useful to
+keep; for an account number, the last four digits at most. Your own ID numbers, bank details and
+card numbers do not belong here: if a letter needs one, add it yourself when you send it. Never put
+passwords, ID numbers, or full card or account numbers in it; for a reference that works like an
+account number, keep the last four digits at most.
 
 **Not advice:** This organises your own information and questions. It is not medical, legal or
 financial advice. If you have been told about a time limit (for example, to complain or appeal),

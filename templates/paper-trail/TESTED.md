@@ -58,8 +58,8 @@ Glassy (see below); that is not a run in a Glassy.
 The script in `board.html` was run in Node 22 with a stub `document` and the date fixed to
 2026-11-28, once with the empty lists and once with the two made-up problems from `example.md`
 (seven promises, including one with no date and one title containing `<` and `>`). Result: the
-empty state shows the three first steps; with data, "Overdue from them" shows the two Brightline
-items with days overdue, "Coming up from them" shows the 2 December visit and the undated promise
+empty state shows the three first steps; with data, "Date passed, from them" shows the two Brightline
+items with how many days ago each date was, "Coming up from them" shows the 2 December visit and the undated promise
 as "No date given: ask for one", "Due from me" is empty, the problems table shows last contact
 4 and 9 days ago and 2 and 0 broken promises, and `<` and `>` are escaped. This matches the board
 table in `example.md`. It says nothing about rendering inside a Glassy canvas.

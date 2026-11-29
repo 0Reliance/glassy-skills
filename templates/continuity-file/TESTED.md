@@ -44,13 +44,13 @@ Glassy with the example data (see "Board script run" below); that is not a run i
 | `glassy_share` is self-host only, needs reach; `itemType: "document"`, `itemId`, `audience` a person's name, `permission` read/edit (default edit, so the prompt sets read); members are told it was shared and it appears in their lists (prompt, README) | its description and params | Matches |
 | No tool stops a share, so the agent cannot undo one (prompt, README) | no unshare tool in `capabilities.json` | Matches for the agent; whether and where the person can stop a share is open question 3 |
 | `glassy_list_members` gives names for `audience`; reach is granted by an admin in People → Agents (prompt, README) | its description | Matches |
-| `glassy_remember` writes to the agent's own space, which the person can see in Settings → Agent access (MCP) (prompt, TEMPLATE part 7) | `glassy_remember` description; `place` param `about` | Matches |
+| `glassy_remember` writes to the agent's own space, which the person can see in Glassy where they made the agent's key (prompt, TEMPLATE part 7) | `glassy_remember` description; `place` param `about` | Matches |
 | Archive is reversible; prefer it to delete (prompt) | `glassy_note_update` / `glassy_update_document` `archived` | Matches |
 | `is_public` exists on documents and notes; the prompt forbids setting it | `glassy_create_document`, `glassy_note_update` params | Matches |
 | `place: "shared"` is the person's working space; others on a Glassy with several people do not see it unless shared (README) | authoring skill step 2.3 | Stated as the library's rule; not run |
-| Export from Settings → Connections & data → Import & export (TEMPLATE part 6, drill, example) | `templates/FORMAT.md` names that screen for import | Screen name taken from FORMAT.md; that it offers an export, and what the export holds, is open question 1 |
+| "An export of my Glassy" (TEMPLATE part 6, drill, example) | `templates/FORMAT.md` names a screen for import only | No screen named, so the text is true either way; that an export exists, and what it holds, is open question 1 |
 | An agent key is shown once and never listed again, so a lost key is replaced, not looked up (TEMPLATE part 7) | `skills/working-with-agents/give-your-agent-a-desk/SKILL.md` step 1 | Taken from that card; not in `capabilities.json`; not run |
-| "Turn off the old key in the agent keys settings" (TEMPLATE part 7) | other cards name "Agent keys settings"; no key tool in `capabilities.json` | Not confirmed; open question 2 |
+| "Turn off the old key, in Glassy where you made the key" (TEMPLATE part 7) | no key tool in `capabilities.json` | Worded without a screen name; that the person can turn a key off is open question 2 |
 
 ## Board script run
 
@@ -66,20 +66,20 @@ Not seen: the page rendering inside a Glassy canvas, the dark colours, or the in
 
 ## Open questions
 
-1. **Export.** `capabilities.json` has no export tool. The template assumes Settings → Connections
-   & data → Import & export offers an export (FORMAT.md names the screen for import only), and does
-   not say what the export contains (documents? boards? the drill note?). The template asks the
+1. **Export.** `capabilities.json` has no export tool. The template says "an export of my Glassy"
+   without naming a screen (FORMAT.md names a screen for import only), and does not say what the
+   export contains (documents? boards? the drill note?). The template asks the
    person to make one and write down where it is, which is useful either way, but the drill line
    "made a fresh export" needs checking on cloud and on a Glassy you run.
 2. **Turning off an agent key.** No tool in `capabilities.json` manages keys; other cards say keys
-   live in "Agent keys settings" and "Settings → Connections & data → Agent access". Confirm the
-   screen and that an old key can be turned off by the person.
+   live in "Agent keys settings" and "Settings → Connections & data → Agent access". The template
+   says "where you made the key" so it is true either way. Confirm the screen and that an old key
+   can be turned off by the person.
 3. **Stopping a share.** Confirm where the person stops sharing a document on a Glassy they run.
    README only says the agent cannot, which is true either way.
-4. **Restoring a Glassy you run.** Nothing in this repo or in `capabilities.json` says how a
-   self-hosted Glassy is backed up or restored. Part 6 asks the person to write where backups are
-   and who can help, and claims nothing about the procedure. The self-host backup and restore guide (glassy-selfhost docs/backups.md) is now linked from section 6; remove-or-move.md lands with glassy PR #414. Linked here
-   once one exists.
+4. **Restoring a Glassy you run.** Self-host backup and restore steps are linked from
+   glassy-selfhost docs/backups.md; a move-machine page is pending and will be linked when
+   published.
 5. **Getting into the cloud account when the person cannot.** Unknown whether our cloud has any
    way for a named person to reach an account (a recovery contact, a hand-over). The template
    claims none and routes through the person's own email recovery.

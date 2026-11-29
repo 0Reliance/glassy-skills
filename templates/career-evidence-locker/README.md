@@ -33,8 +33,8 @@ without relying on memory.
 1. **When something goes well**, capture it the same week, in whichever way is quickest:
    - **a quick note**: four lines, tagged `career-win`;
    - **a saved link**: save the page that shows it (a thank-you message you can link to, a
-     published piece, a finished project page) to your bookmarks with the tag `career-win-proof`
-     and one line on what it shows;
+     published piece, a finished project page) to your bookmarks, with a note on what it shows
+     (your agent can tag it `career-win-proof`);
    - **a 20-second voice memo**: say what happened, what you did, what changed and where the proof
      is. Your agent saves it as a voice recording and writes the win note from your words.
 2. **Fill in the four parts** when you have a minute: what happened, your part, the result, and
@@ -49,13 +49,14 @@ to have.
 
 ## Private by default
 
-Wins can hold details about your employer, your school, the people you work with and what you
-earn. Everything here stays in your own working space. On a Glassy with several people, nobody
-else sees these notes, the board or the review stories unless you share them yourself; your agent
-never shares or publishes them. Write about your own part; when a win involves someone else, use
-their role ("my manager", "a new volunteer") rather than their name unless you choose otherwise.
-Keep a pointer to proof (where it is, what it is called) rather than pasting in anything your
-employer or school treats as confidential. Never put passwords, ID numbers or card numbers in it.
+Wins can hold details about your employer, your school, the people you work with and what you earn.
+Everything here stays in your own working space. On a Glassy with several people, nobody else sees
+these notes, the board or the review stories unless you share them yourself; your agent never shares
+or publishes them. Write about your own part; when a win involves someone else, use their role ("my
+manager", "a new volunteer") rather than their name unless you choose otherwise. Keep a pointer to
+proof (where it is, what it is called) rather than pasting in anything your employer or school
+treats as confidential. Never put passwords, ID numbers, or full card or account numbers in it; for
+a reference that works like an account number, keep the last four digits at most.
 
 **Not advice:** This organises your own information and questions. It is not medical, legal or
 financial advice.

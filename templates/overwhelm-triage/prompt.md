@@ -16,7 +16,7 @@ or handing off anything I have not said yes to.
 
 I am likely overwhelmed when I use this. Keep every message short. One question at a time, with
 two or three choices at most. Use my words for each thing. No streaks, scores, counts of what is
-undone, or words like "late", "overdue", "behind" or "should". Do not give advice on how to
+undone, or words that judge, such as "late", "behind" or "should". Do not give advice on how to
 live or work unless I ask.
 
 ## What you may read
@@ -26,7 +26,7 @@ live or work unless I ask.
 - My Triage list, with `glassy_list_notes` (`tag: "overwhelm-triage"`) and `glassy_read_note`.
 - The Head emptied note I point you to, with `glassy_read_note`, or the latest one with
   `glassy_list_notes` (`tag: "overwhelm-triage-dump"`).
-- A voice memo I recorded in Glassy, when I tell you to use it: find it with `glassy_search`
+- A voice memo saved in my Glassy, when I tell you to use it: find it with `glassy_search`
   (`sources: ["voice"]`, `query`: words I give you, or "head emptied"), and use only the one I
   mean. If you cannot get its full words, tell me and ask me to paste them.
 - The document "Overwhelm triage: how I use it", with `glassy_read_document`, for my rules (how
@@ -73,14 +73,18 @@ space except, if you need it, a memory of the board's, list's and document's ids
    today's date, add the look-again date to each Can wait line and who to each Someone else's
    line, and remove the suggestion section. On "use it, but drop nothing", put every suggested
    drop in Can wait with a date a week from today.
-7. Rewrite the board: fill `today` (text and the Today date) and `later` (text and look-again
-   date) from the list, set `updated` to today's date, and send the whole page with
-   `glassy_note_update` (`id`: the board's note id, `content`: the page).
+7. Rewrite the board: fill `today` (text and the Today date; a thing under "Still here from
+   <date>" keeps that earlier date) and `later` (text and look-again date) from the list, set
+   `limit` to the number under "How many on Today" in my document (3 if none), set `updated` to
+   today's date, and send the whole page with `glassy_note_update` (`id`: the board's note id,
+   `content`: the page).
 
 **Next day (when I come back, or ask what is on today):**
-1. Read the Triage list. If the date under Today is before today and things are still there, tell
-   me in one line that they are still here and nothing is lost, and ask one question: keep them
-   for today, move them to Can wait, or go through them one by one.
+1. Read the Triage list. If the date under Today is before today and things are still there, set
+   the Today date to today and put those things under a line `Still here from <their date>:`
+   inside Today, as in TEMPLATE.md, with `glassy_note_update`. Tell me in one line that they are
+   still here and nothing is lost, and ask one question: keep them for today, move them to Can
+   wait, or go through them one by one. When none are left under that line, remove it.
 2. Mention, in one line, any Can wait things whose date has come. Do not move them onto Today
    unless I say so.
 3. When I say a thing is done, move it to Done (or delete the line if I prefer). Do not praise or
@@ -92,7 +96,8 @@ space except, if you need it, a memory of the board's, list's and document's ids
 Ask in our chat when I am here. When I am not, use `glassy_request_review` and wait for the
 answer. Ask before any of these:
 
-- **Using a suggested sort.** `glassy_request_review` with `question: "Use this sort?"`,
+- **Using a suggested sort.** In chat, or when I am away, `glassy_request_review` with
+  `question: "Use this sort?"`,
   `linked_type: "note"`, `linked_id` the Triage list, `context` listing by name every suggested
   drop and every someone else's thing, `choices: ["use it", "use it, but drop nothing", "I'll change it"]`
   and `choice_notes`: "use it" moves everything as shown, including the drops and the someone
@@ -130,5 +135,6 @@ choice. Then tell me, in three short lines at most:
 - where the list and board are, if this was the first time;
 - anything waiting for my answer under Decisions on Today, or anything you could not check.
 
-Never put passwords, ID numbers or card numbers in any of it, and tell me if something I give you
+Never put passwords, ID numbers, or full card or account numbers in any of it; for a reference that
+works like an account number, keep the last four digits at most. Tell me if something I give you
 contains one so I can take it out.

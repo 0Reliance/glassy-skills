@@ -1,24 +1,24 @@
 # Continuity file
 
 One document in your Glassy that says what someone you trust, or you yourself, would need to keep
-things going if you could not be reached for a while, or if your phone, your main account or your
-AI tool stopped working. It says who to call, what is due and when, where things are kept, which
-accounts you have and how each one is recovered, and how to bring back your Glassy and your agents.
-A board shows what is coming due and where the gaps are, and a short drill four times a year checks
-that it is all still true.
+things going if you could not be reached for a while, or if your phone, your main account or your AI
+tool (if you use one) stopped working. It says who to call, what is due and when, where things are
+kept, which accounts you have and how each one is recovered, and how to bring back your Glassy and
+your agents (if you use any). A board shows what is coming due and where the gaps are, and a short drill four times a
+year checks that it is all still true.
 
-**For:** you want things to keep going if you are out of reach for a while (in hospital,
-travelling, out of contact), or if your phone, an account or your AI tool stops working.
+**For:** you want things to keep going if you are out of reach for a while (in hospital, travelling,
+out of contact), or if your phone, an account or your AI tool (if you use one) stops working.
 
 **You end with:**
-- A document, **Continuity file**, with eight parts: who to call, what is due and when, where
-  things are kept, your accounts and how each is recovered, what to do if your phone, an account or
-  your AI tool stops working, how to restore your Glassy, how to reconnect your agents, and what
-  you would like done while you are away.
+- A document, **Continuity file**, with eight parts: who to call, what is due and when, where things
+  are kept, your accounts and how each is recovered, what to do if your phone, an account or your AI
+  tool (if you use one) stops working, how to restore your Glassy, how to reconnect your agents (if
+  you use any), and what you would like done while you are away.
 - A note, **Continuity drill**, with the quarterly check and a dated line for each time you ran it.
 - A board, **Continuity at a glance**, showing what is due soon, and the gaps: accounts with no
   backup person or no recovery method written down, people who do not know they are listed, a
-  drill that is overdue, and a copy outside Glassy that is out of date.
+  drill that is due, and a copy outside Glassy that is out of date.
 - A copy of the document outside Glassy (printed, or in a file), kept where the person you trust
   can find it. If your Glassy is the thing that stopped working, this is the copy they will use.
 
@@ -61,7 +61,8 @@ the board unless you share them.
 - Ask each person before you list them, and write only what they agreed to.
 - Keep the copy outside Glassy as carefully as you would keep a spare key.
 
-Never put passwords, ID numbers or card numbers in it.
+Never put passwords, ID numbers, or full card or account numbers in it; for a reference that works
+like an account number, keep the last four digits at most.
 
 **Not advice:** This organises your own information and questions. It is not medical, legal or
 financial advice. It is not a will, and it does not give anyone the right to act for you: whether

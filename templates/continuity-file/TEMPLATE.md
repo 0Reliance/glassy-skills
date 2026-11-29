@@ -4,8 +4,9 @@ Two parts: one document you keep, and one note for the quarterly drill. Copy eac
 answer the questions in place of the prompts. Leave a row empty rather than guessing: an empty
 cell shows up as a gap you can fill later.
 
-Never write a password, PIN, backup code, answer to a security question, ID number, card number or
-account number anywhere in it. Write where such a thing is kept, and who can help.
+Never write a password, PIN, backup code, answer to a security question, ID number, or full card
+or account number anywhere in it; for a reference that works like an account number, keep the
+last four digits at most. Write where such a thing is kept, and who can help.
 
 ---
 
@@ -87,7 +88,7 @@ permission to act for me; it is my own notes.
 <!-- Usually your email. What to do first if it is locked or lost, and which accounts to check
      after it is back. -->
 
-### My AI tool
+### My AI tool (if you use one)
 <!-- What work stops if it is off, how to do that work by hand in the meantime, and who can help
      set it up again. -->
 
@@ -95,16 +96,14 @@ permission to act for me; it is my own notes.
 <!-- Fill in the lines that apply. -->
 - **Where it runs:** our cloud / a Glassy I run on <which machine, where it is>
 - **How I sign in, and how that sign-in is recovered:** see the Glassy row in part 4
-- **My latest export:** made on <date> from Settings → Connections & data → Import & export,
-  kept at <place>
+- **My latest export:** an export of my Glassy, made on <date>, kept at <place>
 - **For a Glassy I run:** where its backups are kept, how often they are made, and who set it up
   and can help. The steps to back up and restore are in the self-host guide:
-  https://github.com/0Reliance/glassy-selfhost/blob/main/docs/backups.md, and moving to a new
-  machine: https://github.com/0Reliance/glassy-selfhost/blob/main/docs/remove-or-move.md
+  https://github.com/0Reliance/glassy-selfhost/blob/main/docs/backups.md
 - **How to tell it is back:** this file and the board "Continuity at a glance" open, and the
   drill note shows my last drill.
 
-## 7. Reconnecting my agents
+## 7. Reconnecting my agents (if you use one)
 <!-- One row per agent. "Key name" is the name you gave its key in Glassy. -->
 
 | Agent (key name) | Its job | Where it runs, which AI tool | What stops while it is off |
@@ -115,10 +114,10 @@ To reconnect an agent:
 1. In Glassy, make a new named key for it. A key is shown once and never again, so an old key
    cannot be looked up; make a new one.
 2. Give the new key to the agent's tool.
-3. Turn off the old key in the agent keys settings.
+3. Turn off the old key, in Glassy where you made the key.
 4. Ask the agent to read this file and the board and say what it sees.
 
-What each agent kept in its own space is listed in Settings → Agent access (MCP).
+What each agent kept in its own space is listed in Glassy where you made its key.
 
 ## 8. What I would like while I am away
 <!-- Day-to-day wishes, not legal instructions: what can wait, what must not, who may collect
@@ -162,8 +161,7 @@ Then add a dated line to the drill log at the bottom and change "Last checked" i
 - [ ] No password, PIN, code or number has crept into the file.
 
 ## Glassy and agents
-- [ ] I made a fresh export from Settings → Connections & data → Import & export and kept it where
-      part 6 says, and wrote the date in.
+- [ ] I made a fresh export of my Glassy, kept it where part 6 says, and wrote the date in.
 - [ ] For a Glassy I run: I saw a backup from the last week.
 - [ ] Each agent in part 7 still connects and still does its job.
 

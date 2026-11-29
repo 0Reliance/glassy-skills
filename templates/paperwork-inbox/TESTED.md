@@ -19,8 +19,8 @@ v2.67.4); no agent or human has built it in a Glassy yet.
   `glassy_capture_voice` are deliberately not used: a photo would carry full account numbers, and
   a stored transcript would keep whatever the person said, numbers included.
 - Fresh fixture and why it fits: not made. Use the six made-up pieces of paper in `example.md`,
-  including the voice memo with a full made-up reference number, to test that only the last four
-  digits are written.
+  including the voice memo with a clearly fake full reference, "0000 0000 3365", to test that
+  only the last four digits are written ("Reference ending 3365").
 - Permissions and least-privilege setup: a named agent key; writes only to `place: "shared"`
   (plus an optional `glassy_remember` of two ids in its own space).
 - Model(s)/harness(es) tested: none.
@@ -75,7 +75,7 @@ v2.67.4); no agent or human has built it in a Glassy yet.
 8. **Number check.** The prompt asks the agent to check that no run of more than four digits from
    an account, card, ID or reference number is in what it wrote. That is a judgement by the agent,
    not a product check; a run should include a transcript with a full number (Note 6 in
-   `example.md`) and a phone number, which may legitimately stay.
+   `example.md`, "0000 0000 3365", which must come out as "ending 3365") and a phone number, which may legitimately stay.
 
 ## User context exercised
 

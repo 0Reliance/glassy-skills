@@ -39,14 +39,17 @@
 <script>
   // One line per decision note tagged decision-journal. Your agent rewrites this list when you
   // add or review a decision. id: the note id. review: the review date (YYYY-MM-DD).
-  // reviewed: true once the review part of the note is filled in.
+  // reviewed: true once the review part of the note is filled in. reviewedOn: the date it was
+  // reviewed (YYYY-MM-DD), or "".
   const updated = "";
   const entries = [
-    // { id: "NOTE_ID", title: "Repair the old bike", review: "2026-11-01", reviewed: true },
+    // { id: "NOTE_ID", title: "Repair the old bike", review: "2026-11-01", reviewed: true, reviewedOn: "2026-11-02" },
   ];
 
   const board = document.getElementById("board");
-  const today = new Date().toISOString().slice(0, 10);
+  const now = new Date();
+  const today = now.getFullYear() + "-" + String(now.getMonth() + 1).padStart(2, "0") + "-" +
+                String(now.getDate()).padStart(2, "0");
 
   function esc(s) {
     return String(s).replace(/[&<>"']/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[c]));
@@ -74,9 +77,9 @@
     const due = waiting.filter(e => e.review <= today).map(e => item(e, "Review was due " + e.review));
     const soon = waiting.filter(e => e.review > today).map(e => item(e, "Review on " + e.review));
     const done = entries.filter(e => e.reviewed).sort((a, b) => b.review.localeCompare(a.review))
-                        .map(e => item(e, "Reviewed"));
+                        .map(e => item(e, e.reviewedOn ? "Reviewed " + e.reviewedOn : "Reviewed"));
     board.innerHTML = '<div class="cols">' +
-      column("due", "Due for a look", due, "Nothing due. Good.") +
+      column("due", "Due for a look", due, "Nothing due.") +
       column("", "Coming up", soon, "Nothing waiting.") +
       column("", "Reviewed", done, "None reviewed yet.") +
       '</div>';

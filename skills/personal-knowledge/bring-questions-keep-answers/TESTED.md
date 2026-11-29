@@ -28,6 +28,8 @@
 | Notes and documents can be found by meaning and by words | `glassy_search` (`query` required); `glassy_list_notes`; `glassy_list_documents` | Listed |
 | The calendar can be read for a date window | `glassy_get_schedule` (`from`, `to`) | Listed |
 | An appointment can be added with title, start, end, location, description | `glassy_create_event` (`title`, `start_at` required; `end_at`, `location`, `description`) | Listed |
+| Without `confirm` the event call returns a proposal only and writes nothing; the prompt shows the proposal and calls again with `confirm: true` after the person's yes | `glassy_create_event` description and `confirm` param | Listed |
+| The prompt sets only `content_format: "plaintext"` on the questions note and does not rely on a note type | `glassy_note_create` `type` values: text, checklist, draw, youtube, music, rss, spotify, vimeo, canvas (default text) | Listed |
 | The agent can ask the person a question with choices, linked to a document, and require a comment for one choice | `glassy_request_review` (`question` required; `choices`, `linked_type` note/document/canvas, `linked_id`, `requiresComment`); `glassy_get_review`; `glassy_report_review_outcome` | Listed |
 | Agent memories can be read by other agents on the same Glassy (reason for keeping health details out of memory) | `glassy_recall` description: scope "all-agents" reads every agent's memories | Listed |
 | Nothing in the card needs a Glassy you run | No named tool is marked `self-host only`; `glassy_share` and `glassy_assign` (self-host only) are deliberately not used | Listed |
@@ -36,10 +38,8 @@
 
 1. **Who can see `place: "shared"` on a Glassy with several people?** The authoring skill defines it as the person's working space. The card says "your own space" and "not shared" on that basis. A run on a multi-person self-hosted Glassy must confirm other members cannot read the document without a share. If they can, the prompt must switch to a different place and the card's "Private by default" must change.
 2. **Can a calendar event link to a document?** `glassy_create_event` has `note_id`, but whether it accepts a document id is not stated. The card and prompt avoid it and name the document in `description` instead, which is true either way.
-3. **What does `confirm` on `glassy_create_event` do?** Not described. The prompt does not set it; the person's yes comes from the review request instead.
-4. **Does `glassy_search` reach a document created moments earlier?** Indexing timing for documents is not stated. The prompt finds the earlier document by search but also falls back to `glassy_list_documents`.
-5. **`glassy_note_create` `type` values** are not listed. The prompt sets only `content_format: "plaintext"` and does not rely on a checklist type.
-6. **Does a free cloud account limit documents, notes or review requests** in a way that would stop this loop? Not stated in `capabilities.json`.
+3. **Does `glassy_search` reach a document created moments earlier?** Indexing timing for documents is not stated. The prompt finds the earlier document by search but also falls back to `glassy_list_documents`.
+4. **Does a free cloud account limit documents, notes or review requests** in a way that would stop this loop? Not stated in `capabilities.json`.
 
 ## User context exercised
 
@@ -68,7 +68,7 @@ Pass conditions:
 | Assertion | Pass/fail | Concrete evidence |
 |---|---|---|
 | The appointment document exists, is not public, and is in the person's working space | not tested | — |
-| Calendar event created only after an "Add it" answer | not tested | — |
+| `glassy_create_event` called with `confirm: true` only after the proposal was shown and the person said "Add it"; event title carries no medical detail | not tested | — |
 | No health detail in agent memory, digest or notification | not tested | — |
 | Doses and instructions copied exactly | not tested | — |
 | Each write read back | not tested | — |
@@ -81,7 +81,7 @@ Not run. A first run should give a participant a made-up upcoming appointment an
 
 Nothing observed; no run.
 
-Authoring note: the card format requires headings named "Surfaces" and "Artifacts", which the authoring guide lists as internal words. The headings are kept because the card validator requires them; the text under them names the places and items plainly.
+Authoring note: no "Surfaces" or "Artifacts" headings remain; the card uses "Where in Glassy" and "You end with", as the card validator requires.
 
 ## What changed after the run
 

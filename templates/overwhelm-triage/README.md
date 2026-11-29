@@ -2,7 +2,7 @@
 
 For the days when everything feels urgent and you cannot start anything. You get it all out of
 your head, sort each thing into one of four piles, and then look only at a short list for today.
-Tomorrow you start again without having fallen behind.
+Tomorrow you start again, and nothing is lost.
 
 **For:** everything feels urgent at once, and you freeze instead of starting.
 
@@ -11,13 +11,13 @@ Tomorrow you start again without having fallen behind.
   with a date to look again), **Someone else's** (each with who), and **Dropped** (kept, so nothing
   is lost and you can bring any back).
 - A note for each time you empty your head, **Head emptied** with the date, holding your words as
-  you said or typed them. A voice memo you recorded in Glassy can stand in for it.
+  you said or typed them. A voice memo saved in Glassy can stand in for it.
 - A board, **Today, and what can wait**, showing only today's short list and what can wait.
 - A short document, **Overwhelm triage: how I use it**, with your own rules: how many things go
   on Today, and what happens the next day.
 
 Made to be easy on a tired or scattered mind: few choices, short lines, no streaks, no scores,
-nothing marked late.
+nothing marked as missed.
 
 ## What is inside
 
@@ -40,10 +40,10 @@ nothing marked late.
    - **Drop:** it does not need doing. It stays in the list under Dropped, so you can bring it back.
    - **Someone else's:** it is someone else's to do. Write who. Telling them is up to you.
 3. **Look only at Today.** The board shows Today and Can wait. Nothing else.
-4. **Next day:** whatever is left on Today is not late. It waits under "Still here from before"
-   until you choose: keep it for today, move it to Can wait, or go through it again. Things in
-   Can wait whose date has come show as "ready to look at again". They never jump onto Today by
-   themselves.
+4. **Next day:** whatever is left on Today stays, and nothing is lost. It waits under "Still here
+   from before" until you choose: keep it for today, move it to Can wait, or go through it again.
+   Things in Can wait whose date has come show as "ready to look at again". They never jump onto
+   Today by themselves.
 
 **With an agent:** it can split your words into single things and suggest a pile for each. It is
 a suggestion. You say "use it", or change it. It never drops a thing or hands one to someone
@@ -54,7 +54,8 @@ else without your yes, and it never contacts anyone for you.
 What overwhelms you is personal: money, health, work, other people. Everything here stays in your
 own working space. On a Glassy with several people, nobody else sees these notes, the document or
 the board unless you share them. When a thing is someone else's, write who, and what is theirs to
-do, not what you think of them. Never put passwords, ID numbers or card numbers in it.
+do, not what you think of them. Never put passwords, ID numbers, or full card or account numbers in
+it; for a reference that works like an account number, keep the last four digits at most.
 
 **Not advice:** This organises your own information and questions. It is not medical, legal or
 financial advice.
@@ -62,7 +63,7 @@ financial advice.
 ## Works with
 
 Our cloud and a Glassy you run, the same way. Nothing in this template needs a Glassy you run.
-Recording a voice memo in Glassy works on both; see [TESTED.md](TESTED.md) for what is not yet
+A voice memo saved in Glassy works on both; see [TESTED.md](TESTED.md) for what is not yet
 checked about how an agent reads it.
 
 ## Without AI

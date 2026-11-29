@@ -54,8 +54,9 @@ v2.67.4); no agent or human has built it in a Glassy yet.
    you usually do" and has the agent ask for the text, which is true either way. If the app
    records and transcribes, the README could point to it.
 2. **Tagging by hand.** Unknown whether a person can add a tag to a bookmark or a voice recording
-   in the app. The by-hand route keeps the link inside the win note's **Proof** part, so it works
-   either way. There is no tool to change a voice recording's tags after saving, so the agent
+   in the app, so README and TEMPLATE say to save the link with a note on what it shows and that
+   the agent can tag it. The by-hand way keeps the link inside the win note's **Proof** part, so
+   it works either way. There is no tool to change a voice recording's tags after saving, so the agent
    tags the memo when it saves it.
 3. **Agent listening to audio.** Whether a given agent can turn an audio file into text depends on
    the agent, not Glassy. The prompt tells it to ask for the text if it cannot.

@@ -45,7 +45,7 @@ and keep using the same ones:
 - **Quality**: fewer mistakes, better work, something made more reliable
 - **Customers**: the people you serve (customers, students, visitors, members) got a better deal
 - **Time or money saved**
-- **Fixing a problem**: something broken, stuck or late got sorted
+- **Fixing a problem**: something broken or stuck got sorted
 - **Helping others learn**: teaching, mentoring, writing it down for the next person
 - **Leading**: organising people, taking charge, making a call
 - **Learning**: a new skill, a course, a qualification
@@ -66,8 +66,8 @@ The result:
 Proof:
 ```
 
-**A saved link.** Save the page to your bookmarks with the tag `career-win-proof` and a one-line
-note: "Proof for: \<the win\>". Then start a win note (or ask your agent to) with the link under
+**A saved link.** Save the page to your bookmarks, with a note on what it shows: "Proof for:
+\<the win\>" (your agent can tag it `career-win-proof`). Then start a win note (or ask your agent to) with the link under
 **Proof**.
 
 **A 20-second voice memo.** Say four things, in this order:

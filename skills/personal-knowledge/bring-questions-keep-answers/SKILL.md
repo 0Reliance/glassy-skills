@@ -30,14 +30,16 @@ If you want to track something every day (sleep, pain, readings), keep a dated l
 ## You end with
 
 - One **appointment document** in your space, titled with the date and who you are seeing, holding: why you are going, your questions in order, what has changed since last time, what you take now, and, after the visit, what was said, what to do next and what is still unclear.
-- One **questions note** you add to between appointments, so questions are caught when they occur.
-- Optionally, the appointment on your calendar with a pointer to the document.
+- One **questions note** you add to between appointments (pinned, one open question per line), so questions are caught when they occur.
+- Optionally, the appointment on your calendar, whose description points to the document.
 
 ## Private by default
 
 This is health information about you. The document and the questions note stay in your space and are not shared or published. An agent does not copy any of it into its memory, a digest, or anywhere another person or agent can read. Write about other people (a partner, a carer) only what they have agreed to.
 
-Never put passwords, ID numbers or card numbers in it. That includes insurance or health-service numbers: keep those where you already keep them.
+Never put passwords, ID numbers, or full card or account numbers in it; for a reference that works
+like an account number, keep the last four digits at most. That includes insurance or health-service
+numbers: keep those where you already keep them.
 
 ## Not advice
 
@@ -49,7 +51,7 @@ Our cloud and a Glassy you run, the same way. Documents, notes, search and the c
 
 ## Without AI
 
-Do the whole loop by hand: make the questions note, make the appointment document from the outline below a day or two before, read your top three questions out in the room, and fill in the "After" half yourself within the hour. The agent route only saves typing and catches unanswered questions.
+Do the whole loop by hand: make the questions note, make the appointment document from the outline below a day or two before, read your top three questions out in the room, and fill in the "After" half yourself within the hour. The agent way only saves typing and catches unanswered questions.
 
 ## Where in Glassy
 
@@ -89,10 +91,6 @@ Documents · Notes · Search · Calendar · Your review requests (when an agent 
 7. **Check the document against what you remember.** Read it once from the top. If a number or instruction looks wrong or missing, call or message the clinic to confirm rather than guessing.
 8. **Close it.** When every "To do next" line is done or has a date, the appointment is closed. The next appointment document starts from its "Still unclear" lines.
 
-## You end with
-
-The appointment document (title with date and who you saw; the before outline filled in; the After section with answers, to-dos, next step and what is still unclear) · the questions note (pinned, one open question per line) · optionally, a calendar event for the appointment whose description points to the document.
-
 ## Customize
 
 - **How many questions** — default three that you always ask, up to five in all.
@@ -108,11 +106,11 @@ Your appointment document holds your questions with an answer or "ask again" nex
 
 ## After a week
 
-Open the document from the appointment. If you can say what you were told to do and when, without calling the clinic, it is working. If not, the After section was written too late or too briefly; next time, write it before you get home.
+Open the document from the appointment. If you can say what you were told to do and when, without calling the clinic, it is working. If not, the After section was written too long after the visit or too briefly; next time, write it before you get home.
 
 ## Variants
 
-- **Reduced route (five minutes).** Write three questions in the questions note, read them out in the room, and afterwards write three lines under them: what was said, what to do, what is still unclear.
+- **Reduced version (five minutes).** Write three questions in the questions note, read them out in the room, and afterwards write three lines under them: what was said, what to do, what is still unclear.
 - **With an agent.** It drafts the appointment document from your questions note and the last appointment's document, and after the visit it puts your rough notes under the right questions and lists anything left unanswered. You check and correct; it does not interpret.
 - **A series of appointments about the same thing.** Keep one document per appointment and start each from the last one's "Still unclear". Search by the clinic or the subject to see them together.
 - **Telephone or video appointment.** Same document, open on screen during the call; write "After" as soon as you hang up.

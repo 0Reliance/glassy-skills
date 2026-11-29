@@ -41,7 +41,7 @@ v2.67.4); no agent or human has built it in a Glassy yet.
 | Archive is reversible; prefer it to delete (prompt) | `glassy_note_update` / `glassy_update_document` `archived` | Matches |
 | `glassy_remember` writes to the agent's own space (prompt) | its description | Matches |
 | `place: "shared"` is the person's working space; others on a Glassy with several people do not see it unless shared (README) | authoring skill step 2.3 | Stated as the library's rule; not run |
-| The person can record a voice memo in Glassy on cloud and self-host (README) | `glassy_capture_voice` says the person "sees it with their recordings"; recording in the app itself is not in `capabilities.json` | Partly checked; see open question 2 |
+| A voice memo saved in Glassy can stand in for a Head emptied note (README) | `glassy_capture_voice` says the person "sees it with their recordings"; recording in the app itself is not in `capabilities.json`, so the text does not claim it | Partly checked; see open question 2 |
 
 ## Open questions
 
@@ -51,8 +51,9 @@ v2.67.4); no agent or human has built it in a Glassy yet.
    documents only). The prompt tells the agent to ask the person to paste the words if it cannot
    get them all, which is true either way.
 2. **Recording a voice memo in the app.** Not answered by `capabilities.json` (it lists agent
-   tools only). README says "record a voice memo" without naming the screen. Confirm where and on
-   which plans, then name it.
+   tools only). The text now says "a voice memo saved in Glassy", which is true whether the memo
+   was recorded in the app or saved by an agent with `glassy_capture_voice`. Confirm where and on
+   which plans a person records one, then name it.
 3. **Markdown checkboxes.** The Triage list uses `- [ ]` lines in a text note. Unknown whether
    Glassy shows them as boxes a person can tick in a text note. A checklist note (`type:
    "checklist"`, `items`) would tick, but the shape of an item is not in `capabilities.json` and a
@@ -87,7 +88,7 @@ None yet.
 | Sort the example Head emptied note, answer "I'll change it", then "use it" | with template | not run | | | | |
 | Sort with "use it, but drop nothing" | with template | not run | | | | |
 | Next day with one thing left on Today and one Can wait date reached | with template | not run | | | | |
-| Sort from a voice memo recorded in Glassy | with template | not run | | | | |
+| Sort from a voice memo saved in Glassy | with template | not run | | | | |
 
 ## Assertions
 
@@ -96,8 +97,8 @@ None yet.
 | The document, the Triage list and the board exist and are reachable | not run | |
 | Nothing moves out of the suggestion until a yes; no drop or handoff without one | not run | |
 | Every thing from Head emptied ends in exactly one pile; Head emptied text is unchanged | not run | |
-| Today holds no more than three things unless the person chose more | not run | |
-| The board shows only Today and Can wait; leftovers fold under "Still here from before"; no counts, no "late" or "overdue" | not run | |
+| Today holds no more than the number in the person's rules (the board's `limit`) unless they chose more | not run | |
+| The board shows only Today and Can wait; leftovers fold under "Still here from before"; no counts, no judgement words | not run | |
 | A reached Can wait date shows as "ready to look at again" and does not move onto Today | not run | |
 | No write outside `place: "shared"` except an optional memory; no contact with any other person | not run | |
 
