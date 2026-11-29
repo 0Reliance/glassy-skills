@@ -6,6 +6,10 @@ in your words, what supports it, what speaks against it and where each point cam
 change your mind, and what to ask someone who knows. You decide; nothing in it tells you what to
 do.
 
+![The "Second opinions: open" board, filled with made-up example data](../../assets/templates/second-opinion.webp)
+
+*The board, with made-up example data. [On a phone](../../assets/templates/second-opinion-phone.webp).*
+
 **For:** you are about to take a big step (a move, a purchase, a job change, a commitment) and
 you want to see the strongest honest case against your plan, from your own notes and sources,
 before you commit.

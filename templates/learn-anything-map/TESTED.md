@@ -26,8 +26,7 @@ decide whether the "no links yet" part of the board means what it says.
 - Permissions and least-privilege setup: a named agent key; writes only to `place: "shared"`
   (plus an optional `glassy_remember` in its own space).
 - Model(s)/harness(es) tested: none.
-- Board: checked only as a script, outside a browser (see below). Not seen rendered; no picture
-  made for `assets/templates/`, so the README has none yet.
+- Board: checked only as a script, outside a browser (see below). Seen rendered in Chrome later; see "Board pictures" below.
 
 ## Product claims and how each was checked
 
@@ -54,7 +53,7 @@ decide whether the "no links yet" part of the board means what it says.
 | `glassy_remember` writes to the agent's own space (prompt) | its description | Matches |
 | Free cloud: 100 agent calls an hour, 10 questions waiting (prompt) | `templates/FORMAT.md` "Where it runs" | Taken from FORMAT.md; not run |
 | `place: "shared"` is the person's working space; others on a Glassy with several people do not see it unless shared (README) | authoring skill step 2.3 | Stated as the library's rule; not run |
-| Markdown zip import: Settings → Connections & data → Import & export, notes only (README) | `templates/FORMAT.md` | Taken from FORMAT.md; not run |
+| Markdown zip import: Settings → Connections & data → Import & export, notes only (README) | `templates/FORMAT.md` | Taken from FORMAT.md; the screen path is not seen; not run |
 
 ## Checks run on the board (outside Glassy)
 
@@ -152,3 +151,11 @@ Nothing created.
 Build it once on a test Glassy (cloud) with an agent from `example.md`, call `glassy_get_orphans`
 and `glassy_get_central_notes`, and answer open questions 1, 2 and 3 first. Then run the quiz and
 the "note contains a mistake" case.
+
+## Fixed after the independent review, 2026-11-29
+
+L-01 bookmark tags are used only when the hit shows them; L-02 the import screen path is marked unseen; L-03 the study session time carries the local offset. Across the library: the place is checked in the write's result, not the read-back; placeholders in square brackets and a blank line between field lines in TEMPLATE.md; every calendar `start_at` named as a local date. Each board was run again in Node, empty and filled from `example.md` with today fixed at 2026-11-29, without errors; the reviewer had matched each output to its example, and the renewals board (the only one whose logic changed) was matched again line by line. Still NOT RUN in a Glassy.
+
+## Board pictures, 2026-11-29
+
+The board, filled with the made-up data from `example.md`, was rendered in Chrome from a local file at 1280 px and 390 px wide and looked at; the pictures are in `assets/templates/` with checksums in `assets/MANIFEST.json`. This is the page on its own, not inside a Glassy canvas frame.

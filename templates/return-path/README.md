@@ -5,6 +5,10 @@ hard patch, or a burst of other work. Instead of opening everything at once, you
 that says what changed, what is waiting on you, and one small first thing. You choose the first
 thing. Everything else can wait, and nothing is lost.
 
+![The "Welcome back" board, filled with made-up example data](../../assets/templates/return-path.webp)
+
+*The board, with made-up example data. [On a phone](../../assets/templates/return-path-phone.webp).*
+
 **For:** you have been away from your own admin and projects for a while, and coming back feels
 like a wall.
 
@@ -40,7 +44,7 @@ while you were away are not shown at all.
 1. **Say when you went away.** A date is enough ("since the 10th"). If you are not sure, a rough
    one is fine.
 2. **Your agent gathers.** It looks only at your own things: what you and your agents wrote or
-   changed since that date, questions waiting for you under Decisions on Today, your calendar for
+   changed since that date, the questions your agent asked you under Decisions on Today, your calendar for
    the next two weeks, and things you tagged as waiting. It reads; it changes nothing of yours.
 3. **It writes one page,** Welcome back, with a few lines per part. If there is more, the page
    says so in words, without a number, and leaves the rest where it is.

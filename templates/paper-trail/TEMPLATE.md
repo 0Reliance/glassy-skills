@@ -11,15 +11,18 @@ shows everything about one problem.
 
 ## Part 1: the problem document (one per problem)
 
-**Title:** Paper trail: <organisation>, <the problem in a few words>
-**Tags:** `paper-trail`, `matter-<a few words>`
+**Title:** Paper trail: [organisation], [the problem in a few words]
+**Tags:** `paper-trail`, `matter-[a few words]`
 
 ```markdown
-# Paper trail: <organisation>, <the problem in a few words>
+# Paper trail: [organisation], [the problem in a few words]
 
-**Organisation:** <name, and the part of it you deal with, e.g. "repairs team">
-**Their reference for this:** <case or complaint reference they gave you; for an account number, the last four digits at most; or "none yet">
-**Started:** <date the problem began>
+**Organisation:** [name, and the part of it you deal with, e.g. "repairs team"]
+
+**Their reference for this:** [case or complaint reference they gave you; for an account number, the last four digits at most; or "none yet"]
+
+**Started:** [date the problem began]
+
 **Status:** open
 <!-- open / waiting for them / waiting for me / settled / closed -->
 
@@ -82,20 +85,26 @@ shows everything about one problem.
 Write it the same day if you can. A voice memo recorded straight after the contact counts: keep
 the memo, and the note says it came from it.
 
-**Title:** Contact: <organisation>, <date>, <call / meeting / letter / email>
-**Tags:** `paper-trail-contact`, `matter-<the same tag as the problem>`
+**Title:** Contact: [organisation], [date], [call / meeting / letter / email]
+**Tags:** `paper-trail-contact`, `matter-[the same tag as the problem]`
 
 ```markdown
-# Contact: <organisation>, <date>, <call / meeting / letter / email>
+# Contact: [organisation], [date], [call / meeting / letter / email]
 
-**Problem:** <the problem document's title>
-**Date and time:** <when the contact happened>
-**How:** <call / meeting / letter / email / web chat / text / other>
-**Who started it:** <I contacted them / they contacted me>
-**Who I dealt with:** <name and role as they gave them, or "did not give a name">
-**Their reference:** <any reference given in this contact, or "none">
-**Written:** <when you wrote this note and how: "during the call", "20 minutes after, from a
-voice memo", "two days later, from memory">
+**Problem:** [the problem document's title]
+
+**Date and time:** [when the contact happened]
+
+**How:** [call / meeting / letter / email / web chat / text / other]
+
+**Who started it:** [I contacted them / they contacted me]
+
+**Who I dealt with:** [name and role as they gave them, or "did not give a name"]
+
+**Their reference:** [any reference given in this contact, or "none"]
+
+**Written:** [when you wrote this note and how: "during the call", "20 minutes after, from a
+voice memo", "two days later, from memory"]
 
 ## What I said or asked
 <!-- What you told them and what you asked for. -->
@@ -130,33 +139,37 @@ A letter you will send yourself: to confirm what was said on a call, to chase a 
 not kept, or to complain through their process. Every fact in it comes from your problem document
 or contact notes. Anything missing stays in square brackets until you fill it in.
 
-**Title:** Letter draft: <organisation>, <date>, <purpose in a few words>
-**Tags:** `paper-trail-letter`, `matter-<the same tag as the problem>`
+**Title:** Letter draft: [organisation], [date], [purpose in a few words]
+**Tags:** `paper-trail-letter`, `matter-[the same tag as the problem]`
 
 ```markdown
-# Letter draft: <organisation>, <date>, <purpose in a few words>
+# Letter draft: [organisation], [date], [purpose in a few words]
 
 > DRAFT for you to check and send yourself. Not sent.
 > Check every date, name and amount against your notes before sending.
 > Add your own details (address, account details) yourself; they are not stored here.
 
-**To:** <name or team, as in your record>
-**Their reference:** <reference>
-**Subject:** <one line>
+**To:** [name or team, as in your record]
 
-<Opening: who you are in relation to them, and the reference.>
+**Their reference:** [reference]
 
-<What has happened, in date order, each point with its date. Only what is in your record.>
+**Subject:** [one line]
 
-<What was promised and not done, with the date it was promised and the date it was due.>
+[Opening: who you are in relation to them, and the reference.]
 
-<What you are asking for now, and the date you would like a reply by.>
+[What has happened, in date order, each point with its date. Only what is in your record.]
 
-<Closing.>
+[What was promised and not done, with the date it was promised and the date it was due.]
+
+[What you are asking for now, and the date you would like a reply by.]
+
+[Closing.]
 
 ---
-**Based on:** <the titles of the contact notes and the problem document this was drafted from>
-**Gaps to fill before sending:** <list every [square bracket] left above>
+
+**Based on:** [the titles of the contact notes and the problem document this was drafted from]
+
+**Gaps to fill before sending:** [list every [square bracket] left above]
 ```
 
 When you have sent it, add a line to **Letters I sent** and to the **Timeline** in the problem

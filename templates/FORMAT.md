@@ -38,6 +38,13 @@ notes for search by meaning until a reindex runs, so templates do not use it as 
 - A link into the person's Glassy (`/#/notes/<id>`, `/#/documents/<id>`) opens in place.
 - A picture stored in Glassy uses `/widget/image/<path>` (self-host: `glassy_upload_image` returns it as `canvasUrl`).
 - The board reads well with no data yet and says what to add first.
+- A board reads back with `contentFormat: "plaintext"`, even though the whole HTML page was sent
+  and stored (seen on the studio, Glassy 2.67.4). That is not a failed write: compare the content
+  with what was sent, and look for `CANVAS_NOT_HTML` or `CANVAS_ORIGIN_BLOCKED` in the write's
+  result.
+- The place (`place: "shared"`) is in the result of the create or update call. Reads do not
+  return it, so a prompt checks it there.
+- Calendar events take no tags. A test run tracks the events it made by id.
 
 ## What every template must show
 

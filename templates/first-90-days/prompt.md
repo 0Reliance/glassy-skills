@@ -36,7 +36,8 @@ stage I am in, what this week is for, what I have promised and what I still want
   `first-90-days-board` if I already have them, instead of making near duplicates.
 - The document, with `glassy_read_document`, by the id you saved (`glassy_recall` with
   `scope: "mine"`), or found by its title "First 90 days: ..." with `glassy_list_documents`
-  (which has no tag filter).
+  (which has no tag filter and returns at most 100, with no paging; if 100 come back and the
+  document is not among them, ask me for its title or link).
 - My conversation notes, with `glassy_list_notes` (`tag: "first-90-days-conversation"`) and
   `glassy_read_note` for each one.
 - A voice memo I point you to: find it with `glassy_search` (`query`: its title or words I give
@@ -141,7 +142,7 @@ answer, with **one question per pass**, never one per item. Ask before any of th
   start of stage 2 (day 15), the start of stage 3 (day 46) and the day 90 look-back. First call
   `glassy_create_event` without `confirm` for each: that returns a proposal and writes nothing.
   Use `title: "First 90 days: stage 2"`, `"First 90 days: stage 3"` and
-  `"First 90 days: look back"` (nothing more in the title), `all_day: true`, `start_at` the date.
+  `"First 90 days: look back"` (nothing more in the title), `all_day: true`, `start_at` the date (my local date, `YYYY-MM-DD`).
   Show me the three dates and titles together in one question, with choices such as
   `["add all three", "no events"]`. Only after my yes, call each again with the same values and
   `confirm: true`.
@@ -153,14 +154,15 @@ answer, with **one question per pass**, never one per item. Ask before any of th
 
 ## How you check your work
 
-After each write, read it back with `glassy_read_note` (or `glassy_read_document` for the
+The place is in the result of each create or update call, not in a read-back: check there
+that it says `place: "shared"`. After each write, read it back with `glassy_read_note` (or `glassy_read_document` for the
 document). Check that:
 - the content is what you sent, and every line I had before is still there;
 - no name appears that I have not said yes to;
 - every promise line starts with `open:`, `done` or `let go`, and has who it is for and a date or
   `no date`;
 - the tags are exactly `first-90-days` on the document, `first-90-days-conversation` on each
-  conversation note and `first-90-days-board` on the board, and all are in my working space;
+  conversation note and `first-90-days-board` on the board, and the result of each write said `place: "shared"`;
 - the board result had no `CANVAS_NOT_HTML` or `CANVAS_ORIGIN_BLOCKED` warning (if it did, fix the
   page and send it again), and the board's promises and questions match the `open:` lines in the
   notes and the document.

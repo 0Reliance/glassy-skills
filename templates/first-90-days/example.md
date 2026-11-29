@@ -25,11 +25,12 @@ To run a Saturday shift on my own and know who to call when something goes wrong
 ## The three stages
 
 ### Days 1 to 14: listen and learn
-Meet people, ask questions, watch how things are done and why. Change nothing yet.
+Meet people, ask questions, watch how things are done and why. A time to notice how things
+are done before changing them.
 Went well if: I have shadowed one full shift and met the four people below.
 
 ### Days 15 to 45: first contributions
-Take small, useful things that help others and are easy to undo. Keep your promises.
+Take small, useful things that help others and are easy to undo. Promises are tracked below.
 Went well if: two quick wins done, and nothing I promised is still open without a date.
 
 ### Days 46 to 90: own something
@@ -63,6 +64,8 @@ The one thing: (not yet chosen; the sign-in desk is a possibility)
   lists went missing between Saturdays).
 - 2026-11-21: No repairs on items with mains plugs unless the electrical volunteer is in (by: the
   group; why: safety, after a near miss last year).
+- spring 2026, date not given: Stop selling refreshments (by: a vote of the group; why: nobody
+  wanted to handle cash). From the conversation with the treasurer, 2026-11-21.
 
 ## Quick wins I could take
 - doing: label the tool shelves (helps: everyone looking for a tool mid-shift)
@@ -121,6 +124,9 @@ The voice memo, as said (made up): "Just talked to the treasurer after the shift
 out what the library charges if we need the room for longer, by mid December, and she said there
 is a small budget for parts but she didn't say how much, I should ask again, and she said the group
 voted last spring to stop selling refreshments because nobody wanted to handle cash."
+
+The memo is longer than the roughly 300 characters a search hit carries, so the agent's
+`glassy_search` showed it cut short; the agent asked, and the person pasted the rest.
 
 ```markdown
 # Conversation: the treasurer, 2026-11-21

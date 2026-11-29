@@ -22,7 +22,7 @@ ever putting outside facts into my notes as if they were mine.
   one. Use only those whose **Field:** line is the field we are working on.
 - The Map document, with `glassy_read_document`.
 - My saved pages for the field, with `glassy_search` (`sources: ["bookmarks"]`, the field or the
-  page's title as `query`); use only bookmarks tagged `learn-source` or that an idea note links to.
+  page's title as `query`); use only bookmarks tagged `learn-source` (when the hit shows its tags) or that an idea note links to.
 - The links between them, with `glassy_get_central_notes` (`limit: 30`), `glassy_get_orphans`,
   and, for one idea at a time, `glassy_get_forward_links` and `glassy_get_backlinks` (`path`:
   `note:<id>`). These cover everything in my Glassy: use and mention only my idea notes, my Map
@@ -126,7 +126,7 @@ one question per pass, never one per idea: put the list of suggestions in `conte
   updates to **What I know** described above.
 - **A calendar event** to come back to the map or to study, if I mention one, with no other people
   on it. First call `glassy_create_event` without `confirm`: that returns a proposal and writes
-  nothing. Use `title: "Study session"` (no other detail in the title), `start_at` the time I give.
+  nothing. Use `title: "Study session"` (no other detail in the title), `start_at` the time I give, in my local time with its offset (for example `2026-12-03T19:00:00+01:00`).
   Show me the proposed date and title, in chat or in the review request's `context` with choices
   such as `["add event", "no event"]`. Only after my yes, call it again with the same values and
   `confirm: true`.
@@ -141,10 +141,11 @@ share them myself. Never set `is_public`, never call `glassy_share`, and never s
 
 ## How you check your work
 
-After each write, read it back: `glassy_read_note` for each idea and for the board,
+The place is in the result of each create or update call, not in a read-back: check there
+that it says `place: "shared"`. After each write, read it back: `glassy_read_note` for each idea and for the board,
 `glassy_read_document` for the Map. Check that the content is what you sent, the tag is exactly
-`learn-idea` on ideas (`learn-board` on the board, `learn-map` on the Map), and the place is my
-working space. For the board, check that the result had no `CANVAS_NOT_HTML` or
+`learn-idea` on ideas (`learn-board` on the board, `learn-map` on the Map), and the result of the write said
+`place: "shared"`. For the board, check that the result had no `CANVAS_NOT_HTML` or
 `CANVAS_ORIGIN_BLOCKED` warning; if it did, fix the page and send it again. Then confirm with
 `glassy_list_notes` (`tag: "learn-idea"`) that the number of ideas for this field matches the number
 on the board.

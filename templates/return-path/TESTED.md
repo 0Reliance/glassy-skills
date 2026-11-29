@@ -65,9 +65,9 @@ v2.67.4); no agent or human has built it in a Glassy yet.
    is true either way, but an edited older note may be left off.
 2. **Dates on a read.** `glassy_read_note` names who wrote and last edited a note; whether it
    gives when is not stated. The prompt uses the dates the list tools return.
-3. **Tags on documents in a list.** `glassy_list_documents` returns excerpts; whether it returns
-   tags is not stated, and it has no tag filter. The prompt includes waiting documents only "if
-   their tags are shown". A `glassy_search` for the tag word might find them; not tried.
+3. **Tags on documents in a list: answered.** `glassy_list_documents` returns each document's
+   `tags`, and has no tag filter, so the agent finds waiting documents from the list. Seen in the
+   paper-trail studio run on 2026-11-29 (Glassy 2.67.4), not in a run of this template.
 4. **Every question in Decisions.** No tool lists the open review requests on Today. The agent can
    check only the ones it asked itself (ids from its own memories), so the page and the board
    always carry the line pointing to Decisions on Today. A tool that lists the person's open
@@ -136,5 +136,15 @@ Nothing created.
 Build it once on a test Glassy (cloud) with an agent, load the made-up data from `example.md` plus
 one past calendar event, run the away case, and answer open questions 1 to 4.
 
-## Answered by the studio run, 2026-11-29 (Glassy 2.67.4)
-- `glassy_list_documents` returns each document's `tags` (no tag filter), so documents tagged with the waiting tag can be found from the list (open question 3).
+## Seen in another template's studio run
+- The paper-trail run on the studio, 2026-11-29 (Glassy 2.67.4), showed that
+  `glassy_list_documents` returns each document's `tags`. That closes open question 3 above.
+  This template itself has not been run.
+
+## Fixed after the independent review, 2026-11-29
+
+R-01 README names the questions your agent asked; R-02 the page says when 100 documents come back (no paging); R-03 open question 3 closed in place and credited to the paper-trail run; R-04 the board keeps "including any not listed here". Across the library: the place is checked in the write's result, not the read-back; placeholders in square brackets and a blank line between field lines in TEMPLATE.md; every calendar `start_at` named as a local date. Each board was run again in Node, empty and filled from `example.md` with today fixed at 2026-11-29, without errors; the reviewer had matched each output to its example, and the renewals board (the only one whose logic changed) was matched again line by line. Still NOT RUN in a Glassy.
+
+## Board pictures, 2026-11-29
+
+The board, filled with the made-up data from `example.md`, was rendered in Chrome from a local file at 1280 px and 390 px wide and looked at; the pictures are in `assets/templates/` with checksums in `assets/MANIFEST.json`. This is the page on its own, not inside a Glassy canvas frame.

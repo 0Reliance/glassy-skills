@@ -45,7 +45,7 @@ for me, moves nothing, and contacts no one.
 
 ## Part 2: Welcome back (one document each time you come back)
 
-**Title:** Welcome back <date>
+**Title:** Welcome back [date]
 **Tag:** `return-path`
 
 Keep it to one page. Each list holds a few lines (five at most). When there is more, write the
@@ -54,15 +54,18 @@ line "There is more here. It can wait." under the list, with no number.
 ```markdown
 # Welcome back
 
-**Away since:** <date>
-**Written:** <date>
+**Away since:** [date]
+
+**Written:** [date]
 
 Nothing here has to happen today unless it has a date on it.
 
 ## Your first thing
 <!-- One small thing you can finish. -->
-**Suggested:** <the thing>, because <one short reason>.
-**Others you could choose:** <one or two, or none>
+**Suggested:** [the thing], because [one short reason].
+
+**Others you could choose:** [one or two, or none]
+
 **Chosen:** not yet
 <!-- When you choose, write it here. "Not yet" is a fine answer. -->
 
@@ -76,7 +79,7 @@ Decisions on Today shows every question waiting for you, including any not liste
 
 ### In your calendar, the next two weeks
 <!-- From today to two weeks from today. The date, then the title. -->
-- <date>: <title>
+- [date]: [title]
 
 ### Things you tagged as waiting
 <!-- Notes (and documents) carrying your waiting tag. One line each. -->

@@ -38,14 +38,16 @@ will show sooner.
 
 ## Part 2: one note per decision
 
-**Title:** Decision: <the decision in a few words>
+**Title:** Decision: [the decision in a few words]
 **Tag:** `decision-journal`
 
 ```markdown
-# Decision: <the decision in a few words>
+# Decision: [the decision in a few words]
 
-**Decided on:** <date>
-**Review on:** <date>
+**Decided on:** [date]
+
+**Review on:** [date]
+
 **Status:** waiting for review
 
 ## The decision
@@ -79,7 +81,7 @@ will show sooner.
 <!-- Fill this in on the review date. Leave your original answers above this line as they
      were; only "Review on" and "Status" change. -->
 
-**Reviewed on:** <date>
+**Reviewed on:** [date]
 
 ### What happened
 

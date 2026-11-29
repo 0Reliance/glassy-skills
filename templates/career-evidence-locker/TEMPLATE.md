@@ -7,15 +7,18 @@ make when you need it. Copy each part as it is and answer the questions in place
 
 ## Part 1: one note per win
 
-**Title:** Win: \<a few words\>
+**Title:** Win: [a few words]
 **Tag:** `career-win`
 
 ```markdown
-# Win: <a few words>
+# Win: [a few words]
 
-**When:** <date, or at least the month: YYYY-MM>
-**Where:** <the job, course or volunteer role>
-**Theme:** <one theme, see the list below>
+**When:** [date, or at least the month: YYYY-MM]
+
+**Where:** [the job, course or volunteer role]
+
+**Theme:** [one theme, see the list below]
+
 **Proof:** yes / not yet
 
 ## What happened
@@ -48,7 +51,11 @@ and keep using the same ones:
 - **Fixing a problem**: something broken or stuck got sorted
 - **Helping others learn**: teaching, mentoring, writing it down for the next person
 - **Leading**: organising people, taking charge, making a call
-- **Learning**: a new skill, a course, a qualification
+- **Learning**: a new skill, a course, a qualification, or something that went wrong and what
+  you did differently after it
+
+A "win" can be a mistake you learned from: what happened, your part, and what changed after.
+Interviews often ask for one.
 
 ---
 
@@ -59,7 +66,7 @@ Any of these is enough on the day. Fill in the rest of the win note later.
 **A quick note.** A new note tagged `career-win` with four lines:
 
 ```markdown
-# Win: <a few words>
+# Win: [a few words]
 What happened:
 My part:
 The result:
@@ -67,7 +74,7 @@ Proof:
 ```
 
 **A saved link.** Save the page to your bookmarks, with a note on what it shows: "Proof for:
-\<the win\>" (your agent can tag it `career-win-proof`). Then start a win note (or ask your agent to) with the link under
+[the win]" (your agent can tag it `career-win-proof`). Then start a win note (or ask your agent to) with the link under
 **Proof**.
 
 **A 20-second voice memo.** Say four things, in this order:
@@ -83,15 +90,17 @@ your words with the memo's title under **Proof**.
 
 Make one each time you need it: a review, a promotion case, a job application, a pay talk.
 
-**Title:** Review stories: \<what it is for, and the dates covered\>
+**Title:** Review stories: [what it is for, and the dates covered]
 **Tag:** `career-review`
 
 ```markdown
-# Review stories: <what it is for> (<from> to <to>)
+# Review stories: [what it is for] ([from] to [to])
 
-**Made on:** <date>
-**For:** <the review, application or conversation, and what it asks for if you know>
-**Wins used:** <how many> of <how many in these dates>
+**Made on:** [date]
+
+**For:** [the review, application or conversation, and what it asks for if you know]
+
+**Wins used:** [how many] of [how many in these dates]
 
 ## Before you use this
 Every story comes from one of your win notes. Read each one against its win: if anything says
@@ -104,12 +113,16 @@ more than you did, or more than you can show, change it before you use it.
 
 ## Stories
 
-### <A short title for the story>
-**Situation:** <one or two sentences: what needed doing and why it mattered>
-**What I did:** <your part, in your own words from the win>
-**Result:** <what changed, only as the win says it>
-**Proof:** <where the proof is, from the win>
-**From:** Win: <title of the win note> (<its date>)
+### [A short title for the story]
+**Situation:** [one or two sentences: what needed doing and why it mattered]
+
+**What I did:** [your part, in your own words from the win]
+
+**Result:** [what changed, only as the win says it]
+
+**Proof:** [where the proof is, from the win]
+
+**From:** Win: [title of the win note] ([its date])
 
 <!-- Repeat for each win you chose. Three to six strong stories usually beat twelve thin ones. -->
 

@@ -52,7 +52,8 @@ the case against in front of me.
   `glassy_get_backlinks` (`path`: `note:<id>` or `document:<id>`), when they look relevant.
 - My decision journal, if I keep one: `glassy_list_notes` with `tag: "decision-journal"`, and
   `glassy_read_note` for an entry about this plan.
-- My second opinion documents: `glassy_list_documents`, then the ones whose title starts
+- My second opinion documents: `glassy_list_documents` (`limit: 100`; it has no paging, so when
+  100 come back, tell me some older ones may be missing), then the ones whose title starts
   "Second opinion:", each read with `glassy_read_document` to confirm it carries the tag
   `second-opinion`.
 - **Only what is mine.** On a Glassy with several people, use only notes and documents that I
@@ -138,7 +139,7 @@ holds at most 10 waiting questions. Put everything else for that pass in the que
 - **A calendar event on the decide-by date.** Ask once per second opinion. First call
   `glassy_create_event` without `confirm`: that returns a proposal and writes nothing. Use
   `title: "Decision day"` (nothing about the plan in the title), `all_day: true`, `start_at` the
-  decide-by date. Show me the proposed date and title. Only after my yes, call it again with the
+  decide-by date as my local date, `YYYY-MM-DD`. Show me the proposed date and title. Only after my yes, call it again with the
   same values and `confirm: true`. When I am away, fold it into the reading question: the
   proposed date and title in `context`, and choices `["looks right, add the event", "looks
   right, no event", "needs changes"]`.
@@ -150,10 +151,11 @@ holds at most 10 waiting questions. Put everything else for that pass in the que
 
 ## How you check your work
 
-After each write, read it back: `glassy_read_document` for each second opinion, `glassy_read_note`
+The place is in the result of each create or update call, not in a read-back: check there
+that it says `place: "shared"`. After each write, read it back: `glassy_read_document` for each second opinion, `glassy_read_note`
 for the board. Check that:
 - the content is what you sent, the tag is exactly `second-opinion` (or `second-opinion-board` on
-  the board), and the place is my working space;
+  the board), and the result of the write said `place: "shared"`;
 - every point under **What supports it** and **From my notes and sources** names a source you
   read, and the words in quotation marks are in that source;
 - nothing outside **Questions not from my notes** comes from you, and nothing anywhere recommends;

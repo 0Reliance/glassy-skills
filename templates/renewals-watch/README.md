@@ -5,6 +5,10 @@ subscriptions, contracts, insurance, memberships, warranties, passports. Each li
 it roughly costs, and how you would cancel or renew it. A board shows what comes up in the next 60
 days, soonest first, so you hear about it while there is still time to choose.
 
+![The "Renewals: next 60 days" board, filled with made-up example data](../../assets/templates/renewals-watch.webp)
+
+*The board, with made-up example data. [On a phone](../../assets/templates/renewals-watch-phone.webp).*
+
 **For:** subscriptions, contracts, insurance, memberships, warranties and passports renew or run
 out, and you keep finding out after the money has gone or the date has passed.
 
@@ -44,7 +48,9 @@ out, and you keep finding out after the money has gone or the date has passed.
 You tell your agent about something in your own words, and it writes the line. It reads vague
 dates ("early January") as a date and tells you how it read them. When it checks the list, it
 tells you what is coming in the next 60 days and offers a calendar reminder two weeks before each
-date. It shows you the date and title first and adds nothing until you say yes. When you are
+date. When you must give notice (a contract with 30 days' notice, a passport that takes weeks),
+add `notice 30 days` to the line, and the board and the reminder count from the notice date
+instead. It shows you the date and title first and adds nothing until you say yes. When you are
 away, it sends one question for everything it found, never one per line.
 
 Your agent never cancels, renews, pays for or signs up to anything, never contacts a provider for

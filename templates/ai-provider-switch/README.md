@@ -19,7 +19,7 @@ your AI company goes down, raises its prices, or you simply want to change.
 - A document, **Switch plan**, with four parts: your agents and what each one does; where each
   agent's instructions and memories live, in Glassy and outside it; how to give a job to a new
   agent with its own key; and how to turn the old agent's key off.
-- One document per job, **Hand-off brief: \<job\>**, that a new agent reads first: what the job
+- One document per job, **Hand-off brief: [job]**, that a new agent reads first: what the job
   is, what to read in your Glassy, what to write and where, what to ask you first, and what a good
   result looks like.
 - A note, **Switch drill**, with the quarterly check and a dated line for each drill.
@@ -90,7 +90,7 @@ Our cloud and a Glassy you run, the same way. Nothing in this template needs a G
 
 1. Make a new document called **Switch plan** and paste in the plan part of
    [TEMPLATE.md](TEMPLATE.md). Fill in the agents table first.
-2. For each job, make a document called **Hand-off brief: \<job\>** and paste in the brief part.
+2. For each job, make a document called **Hand-off brief: [job]** and paste in the brief part.
    Copy into it what you told the agent in its app's settings, and what you can see the agent keeps
    in its own space in Glassy (Settings → Agent access (MCP) lists each agent's own space).
 3. Make a note called **Switch drill**, paste in the drill part, and tag the plan, the briefs and

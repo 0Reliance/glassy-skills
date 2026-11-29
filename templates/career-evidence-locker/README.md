@@ -18,7 +18,7 @@ without relying on memory.
   start one.
 - A board, **Wins by theme and month**, showing how many wins you have in each theme across the
   last twelve months, which ones still have no proof, and a link to each note.
-- When you ask for it, a document, **Review stories: \<what it is for\>**, that turns the wins you
+- When you ask for it, a document, **Review stories: [what it is for]**, that turns the wins you
   choose into short stories (situation, what I did, result, proof), each pointing back to the win
   it came from, with a list of gaps to fill before you use it.
 

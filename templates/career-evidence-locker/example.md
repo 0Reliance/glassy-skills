@@ -76,7 +76,8 @@ They were handling refunds on their own the following week.
 
 ## Win 3 (from a saved link)
 
-The bookmark, tagged `career-win-proof`, note: "Proof for: Course project passed with merit".
+The bookmark "Course results: spring term" (a made-up page), tagged `career-win-proof`, note:
+"Proof for: Course project passed with merit".
 
 ```markdown
 # Win: Course project passed with merit
@@ -96,7 +97,7 @@ I chose the data, did the analysis and wrote the report on my own.
 Passed with merit.
 
 ## Proof
-- The course results page (saved to bookmarks)
+- Bookmark "Course results: spring term"
 ```
 
 ---
@@ -201,7 +202,7 @@ over April. [ask: did complaints about the wait go down too?]
 set.
 **What I did:** I chose the data, did the analysis and wrote the report on my own.
 **Result:** Passed with merit.
-**Proof:** The course results page.
+**Proof:** The course results page (bookmark "Course results: spring term").
 **From:** Win: Course project passed with merit (2026-06)
 
 ## Gaps to fill before you use this

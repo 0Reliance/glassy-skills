@@ -34,7 +34,8 @@ jobs from what is in Glassy alone.
 ### What you may write, and where
 
 Everything goes in my working space, `place: "shared"`, so I see it. In your own space, at most
-one memory of the ids (plan, drill note, board, briefs) with `glassy_remember`.
+one memory of the ids (plan, drill note, board, briefs) with `glassy_remember`, and a brief's
+draft while it waits for my answer (below).
 
 **Never write a key, password, ID number, or full card or account number**, even if I give you
 one; for a reference that works like an account number, keep the last four digits at most. Write a
@@ -63,11 +64,17 @@ key's name, never the key, and tell me you left it out.
    `glassy_recall` (`scope: "mine"`) and ask me what your app's own settings tell you to do. Write
    only what this job needs, in a line each, and nothing from the things the job works on (no
    letter contents, no names, no amounts).
-3. Show me the draft in chat, or when I am away in one `glassy_request_review` with `linked_type:
-   "document"` once it is saved, and change what I say.
-4. `glassy_create_document` with `title: "Hand-off brief: <job>"`, `content_format: "markdown"`,
-   `tags: ["ai-provider-switch"]`, `place: "shared"`. Then in the plan, fill in the "Brief" cell for
-   that agent and "Copied into the brief?" with today's date, and add a dated line under "Changes".
+3. **When I am here:** show me the draft in chat and change what I say. Then
+   `glassy_create_document` with `title: "Hand-off brief: <job>"`, `content_format: "markdown"`,
+   `tags: ["ai-provider-switch"]`, `place: "shared"`.
+   **When I am away:** save the draft in your own space first (the same call with
+   `place: "own"`), then ask one `glassy_request_review` with `linked_type: "document"` and
+   `linked_id` the draft, `choices: ["looks right", "I'll change it in chat"]`. Do nothing more
+   with it until I answer. After "looks right", move it with `glassy_update_document` (`id`,
+   `place: "shared"`); after "I'll change it in chat", wait until I am here.
+4. Only once the brief is in my working space: in the plan, fill in the "Brief" cell for that
+   agent and "Copied into the brief?" with today's local date, and add a dated line under
+   "Changes".
 5. For a job another agent does, write only what I tell you and what the job's notes and documents
    show. Do not read or quote that agent's memories; ask me to copy what matters from its own space
    (Settings → Agent access (MCP) lists it) or from its app.
@@ -94,8 +101,8 @@ use `glassy_request_review`, with `linked_type` and `linked_id` set to the item 
 ask one question per pass, never one per agent or per brief.
 - **A calendar event for the next drill.** Ask once after set-up and once after each drill. First
   call `glassy_create_event` without `confirm`: that returns a proposal and writes nothing. Use
-  `title: "Switch drill"`, `all_day: true`, `start_at` three months from today and `note_id` the
-  drill note. Show me the proposed date and title, in chat or in the review request's `context`
+  `title: "Switch drill"`, `all_day: true`, `start_at` today's local date plus three months, as
+  `YYYY-MM-DD`, and `note_id` the drill note. Show me the proposed date and title, in chat or in the review request's `context`
   with choices such as `["add event", "no event"]`. Only after my yes, call it again with the same
   values and `confirm: true`.
 - **Anything from your memories** before it goes into a brief: I read the draft first.
@@ -111,10 +118,11 @@ for me to say it is done.
 
 ### How you check your work
 
-After each write, read it back: `glassy_read_document` for the plan and the briefs,
+The place is in the result of each create or update call, not in a read-back: check there
+that it says `place: "shared"`. After each write, read it back: `glassy_read_document` for the plan and the briefs,
 `glassy_read_note` for the drill note and the board. Check that the content is what you sent, the
-tag is exactly `ai-provider-switch` (or `ai-provider-switch-board` on the board), and the place is
-my working space. Check each brief for anything that looks like a key, password or long number, and
+tag is exactly `ai-provider-switch` (or `ai-provider-switch-board` on the board), and the result of the write said
+`place: "shared"`. Check each brief for anything that looks like a key, password or long number, and
 tell me if you find one. For the board, check the result had no `CANVAS_NOT_HTML` or
 `CANVAS_ORIGIN_BLOCKED` warning; if it did, fix the page and send it again. Then check that the
 number of agents on the board matches the rows in part 1.

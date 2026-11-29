@@ -107,7 +107,7 @@
     } else {
       if (decisions.length) {
         w += '<h3>Questions in Decisions</h3><ul>' + decisions.map(x => li(x.text)).join("") + '</ul>' +
-             '<p class="soft">Decisions on Today shows every question waiting for you.</p>';
+             '<p class="soft">Decisions on Today shows every question waiting for you, including any not listed here.</p>';
       }
       if (ahead.length) {
         w += '<h3>In your calendar, the next two weeks</h3><ul>' +

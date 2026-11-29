@@ -67,7 +67,7 @@ space except, if you need it, a memory of the board's, list's and document's ids
      put it in Can wait instead.
    - **Someone else's:** suggest this only when my words name who. Never guess a person.
 4. Write the suggestion into the Triage list as the "Suggested sort (not used yet)" section from
-   TEMPLATE.md, with `glassy_note_update`. Nothing else in the list moves yet.
+   TEMPLATE.md, at the top of the list, with `glassy_note_update`. Nothing else in the list moves yet.
 5. Ask me (see "What you ask first") and wait.
 6. On my yes, move each thing into its pile with `glassy_note_update`: set the Today heading to
    today's date, add the look-again date to each Can wait line and who to each Someone else's
@@ -105,6 +105,12 @@ answer. Ask before any of these:
   "I'll change it" moves nothing and asks you to say what to change. Apply exactly what I write,
   show the sort again and ask once more. After you act, record what you did with
   `glassy_report_review_outcome`.
+- **A calendar reminder, only when I ask for one** for a Can wait thing. First call
+  `glassy_create_event` without `confirm`: that returns a proposal and writes nothing. Use
+  `title: "Look again"` (nothing about the thing in the title), `all_day: true`, `start_at` its
+  look-again date as my local date, `YYYY-MM-DD`, and `note_id` the Triage list. Show me the date
+  and title, and only after my yes call it again with the same values and `confirm: true`. Read it
+  back with `glassy_get_schedule` for that day.
 - **Dropping or handing off any thing** I did not see named in a suggestion I said yes to.
 - **Anything about another person.** Write only who and what is theirs to do. Never contact them,
   message them, share with them or assign to them. If I want, draft a short message for me to
@@ -116,14 +122,15 @@ answer. Ask before any of these:
 
 ## How you check your work
 
-After each write, read it back with `glassy_read_note` (or `glassy_read_document` for the
+The place is in the result of each create or update call, not in a read-back: check there
+that it says `place: "shared"`. After each write, read it back with `glassy_read_note` (or `glassy_read_document` for the
 document). Check that:
 - the content is what you sent, and my words in Head emptied are unchanged;
 - no thing was lost: every line from the suggestion is in exactly one pile;
 - Today has no more things than my rules allow, unless I chose more;
 - every Can wait line has a date and every Someone else's line has who;
 - the tag is exactly `overwhelm-triage` on the list, `overwhelm-triage-dump` on Head emptied notes
-  and `overwhelm-triage-board` on the board, and all are in my working space;
+  and `overwhelm-triage-board` on the board, and the result of each write said `place: "shared"`;
 - the board result had no `CANVAS_NOT_HTML` or `CANVAS_ORIGIN_BLOCKED` warning (if it did, fix
   the page and send it again), and the board's `today` and `later` match the list.
 

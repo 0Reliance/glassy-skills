@@ -37,7 +37,9 @@ space except, if you need it, a memory of the board's id with `glassy_remember`.
 **File a win (each time I give you one):**
 1. Take it as I give it: typed words, a link, or the words of a voice memo. If you cannot listen
    to a recording, ask me for its text.
-2. If it is a voice memo, save it first with `glassy_capture_voice`: `title: "Win memo <date>"`,
+2. If it is a voice memo, first tell me: "A saved voice memo cannot be removed by your agent; say
+   if you would rather I keep only the note." If I want it kept, save it with
+   `glassy_capture_voice`: `title: "Win memo <date>"`,
    `transcript` my words exactly, `tags: ["career-win-memo"]`. Do not tidy or add to the
    transcript.
 3. If it is a link, save it with `glassy_add_capture`: `url`, `note: "Proof for: <the win>"`,
@@ -52,7 +54,7 @@ space except, if you need it, a memory of the board's id with `glassy_remember`.
 6. Rewrite the board (below).
 
 **Keep the board current:** fill the `wins` list in the board page with every note tagged
-`career-win` (id, title, month, theme, where, proof yes or no), set `updated` to today's date, and
+`career-win` (id, title without "Win: ", month, theme, where, proof yes or no), set `updated` to today's date, and
 send the whole page with `glassy_note_update` (`id`: the board's note id, `content`: the page).
 
 **Draft review stories (only when I ask):**
@@ -95,7 +97,7 @@ use `glassy_request_review`, with `linked_type` and `linked_id` set to the item 
 - **A calendar event** to build the stories before a known date, if I mention one, with no other
   people on it. First call `glassy_create_event` without `confirm`: that returns a proposal and
   writes nothing. Use `title: "Prepare my stories"` (no amounts, numbers or other detail in the
-  title), `all_day: true`, `start_at` the date. Show me the proposed date and title, in chat or in
+  title), `all_day: true`, `start_at` the date (my local date, `YYYY-MM-DD`). Show me the proposed date and title, in chat or in
   the review request's `context` with choices such as `["add event", "no event"]`. Only after my
   yes, call it again with the same values and `confirm: true`.
 - **Deleting or archiving** a win, the board or a stories document. Prefer archiving
@@ -108,10 +110,11 @@ that I can copy the stories out or share them myself. Never set `is_public`, nev
 
 ## How you check your work
 
-After each write, read it back: `glassy_read_note` for each win and for the board,
+The place is in the result of each create or update call, not in a read-back: check there
+that it says `place: "shared"`. After each write, read it back: `glassy_read_note` for each win and for the board,
 `glassy_read_document` for a stories document. Check that the content is what you sent, the tag is
 exactly `career-win` on wins (or `career-win-board` on the board, `career-review` on a stories
-document), and the place is my working space. For the board, check that the result had no
+document), and the result of the write said `place: "shared"`. For the board, check that the result had no
 `CANVAS_NOT_HTML` or `CANVAS_ORIGIN_BLOCKED` warning; if it did, fix the page and send it again.
 Then confirm with `glassy_list_notes` (`tag: "career-win"`) that the number of wins matches the
 number on the board.

@@ -36,8 +36,9 @@ One document, updated over time. Five to eight stories is the aim.
 ```markdown
 # Story bank
 
-**Last checked against my wins:** <date>
-**Stories:** <how many> (aim for 5 to 8)
+**Last checked against my wins:** [date]
+
+**Stories:** [how many] (aim for 5 to 8)
 
 ## Before you use this
 Every story comes from one of your win notes. Read each one against its win before you tell it:
@@ -55,17 +56,23 @@ if anything says more than you did, or more than you can show, change it first. 
 
 ## Stories
 
-### <A short title you will remember in the room>
-**Answers:** <one or more kinds from the list>
-**About:** <how many> words, about <how many> minutes aloud
+### [A short title you will remember in the room]
+**Answers:** [one or more kinds from the list]
 
-**Situation:** <one or two sentences: where you were, what needed doing and why it mattered>
-**What I did:** <your part, in your own words from the win. Keep your share as the win says it.>
-**Result:** <what changed, only as the win says it>
-**What I learned:** <in your own words. If the win does not say, leave [ask: what did you learn
-from this?] until you answer.>
-**Proof if asked:** <where the proof is, from the win>
-**From:** Win: <title of the win note> (<its date>)
+**About:** [how many] words, about [how many] minutes aloud
+
+**Situation:** [one or two sentences: where you were, what needed doing and why it mattered]
+
+**What I did:** [your part, in your own words from the win. Keep your share as the win says it.]
+
+**Result:** [what changed, only as the win says it]
+
+**What I learned:** [in your own words; if the win does not say, leave "ask: what did you learn
+from this?" in brackets until you answer]
+
+**Proof if asked:** [where the proof is, from the win]
+
+**From:** Win: [title of the win note] ([its date])
 
 <!-- Repeat for each story. **About** counts the words in Situation, What I did, Result and
      What I learned. About 140 words is a minute aloud; 250 to 300 is around two minutes. -->
@@ -88,22 +95,25 @@ from this?] until you answer.>
 
 ## Part 3: the Before this interview note (one per opportunity)
 
-**Title:** Before this interview: \<the role\>
+**Title:** Before this interview: [the role]
 **Tag:** `interview-prep`
 
 ```markdown
-# Before this interview: <the role>
+# Before this interview: [the role]
 
-**When:** <date, YYYY-MM-DD, and time if you know it>
-**What it is:** <an interview, an application, an informal conversation, an internal move>
-**With:** <the organisation or team; the people by role unless you choose names>
-**What they say they want:** <from the advert, the job description or what you were told, in
-their words or yours; nothing guessed>
+**When:** [date, YYYY-MM-DD, and time if you know it]
+
+**What it is:** [an interview, an application, an informal conversation, an internal move]
+
+**With:** [the organisation or team; the people by role unless you choose names]
+
+**What they say they want:** [from the advert, the job description or what you were told, in
+their words or yours; nothing guessed]
 
 ## Questions I expect, and my story for each
 | Question I expect | Kind | My story |
 |---|---|---|
-| <question> | <kind> | <story title from the Story bank, or "no story yet"> |
+| [question] | [kind] | [story title from the Story bank, or "no story yet"] |
 
 ## Questions with no story yet
 <!-- What to do about each: a win to add to the locker, a different story that could stretch to
@@ -116,7 +126,7 @@ their words or yours; nothing guessed>
 
 ## Stories checked against their wins
 <!-- The date you read each story you plan to use against its win. -->
-- <story title>: checked <date>
+- [story title]: checked [date]
 
 ## Afterwards (optional)
 <!-- Which questions came up, which story you told, and what you would change next time. -->

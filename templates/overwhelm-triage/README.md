@@ -53,6 +53,10 @@ nothing marked as missed.
 a suggestion. You say "use it", or change it. It never drops a thing or hands one to someone
 else without your yes, and it never contacts anyone for you.
 
+This template puts nothing in your calendar: the "look again" dates live in the list, and the
+board shows when one has come. If you want a calendar reminder for one, ask your agent; it shows
+you the date and title first and adds it only after your yes.
+
 ## Private by default
 
 What overwhelms you is personal: money, health, work, other people. Everything here stays in your

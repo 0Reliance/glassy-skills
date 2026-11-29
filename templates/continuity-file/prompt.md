@@ -44,10 +44,9 @@ it out so I can check it is not anywhere else.
 2. `glassy_note_create` with `title: "Continuity drill"`, the drill part of TEMPLATE.md as
    `content`, `content_format: "markdown"`, `tags: ["continuity-file"]`, `place: "shared"`.
 3. `glassy_note_create` with `type: "canvas"`, `title: "Continuity at a glance"`, the whole page
-   from board.html as `content`, `tags: ["continuity-file-board"]`, `place: "shared"`. Keep the
-   board's tag different from the file's tag.
-4. Fill the board's `fileId` and `drillId` with the two ids and send the page again with
-   `glassy_note_update` (`id`: the board's note id, `content`: the whole page).
+   from board.html as `content` with `fileId` and `drillId` already set to the two ids from steps
+   1 and 2, `tags: ["continuity-file-board"]`, `place: "shared"`. Keep the board's tag different
+   from the file's tag.
 
 **Fill in or change a part (each time I ask):**
 1. Work through one part at a time, in the order of the file. Start with part 4, my email account
@@ -88,7 +87,7 @@ use `glassy_request_review`, with `linked_type` and `linked_id` set to the item 
 - **A calendar event for the next drill.** Ask once after set-up and once after each drill. First
   call `glassy_create_event` without `confirm`: that returns a proposal and writes nothing. Use
   `title: "Continuity drill"` (no amounts, numbers or other detail in the title), `all_day: true`,
-  `start_at` three months from today and `note_id` the drill note. Show me the proposed date and
+  `start_at` three months from today (my local date, `YYYY-MM-DD`) and `note_id` the drill note. Show me the proposed date and
   title, in chat or in the review request's `context` with choices such as `["add event", "no
   event"]`. Only after my yes, call it again with the same values and `confirm: true`.
 - **Sharing the file with one person.** Only if I ask, and only on a Glassy I run with several
@@ -109,13 +108,15 @@ use `glassy_request_review`, with `linked_type` and `linked_id` set to the item 
 
 ## How you check your work
 
-After each write, read it back: `glassy_read_document` for the file, `glassy_read_note` for the
+The place is in the result of each create or update call, not in a read-back: check there
+that it says `place: "shared"`. After each write, read it back: `glassy_read_document` for the file, `glassy_read_note` for the
 drill note and the board. Check that the content is what you sent, the tag is exactly
 `continuity-file` on the file and the drill note (or `continuity-file-board` on the board), and
-the place is my working space. Check the file again for anything that looks like a password, PIN,
+result of the write said `place: "shared"`. Check the file again for anything that looks like a password, PIN,
 code or long number, and tell me if you find one. For the board, check the result had no
 `CANVAS_NOT_HTML` or `CANVAS_ORIGIN_BLOCKED` warning; if it did, fix the page and send it again.
-Then check the counts: the number of accounts and people on the board matches the rows in the file.
+Then check the counts: the number of accounts and people on the board matches the rows in the file,
+counting every row in part 4, filled or not (an empty one shows on the board as a gap).
 After a share, tell me who it went to and with which permission, from what `glassy_share` returned.
 
 ## When you stop and report

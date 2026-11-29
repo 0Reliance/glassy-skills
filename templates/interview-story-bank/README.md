@@ -5,6 +5,10 @@ ready before an interview, an application or a conversation about a role. Every 
 a win you already wrote down in your [career evidence locker](../career-evidence-locker/README.md),
 so you are telling what happened, not what you think they want to hear.
 
+![The "Stories by question type" board, filled with made-up example data](../../assets/templates/interview-story-bank.webp)
+
+*The board, with made-up example data. [On a phone](../../assets/templates/interview-story-bank-phone.webp).*
+
 **For:** an interview, an application or a conversation about a role is coming up, and you want a
 handful of true stories ready to tell, each matched to the kinds of question you are likely to be
 asked.
@@ -14,7 +18,7 @@ asked.
   I did, the result, what I learned, and the kinds of question it answers: *a hard problem*,
   *working with others*, *a mistake*, *leading*, *learning fast*. Each one names the win note it
   came from, and any gap still to fill is marked `[ask: ...]` in place.
-- One note per opportunity, **Before this interview: \<the role\>**, that matches the questions
+- One note per opportunity, **Before this interview: [the role]**, that matches the questions
   you expect to the stories that answer them, says which questions have no story yet, and lists
   the questions you want to ask them.
 - A board, **Stories by question type**, showing your stories under each kind of question, which

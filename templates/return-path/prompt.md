@@ -35,7 +35,8 @@ else, and never read another person's agents' memories.
 - **What changed since the date I give:** `glassy_get_recent` (`source_type: "notes"`,
   `limit: 50`); then, if the oldest item is still after my date, `glassy_list_notes` with `cursor`
   set to the oldest `createdAt` you have, page by page, until you reach my date. For documents,
-  `glassy_list_documents` (`limit: 100`). Read an item with `glassy_read_note` or
+  `glassy_list_documents` (`limit: 100`); it has no paging, so when 100 come back, say on the
+  page "There may be more changed documents than are listed here." Read an item with `glassy_read_note` or
   `glassy_read_document` before you name it. Use only the dates the tools give you; if an item
   shows no date, leave it out rather than guess.
 - **My agents' work since that date:** session notes with `glassy_list_notes`
@@ -134,14 +135,15 @@ answer: one question per pass, never one per item.
 
 ## How you check your work
 
-After each write, read it back: `glassy_read_document` for the page and the document,
+The place is in the result of each create or update call, not in a read-back: check there
+that it says `place: "shared"`. After each write, read it back: `glassy_read_document` for the page and the document,
 `glassy_read_note` for the board. Check that:
 - the page is one page: five lines at most per list, and no number of things I did not get to;
 - every item on the page is mine, dated on or after the date I gave (for what changed), or today
   to two weeks ahead (for the calendar), and none is from a tag or folder I left off;
 - no date before today appears under the calendar, and no word on the page or the board judges;
 - the tag is exactly `return-path` on the page, `return-path-rules` on the document and
-  `return-path-board` on the board, and all are in my working space;
+  `return-path-board` on the board, and the result of each write said `place: "shared"`;
 - the board result had no `CANVAS_NOT_HTML` or `CANVAS_ORIGIN_BLOCKED` warning (if it did, fix the
   page and send it again), and its `first`, `decisions`, `calendar` and `waiting` match the page.
 

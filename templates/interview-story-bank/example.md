@@ -71,7 +71,7 @@ needs this.]
 **Result:** Passed with merit.
 **What I learned:** Choosing the data took me longer than the analysis; next time I would settle
 that first. (My answer, 2026-11-29.)
-**Proof if asked:** The course results page.
+**Proof if asked:** The course results page (bookmark "Course results: spring term").
 **From:** Win: Course project passed with merit (2026-06)
 
 ### Running the reading volunteers' rota

@@ -73,8 +73,9 @@ Not seen: the page inside a Glassy canvas, the dark colours, or the in-app links
    stated; the text works either way, as the board's title is in the line too.
 3. **The continuity board after the link.** If the person replaces most rows of the continuity
    file's part 4 with a link, the continuity board counts only the key rows left. TEMPLATE says to
-   keep the key rows for this reason. The continuity file itself was not changed; a line in its
-   part 4 pointing to the access map could follow if wanted.
+   keep the key rows for this reason. The continuity file now carries both ends: a comment in its
+   part 4 pointing to the access map (with Glassy among the key rows), and a line in its drill
+   note to look at "Could lock you out".
 4. **What counts as a way back.** The board treats a written-down place for backup codes, and any
    way that is not an account on the map (a branch, a help desk), as a way back that cannot be lost
    with another account. Real providers differ; the README says what each allows is up to them.
@@ -134,3 +135,11 @@ Nothing created in any Glassy.
 
 Build it once on a test Glassy (cloud) with an agent from the made-up accounts in `example.md`,
 compare the board with the expected flags above, and answer open questions 1 and 2.
+
+## Fixed after the independent review, 2026-11-29
+
+M-01 the continuity drill has a line to check "Could lock you out"; M-02 Glassy is among the continuity file's key rows; M-03 README says the continuity board shows backup labels; M-04 no security advice in step 4; M-05 open question 3 updated. Across the library: the place is checked in the write's result, not the read-back; placeholders in square brackets and a blank line between field lines in TEMPLATE.md; every calendar `start_at` named as a local date. Each board was run again in Node, empty and filled from `example.md` with today fixed at 2026-11-29, without errors; the reviewer had matched each output to its example, and the renewals board (the only one whose logic changed) was matched again line by line. Still NOT RUN in a Glassy.
+
+## Board pictures, 2026-11-29
+
+The board, filled with the made-up data from `example.md`, was rendered in Chrome from a local file at 1280 px and 390 px wide and looked at; the pictures are in `assets/templates/` with checksums in `assets/MANIFEST.json`. This is the page on its own, not inside a Glassy canvas frame.

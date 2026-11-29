@@ -91,7 +91,7 @@ use `glassy_request_review`, with `linked_type` and `linked_id` set to the item 
 - **A calendar event on a deadline or chase date.** Ask once per item. First call
   `glassy_create_event` without `confirm`: that returns a proposal and writes nothing. Use `title:
   "<Sender>: deadline"` (or `"<Sender>: chase"`; the sender and that word only, no amounts or
-  numbers), `all_day: true`, `start_at` the date and `note_id` the paperwork note. Show me the
+  numbers), `all_day: true`, `start_at` the date (my local date, `YYYY-MM-DD`) and `note_id` the paperwork note. Show me the
   proposed date and title, in chat or in the review request's `context` with choices such as `["add
   event", "no event"]`. Only after my yes, call it again with the same values and `confirm: true`.
   If several items need one in the same pass, ask which ones first, then show one proposal per item
@@ -110,10 +110,11 @@ use `glassy_request_review`, with `linked_type` and `linked_id` set to the item 
 
 ## How you check your work
 
-After each write, read it back: `glassy_read_document` for the document, `glassy_read_note` for
+The place is in the result of each create or update call, not in a read-back: check there
+that it says `place: "shared"`. After each write, read it back: `glassy_read_document` for the document, `glassy_read_note` for
 each note and for the board. Check that the content is what you sent, the tag is exactly
 `paperwork-inbox` on notes (`paperwork-inbox-board` on the board, `paperwork-inbox-guide` on the
-document), and the place is my working space. Check that no run of more than four digits from an
+document), and the result of the write said `place: "shared"`. Check that no run of more than four digits from an
 account, card, ID or reference number is in anything you wrote. For the board, check that the
 result had no `CANVAS_NOT_HTML` or `CANVAS_ORIGIN_BLOCKED` warning; if it did, fix the page and
 send it again. Then confirm with `glassy_list_notes` (`tag: "paperwork-inbox"`) that the number of

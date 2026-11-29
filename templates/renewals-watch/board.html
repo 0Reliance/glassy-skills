@@ -47,12 +47,14 @@
   // changes. Never put a card, account or ID number here.
   // name: as in the note. kind: "renews" or "ends". date: YYYY-MM-DD, the next date.
   // cost: in your own words. how: how to cancel or renew. forWho: "" when it is for you.
+  // notice: the number of days' notice the line gives (0 or leave out when it has none); the
+  // board then counts from the notice deadline, the date minus that many days.
   // reminder: "set", "not wanted" or "".
   const listId = "";      // the id of the "Renewals" note, so the board can link to it
   const updated = "";     // the date the agent last rewrote this list, YYYY-MM-DD
   const entries = [
     // { name: "Home insurance (Harbour Mutual)", kind: "renews", date: "2026-12-31",
-    //   cost: "about 310 a year", how: "phone them, or renew online", forWho: "", reminder: "set" },
+    //   cost: "about 310 a year", how: "phone them, or renew online", notice: 0, forWho: "", reminder: "set" },
   ];
 
   const WINDOW = 60;   // days ahead the board shows
@@ -74,12 +76,27 @@
     return Date.UTC(y, m - 1, d) / 86400000;
   }
   function daysFrom(date) { return dayNumber(date) - dayNumber(today); }
+  function dateOf(n) {
+    const t = new Date(n * 86400000);
+    return t.getUTCFullYear() + "-" + String(t.getUTCMonth() + 1).padStart(2, "0") + "-" +
+           String(t.getUTCDate()).padStart(2, "0");
+  }
 
   function valid(e) { return /^\d{4}-\d{2}-\d{2}$/.test(e.date || ""); }
+  function noticeDays(e) { const n = Number(e.notice); return Number.isInteger(n) && n > 0 ? n : 0; }
+  // The date that counts: the notice deadline when the line has one, otherwise its own date.
+  function keyDate(e) { return noticeDays(e) ? dateOf(dayNumber(e.date) - noticeDays(e)) : e.date; }
 
   function whenText(e) {
-    const d = daysFrom(e.date);
     const word = e.kind === "ends" ? "Ends" : "Renews";
+    if (noticeDays(e)) {
+      const k = keyDate(e), n = daysFrom(k);
+      const tail = ", " + noticeDays(e) + " days before it " + (e.kind === "ends" ? "ends " : "renews ") + e.date;
+      if (n < 0) return "Notice date " + k + ": the date has passed (" + (-n) + (n === -1 ? " day" : " days") + " ago)" + tail;
+      if (n === 0) return "Notice due today, " + k + tail;
+      return "Notice due " + k + " (in " + n + (n === 1 ? " day" : " days") + ")" + tail;
+    }
+    const d = daysFrom(e.date);
     if (d < 0) return word + " " + e.date + ": the date has passed (" + (-d) + (d === -1 ? " day" : " days") + " ago)";
     if (d === 0) return word + " today, " + e.date;
     return word + " " + e.date + " (in " + d + (d === 1 ? " day" : " days") + ")";
@@ -111,12 +128,12 @@
       '<li>Add one line for it to ' + listLink + ': the name, the date it renews or ends, roughly what it costs, and how you would cancel or renew it.</li>' +
       '<li>Ask your agent to update this board. Then the next one, or stop there for today.</li></ol></div>';
   } else {
-    const dated = entries.filter(valid).sort((a, b) => a.date.localeCompare(b.date));
+    const dated = entries.filter(valid).sort((a, b) => keyDate(a).localeCompare(keyDate(b)));
     const undated = entries.filter(e => !valid(e));
-    const passed = dated.filter(e => daysFrom(e.date) < 0);
-    const ahead = dated.filter(e => daysFrom(e.date) >= 0 && daysFrom(e.date) <= WINDOW);
-    const later = dated.filter(e => daysFrom(e.date) > WINDOW);
-    const soonCount = ahead.filter(e => daysFrom(e.date) <= SOON).length;
+    const passed = dated.filter(e => daysFrom(keyDate(e)) < 0);
+    const ahead = dated.filter(e => daysFrom(keyDate(e)) >= 0 && daysFrom(keyDate(e)) <= WINDOW);
+    const later = dated.filter(e => daysFrom(keyDate(e)) > WINDOW);
+    const soonCount = ahead.filter(e => daysFrom(keyDate(e)) <= SOON).length;
 
     const status = ahead.length
       ? ahead.length + (ahead.length === 1 ? " thing renews or ends" : " things renew or end") +
@@ -132,7 +149,7 @@
     }
 
     html += '<section><h2>Next ' + WINDOW + ' days (' + ahead.length + ')</h2>' +
-            (ahead.length ? '<ul>' + ahead.map(e => item(e, daysFrom(e.date) <= SOON)).join("") + '</ul>'
+            (ahead.length ? '<ul>' + ahead.map(e => item(e, daysFrom(keyDate(e)) <= SOON)).join("") + '</ul>'
                           : '<p class="empty">Nothing renews or ends in the next ' + WINDOW + ' days.</p>') +
             '</section>';
 
@@ -144,7 +161,7 @@
 
     if (later.length) {
       html += '<p class="empty">' + later.length + (later.length === 1 ? " more comes" : " more come") +
-              ' later than ' + WINDOW + ' days from now, the next on ' + esc(later[0].date) + '.</p>';
+              ' later than ' + WINDOW + ' days from now, the next on ' + esc(keyDate(later[0])) + '.</p>';
     }
     board.innerHTML = html;
   }

@@ -104,7 +104,7 @@ ask one question per pass.
   and add a dated line under its "Changes since the last drill".
 - **A calendar event to check the map**, only if I do not keep a continuity file (its drill covers
   this map). First call `glassy_create_event` without `confirm`: that returns a proposal and writes
-  nothing. Use `title: "Access map check"`, `all_day: true`, `start_at` six months from today and
+  nothing. Use `title: "Access map check"`, `all_day: true`, `start_at` six months from today (my local date, `YYYY-MM-DD`) and
   `note_id` the board. Show me the date and title; only after my yes, call it again with the same
   values and `confirm: true`.
 - **Writing another person's name** under "Who could help": check they agreed.
@@ -114,9 +114,10 @@ ask one question per pass.
 
 ## How you check your work
 
-After each write, read it back with `glassy_read_note`. Check that the content is what you sent,
+The place is in the result of each create or update call, not in a read-back: check there
+that it says `place: "shared"`. After each write, read it back with `glassy_read_note`. Check that the content is what you sent,
 the tag is exactly `access-map` on an account note (or `access-map-board` on the board), and the
-place is my working space. Check each note for anything that looks like a password, code or long
+result of the write said `place: "shared"`. Check each note for anything that looks like a password, code or long
 number, and tell me if you find one. Check that every name under "Recovered by" or "Second step
 comes from" that is meant to be an account matches the title of an account note; tell me about any
 that do not. For the board, check the result had no `CANVAS_NOT_HTML` or `CANVAS_ORIGIN_BLOCKED`

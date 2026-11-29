@@ -65,7 +65,7 @@ The script in `board.html` was run in Node 22 with a stub `document` and the dat
 - with only a set-aside plan: shows "No open second opinions." and the first steps.
 
 This matches the board table in `example.md`. It says nothing about rendering inside a Glassy
-canvas. No picture of the board was made; the other templates' READMEs show one.
+canvas. A picture was made later; see "Board pictures" below.
 
 ## Open questions
 
@@ -141,3 +141,11 @@ Nothing created in a Glassy.
 Build it once on a test Glassy (cloud) with an agent from the `example.md` notes, run the
 evaluation cases above, make a picture of the board for the README, and answer open questions
 1, 2, 3 and 5.
+
+## Fixed after the independent review, 2026-11-29
+
+S-01 the example keeps to its sources' words (no "an hour a day", no "about a third"); S-02 the agent's question is neutral; S-03 "some other templates". Also: `glassy_list_documents` has no paging, and the decide-by date is a local date. Across the library: the place is checked in the write's result, not the read-back; placeholders in square brackets and a blank line between field lines in TEMPLATE.md; every calendar `start_at` named as a local date. Each board was run again in Node, empty and filled from `example.md` with today fixed at 2026-11-29, without errors; the reviewer had matched each output to its example, and the renewals board (the only one whose logic changed) was matched again line by line. Still NOT RUN in a Glassy.
+
+## Board pictures, 2026-11-29
+
+The board, filled with the made-up data from `example.md`, was rendered in Chrome from a local file at 1280 px and 390 px wide and looked at; the pictures are in `assets/templates/` with checksums in `assets/MANIFEST.json`. This is the page on its own, not inside a Glassy canvas frame.

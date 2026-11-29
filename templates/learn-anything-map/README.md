@@ -4,15 +4,19 @@ A place in your Glassy to teach yourself a new field (a language, a trade, a hob
 work or school) one idea at a time, in your own words, and to see how the ideas connect, what you
 know, what comes next and where the gaps are.
 
+![The "Learning board" board, filled with made-up example data](../../assets/templates/learn-anything-map.webp)
+
+*The board, with made-up example data. [On a phone](../../assets/templates/learn-anything-map-phone.webp).*
+
 **For:** you are teaching yourself a new field and want what you learn to add up to something you
 can see, instead of a pile of pages you read once.
 
 **You end with:**
 - One note per idea you have learned, tagged `learn-idea`, in your own words, with a
   [[link]] to the related ideas and to the saved pages you learned it from.
-- A document, **Map: \<the field\>**, with the field's main areas, what you know in each, the
+- A document, **Map: [the field]**, with the field's main areas, what you know in each, the
   three ideas you want to learn next, and the questions you are stuck on.
-- A board, **Learning board: \<the field\>**, showing how many ideas you have in each area, the
+- A board, **Learning board: [the field]**, showing how many ideas you have in each area, the
   three ideas to learn next, and the ideas that have no links yet, each linking to its note.
 - When you ask for it, a short quiz in the chat, made only from your own idea notes.
 
@@ -75,7 +79,7 @@ link checks (central ideas, unlinked ideas) work on both, and they need an agent
 
 ## Without AI
 
-1. Make a new document called **Map: \<the field\>** and paste in the Map part of
+1. Make a new document called **Map: [the field]** and paste in the Map part of
    [TEMPLATE.md](TEMPLATE.md).
 2. For each idea, make a new note, paste in the idea part, write it in your own words and add the
    tag `learn-idea`. Type [[ ]] around the title of a related idea or a saved page to link it.

@@ -18,10 +18,11 @@ memberships, warranties, passports and licences. One line each.
 
 ## The list
 <!-- One line per thing, in this order, with " · " between the parts:
-     - <name> · <renews or ends> <YYYY-MM-DD> · <roughly what it costs, in my words> · <how to cancel or renew> · notice <N> days · for <who> · reminder <set or not wanted>
-     The last two parts are optional: "for" only when it is not for me, "reminder" once I have
-     The `notice <N> days` part is optional: use it when you must give notice before the date (a contract with 30 days' notice, a passport that takes weeks to renew). The reminder then comes two weeks before the notice deadline.
-     said yes or no to a calendar reminder.
+     - [name] · [renews or ends] [YYYY-MM-DD] · [roughly what it costs, in my words] · [how to cancel or renew] · notice [N] days · for [who] · reminder [set or not wanted]
+     The last three parts are optional. "notice" only when I must act a number of days before
+     the date (a contract with 30 days' notice, a passport that takes weeks to renew); the
+     reminder then comes two weeks before that notice deadline. "for" only when it is not for
+     me. "reminder" once I have said yes or no to a calendar reminder.
      For example:
      - Streaming service · renews 2026-12-14 · about 11 a month · cancel in the app, account page · reminder set
      Delete the example and write your own. -->
@@ -34,7 +35,7 @@ memberships, warranties, passports and licences. One line each.
 - The cost is in my own words, as exact as I know it: "about 11 a month", "around 300 a year",
   "free until March, then about 8 a month", "not sure".
 - How to cancel or renew is the way I would do it: "in the app", "phone them", "their website,
-  account page", "letter, 30 days' notice". Never a password or a number from a card or account.
+  account page", "letter to their office". Never a password or a number from a card or account.
 - Who it is for: only when it is not for me, and in the fewest words that tell me ("the spare
   phone", "a friend").
 
@@ -58,6 +59,7 @@ Whether to keep, change or cancel something is my decision.
 | Renews or ends, and the date | `renews` or `ends`, then the next date as year-month-day | `renews 2026-12-31` |
 | Cost | Roughly what it costs, in your words; "not sure" is fine | `about 310 a year` |
 | How to cancel or renew | The way you would do it, in a few words | `phone them, or renew online` |
+| Notice (optional) | `notice` and the number of days you must act before the date | `notice 30 days` |
 | For (optional) | Only when it is not for you | `for the spare phone` |
 | Reminder (optional) | `reminder set` once a calendar reminder exists, `reminder not wanted` if you said no | `reminder set` |
 

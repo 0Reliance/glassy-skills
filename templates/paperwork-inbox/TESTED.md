@@ -133,3 +133,7 @@ questions 3, 5 and 8.
 - `glassy_create_event` proposal behaviour confirmed (see decision-journal).
 - Not run: the paperwork notes, the board, the last-four rule on a real transcript.
 - Board seen, 2026-11-29: the page with its made-up example data rendered cleanly in Chrome at desktop (1280 px) and phone (390 px) width; pictures in `assets/templates/`. The studio accepted it as a board (REST, canvas note, 201) and it was removed after. Not seen: the board inside Glassy's own frame, which needs a person's sign-in on the studio.
+
+## Fixed after the studio run, 2026-11-29
+
+From the studio-run findings: no template-specific change. Across the library: the place is checked in the write's result, not the read-back; placeholders in square brackets and a blank line between field lines in TEMPLATE.md; every calendar `start_at` named as a local date. These edits have not been run on the studio again.

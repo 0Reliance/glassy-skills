@@ -12,7 +12,7 @@ last four digits at most. Write **where** a thing is kept, never the thing itsel
 
 ## Part 1: one note per account
 
-**Title:** Account: <the name you know it by>
+**Title:** Account: [the name you know it by]
 **Tag:** `access-map`
 
 Start with the keys: your main email, your phone, and your password manager if you use one. Most
@@ -21,30 +21,30 @@ account, so the board can join them up: if the email's note is "Account: Main em
 note that is recovered through it says "Main email".
 
 ```markdown
-# Account: <name>
+# Account: [name]
 
-- **What it is:** <the service, and what you use it for, in a few words>
+- **What it is:** [the service, and what you use it for, in a few words]
 - **A key?** yes / no
   <!-- yes for an email, your phone, a password manager, or anything other accounts are
        recovered through. The board also treats an account as a key once anything depends on it. -->
-- **Recovered by:** <each way back in, separated by ";">
+- **Recovered by:** [each way back in, separated by ";"]
   <!-- Another account on this map, by its name (e.g. "Main email; Phone: mobile"), or another way
        that is not an account (e.g. "the bank, at a branch, with ID"; "the IT desk at work").
        "not sure" if you do not know yet. -->
 - **Two-step sign-in:** on / off / not sure
-- **Second step comes from:** <e.g. "an authenticator app on Phone: mobile", "texts to Phone: mobile",
-  "a security key">; empty if two-step sign-in is off
+- **Second step comes from:** [e.g. "an authenticator app on Phone: mobile", "texts to Phone: mobile",
+  "a security key"]; empty if two-step sign-in is off
   <!-- If it comes from another account or device on this map, use its name. -->
-- **Backup codes are kept at:** <the place, e.g. "the paper folder in the study cupboard">, or
+- **Backup codes are kept at:** [the place, e.g. "the paper folder in the study cupboard"], or
   "none made", or "not sure"
   <!-- The place only. Never the codes. If you keep a continuity file, you can write
        "see Where things are kept in my continuity file". -->
-- **These depend on it:** <the accounts on this map that are recovered through this one, or whose
-  second step comes from it>
+- **These depend on it:** [the accounts on this map that are recovered through this one, or whose
+  second step comes from it]
   <!-- Your agent keeps this line in step with the other notes. By hand, update it when you add
        an account that names this one. -->
-- **Who could help:** <a person who agreed to, or the provider's own help desk>, or "nobody yet"
-- **Last checked:** <date>
+- **Who could help:** [a person who agreed to, or the provider's own help desk], or "nobody yet"
+- **Last checked:** [date]
 
 ## Notes
 <!-- Anything else that helps: what would stop if you lost it, a recovery email or phone that
@@ -93,7 +93,7 @@ board can still see them, and replace the other rows with one line:
 
 ```markdown
 The rest of my accounts, and which ones depend on which, are on my access map:
-[Access map](/#/notes/<the board's id>)
+[Access map](/#/notes/[the board's id])
 ```
 
 The continuity file's quarterly drill is a good time to check this map too. Its copy outside

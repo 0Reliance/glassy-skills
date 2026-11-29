@@ -18,7 +18,8 @@ never the key.
 ```markdown
 # Switch plan
 
-**Last drill:** <date>
+**Last drill:** [date]
+
 **Glassys this covers:** our cloud / a Glassy I run / both, kept in sync
 
 ## Read this first
@@ -34,7 +35,7 @@ the old one, follow part 4.
 
 | Agent (key name) | Its job | App and AI today | Brief | Last drill |
 |---|---|---|---|---|
-| | | | Hand-off brief: <job> / none yet | YYYY-MM-DD / never |
+| | | | Hand-off brief: [job] / none yet | YYYY-MM-DD / never |
 
 ## 2. Where each agent's instructions and memories live
 <!-- In Glassy: the job's hand-off brief, and the agent's own space (its memories and working
@@ -46,7 +47,7 @@ the old one, follow part 4.
 
 | Agent (key name) | In Glassy | Outside Glassy (in its app's settings) | Copied into the brief? |
 |---|---|---|---|
-| | Brief; its own space: <what it keeps there> | <what the app holds> | yes, YYYY-MM-DD / not yet |
+| | Brief; its own space: [what it keeps there] | [what the app holds] | yes, YYYY-MM-DD / not yet |
 
 ## 3. Giving a job to a new agent
 1. Choose the new agent: another company's app, an open model you run yourself, or any agent that
@@ -55,7 +56,7 @@ the old one, follow part 4.
    once: put it straight into the new agent's app and do not write it down here.
    With two Glassys in sync, make a key on each Glassy it will use, with the same name on both.
 3. Give the new agent its first message: "Read the document Switch plan and the document
-   Hand-off brief: <job> in my Glassy, then tell me in your own words what the job is, what you
+   Hand-off brief: [job] in my Glassy, then tell me in your own words what the job is, what you
    will read, what you will write and what you will ask me first."
 4. Check its answer against the brief. Then give it one small piece of the job and read what it
    wrote.
@@ -77,17 +78,18 @@ the old one, follow part 4.
 
 ## Part 2: a hand-off brief (one per job)
 
-**Title:** Hand-off brief: \<job\>
+**Title:** Hand-off brief: [job]
 **Tag:** `ai-provider-switch`
 
 Write it so that an agent that has never seen your Glassy, from any company, can do the job from
 this page and what it names.
 
 ```markdown
-# Hand-off brief: <job>
+# Hand-off brief: [job]
 
-**Agent doing it now:** <key name>
-**Last checked:** <date>
+**Agent doing it now:** [key name]
+
+**Last checked:** [date]
 
 ## The job
 <!-- One or two sentences: what the agent does, how often, and for what. -->
@@ -153,7 +155,7 @@ Once a quarter, about an hour. A second agent does one small job from Glassy alo
 
 ## Drill log
 <!-- One line per drill: date · job · drill agent (key name) and its app and AI · found everything
-     it needed / had to ask about <n> things · what you added to the brief · drill key turned off
+     it needed / had to ask about [n] things · what you added to the brief · drill key turned off
      or kept. -->
 ```
 

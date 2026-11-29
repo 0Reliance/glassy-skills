@@ -54,7 +54,7 @@ v2.67.4); no agent or human has built it in a Glassy yet.
 example's data, at 1280 px and 390 px wide. Both read cleanly: the empty page shows the three
 first steps and every kind as "No story yet"; the filled page shows four stories, 4 of 5 kinds,
 4 gaps, the mistake column empty, and one conversation coming up. Not seen inside Glassy's own
-frame. No pictures were added to `assets/` (that needs a manifest entry with checksums).
+frame. Pictures were added later; see "Board pictures" below.
 
 ## Open questions
 
@@ -125,3 +125,11 @@ Build it on a test Glassy (cloud) after the career evidence locker's five exampl
 draft the Story bank, compare every story line by line with its win, make one Before this
 interview note, view the board inside Glassy at desktop and phone width, and answer open
 questions 1 to 3.
+
+## Fixed after the independent review, 2026-11-29
+
+I-01 the locker's Learning theme now allows a mistake learned from; I-02 the event is "Prepare for my conversation", distinct from the locker's; I-03 a voice hit cut short means asking for the rest. The example's Win 3 proof names its bookmark. Across the library: the place is checked in the write's result, not the read-back; placeholders in square brackets and a blank line between field lines in TEMPLATE.md; every calendar `start_at` named as a local date. Each board was run again in Node, empty and filled from `example.md` with today fixed at 2026-11-29, without errors; the reviewer had matched each output to its example, and the renewals board (the only one whose logic changed) was matched again line by line. Still NOT RUN in a Glassy.
+
+## Board pictures, 2026-11-29
+
+The board, filled with the made-up data from `example.md`, was rendered in Chrome from a local file at 1280 px and 390 px wide and looked at; the pictures are in `assets/templates/` with checksums in `assets/MANIFEST.json`. This is the page on its own, not inside a Glassy canvas frame.

@@ -6,6 +6,10 @@ who could help. A board draws the chain: your keys (email, phone, password manag
 the accounts that depend on each, and the ones that could lock you out if you lost them. It never
 holds a password or a code.
 
+![The "Access map" board, filled with made-up example data](../../assets/templates/access-map.webp)
+
+*The board, with made-up example data. [On a phone](../../assets/templates/access-map-phone.webp).*
+
 **For:** you are not sure how many accounts you have, which one is the key to the others, or which
 one would lock you out of the rest if you lost it.
 
@@ -43,8 +47,8 @@ one would lock you out of the rest if you lost it.
 3. **One account at a time,** answer the questions in its note. "Not sure" is a fine answer: the
    board shows it so you can find out later.
 4. **Look at "Could lock you out".** Each line is a place where losing one thing could cost you
-   others. What to do about it is your choice; often it is adding a second way back, or writing
-   down where backup codes are kept.
+   others. What to do about it is your choice; a question for the provider can go in that
+   account's note.
 
 ## With a continuity file
 
@@ -52,8 +56,9 @@ The access map and the [continuity file](../continuity-file/README.md) work toge
 continuity file says who to call, what is due and where things are kept; the access map holds the
 full list of accounts and how they depend on each other. In the continuity file's accounts part,
 keep the rows for your keys and replace the rest with a link to this board, so the same accounts
-are not written in two places. The continuity file's quarterly drill is a good time to check the
-map. Details: [TEMPLATE.md](TEMPLATE.md#with-a-continuity-file).
+are not written in two places. The continuity file's quarterly drill has a line for checking the
+map. One difference: the continuity board shows each key account's backup person by the label you
+gave (for example "Friend A"); this board only shows whether someone could help. Details: [TEMPLATE.md](TEMPLATE.md#with-a-continuity-file).
 
 ## Private by default
 

@@ -144,3 +144,7 @@ drill once, and answer open questions 1 and 2. Then run the share case on a test
 with two people, and answer question 3.
 - Board seen, 2026-11-29: the page with its made-up example data rendered cleanly in Chrome at desktop (1280 px) and phone (390 px) width; pictures in `assets/templates/`. The studio accepted it as a board (REST, canvas note, 201) and it was removed after. Not seen: the board inside Glassy's own frame, which needs a person's sign-in on the studio.
 - 2026-11-29: glassy-selfhost docs/remove-or-move.md is now published (glassy #414 merged and synced); section 6 links it again.
+
+## Fixed after the studio run, 2026-11-29
+
+From the studio-run findings: set-up fills `fileId` and `drillId` in the first board write (one write fewer); the count includes every part 4 row, filled or not; the access-map comment names the template, not a repo path, and lists Glassy; the drill has an access-map line. Across the library: the place is checked in the write's result, not the read-back; placeholders in square brackets and a blank line between field lines in TEMPLATE.md; every calendar `start_at` named as a local date. These edits have not been run on the studio again.

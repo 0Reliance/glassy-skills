@@ -66,20 +66,25 @@ advise, and to bring the paper and my questions.
 
 ## Part 2: one note per piece of paper
 
-**Title:** <Sender>: <what it is, in a few words>
+**Title:** [Sender]: [what it is, in a few words]
 For example "Northfield Water: bill" or "Riverside Council: permit renewal form". Never put a
 number in the title.
 **Tag:** `paperwork-inbox`
 
 ```markdown
-# <Sender>: <what it is, in a few words>
+# [Sender]: [what it is, in a few words]
 
-**From:** <who sent it>
-**What it is:** <letter / bill / statement / notice / form / other>
-**Arrived:** <date>
-**Pile:** <act / file / waiting>
-**Deadline:** <date, or "none">
-**Status:** <to sort / open / done>
+**From:** [who sent it]
+
+**What it is:** [letter / bill / statement / notice / form / other]
+
+**Arrived:** [date]
+
+**Pile:** [act / file / waiting]
+
+**Deadline:** [date, or "none"]
+
+**Status:** [to sort / open / done]
 
 ## What it asks
 <!-- One or two sentences, in your own words. What does the sender want, or want you to know?
@@ -90,13 +95,15 @@ number in the title.
 <!-- Act: the next step you can actually do. "Pay online." "Find last year's form first."
      File: "Nothing. Keep it."
      Waiting: what you already did. "Sent the form back on 20 November." -->
-**Next step by:** <date; act pile only. Your own date, before the deadline if there is one>
+**Next step by:** [date; act pile only. Your own date, before the deadline if there is one]
 
 ## Waiting on
 <!-- Only for the waiting pile. Delete the lines otherwise. -->
-**Who:** <the person or organisation>
-**Since:** <date>
-**Chase on:** <date>
+**Who:** [the person or organisation]
+
+**Since:** [date]
+
+**Chase on:** [date]
 
 ## Where the paper is
 <!-- "In the tray." "Grey box, folder W." "Recycled after noting it." "Only came by email." -->
@@ -112,8 +119,9 @@ number in the title.
 
 ## Done
 <!-- Fill this in when it is finished. -->
-**Done on:** <date>
-**What happened:** <one line: "Paid.", "Form sent back.", "Refund arrived.", "Filed.">
+**Done on:** [date]
+
+**What happened:** [one line: "Paid.", "Form sent back.", "Refund arrived.", "Filed."]
 ```
 
 **Status** is `to sort` until you have chosen the pile yourself, `open` while there is still

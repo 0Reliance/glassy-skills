@@ -18,9 +18,11 @@ last four digits at most. Write where such a thing is kept, and who can help.
 ```markdown
 # Continuity file
 
-**Last checked:** <date of the last drill>
-**Copy outside Glassy:** <where it is kept>, dated <date>
-**Shared in Glassy with:** nobody <!-- or: <name>, to read, since <date> -->
+**Last checked:** [date of the last drill]
+
+**Copy outside Glassy:** [where it is kept], dated [date]
+
+**Shared in Glassy with:** nobody <!-- or: [name], to read, since [date] -->
 
 ## Read this first
 If you are reading this because I cannot be reached, or because my phone, an account or my AI tool
@@ -63,8 +65,8 @@ permission to act for me; it is my own notes.
 | | | |
 
 ## 4. Accounts and how each is recovered
-<!-- If you keep an access map (templates/access-map), list only your key accounts here (email,
-     phone, password manager) and link to the map for the rest. -->
+<!-- If you keep an access map (the Access map template), list only your key accounts here
+     (email, phone, password manager, Glassy) and link to the map for the rest. -->
 <!-- Start with your email account and your phone number: most other accounts are recovered
      through them. Then your password manager, bank and money accounts (by name only), work
      accounts, your Glassy, your AI tool, and anything that renews.
@@ -96,9 +98,9 @@ permission to act for me; it is my own notes.
 
 ## 6. Restoring my Glassy
 <!-- Fill in the lines that apply. -->
-- **Where it runs:** our cloud / a Glassy I run on <which machine, where it is>
+- **Where it runs:** our cloud / a Glassy I run on [which machine, where it is]
 - **How I sign in, and how that sign-in is recovered:** see the Glassy row in part 4
-- **My latest export:** an export of my Glassy, made on <date>, kept at <place>
+- **My latest export:** an export of my Glassy, made on [date], kept at [place]
 - **For a Glassy I run:** where its backups are kept, how often they are made, and who set it up
   and can help. The steps to back up and restore are in the self-host guide:
   https://github.com/0Reliance/glassy-selfhost/blob/main/docs/backups.md, and moving to a new
@@ -162,6 +164,7 @@ Then add a dated line to the drill log at the bottom and change "Last checked" i
 - [ ] For each other account, the recovery method is still where the file says.
 - [ ] Every account has a backup person, or I know which ones do not and why.
 - [ ] No password, PIN, code or number has crept into the file.
+- [ ] If I keep an access map: I opened it and looked at "Could lock you out".
 
 ## Glassy and agents
 - [ ] I made a fresh export of my Glassy, kept it where part 6 says, and wrote the date in.

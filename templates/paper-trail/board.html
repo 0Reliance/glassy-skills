@@ -77,6 +77,7 @@
     return '<a href="/#/documents/' + encodeURIComponent(id) + '">' + esc(text) + '</a>';
   }
 
+  function ago(n) { return n === 0 ? "today" : n + (n === 1 ? " day ago" : " days ago"); }
   function daysSince(date) {
     const ms = Date.parse(today) - Date.parse(date);
     return isNaN(ms) ? null : Math.round(ms / 86400000);
@@ -114,7 +115,7 @@
     const open = promises.filter(p => p.status === "open").sort(byDue);
     const theirs = open.filter(p => p.who === "them");
     const passed = theirs.filter(p => p.due && p.due < today)
-      .map(p => item(p, "Was due " + p.due + " (" + daysSince(p.due) + " days ago)", true));
+      .map(p => item(p, "Was due " + p.due + " (" + ago(daysSince(p.due)) + ")", true));
     const coming = theirs.filter(p => !p.due || p.due >= today)
       .map(p => item(p, p.due ? "Due " + p.due : "No date given: ask for one", false));
     const mine = open.filter(p => p.who === "me" || p.who === "rule")
@@ -126,7 +127,7 @@
 
     const rows = matters.map(m => {
       const d = m.lastContact ? daysSince(m.lastContact) : null;
-      const last = m.lastContact ? esc(m.lastContact) + (d !== null ? ' (' + d + ' days ago)' : '') : 'none yet';
+      const last = m.lastContact ? esc(m.lastContact) + (d !== null ? ' (' + ago(d) + ')' : '') : 'none yet';
       const broken = promises.filter(p => p.matter === m.id && p.who === "them" && p.status === "broken").length;
       return '<tr><td>' + docLink(m.id, m.title) + '</td><td>' + esc(m.status || "") + '</td><td>' + last + '</td><td>' + broken + '</td></tr>';
     }).join("");

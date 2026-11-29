@@ -6,6 +6,10 @@ keeps the people you want to meet, the questions you want to ask, the decisions 
 and why, and the small things you could take on, in three stages: listen and learn, first
 contributions, own something.
 
+![The "First 90 days" board, filled with made-up example data](../../assets/templates/first-90-days.webp)
+
+*The board, with made-up example data. [On a phone](../../assets/templates/first-90-days-phone.webp).*
+
 **For:** you are starting something new and want to find your feet on purpose: know who to ask,
 keep track of what you promised, and by day 90 have one thing that is yours.
 
@@ -34,9 +38,9 @@ keep track of what you promised, and by day 90 have one thing that is yours.
    that date.
 2. **The three stages:**
    - **Days 1 to 14, listen and learn.** Meet people, ask questions, notice how things are done
-     and why. Change nothing yet.
+     and why: a time to notice how things are done before changing them.
    - **Days 15 to 45, first contributions.** Take small, useful things that are easy to undo, and
-     keep your promises.
+     keep track of what you promised.
    - **Days 46 to 90, own something.** Choose one thing that is yours to look after, and say so.
 3. **Each week, choose up to three focuses.** Fewer is fine.
 4. **After a conversation worth keeping, write a short note:** who by role, what you learned, what

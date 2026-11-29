@@ -152,3 +152,7 @@ letter, and answer open questions 1 to 5 and 7.
 - Open question answered: `glassy_list_documents` returns each document's `tags` (there is still no tag filter), so the agent can find problem documents by tag from the list.
 - Not run: the problem document, contact notes, letter draft, board.
 - Board seen, 2026-11-29: the page with its made-up example data rendered cleanly in Chrome at desktop (1280 px) and phone (390 px) width; pictures in `assets/templates/`. The studio accepted it as a board (REST, canvas note, 201) and it was removed after. Not seen: the board inside Glassy's own frame, which needs a person's sign-in on the studio.
+
+## Fixed after the studio run, 2026-11-29
+
+From the studio-run findings: the person is told a voice memo cannot be removed before one is saved; a new person in a contact gets a Who is who line; a deadline from the problem document leaves out `note_id`; the board says "1 day ago" (run in Node with the review harness). Across the library: the place is checked in the write's result, not the read-back; placeholders in square brackets and a blank line between field lines in TEMPLATE.md; every calendar `start_at` named as a local date. These edits have not been run on the studio again.

@@ -82,7 +82,9 @@ space except, if you need it, a memory of the board's and the problem documents'
    words and add the date worked out from the contact date, saying it was worked out. Fill
    **Written** with when and how the record was made, for example "from the voice memo
    '<title>', recorded <time> straight after the call".
-3. If the memo is not yet in my Glassy, save it first with `glassy_capture_voice` (`title`,
+3. If the memo is not yet in my Glassy, first tell me: "A saved voice memo cannot be removed by
+   your agent; say if you would rather I keep only the note." If I want it kept, save it with
+   `glassy_capture_voice` (`title`,
    `transcript` exactly as I gave it, `tags: ["paper-trail-memo", "<matter tag>"]`), so the
    original words stay beside the tidied note. Never edit a transcript.
 4. `glassy_note_create` with `title: "Contact: <organisation>, <date>, <how>"`, the filled note as
@@ -91,6 +93,7 @@ space except, if you need it, a memory of the board's and the problem documents'
 5. Ask me each question under **Not clear or not given**. Write my answers into the note with
    `glassy_note_update`, and remove a question only once I have answered it.
 6. Update the problem document: read it with `glassy_read_document`, add one line to **Timeline**,
+   a line to **Who is who** for anyone new (by name or by role, as my answer about names allows),
    add each promise to **Promises and deadlines** with status `open`, and send the whole
    document back with `glassy_update_document`
    (`id`, `content`, `content_format: "markdown"`). The content you send replaces the whole
@@ -132,7 +135,8 @@ use `glassy_request_review`, with `linked_type` and `linked_id` set to the item 
 - **A calendar event for a deadline.** Ask once per deadline. First call `glassy_create_event`
   without `confirm`: that returns a proposal and writes nothing. Use `title: "<organisation>:
   deadline"` (no amounts, numbers or other detail in the title), `all_day: true`, `start_at` the
-  deadline and `note_id` the contact note. Show me the proposed date and title, in chat or in the
+  deadline (my local date, `YYYY-MM-DD`) and `note_id` the contact note; leave out `note_id` when
+  the date comes from the problem document itself. Show me the proposed date and title, in chat or in the
   review request's `context` with choices such as `["add event", "no event"]`. Only after my yes,
   call it again with the same values and `confirm: true`.
   When I am away and several items need one, send a single `glassy_request_review` for the whole
@@ -148,7 +152,8 @@ use `glassy_request_review`, with `linked_type` and `linked_id` set to the item 
 
 ## How you check your work
 
-After each write, read it back: `glassy_read_note` for each contact note and for the board,
+The place is in the result of each create or update call, not in a read-back: check there
+that it says `place: "shared"`. After each write, read it back: `glassy_read_note` for each contact note and for the board,
 `glassy_read_document` for each problem document and letter draft. Check that:
 - the content is what you sent and the tags are exactly as above;
 - after an update to a problem document, every line that was there before is still there,

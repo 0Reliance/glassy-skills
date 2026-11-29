@@ -140,3 +140,7 @@ Nothing created in any Glassy.
 Build it once on a test Glassy (cloud, free account) from the made-up plan in `example.md`, run one
 drill with a second agent from a different company or an open model, and answer open questions 1
 to 3.
+
+## Fixed after the independent review, 2026-11-29
+
+A-01 when the person is away, a brief's draft waits in the agent's own space (`place: "own"`) and moves to the working space only after "looks right"; the plan cells are filled only then. A-02 the drill date is today's local date plus three months. A-03 left open for the run. Across the library: the place is checked in the write's result, not the read-back; placeholders in square brackets and a blank line between field lines in TEMPLATE.md; every calendar `start_at` named as a local date. Each board was run again in Node, empty and filled from `example.md` with today fixed at 2026-11-29, without errors; the reviewer had matched each output to its example, and the renewals board (the only one whose logic changed) was matched again line by line. Still NOT RUN in a Glassy.

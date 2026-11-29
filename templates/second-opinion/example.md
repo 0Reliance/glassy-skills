@@ -26,8 +26,8 @@ Elm Street. I want a quiet place to work from home three days a week and a short
 office on the other two.
 
 ## What supports it
-- I lost about an hour a day to noise and waiting for the kitchen in October: "worked in the
-  library four days this week because of the noise". From "Work week, 14 Oct", 2026-10-18.
+- Noise at home sent me out to work in October: "worked in the library four days this week
+  because of the noise". From "Work week, 14 Oct", 2026-10-18.
 - The flat has a second small room I could use as a study. From "Viewing: Elm Street flat",
   2026-11-12.
 - The ride to the office would be about 15 minutes instead of 40. From "Viewing: Elm Street
@@ -37,8 +37,7 @@ office on the other two.
 ## The strongest case against it
 
 ### From my notes and sources
-- **The monthly cost goes up by about a third.** My sketch has rent and bills at 1,180 a month
-  against 860 now, and the note ends "tight if the freelance work stops". From "Monthly costs
+- **The monthly cost goes up.** My sketch has rent and bills at 1,180 a month against 860 now, and the note ends "tight if the freelance work stops". From "Monthly costs
   sketch", 2026-11-14.
 - **The freelance work may stop.** In September I wrote that the main client "might bring the
   work in-house next year". From "Client call notes", 2026-09-22.
@@ -52,8 +51,7 @@ office on the other two.
   bookmark). Only the listing's title and my note on it were read; the page itself was not.
 
 ### Questions not from my notes
-- (my agent's question) Is there a cheaper way to get a quiet place to work, such as a desk at a
-  shared workspace, that would keep the cost where it is?
+- (my agent's question) What other ways are there to get a quiet place to work?
 - (my agent's question) What happens to the plan if the main client does bring the work
   in-house in the spring?
 - (my agent's question) Can the move wait until after the client says what it will do next year?

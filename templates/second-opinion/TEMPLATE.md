@@ -7,17 +7,19 @@ board is in [board.html](board.html).
 
 ## The document (one per plan)
 
-**Title:** Second opinion: <the plan in a few words>
+**Title:** Second opinion: [the plan in a few words]
 **Tag:** `second-opinion`
 
 ```markdown
-# Second opinion: <the plan in a few words>
+# Second opinion: [the plan in a few words]
 
-**Started:** <date>
-**Decide by:** <date, or "no date yet">
+**Started:** [date]
+
+**Decide by:** [date, or "no date yet"]
+
 **Status:** open
 <!-- open / decided / set aside -->
-**In my decision journal:** <the entry's title, or "no entry">
+**In my decision journal:** [the entry's title, or "no entry"]
 
 I decide. This lays out what my own notes and saved sources say for and against my plan, so I
 can see the strongest case against it before I commit. It does not tell me what to do.
@@ -73,10 +75,13 @@ can see the strongest case against it before I commit. It does not tell me what 
 ## My decision
 <!-- Fill this in when you decide. Leave everything above this line as it was. -->
 
-**Decided on:** <date>
-**What I decided:** <go ahead / change the plan / not now / not at all, in your words>
+**Decided on:** [date]
+
+**What I decided:** [go ahead / change the plan / not now / not at all, in your words]
+
 **What weighed most:**
-**Logged in my decision journal:** <yes, with the entry's title / no>
+
+**Logged in my decision journal:** [yes, with the entry's title / no]
 ```
 
 When the decision part is filled in, change **Status** to `decided`. If you drop the plan
@@ -100,5 +105,5 @@ If nothing comes to mind, these help:
 | A document | its title and date, and a link to it |
 | A saved link (bookmark) | its title, the date you saved it, and the web address |
 | A voice memo | its title and date |
-| Something you said while it was being written | "(said on <date>)" |
+| Something you said while it was being written | "(said on [date])" |
 | Not from your material | under **Questions not from my notes**, as a question |

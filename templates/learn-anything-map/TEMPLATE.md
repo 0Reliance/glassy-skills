@@ -12,12 +12,15 @@ to link to it)
 **Tag:** `learn-idea`
 
 ```markdown
-# <the idea in a few words>
+# [the idea in a few words]
 
-**Field:** <the field, the same words as on the Map>
-**Area:** <one area from the Map, or "Not sorted yet">
+**Field:** [the field, the same words as on the Map]
+
+**Area:** [one area from the Map, or "Not sorted yet"]
+
 **Where I am:** new to me / I can explain it / I can use it
-**Learned:** <date, or at least the month: YYYY-MM>
+
+**Learned:** [date, or at least the month: YYYY-MM]
 
 ## In my own words
 <!-- What it is, as you would explain it to a friend who has never heard of it. Two to five
@@ -30,12 +33,12 @@ to link to it)
 ## Links
 <!-- Related ideas, and how they relate: "the opposite of", "needs", "a kind of",
      "easy to mix up with". Type the other idea's title inside [[ ]]. -->
-- [[<related idea>]]: <how it relates>
+- [[[related idea]]]: [how it relates]
 
 ## Learned from
 <!-- The saved page, video or lesson, by its bookmark title inside [[ ]]. Add where in it
      (a minute, a page, a section) if that helps you find it again. -->
-- [[<saved page title>]]
+- [[[saved page title]]]
 
 ## Still unsure
 <!-- Optional. Anything about this idea you have not got yet. Copy a real question to the Map. -->
@@ -61,40 +64,42 @@ written up. The agent can point those out.
 
 One per field.
 
-**Title:** Map: \<the field\>
+**Title:** Map: [the field]
 **Tag:** `learn-map`
 
 ```markdown
-# Map: <the field>
+# Map: [the field]
 
-**Started:** <date>
-**Why I am learning this:** <one line: what you want to be able to do>
-**Last looked at:** <date>
+**Started:** [date]
+
+**Why I am learning this:** [one line: what you want to be able to do]
+
+**Last looked at:** [date]
 
 ## Areas
 <!-- The field's main parts as you understand them today. Four to eight is plenty, and they will
      change. One line each: the area, and what it covers. -->
-- **<area>**: <what it covers>
+- **[area]**: [what it covers]
 - **Not sorted yet**: ideas I have not placed
 
 ## What I know
 <!-- Per area, the ideas you have a note for, by title. Write the titles WITHOUT [[ ]] here, so
      the Map itself does not count as a link and hide ideas that are not connected to anything
      yet. The board links to each note. -->
-### <area>
-- <idea title> (<where I am>)
+### [area]
+- [idea title] ([where I am])
 
 ## What is next
 <!-- Exactly three ideas you want to learn next, and why each one. When you learn one, it becomes
      a note, moves up to What I know, and you pick another. -->
-1. <idea>: <why next>
-2. <idea>: <why next>
-3. <idea>: <why next>
+1. [idea]: [why next]
+2. [idea]: [why next]
+3. [idea]: [why next]
 
 ## Questions I am stuck on
 <!-- A real question, the date you got stuck, and what you have tried. Leave answered ones here
      with the answer in a line, and the idea note it became. -->
-- **<question>** (<date>). Tried: <what you tried>.
+- **[question]** ([date]). Tried: [what you tried].
 
 ## Gaps the links show
 <!-- Filled in when you or your agent look at the links: ideas not connected to anything yet,

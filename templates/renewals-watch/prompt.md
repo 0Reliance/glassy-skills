@@ -58,7 +58,9 @@ Keep the board up to date from one Glassy only, and use the same agent name on b
 **Add or change a line (each time I tell you about something):**
 1. Read the Renewals note first with `glassy_read_note`.
 2. Write one line in the format TEMPLATE.md gives:
-   `- <name> · <renews or ends> <YYYY-MM-DD> · <cost, in my words> · <how to cancel or renew> · for <who> · reminder <set or not wanted>`.
+   `- <name> · <renews or ends> <YYYY-MM-DD> · <cost, in my words> · <how to cancel or renew> · notice <N> days · for <who> · reminder <set or not wanted>`.
+   Add `notice <N> days` only when I say I must act a number of days before the date; keep my
+   number, and do not work it out for me.
    Use my words for the cost and the way to cancel. Do not round, convert, total or compare the
    costs, and add no opinion of your own.
 3. **Dates:** if I give a vague date ("early March", "the end of the year"), write your reading as
@@ -73,15 +75,16 @@ Keep the board up to date from one Glassy only, and use the same agent name on b
 
 **Check the list (when I ask, or on a schedule I set up):**
 1. Read the Renewals note. Work out today's date in my own time zone, not UTC.
-2. List the lines whose date falls in the next 60 days, soonest first, and the lines whose date
-   has passed. Tell me both, in plain words: "Home insurance renews in 32 days, on 2026-12-31."
+2. For a line with `notice <N> days`, its notice deadline is the date minus N days, and that is
+   the date that counts below. List the lines whose date falls in the next 60 days, soonest
+   first, and the lines whose date has passed. Tell me both, in plain words: "Home insurance renews in 32 days, on 2026-12-31."
    "Website name: the date has passed; what is the next date, or has it stopped?"
 3. For each line in the next 60 days with no `reminder` part, check `glassy_get_schedule` for the
    two weeks before its date; if no reminder is there, it needs a reminder offer (below).
 4. Rewrite the board.
 
 **Rewrite the board:** fill the `entries` list in the board page from the lines of the Renewals
-note (name, renews or ends, date, cost, how, for whom, reminder), set `listId` to the note's id and
+note (name, renews or ends, date, cost, how, notice days, for whom, reminder), set `listId` to the note's id and
 `updated` to today's local date, and send the whole page with `glassy_note_update` (`id`: the
 board's id, `content`: the page). Nothing goes on the board that is not already in the note.
 
@@ -95,7 +98,8 @@ and keep what you wanted to ask for next time.
 
 - **A calendar reminder two weeks before a date.** First call `glassy_create_event` without
   `confirm`: that returns a proposal and writes nothing. Use `all_day: true`, `start_at` the date
-  14 days before the line's date, or 14 days before the notice deadline when the line has `notice <N> days` (the date minus N days) (tomorrow, if that has already gone), `note_id` the Renewals note,
+  14 days before the line's date, or 14 days before the notice deadline when the line has
+  `notice <N> days` (tomorrow, if that has already gone), as a local date `YYYY-MM-DD`, `note_id` the Renewals note,
   and `title: "Renewal check: <name>"`. The title carries no amounts and no numbers; if the name
   says something sensitive (a health service, a clinic, a debt), use `"Renewal check"` alone.
   Show me the proposed date and title. Only after my yes, call it again with the same values and
@@ -123,10 +127,11 @@ and keep what you wanted to ask for next time.
 
 ## How you check your work
 
-After each write, read it back with `glassy_read_note`: the note and the board. Check that the
+The place is in the result of each create or update call, not in a read-back: check there
+that it says `place: "shared"`. After each write, read it back with `glassy_read_note`: the note and the board. Check that the
 content is what you sent, the only line changed is the one I asked for, the tags are exactly
-`renewals-watch` on the note and `renewals-watch-board` on the board, and both are in my working
-space. Check that nothing you wrote, the calendar titles included, has a card, account, passport or
+`renewals-watch` on the note and `renewals-watch-board` on the board, and the result of each write said
+`place: "shared"`. Check that nothing you wrote, the calendar titles included, has a card, account, passport or
 other ID number in it, not even the last four digits. For the board, check that the result had no
 `CANVAS_NOT_HTML` or `CANVAS_ORIGIN_BLOCKED` warning; if it did, fix the page and send it again.
 Check that the number of entries on the board matches the number of lines in the note. After a

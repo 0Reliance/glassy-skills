@@ -29,13 +29,16 @@ v2.67.4); no agent or human has built it in a Glassy yet.
 
 - `board.html` script run in Node with a stand-in for the page, today fixed at 2026-11-29 23:30
   local time: the empty state shows "Nothing on the list yet" and three first steps; with the
-  example lines plus one line with no date and an HTML-looking name, it shows the status line "5
+  example lines plus one line with no date and an HTML-looking name, it shows the status line "6
   things renew or end in the next 60 days, 1 of them within two weeks.", the passed date first,
-  the five lines soonest first with day counts matching `example.md`, a "No date yet" group with
-  the name escaped, and "2 more come later than 60 days from now, the next on 2027-02-03." This is
-  the page's own logic only, not the board inside Glassy.
+  the six lines soonest first with day counts matching `example.md` (the phone plan by its notice
+  date, "Notice due 2027-01-04 (in 36 days), 30 days before it renews 2027-02-03"), a "No date
+  yet" group with the name escaped, and "1 more comes later than 60 days from now, the next on
+  2027-04-02." Re-run 2026-11-29 after the notice part was added. This is the page's own logic
+  only, not the board inside Glassy.
 - `board.html` has no absolute URL (`grep http`: none).
-- `scripts/build_catalog.py` and `scripts/check_repo.py`: see the hand-back.
+- `scripts/build_catalog.py`, `scripts/check_repo.py` and the repo tests pass on the commit that
+  added the notice part (2026-11-29).
 
 ## Product claims and how each was checked
 
@@ -77,11 +80,10 @@ v2.67.4); no agent or human has built it in a Glassy yet.
 4. **Monthly renewals.** A line that renews every month has one date. The prompt offers a reminder
    for the next date only and asks once whether the person wants one every month; it does not
    create a repeating event, because `glassy_create_event` lists no repeat parameter.
-5. **Two weeks may be too short for some things.** A passport renewal, a notice period of 30 days
-   or more, or a fixed contract can need more lead time than two weeks, and the board's 60 days
-   may not show a passport soon enough. The template keeps two weeks and 60 days as asked, and the
-   example's phone plan line carries its own notice period in "how". Worth deciding whether the
-   reminder date should follow a notice period the person writes.
+5. **Notice periods: decided.** A line can carry `notice <N> days`. The board and the reminder
+   count from the notice deadline (the date minus N days), and the example's phone plan shows it.
+   Still open: a passport that takes weeks to renew needs the person to add a notice part; the
+   agent does not guess one.
 6. **Board date check.** The board computes today's local date in its own script. The canvas
    description says scripts run; not yet seen running in a Glassy. Run in Node only (above).
 7. **Note reminders.** `glassy_note_update` has `reminder_at`, but nothing in `capabilities.json`
@@ -140,3 +142,11 @@ Nothing created in any Glassy. A scratch copy of the board script was run outsid
 Build it once on a test Glassy (cloud) with an agent, add the eight made-up lines from
 `example.md`, run one check with the person away, and answer open questions 1, 2 and 6. Take
 board pictures at desktop and phone width for `assets/templates/` as the other templates have.
+
+## Fixed after the independent review, 2026-11-29
+
+W-01 the optional `notice <N> days` part is in the template comment, the part table, the prompt's line format and check, the board (it counts from the notice deadline), the README and the example (phone plan: notice due 2027-01-04); W-02 the away question covers all four lines without a reminder; W-03 the check result is recorded here. Across the library: the place is checked in the write's result, not the read-back; placeholders in square brackets and a blank line between field lines in TEMPLATE.md; every calendar `start_at` named as a local date. Each board was run again in Node, empty and filled from `example.md` with today fixed at 2026-11-29, without errors; the reviewer had matched each output to its example, and the renewals board (the only one whose logic changed) was matched again line by line. Still NOT RUN in a Glassy.
+
+## Board pictures, 2026-11-29
+
+The board, filled with the made-up data from `example.md`, was rendered in Chrome from a local file at 1280 px and 390 px wide and looked at; the pictures are in `assets/templates/` with checksums in `assets/MANIFEST.json`. This is the page on its own, not inside a Glassy canvas frame.

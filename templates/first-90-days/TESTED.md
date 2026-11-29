@@ -134,3 +134,11 @@ outside the repo.
 
 Build it once on a test Glassy (cloud) with an agent, write up both made-up conversations from
 `example.md`, run the focuses question, and answer open questions 2 to 6.
+
+## Fixed after the independent review, 2026-11-29
+
+F-01 the treasurer's refreshments decision is in the example document; F-02 the example says the memo hit was cut short and the rest pasted; F-03 the stage text describes rather than coaches. Also: `glassy_list_documents` returns at most 100. Across the library: the place is checked in the write's result, not the read-back; placeholders in square brackets and a blank line between field lines in TEMPLATE.md; every calendar `start_at` named as a local date. Each board was run again in Node, empty and filled from `example.md` with today fixed at 2026-11-29, without errors; the reviewer had matched each output to its example, and the renewals board (the only one whose logic changed) was matched again line by line. Still NOT RUN in a Glassy.
+
+## Board pictures, 2026-11-29
+
+The board, filled with the made-up data from `example.md`, was rendered in Chrome from a local file at 1280 px and 390 px wide and looked at; the pictures are in `assets/templates/` with checksums in `assets/MANIFEST.json`. This is the page on its own, not inside a Glassy canvas frame.
