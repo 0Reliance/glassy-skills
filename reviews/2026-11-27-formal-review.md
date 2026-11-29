@@ -41,7 +41,7 @@ Those are now corrected in the local drafts. Correction is not validation: both 
 | R-10 | Major | Blueprint and lane anatomy could become competing contracts | **Corrected:** normative dual-audience template named; lane skill updated |
 | R-11 | Major | Accessibility was absent from the original blueprint gates | **Corrected:** routing/accessibility review and target-user testing added |
 | R-12 | Blocker for publication | No independent current human/agent runs of the corrected paths | **Open.** This is evidence still owed, not a reason to keep rewriting |
-| R-13 | Informational | Reviewer reported the multiuser blueprint directory missing | **Rejected after measurement:** `/mnt/d/share/project-glassy/shared/workflows-inbox/multiuser-blueprints/` exists and contains 21 entries including README. It is outside the product Git tree, which explains the false absence claim. |
+| R-13 | Informational | Reviewer reported the multiuser blueprint directory missing | **Rejected after measurement:** the maintainers' working folder for multi-user blueprints exists and contains 21 entries including README. It is outside the product Git tree, which explains the false absence claim. |
 | R-14 | Currency | Appliance/source advanced during review | **Corrected to 2.67.2 / `318ec858…` in the blueprint and internal claim registry.** Re-read before execution. |
 
 ## 4. Evidence after remediation

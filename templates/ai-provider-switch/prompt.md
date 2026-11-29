@@ -25,7 +25,7 @@ jobs from what is in Glassy alone.
   `glassy_read_note`; the notes among them, with `glassy_list_notes` (`tag: "ai-provider-switch"`).
 - When you write the brief for your own job: the notes, documents and tags that job uses, with
   `glassy_read_note`, `glassy_read_document` and `glassy_list_notes`, only to name them in the
-  brief; and your own memories, with `glassy_recall` (`scope: "mine"`). Never `scope:
+  brief; and your own memories, with `glassy_recall` (`scope: "mine"`, `query: "ai provider switch"`). Never `scope:
   "all-agents"`: you read only your own memories, never another agent's.
 - My calendar, with `glassy_get_schedule`, only to check the drill date before you propose an event.
 - Nothing else of mine unless I point you to it. On a Glassy with several people, read and quote
@@ -61,7 +61,7 @@ key's name, never the key, and tell me you left it out.
 1. Start with your own job. Draft each heading of the brief part of TEMPLATE.md from what is in my
    Glassy: the titles and tags the job uses, what you write and where, what you ask me first.
 2. For "How I like it done" and "Things a new agent would not know", read your own memories with
-   `glassy_recall` (`scope: "mine"`) and ask me what your app's own settings tell you to do. Write
+   `glassy_recall` (`scope: "mine"`, `query: "how I like it done"`) and ask me what your app's own settings tell you to do. Write
    only what this job needs, in a line each, and nothing from the things the job works on (no
    letter contents, no names, no amounts).
 3. **When I am here:** show me the draft in chat and change what I say. Then
@@ -156,7 +156,7 @@ not find.
   <job>".
 - What the brief names under "Read first", and nothing else of mine. On a Glassy with several
   people, read and quote only what belongs to me.
-- Your own memories only, with `glassy_recall` (`scope: "mine"`), if you have any. Never
+- Your own memories only, with `glassy_recall` (`scope: "mine"`, `query: "ai provider switch"`), if you have any. Never
   `scope: "all-agents"`: the agent who did this job before keeps its own, and they are not yours
   to read.
 

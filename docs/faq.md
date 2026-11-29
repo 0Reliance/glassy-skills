@@ -54,4 +54,4 @@ Yes. Start with a real task and a correction, not a feature list. Read [CONTRIBU
 
 ## Is this repository licensed for reuse?
 
-It is a preview repository. See [LICENSE](../LICENSE). Do not assume redistribution or commercial reuse rights until a release license is published.
+Yes. The text, prompts, templates, board pages and scripts are under the [MIT licence](../LICENSE): use them, change them and share them, keeping the copyright notice. The Glassy name, the wordmark and the pictures are not covered; see [assets/LICENSE.md](../assets/LICENSE.md).

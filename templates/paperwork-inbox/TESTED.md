@@ -128,7 +128,7 @@ Build it once on a test Glassy (cloud) with an agent, add the six made-up pieces
 questions 3, 5 and 8.
 
 
-## Studio run, 2026-11-29 (Glassy 2.67.4, studio :3012, agent "Claude", made-up data, cleaned up after)
+## Studio run, 2026-11-29 (Glassy 2.67.4, a test Glassy, agent "Claude", made-up data, cleaned up after)
 - One `glassy_request_review` for a whole pass, listing two proposed reminders in `context` with choices `["add all","none","I'll pick in chat"]` and `linked_type: "document"`, was accepted and showed as one open question; withdrawn at once.
 - `glassy_create_event` proposal behaviour confirmed (see decision-journal).
 - Not run: the paperwork notes, the board, the last-four rule on a real transcript.

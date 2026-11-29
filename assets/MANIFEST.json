@@ -2,7 +2,7 @@
   "schema": "glassy-skills.media/v1",
   "collection": "Workflow examples",
   "provenance": "P2 — Glassy project-owned, agent-authored boards. No third-party imagery.",
-  "rights": "Glassy project media. Public-repository use requires the owner release decision.",
+  "rights": "0Reliance's own media. Not covered by the repository's MIT licence; see assets/LICENSE.md. May be shown unchanged with a link back to this repository.",
   "processing": "Bottom capture footer and unused board margin removed; resized to 1600 px wide; final 1600x500; WebP quality 84.",
   "review": "Visually screened for account chips, email addresses, credentials, personal names, and internal host data. Owner publication review still required.",
   "assets": [
