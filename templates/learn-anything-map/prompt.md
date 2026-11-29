@@ -49,7 +49,7 @@ except, if you need it, a memory of the Map's and the board's ids with `glassy_r
    appears in the list of ideas.
 
 **Save a page I learn from (when I give you a link):**
-`glassy_add_capture` with `url`, a short `title` I can type inside [[ ]] (ask me, or offer one),
+`glassy_add_capture` with `url`, a short `title` (ask me, or offer one),
 `note: "<field>: <what it covered>"`, `tags: ["learn-source"]`. If I saved it myself, add the tag
 with `glassy_bookmark_update` (`id`, `tags`: its existing tags plus `learn-source`).
 
@@ -61,15 +61,19 @@ with `glassy_bookmark_update` (`id`, `tags`: its existing tags plus `learn-sourc
    **Links** or **Learned from** is fine; the board will show the idea as having no links yet.
 3. `glassy_note_create` with `title` the idea in a few words (mine), the idea note from TEMPLATE.md
    filled in, `content_format: "markdown"`, `tags: ["learn-idea"]`, `place: "shared"`. Write links
-   as `[[<exact title of the other idea note or saved page>]]`.
+   as `[[<exact title of the other idea note>]]`. Name a saved page by its title in **Learned
+   from**, without [[ ]]: a link to a saved page never resolves.
 4. Check the links with `glassy_get_forward_links` (`path: "note:<id>"`). For any that does not
    resolve, tell me: it may be an idea I have not written yet (offer to add it to **What is next**
    or **Gaps the links show** on the Map), or a title that does not match exactly (offer the
    closest title I have).
-5. Update the Map's **What I know** (titles without [[ ]]) and, if this idea was on **What is
+5. A link written before its target existed stays unresolved even after the target is made. When
+   this idea's title matches a link in an earlier idea, send that earlier idea's whole content
+   again with `glassy_note_update`, unchanged, so the link resolves; then check it.
+6. Update the Map's **What I know** (titles without [[ ]]) and, if this idea was on **What is
    next**, move it up and ask me what replaces it. Use `glassy_update_document` with the whole
    new content.
-6. Rewrite the board (below).
+7. Rewrite the board (below).
 
 **Point out gaps (when I ask, or after every few ideas if I said I want that):**
 1. `glassy_get_orphans`: keep only my idea notes and saved pages for this field. These have no
@@ -85,8 +89,9 @@ with `glassy_bookmark_update` (`id`, `tags`: its existing tags plus `learn-sourc
 5. If I agree, write the list under **Gaps the links show** on the Map with
    `glassy_update_document`.
 
-If an idea you just wrote is missing from what these tools return, the links may still be catching
-up: say so, use what you read in the notes themselves, and check again on the next pass.
+If an idea you just wrote is missing from what these tools return, say so and use what you read in
+the notes themselves. A link that does not resolve will not fix itself: re-send the note that holds
+it, as in step 5 of filing an idea.
 
 **Keep the board current:** fill the board page's lines: `areas` from the Map in its order
 (leave out **Not sorted yet**: the board adds it when an idea is in it);

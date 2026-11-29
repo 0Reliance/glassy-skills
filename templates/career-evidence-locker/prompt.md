@@ -90,7 +90,7 @@ Ask me and wait for the answer before any of these. Ask in chat when I am here; 
 use `glassy_request_review`, with `linked_type` and `linked_id` set to the item it is about.
 - **Reading the draft stories.** After you write the document, ask once with
   `linked_type: "document"` and `linked_id` the document, `question: "Is anything in these stories
-  wrong, overstated or not yours to say?"`, `choices: ["looks right", "needs changes"]`, and
+  wrong, overstated or not yours to say?"`, `choices: ["looks right", "needs changes"]`, `requiresComment: []`, and
   `choice_notes` saying what each does. Do not call the draft finished until I answer.
 - **Anything about another person.** If a win names someone, ask before writing their name or
   anything about them; offer to write their role instead.

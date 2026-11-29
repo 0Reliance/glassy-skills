@@ -4,10 +4,11 @@
 
 **Current state:** draft
 
-**Decision and date:** NOT RUN. Written 2026-11-29 against `capabilities.json` (read from glassy
-v2.67.4); no agent or human has built it in a Glassy yet.
+**Decision and date:** AGENT RUN, PASS WITH NOTES, 2026-11-29: run end to end by an agent on a
+test Glassy (Glassy 2.67.4) with made-up data; the findings were fixed (see the studio run below).
+Not yet used by a person on their own data.
 
-**Blockers:** none; the open questions below need a run on a test Glassy. Questions 1 and 2
+**Blockers:** none. Next: a person tries it with their own information. Questions 1 and 2
 decide whether the "no links yet" part of the board means what it says.
 
 ## Product and environment
@@ -154,8 +155,14 @@ the "note contains a mistake" case.
 
 ## Fixed after the independent review, 2026-11-29
 
-L-01 bookmark tags are used only when the hit shows them; L-02 the import screen path is marked unseen; L-03 the study session time carries the local offset. Across the library: the place is checked in the write's result, not the read-back; placeholders in square brackets and a blank line between field lines in TEMPLATE.md; every calendar `start_at` named as a local date. Each board was run again in Node, empty and filled from `example.md` with today fixed at 2026-11-29, without errors; the reviewer had matched each output to its example, and the renewals board (the only one whose logic changed) was matched again line by line. Still NOT RUN in a Glassy.
+L-01 bookmark tags are used only when the hit shows them; L-02 the import screen path is marked unseen; L-03 the study session time carries the local offset. Across the library: the place is checked in the write's result, not the read-back; placeholders in square brackets and a blank line between field lines in TEMPLATE.md; every calendar `start_at` named as a local date. Each board was run again in Node, empty and filled from `example.md` with today fixed at 2026-11-29, without errors; the reviewer had matched each output to its example, and the renewals board (the only one whose logic changed) was matched again line by line. Not yet run in a Glassy at that point; see the studio run below.
 
 ## Board pictures, 2026-11-29
 
 The board, filled with the made-up data from `example.md`, was rendered in Chrome from a local file at 1280 px and 390 px wide and looked at; the pictures are in `assets/templates/` with checksums in `assets/MANIFEST.json`. This is the page on its own, not inside a Glassy canvas frame.
+
+## Studio run, 2026-11-29 (Glassy 2.67.4, a test Glassy, agent "Claude", made-up data, cleaned up after)
+
+**PASS WITH NOTES.** Run end to end from `prompt.md` with the data in `example.md`. Every write said `place: "shared"` (or `"own"` where the prompt asks), every board was accepted as a canvas with no warnings, every read-back matched what was sent, and every calendar step went proposal, confirm, then `glassy_get_schedule` read-back. The person's answers to Decisions questions cannot be played by an agent, so each review request was created, checked and withdrawn.
+
+Fixed after the run: saved pages are named in **Learned from** without [[ ]] (bookmark links never resolve); a link written before its target existed is fixed by re-sending the earlier note; the triple-bracket placeholder is gone.

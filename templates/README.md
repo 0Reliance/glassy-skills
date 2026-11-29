@@ -2,7 +2,7 @@
 
 Ready structures you keep in your Glassy: notes, a document and usually a board, each with a filled example and the prompt your agent uses to build it. They help you organise your own information. They are not medical, legal or financial advice, and everything in them is private unless you choose otherwise.
 
-**Preview.** Every template here is a draft: built and checked against the product's own tool list, not yet run in a real Glassy. Each one's `TESTED.md` says what has and has not been run.
+**Preview.** Every template here is still a draft until a person has used it on their own data. All fourteen have been run end to end by an agent on a test Glassy (Glassy 2.67.4, 29 November 2026), with made-up data. Each one's `TESTED.md` says what was run, what was found and fixed, and what has not been run.
 
 | Template | For |
 |---|---|

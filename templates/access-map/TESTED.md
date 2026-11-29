@@ -4,12 +4,11 @@
 
 **Current state:** draft
 
-**Decision and date:** NOT RUN. Written 2026-11-29 against `capabilities.json` (read from glassy
-v2.67.4); no agent or human has built it in a Glassy yet. The board's script was run outside
-Glassy with made-up data, and the page was looked at in headless Chrome (see "Board script run");
-that is not a run in a Glassy.
+**Decision and date:** AGENT RUN, PASS WITH NOTES, 2026-11-29: run end to end by an agent on a
+test Glassy (Glassy 2.67.4) with made-up data; the findings were fixed (see the studio run below).
+Not yet used by a person on their own data.
 
-**Blockers:** none; the open questions below need a run on a test Glassy.
+**Blockers:** none. Next: a person tries it with their own information.
 
 ## Product and environment
 
@@ -138,8 +137,14 @@ compare the board with the expected flags above, and answer open questions 1 and
 
 ## Fixed after the independent review, 2026-11-29
 
-M-01 the continuity drill has a line to check "Could lock you out"; M-02 Glassy is among the continuity file's key rows; M-03 README says the continuity board shows backup labels; M-04 no security advice in step 4; M-05 open question 3 updated. Across the library: the place is checked in the write's result, not the read-back; placeholders in square brackets and a blank line between field lines in TEMPLATE.md; every calendar `start_at` named as a local date. Each board was run again in Node, empty and filled from `example.md` with today fixed at 2026-11-29, without errors; the reviewer had matched each output to its example, and the renewals board (the only one whose logic changed) was matched again line by line. Still NOT RUN in a Glassy.
+M-01 the continuity drill has a line to check "Could lock you out"; M-02 Glassy is among the continuity file's key rows; M-03 README says the continuity board shows backup labels; M-04 no security advice in step 4; M-05 open question 3 updated. Across the library: the place is checked in the write's result, not the read-back; placeholders in square brackets and a blank line between field lines in TEMPLATE.md; every calendar `start_at` named as a local date. Each board was run again in Node, empty and filled from `example.md` with today fixed at 2026-11-29, without errors; the reviewer had matched each output to its example, and the renewals board (the only one whose logic changed) was matched again line by line. Not yet run in a Glassy at that point; see the studio run below.
 
 ## Board pictures, 2026-11-29
 
 The board, filled with the made-up data from `example.md`, was rendered in Chrome from a local file at 1280 px and 390 px wide and looked at; the pictures are in `assets/templates/` with checksums in `assets/MANIFEST.json`. This is the page on its own, not inside a Glassy canvas frame.
+
+## Studio run, 2026-11-29 (Glassy 2.67.4, a test Glassy, agent "Claude", made-up data, cleaned up after)
+
+**PASS WITH NOTES.** Run end to end from `prompt.md` with the data in `example.md`. Every write said `place: "shared"` (or `"own"` where the prompt asks), every board was accepted as a canvas with no warnings, every read-back matched what was sent, and every calendar step went proposal, confirm, then `glassy_get_schedule` read-back. The person's answers to Decisions questions cannot be played by an agent, so each review request was created, checked and withdrawn.
+
+Fixed after the run: no change needed.

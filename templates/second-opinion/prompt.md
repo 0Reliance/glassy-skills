@@ -131,7 +131,7 @@ is about. When I am away, ask one question per pass, never one per item: a free 
 holds at most 10 waiting questions. Put everything else for that pass in the question's `context`.
 - **Reading the second opinion.** After you write or add to one, ask once:
   `question: "Is anything here wrong, missing, or not from your notes?"`,
-  `choices: ["looks right", "needs changes"]`, with `choice_notes` saying that "needs changes"
+  `choices: ["looks right", "needs changes"]`, `requiresComment: []`, with `choice_notes` saying that "needs changes"
   means I will tell you what in chat. Do not call it finished until I answer.
 - **Anything about another person.** If the plan or a source names someone, ask before writing
   their name; offer to write their role instead. Write what the source says, not opinions about

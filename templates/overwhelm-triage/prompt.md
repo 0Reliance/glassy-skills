@@ -99,7 +99,7 @@ answer. Ask before any of these:
 - **Using a suggested sort.** In chat, or when I am away, `glassy_request_review` with
   `question: "Use this sort?"`,
   `linked_type: "note"`, `linked_id` the Triage list, `context` listing by name every suggested
-  drop and every someone else's thing, `choices: ["use it", "use it, but drop nothing", "I'll change it"]`
+  drop and every someone else's thing, `choices: ["use it", "use it, but drop nothing", "I'll change it"]`, `requiresComment: []`
   and `choice_notes`: "use it" moves everything as shown, including the drops and the someone
   else's things named; "use it, but drop nothing" moves the rest and puts the drops in Can wait;
   "I'll change it" moves nothing and asks you to say what to change. Apply exactly what I write,

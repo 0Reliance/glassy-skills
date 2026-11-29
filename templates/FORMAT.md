@@ -47,6 +47,10 @@ notes for search by meaning until a reindex runs, so templates do not use it as 
 - Calendar events take no tags. A test run tracks the events it made by id.
 - `glassy_recall` needs a `query`, even with `scope: "mine"`. Name what you are looking for, for
   example the template's name.
+- `glassy_request_review` makes any choice with "change", "reject" or "revise" in it need a typed
+  comment, by default. Pass `requiresComment: []` unless the person must explain.
+- A [[link]] to a saved page (bookmark) never resolves, and a link written before its target note
+  existed stays unresolved until the note holding it is sent again.
 
 ## What every template must show
 
