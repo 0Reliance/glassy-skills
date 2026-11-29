@@ -16,5 +16,9 @@ Choose a kit only after checking its stated goal, environment, time, permissions
 - [Group admin](group-admin/README.md) — People setup, check-ins, assignments, and shared screens
 - [Content creator](content-creator/README.md) — idea, draft, review, and deliberate publication
 - [Cloud and home](cloud-and-home/README.md) — capability preflight, selective sync, and publish decisions across instances
+- [Ready for anything](ready-for-anything/README.md) — keep going if you, your phone, an account or your AI tool is out of reach
+- [Taking control of the paperwork](paperwork-and-rights/README.md) — letters, bills, renewals and disputes, in order and on the record
+- [Starting something new](starting-something-new/README.md) — a new job, course, role or place, found on purpose
+- [Steady when overwhelmed](steady-when-overwhelmed/README.md) — a short list for today, a forgiving way back, and a second look before big steps
 
 A kit's “first proof” is the smallest combined artifact that shows the pieces worked together. It is not a testimonial or a completed evaluation.

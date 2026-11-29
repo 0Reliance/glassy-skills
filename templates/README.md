@@ -21,6 +21,13 @@ Ready structures you keep in your Glassy: notes, a document and usually a board,
 | [Return path](return-path/README.md) | You have been away from your own admin and projects for a while, and coming back feels like a wall. |
 | [Second opinion](second-opinion/README.md) | You are about to take a big step (a move, a purchase, a job change, a commitment) and you want to see the strongest honest case against your plan, from your own notes and sources, before you commit. |
 
+## Kits that bundle them
+
+- [Ready for anything](../kits/ready-for-anything/README.md): access map, continuity file, AI provider switch, renewals watch.
+- [Taking control of the paperwork](../kits/paperwork-and-rights/README.md): paperwork inbox, renewals watch, paper trail, decision journal.
+- [Starting something new](../kits/starting-something-new/README.md): first 90 days, learn-anything map, career evidence locker, interview story bank.
+- [Steady when overwhelmed](../kits/steady-when-overwhelmed/README.md): overwhelm triage, return path, second opinion, decision journal.
+
 ## Wherever you run Glassy
 
 Each template works the same on our cloud and on a Glassy you run, on any computer or phone, with
