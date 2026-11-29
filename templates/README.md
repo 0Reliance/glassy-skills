@@ -13,4 +13,10 @@ Ready structures you keep in your Glassy: notes, a document and usually a board,
 | [Paper trail](paper-trail/README.md) | You have a problem with an organisation that is not being sorted, and you want a record that shows exactly what was said, promised and done, so you are taken seriously. |
 | [Paperwork inbox](paperwork-inbox/README.md) | Letters, bills, notices and forms are piling up, and not knowing what is in them, or what is due, has become a weight. |
 
+## Wherever you run Glassy
+
+Each template works the same on our cloud and on a Glassy you run, on any computer or phone, with
+any agent that connects to Glassy, or with no agent at all. If you keep two Glassys in sync, set a
+template up on one and let sync bring it to the other. Details: [Where it runs](FORMAT.md#where-it-runs-every-template-every-place).
+
 How a template is put together, and how it gets into your Glassy: [FORMAT.md](FORMAT.md).

@@ -96,6 +96,10 @@ use `glassy_request_review`, with `linked_type` and `linked_id` set to the item 
   event", "no event"]`. Only after my yes, call it again with the same values and `confirm: true`.
   If several items need one in the same pass, ask which ones first, then show one proposal per item
   I chose.
+  When I am away and several items need one, send a single `glassy_request_review` for the whole
+  pass that lists every proposed date and title in `context`, with choices `["add all", "none",
+  "I'll pick in chat"]`, never one question per item: a free cloud account holds at most 10
+  waiting questions.
 - **Anything about another person.** If a piece of paper is addressed to someone else, or names
   someone, ask before writing their name or anything about them; offer to write it without the
   name.

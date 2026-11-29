@@ -48,3 +48,30 @@ notes for search by meaning until a reindex runs, so templates do not use it as 
 5. **Without AI:** the by-hand route always works.
 6. **After a week:** the one check that shows it is working.
 7. **Not advice:** for anything touching health, money or law, it organises the person's own information and questions for a professional.
+
+## Where it runs (every template, every place)
+
+Templates are written once and work wherever Glassy does. Every template must hold to these, and
+its `prompt.md` must follow them:
+
+- **Our cloud and a Glassy you run, the same way.** A step that needs a Glassy you run (sharing
+  with another person, the activity log, uploading a picture) is marked in "Works with", and the
+  template still works without it.
+- **A free cloud account:** at most 2 agent keys, 100 agent calls an hour, 10 questions waiting
+  in Decisions and 15 new ones an hour (`glassy/shared/agentPolicy.json`). So an agent asks in
+  chat when the person is there, and when they are away it asks **one question per pass**, never
+  one per item.
+- **Two Glassys kept in sync** (Cloud Sync, or the Zero Reliance Pair). Notes, documents, boards,
+  calendar events, an agent's own memories and its questions travel; keys, notices, reminders,
+  public status and plan limits stay on each Glassy. So: set a template up on one Glassy and let
+  sync carry it (wait a minute, then check before creating anything on the other); give the agent
+  the same name on both; let one Glassy keep each board up to date, because when both change the
+  same item, the newest change wins.
+- **A Glassy with several people.** Everything is private to the person unless they share it. An
+  agent reads and quotes only what belongs to the person it works for.
+- **Any computer or phone.** No step depends on an operating system: no file paths, shell
+  commands or keyboard shortcuts in person-facing text. Boards fit a phone screen
+  (`<meta name="viewport">` and a narrow-screen layout).
+- **Any agent that connects to Glassy.** No step depends on one AI company. How each app
+  connects: https://docs.glassy.fyi/02-core-features/integrations/mcp-server/ . The template works
+  with no agent at all.

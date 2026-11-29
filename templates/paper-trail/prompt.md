@@ -135,6 +135,10 @@ use `glassy_request_review`, with `linked_type` and `linked_id` set to the item 
   deadline and `note_id` the contact note. Show me the proposed date and title, in chat or in the
   review request's `context` with choices such as `["add event", "no event"]`. Only after my yes,
   call it again with the same values and `confirm: true`.
+  When I am away and several items need one, send a single `glassy_request_review` for the whole
+  pass that lists every proposed date and title in `context`, with choices `["add all", "none",
+  "I'll pick in chat"]`, never one question per item: a free cloud account holds at most 10
+  waiting questions.
 - **Sharing or publishing** any part of the paper trail. Never set `is_public`.
 - **Deleting or archiving** a note, a document, a draft or the board. Prefer archiving
   (`archived: true`) to deleting, and only when I ask. When a problem is closed, ask whether to
