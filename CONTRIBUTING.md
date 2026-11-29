@@ -58,3 +58,7 @@ python3 scripts/check_repo.py
 ## Review boundary
 
 A maintainer reviews the card, its evidence, and the public surface before publication. Contributions do not publish automatically. Public creation, publication, and external submissions require the owner’s explicit approval.
+
+## Licence
+
+By contributing you agree that your contribution is shared under the repository's [MIT licence](LICENSE). Pictures follow [assets/LICENSE.md](assets/LICENSE.md).

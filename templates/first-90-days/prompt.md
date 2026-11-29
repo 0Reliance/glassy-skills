@@ -35,7 +35,7 @@ stage I am in, what this week is for, what I have promised and what I still want
 - My tags, with `glassy_get_tags`, to reuse `first-90-days`, `first-90-days-conversation` and
   `first-90-days-board` if I already have them, instead of making near duplicates.
 - The document, with `glassy_read_document`, by the id you saved (`glassy_recall` with
-  `scope: "mine"`), or found by its title "First 90 days: ..." with `glassy_list_documents`
+  `scope: "mine"`, `query: "first 90 days"`), or found by its title "First 90 days: ..." with `glassy_list_documents`
   (which has no tag filter and returns at most 100, with no paging; if 100 come back and the
   document is not among them, ask me for its title or link).
 - My conversation notes, with `glassy_list_notes` (`tag: "first-90-days-conversation"`) and

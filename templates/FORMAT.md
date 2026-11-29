@@ -45,6 +45,8 @@ notes for search by meaning until a reindex runs, so templates do not use it as 
 - The place (`place: "shared"`) is in the result of the create or update call. Reads do not
   return it, so a prompt checks it there.
 - Calendar events take no tags. A test run tracks the events it made by id.
+- `glassy_recall` needs a `query`, even with `scope: "mine"`. Name what you are looking for, for
+  example the template's name.
 
 ## What every template must show
 

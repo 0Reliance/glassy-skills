@@ -27,7 +27,7 @@ the money goes or the date passes.
   line is already there before you propose one.
 - A renewal letter or other note of mine only if I point you to it; read only that one, with
   `glassy_read_note`.
-- Your own memories, with `glassy_recall` (`scope: "mine"`), for the ids below.
+- Your own memories, with `glassy_recall` (`scope: "mine"`, `query: "renewals watch"`), for the ids below.
 - Nothing else of mine.
 
 ## What you may write, and where

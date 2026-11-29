@@ -42,7 +42,7 @@ else, and never read another person's agents' memories.
 - **My agents' work since that date:** session notes with `glassy_list_notes`
   (`tag: "digest"`), and the notes and documents above that `glassy_read_note` or
   `glassy_read_document` shows an agent wrote. Do not read memories, other than your own with
-  `glassy_recall` (`scope: "mine"`).
+  `glassy_recall` (`scope: "mine"`, `query: "return path"`).
 - **Questions in Decisions:** the ones you asked me yourself. Find their ids in your own memories
   with `glassy_recall` (`scope: "mine"`, `query: "review request"`), and check each with
   `glassy_get_review`; list only those whose `status` is `open`. You cannot see other agents'
@@ -51,7 +51,7 @@ else, and never read another person's agents' memories.
 - **Calendar:** `glassy_get_schedule` with `from` today and `to` the end of the day two weeks from
   today, both in my local date and time. Nothing before today.
 - **Things I tagged as waiting:** `glassy_list_notes` (`tag`: my waiting tag), and documents from
-  `glassy_list_documents` that carry that tag, if their tags are shown.
+  `glassy_list_documents` that carry that tag,.
 - Leave out the board, this template's own documents, and anything with a tag or in a folder the
   document says to leave off the page.
 

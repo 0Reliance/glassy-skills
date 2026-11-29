@@ -10,6 +10,7 @@ Start with what you want to finish. Leave with something you can check.</p>
 
 <p align="center">
   <a href="START-HERE.md">Start here</a> ·
+  <a href="templates/README.md">14 self-reliance templates</a> ·
   <a href="INDEX.md">Browse 40 workflows</a> ·
   <a href="docs/showcase.md">See real examples</a> ·
   <a href="docs/with-an-agent.md">Use with an agent</a>
@@ -33,6 +34,27 @@ This is not a tour of buttons. Each workflow begins with a real situation and en
 - “My household or team needs one shared picture.”
 
 Most workflows start without AI. When an agent helps, the workflow says exactly what it may do and what you still decide.
+
+## Templates for steadier days
+
+Fourteen ready structures you keep in your own Glassy: a note or document, a board that shows the
+current picture, a filled example, and the prompt your agent uses to set it up. They help you get
+on top of your own life admin and work, on your terms. The agent never acts as you, asks before it
+adds anything to your calendar, and never stores a password or an account number.
+
+![A Glassy board titled Renewals: next 60 days, filled with made-up example data](assets/templates/renewals-watch.webp)
+
+*Renewals watch, with made-up example data: what renews or runs out in the next 60 days, soonest first.*
+
+| When you want to… | Templates | Kit |
+|---|---|---|
+| Steady yourself | [Overwhelm triage](templates/overwhelm-triage/README.md) · [Return path](templates/return-path/README.md) · [Second opinion](templates/second-opinion/README.md) · [Decision journal](templates/decision-journal/README.md) | [Steady when overwhelmed](kits/steady-when-overwhelmed/README.md) |
+| Take control of the paperwork | [Paperwork inbox](templates/paperwork-inbox/README.md) · [Paper trail](templates/paper-trail/README.md) · [Renewals watch](templates/renewals-watch/README.md) · [Access map](templates/access-map/README.md) | [Paperwork and rights](kits/paperwork-and-rights/README.md) |
+| Grow at work or in something new | [Career evidence locker](templates/career-evidence-locker/README.md) · [Interview story bank](templates/interview-story-bank/README.md) · [First 90 days](templates/first-90-days/README.md) · [Learn anything map](templates/learn-anything-map/README.md) | [Starting something new](kits/starting-something-new/README.md) |
+| Be ready for anything | [Continuity file](templates/continuity-file/README.md) · [AI provider switch](templates/ai-provider-switch/README.md) | [Ready for anything](kits/ready-for-anything/README.md) |
+
+They work the same on the Glassy cloud, a self-hosted Glassy and the Zero Reliance Pair.
+[All templates and how they are built →](templates/README.md)
 
 ## Choose by what you need
 
@@ -107,8 +129,10 @@ The workflow keeps you in charge of publication, deletion, spending, shared stat
 
 | Collection | What it gives you |
 |---|---|
+| **[14 self-reliance templates](templates/README.md)** | Notes, a board, a filled example and an agent prompt for one part of your life admin or work |
 | **[40 workflows](INDEX.md)** | Complete loops for knowledge, projects, content, learning, People, decisions, and agents |
-| **[10 context kits](kits/README.md)** | A small ordered route for a current situation |
+| **[14 context kits](kits/README.md)** | A small ordered route for a current situation, including four that bundle the templates |
+| **[Agent skills](agent-skills/README.md)** | Skills an agent installs, with an install guide for each kind of agent |
 | **[14 universal helpers](helpers/README.md)** | Reusable steps such as capability checks, evidence, memory hygiene, and cleanup |
 | **[31 integrations](integrations/README.md)** | Supported connections, their direction, prerequisites, and limits |
 | **Agent prompts and evidence** | Every card carries an exact `prompt.md` and a `TESTED.md` record |
@@ -152,11 +176,15 @@ No real personal data, account chips, API keys, private notes, or internal infra
 ## Glassy
 
 - [Start for Free](https://app.glassy.fyi/register)
-- [Learn Glassy](https://learn.glassy.fyi)
+- [glassy.fyi](https://glassy.fyi): what Glassy is, and where to get it
+- [Learn Glassy](https://learn.glassy.fyi): guided lessons and short films
 - [Documentation](https://docs.glassy.fyi)
+- [Films on YouTube](https://www.youtube.com/@ZeroReliance)
+- [Self-host Glassy](https://github.com/0Reliance/glassy-selfhost): run it on your own machine
+- [Glassy Companion](https://github.com/0Reliance/glassy-companion): the browser extension for saving pages
 
 ---
 
 <p align="center"><em>Keep it Glassy.</em></p>
 
-<p align="center"><sub>Copyright © 2026 0Reliance. Preview repository; see <a href="LICENSE">LICENSE</a>.</sub></p>
+<p align="center"><sub>Copyright © 2026 0Reliance. Text and code under the <a href="LICENSE">MIT licence</a>; the Glassy name, wordmark and media are not covered (see <a href="assets/LICENSE.md">assets/LICENSE.md</a>).</sub></p>

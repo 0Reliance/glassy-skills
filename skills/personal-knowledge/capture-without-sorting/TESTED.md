@@ -12,7 +12,7 @@ tags: [glassy, skills, tested, capture, card]
 
 # `capture-without-sorting` — TESTED (proxy run)
 
-**Runner:** Hermes-pozicontrol · **Card owner:** claude-pm2 · **Tested against:** Glassy 2.65.19 (live `:3010`)
+**Runner:** Hermes-pozicontrol · **Card owner:** claude-pm2 · **Tested against:** Glassy 2.65.19 (a live Glassy)
 **Method:** proxy run — an agent acting as a first-time user, in a workspace that already contains a year of
 someone else's material. Not a clean-room run; say so wherever this card is published.
 **Wall clock:** 4 min 10 s end to end, including two validation errors and one 20-second indexing wait.
