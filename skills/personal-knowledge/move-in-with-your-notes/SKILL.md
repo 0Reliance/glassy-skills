@@ -31,11 +31,11 @@ If you are saving new material as it happens, use **capture-without-sorting** in
 
 Cloud or self-host. **No agent and no AI is needed** for the base loop. Four sources are supported and they have different prerequisites, so the route table decides which one you use.
 
-## Surfaces
+## Where in Glassy
 
 Settings → Connections & data → Import & export · Notes · Keep · Vault Browser · Search
 
-## Choose your route
+## Choose your way
 
 | If this is true now | Use this path |
 |---|---|
@@ -71,7 +71,7 @@ Settings → Connections & data → Import & export · Notes · Keep · Vault Br
 7. **Write the move record.** Make a note titled "Moved in — <date>" listing the route you used, how many arrived, how many failed, and where the original copy still lives. *Artifact: the move record.*
 8. **Decide what stays where.** If you use Obsidian, it remains the place your vault lives; Glassy holds an indexed view of it plus anything you deliberately copied. If you use both for editing, pick one as the source of truth per note before you start changing text in both. *Artifact: a stated source of truth per source.*
 
-## Artifacts
+## You end with
 
 The imported notes with tags and dates preserved · the source copy you took before touching anything · the move record (route, counts, failures, where the original lives) · three spot-checked notes · one note found by description rather than title.
 

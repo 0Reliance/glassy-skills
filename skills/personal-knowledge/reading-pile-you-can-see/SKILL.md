@@ -31,11 +31,11 @@ If you are saving new material as it happens, use **capture-without-sorting** in
 
 Cloud or self-host. **No agent and no AI is needed** for the base loop. Two things make the pile visible: Keep's collections and filters, and the archive and star states on each saved item. AI Tag is optional and only available if a model is configured.
 
-## Surfaces
+## Where in Glassy
 
 Keep (collections, filters, reader view) · Following (feeds and Public Windows) · Tags · Search · Archive
 
-## Choose your route
+## Choose your way
 
 | If this is true now | Use this path |
 |---|---|
@@ -65,7 +65,7 @@ Keep (collections, filters, reader view) · Following (feeds and Public Windows)
 8. **Close the loop on the pile.** Move the item you finished out of `reading` into a `done` collection, or leave it starred and delete it from `reading`. Update the next-three note: promote the fourth item and say why it made the cut. *Artifact: a next-three note that is still true.*
 9. **Check by looking.** Open Keep and read the pile the way a stranger would: what is waiting, what is done, what is next. A state you cannot see in the interface is not a state. *Artifact: a pile you can describe in one sentence.*
 
-## Artifacts
+## You end with
 
 The `reading` collection holding the pile · visible states (star, archive, and optionally a `done` collection) · a "Reading — next three" note with three items and a reason line each · one written line about what you got from the first item you read · a count you stated out loud.
 

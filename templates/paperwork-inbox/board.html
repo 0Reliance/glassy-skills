@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paperwork inbox</title>
+<style>
+  :root { --ink:#1f2328; --soft:#59636e; --line:#d8dee4; --card:#ffffff; --page:#f6f8fa;
+          --late:#9a3412; --late-bg:#fff4ed; --sort:#6639ba; --sort-bg:#f6f2ff; }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink:#e6edf3; --soft:#9198a1; --line:#30363d; --card:#161b22; --page:#0d1117;
+            --late:#fdba74; --late-bg:#2d1a0e; --sort:#c4a8ff; --sort-bg:#1f1830; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; padding:24px; font:15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; color:var(--ink); background:var(--page); }
+  h1 { font-size:22px; margin:0 0 4px; }
+  .lede { color:var(--soft); margin:0 0 16px; }
+  .status { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:10px 14px; margin:0 0 16px; }
+  .status.clear { border-color:#1a7f37; }
+  .cols { display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:16px; }
+  section { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px 16px; }
+  section.sort { background:var(--sort-bg); border-color:var(--sort); }
+  section.sort h2 { color:var(--sort); }
+  h2 { font-size:15px; margin:0 0 10px; }
+  ul { list-style:none; margin:0; padding:0; }
+  li { padding:8px 0; border-top:1px solid var(--line); }
+  li:first-child { border-top:0; }
+  li.late { background:var(--late-bg); margin:0 -8px; padding:8px; border-radius:6px; }
+  li.late .when { color:var(--late); font-weight:600; }
+  a { color:inherit; font-weight:600; text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  .when { display:block; color:var(--soft); font-size:13px; }
+  .empty { color:var(--soft); font-size:14px; }
+  .start { background:var(--card); border:1px dashed var(--line); border-radius:10px; padding:16px; }
+  .start ol { margin:8px 0 0; padding-left:20px; }
+  .foot { color:var(--soft); font-size:12px; margin-top:16px; }
+</style>
+</head>
+<body>
+<h1>Paperwork inbox</h1>
+<p class="lede">Every letter, bill, notice and form, in one of three piles.</p>
+<div id="board"></div>
+<p class="foot" id="foot"></p>
+
+<script>
+  // One line per note tagged paperwork-inbox that is not done. Your agent rewrites this list
+  // when you add, sort or finish a piece of paper. Never put an account, card or ID number here.
+  // id: the note id. title: "<Sender>: <what it is>". pile: "act", "file" or "waiting".
+  // proposed: true until you have confirmed the pile and the deadline.
+  // deadline: the sender's deadline. by: the date you set for your next step. chase: the date
+  // you will chase a waiting item. Each is YYYY-MM-DD or "". next: the next step, in a few words.
+  const updated = "";
+  const doneCount = 0;
+  const entries = [
+    // { id: "NOTE_ID", title: "Northfield Water: bill", pile: "act", proposed: false,
+    //   deadline: "2026-12-07", by: "2026-12-04", chase: "", next: "Pay online" },
+  ];
+
+  const board = document.getElementById("board");
+  const now = new Date();
+  const today = now.getFullYear() + "-" + String(now.getMonth() + 1).padStart(2, "0") + "-" +
+                String(now.getDate()).padStart(2, "0");
+
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[c]));
+  }
+
+  function daysFrom(date) {
+    return Math.round((Date.parse(date) - Date.parse(today)) / 86400000);
+  }
+
+  function dueLabel(date, word) {
+    if (!date) return "";
+    const d = daysFrom(date);
+    if (d < 0) return word + " was " + date + " (" + (-d) + (d === -1 ? " day" : " days") + " ago)";
+    if (d === 0) return word + " is today";
+    return word + " " + date + " (in " + d + (d === 1 ? " day" : " days") + ")";
+  }
+
+  function item(e, label, late) {
+    return '<li' + (late ? ' class="late"' : '') + '><a href="/#/notes/' + encodeURIComponent(e.id) + '">' +
+           esc(e.title) + '</a>' + (label ? '<span class="when">' + esc(label) + '</span>' : '') + '</li>';
+  }
+
+  function column(cls, heading, items, emptyText) {
+    return '<section class="' + cls + '"><h2>' + heading + ' (' + items.length + ')</h2>' +
+           (items.length ? '<ul>' + items.join("") + '</ul>' : '<p class="empty">' + emptyText + '</p>') +
+           '</section>';
+  }
+
+  function firstDate(e) {
+    return [e.deadline, e.by].filter(Boolean).sort()[0] || "9999";
+  }
+
+  function byDate(field) {
+    return (a, b) => (a[field] || "9999").localeCompare(b[field] || "9999");
+  }
+
+  if (!entries.length && !doneCount) {
+    board.innerHTML =
+      '<div class="start"><strong>Nothing here yet.</strong>' +
+      '<ol><li>Take one piece of paper from the pile. Write a note: who it is from, what it asks, any deadline, and what you will do.</li>' +
+      '<li>Give it a pile: act, file, or waiting on someone. Tag the note <code>paperwork-inbox</code>.</li>' +
+      '<li>Ask your agent to update this board. Then the next piece, or stop there for today.</li></ol></div>';
+  } else {
+    const toSort = entries.filter(e => e.proposed)
+      .map(e => item(e, "Proposed: " + e.pile + (e.deadline ? ", deadline " + e.deadline : ""), false));
+    const sorted = entries.filter(e => !e.proposed);
+    const act = sorted.filter(e => e.pile === "act")
+      .sort((a, b) => firstDate(a).localeCompare(firstDate(b))).map(e => {
+        const late = (e.deadline && daysFrom(e.deadline) < 0) || (e.by && daysFrom(e.by) < 0);
+        const parts = [e.next ? "Next: " + e.next + (e.by ? ", by " + e.by : "") : "No next step yet",
+                       dueLabel(e.deadline, "Deadline")].filter(Boolean);
+        return item(e, parts.join(". "), late);
+      });
+    const waiting = sorted.filter(e => e.pile === "waiting").sort(byDate("chase")).map(e => {
+      const late = e.chase && daysFrom(e.chase) < 0;
+      return item(e, e.chase ? dueLabel(e.chase, "Chase") : "No chase date yet", late);
+    });
+    const filed = sorted.filter(e => e.pile === "file").map(e => item(e, e.next ? e.next : "To put away", false));
+
+    const actMissing = sorted.filter(e => e.pile === "act" && (!e.next || !e.by)).length;
+    const waitMissing = sorted.filter(e => e.pile === "waiting" && !e.chase).length;
+    const clear = !toSort.length && !actMissing && !waitMissing;
+    const status = clear
+      ? '<div class="status clear"><strong>Board clear.</strong> Every act item has a next step and a date, and every waiting item has a chase date.</div>'
+      : '<div class="status"><strong>For the weekly pass:</strong> ' +
+        [toSort.length ? toSort.length + " to sort" : "",
+         actMissing ? actMissing + " act item(s) without a next step or date" : "",
+         waitMissing ? waitMissing + " waiting item(s) without a chase date" : ""].filter(Boolean).join(", ") +
+        '.</div>';
+
+    board.innerHTML = status + '<div class="cols">' +
+      column("sort", "To sort", toSort, "Nothing to sort.") +
+      column("", "Act", act, "Nothing to act on.") +
+      column("", "Waiting on someone", waiting, "Not waiting on anyone.") +
+      column("", "File", filed, "Nothing to put away.") +
+      '</div>';
+  }
+
+  document.getElementById("foot").textContent =
+    (doneCount ? doneCount + " done and not shown. " : "") +
+    "Dates are checked against today each time you open this board." +
+    (updated ? " List last updated " + updated + "; paper added since then shows after the next update." : "");
+</script>
+</body>
+</html>

@@ -2,7 +2,7 @@
   "schema": "glassy-skills.catalog/v1",
   "audience": "public preview and agent discovery",
   "publication": "Preview library. Contains drafts; status is not evidence of a successful run.",
-  "card_count": 39,
+  "card_count": 40,
   "cards": [
     {
       "name": "capture-to-lesson",
@@ -478,6 +478,35 @@
       "last_verified": "2026-11-27",
       "prompt": "skills/meetings-decisions/run-a-decision-queue/prompt.md",
       "evidence": "skills/meetings-decisions/run-a-decision-queue/TESTED.md"
+    },
+    {
+      "name": "bring-questions-keep-answers",
+      "description": "Get ready for a doctor's or other health appointment by collecting your questions and what has changed into one document, then write down what was said next to each question while it is fresh. Use when you have an appointment coming up, when you keep forgetting your questions once you are in the room, or when you came out of an appointment unsure what you were told to do. Not for keeping a full health record or tracking symptoms day to day.",
+      "promise": "You walk into the appointment with your most important questions at the top of one page, and you walk out with what was said written next to each question and a short list of what to do next.",
+      "path": "skills/personal-knowledge/bring-questions-keep-answers/SKILL.md",
+      "family": "personal-knowledge",
+      "status": "draft",
+      "works_with": [
+        "cloud",
+        "self-host"
+      ],
+      "requires": [
+        "agent-optional"
+      ],
+      "capabilities": [
+        "documents",
+        "notes",
+        "search",
+        "calendar",
+        "review"
+      ],
+      "time_minutes": 15,
+      "risk": "medium",
+      "owner": "Glassy contributors",
+      "reviewer": "unassigned",
+      "last_verified": "2026-11-28",
+      "prompt": "skills/personal-knowledge/bring-questions-keep-answers/prompt.md",
+      "evidence": "skills/personal-knowledge/bring-questions-keep-answers/TESTED.md"
     },
     {
       "name": "capture-without-sorting",

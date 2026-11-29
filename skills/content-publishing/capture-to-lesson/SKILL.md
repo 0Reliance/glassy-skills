@@ -23,9 +23,9 @@ metadata:
 
 **Works with** — our cloud, your machine, or your own server. **No agent or AI is needed.** Recording is optional: a lesson made entirely of text is complete. Captions for media can be written by hand or produced from a transcript on your own machine; no external service is assumed, and no account anywhere is required.
 
-**Surfaces** — Documents · Notes · Voice Studio · Search · your own files on disk
+**Where in Glassy** — Documents · Notes · Voice Studio · Search · your own files on disk
 
-## Choose your route
+## Choose your way
 
 | If this is true now | Use this path |
 |---|---|
@@ -61,7 +61,7 @@ metadata:
 11. **Fix the lesson, not the person.** Close each gap where they stopped, in the steps.
 12. **Read the lesson back as the learner will.** Open the saved lesson and follow it top to bottom with nothing else on the page. A step that depends on something you know and they do not shows up here. *Artifact: a lesson with the gaps closed, read back once.*
 
-## Artifacts
+## You end with
 
 One lesson sentence · an ordered step list · written steps in three lines each · a prerequisites list · one media line per item marked real or planned · redacted media · one caption per media item · a text version of any recording · a provenance line · one test with its stuck points · the lesson with its gaps closed, read back once.
 

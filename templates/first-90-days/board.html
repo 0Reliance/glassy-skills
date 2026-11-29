@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>First 90 days</title>
+<style>
+  :root { --ink:#1f2328; --soft:#59636e; --line:#d8dee4; --card:#ffffff; --page:#f6f8fa; --calm:#1f5f8b; --calm-bg:#eef5fb; --due:#9a3412; }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink:#e6edf3; --soft:#9198a1; --line:#30363d; --card:#161b22; --page:#0d1117; --calm:#8cc4f0; --calm-bg:#0f1f2d; --due:#fdba74; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; padding:24px; font:15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; color:var(--ink); background:var(--page); }
+  @media (max-width: 480px) { body { padding:14px; } }
+  h1 { font-size:22px; margin:0 0 4px; }
+  .lede { color:var(--soft); margin:0 0 20px; }
+  .cols { display:grid; grid-template-columns:repeat(auto-fit, minmax(240px, 1fr)); gap:16px; }
+  section { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px 16px; }
+  section.where { background:var(--calm-bg); border-color:var(--calm); }
+  h2 { font-size:15px; margin:0 0 10px; }
+  section.where h2 { color:var(--calm); }
+  .day { font-size:28px; font-weight:700; line-height:1.2; margin:0; }
+  .stage { font-weight:600; margin:6px 0 2px; }
+  .bar { display:flex; gap:4px; margin:12px 0 6px; }
+  .bar span { flex:1; height:8px; border-radius:4px; background:var(--line); }
+  .bar span.on { background:var(--calm); }
+  ul, ol { margin:0; padding:0; }
+  ul { list-style:none; }
+  ol { padding-left:20px; }
+  li { padding:7px 0; border-top:1px solid var(--line); }
+  li:first-child { border-top:0; }
+  ol li { border-top:0; padding:4px 0; }
+  .when { display:block; color:var(--soft); font-size:13px; }
+  .when.due { color:var(--due); }
+  .empty, .soft { color:var(--soft); font-size:14px; margin:0; }
+  .start { background:var(--card); border:1px dashed var(--line); border-radius:10px; padding:16px; }
+  .start ol { margin:8px 0 0; }
+  a { color:inherit; font-weight:600; }
+  .foot { color:var(--soft); font-size:12px; margin-top:16px; }
+</style>
+</head>
+<body>
+<h1>First 90 days</h1>
+<p class="lede" id="lede">Where you are, what this week is for, and what is still open.</p>
+<div id="board"></div>
+<p class="foot" id="foot"></p>
+
+<script>
+  // Your agent rewrites the lines below from the document "First 90 days: ..." (tag first-90-days)
+  // and the conversation notes (tag first-90-days-conversation).
+  // start: day 1 (YYYY-MM-DD). name: the new start in a few words. docId: the document's id.
+  // weekOf: the date under "Week of" (YYYY-MM-DD). focuses: this week's three focuses.
+  // promises: every "open:" line under "What I promised" in the conversation notes.
+  //   by: YYYY-MM-DD or "". noteId: the conversation note it comes from.
+  // questions: every "open:" line under "Questions to ask" in the document.
+  const updated = "";
+  const start = "";
+  const name = "";
+  const docId = "";
+  const weekOf = "";
+  const focuses = [
+    // "Label the tool shelves",
+  ];
+  const promises = [
+    // { text: "Send the safety checklist", to: "the long-time volunteer", by: "2026-11-28", noteId: "NOTE_ID" },
+  ];
+  const questions = [
+    // { text: "How are unfinished repairs followed up?", ask: "the coordinator" },
+  ];
+
+  const STAGES = [
+    { n: 1, from: 1,  to: 14, label: "Listen and learn" },
+    { n: 2, from: 15, to: 45, label: "First contributions" },
+    { n: 3, from: 46, to: 90, label: "Own something" },
+  ];
+
+  const board = document.getElementById("board");
+  const d = new Date();
+  const todayLocal = new Date(d.getFullYear(), d.getMonth(), d.getDate());
+  const now = ymd(todayLocal);
+
+  function ymd(x) {
+    return x.getFullYear() + "-" + String(x.getMonth() + 1).padStart(2, "0") + "-" + String(x.getDate()).padStart(2, "0");
+  }
+  function parse(s) {
+    const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(s || "");
+    return m ? new Date(+m[1], +m[2] - 1, +m[3]) : null;
+  }
+  function addDays(x, n) { return new Date(x.getFullYear(), x.getMonth(), x.getDate() + n); }
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[c]));
+  }
+  function section(cls, heading, body) {
+    return '<section class="' + cls + '"><h2>' + heading + '</h2>' + body + '</section>';
+  }
+
+  const startDate = parse(start);
+  const docLink = docId
+    ? '<a href="/#/documents/' + encodeURIComponent(docId) + '">Open the document</a>'
+    : 'Open the document "First 90 days"';
+
+  if (name) document.getElementById("lede").textContent = name;
+
+  if (!startDate) {
+    board.innerHTML =
+      '<div class="start"><strong>Nothing here yet.</strong>' +
+      '<ol><li>Write down day 1: the date you started, or will start.</li>' +
+      '<li>List a few people to meet (by role) and a few questions to ask.</li>' +
+      '<li>Choose up to three focuses for this week.</li>' +
+      '<li>Ask your agent to update this board, or keep the document by hand.</li></ol></div>';
+  } else {
+    // Day 1 is the start date. Counted in whole local days.
+    const day = Math.round((todayLocal - startDate) / 86400000) + 1;
+    let where;
+    if (day < 1) {
+      where = '<p class="day">Starts in ' + (1 - day) + (1 - day === 1 ? ' day' : ' days') + '</p>' +
+              '<p class="soft">Day 1 is ' + esc(start) + '. A good time to list people to meet and questions to ask.</p>';
+    } else if (day > 90) {
+      where = '<p class="day">Day ' + day + '</p>' +
+              '<p class="stage">Past the first 90 days</p>' +
+              '<p class="soft">When you are ready, fill in the Day 90 look-back in the document.</p>';
+    } else {
+      const s = STAGES.find(x => day >= x.from && day <= x.to);
+      const next = STAGES.find(x => x.n === s.n + 1);
+      where = '<p class="day">Day ' + day + ' of 90</p>' +
+              '<p class="stage">Stage ' + s.n + ': ' + esc(s.label) + '</p>' +
+              '<p class="soft">Days ' + s.from + ' to ' + s.to + '. ' +
+              (next ? 'Stage ' + next.n + ' starts ' + esc(ymd(addDays(startDate, next.from - 1))) + ' (day ' + next.from + ').'
+                    : 'Day 90 is ' + esc(ymd(addDays(startDate, 89))) + '.') + '</p>';
+    }
+    const stageNow = day < 1 ? 0 : (day > 90 ? 4 : STAGES.find(x => day >= x.from && day <= x.to).n);
+    where += '<div class="bar" aria-hidden="true">' +
+             STAGES.map(x => '<span class="' + (x.n <= stageNow ? 'on' : '') + '"></span>').join("") + '</div>';
+
+    const f = focuses.slice(0, 3);
+    const focusBody = (weekOf ? '<p class="soft">Week of ' + esc(weekOf) + '</p>' : '') +
+      (f.length ? '<ol>' + f.map(x => '<li>' + esc(x) + '</li>').join("") + '</ol>'
+                : '<p class="empty">None chosen yet. Pick up to three when you are ready.</p>');
+
+    const ps = promises.slice().sort((a, b) => (a.by || "9999").localeCompare(b.by || "9999"));
+    const promiseBody = ps.length
+      ? '<ul>' + ps.map(p => {
+          const title = p.noteId
+            ? '<a href="/#/notes/' + encodeURIComponent(p.noteId) + '">' + esc(p.text) + '</a>'
+            : esc(p.text);
+          let when = p.to ? 'To ' + p.to : '';
+          let cls = 'when';
+          if (p.by) {
+            if (p.by < now) { when += (when ? '; ' : '') + 'due ' + p.by + ', the date has passed'; cls += ' due'; }
+            else if (p.by === now) { when += (when ? '; ' : '') + 'due today'; cls += ' due'; }
+            else { when += (when ? '; ' : '') + 'by ' + p.by; }
+          } else {
+            when += (when ? '; ' : '') + 'no date';
+          }
+          return '<li>' + title + '<span class="' + cls + '">' + esc(when) + '</span></li>';
+        }).join("") + '</ul>'
+      : '<p class="empty">No open promises.</p>';
+
+    const questionBody = questions.length
+      ? '<ul>' + questions.map(q => '<li>' + esc(q.text) +
+          (q.ask ? '<span class="when">Ask ' + esc(q.ask) + '</span>' : '') + '</li>').join("") + '</ul>'
+      : '<p class="empty">No open questions. Add one whenever something puzzles you.</p>';
+
+    board.innerHTML = '<div class="cols">' +
+      section("where", "Where you are", where) +
+      section("", "This week's three focuses", focusBody) +
+      section("", "Open promises (" + ps.length + ")", promiseBody) +
+      section("", "Open questions (" + questions.length + ")", questionBody) +
+      '</div>';
+  }
+
+  document.getElementById("foot").innerHTML =
+    "The day is worked out from today's date each time you open this board. " + docLink + "." +
+    (updated ? " Lists last updated " + esc(updated) + "; anything added since shows after the next update." : "");
+</script>
+</body>
+</html>

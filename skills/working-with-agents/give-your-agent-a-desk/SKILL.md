@@ -23,9 +23,9 @@ metadata:
 
 **Works with** — our cloud, your machine, or your own server. One named agent key per agent; an agent product that can read and write your Glassy over the documented agent connection. No seats, no paid plan, and no dispatch server are needed for the base loop. Cheapest base path: one key, one note, one memory.
 
-**Surfaces** — Agent keys settings · Agents page · Notes · Documents · Search · the agent's own status and memory tools
+**Where in Glassy** — Agent keys settings · Agents page · Notes · Documents · Search · the agent's own status and memory tools
 
-## Choose your route
+## Choose your way
 
 | If this is true now | Use this path |
 |---|---|
@@ -54,7 +54,7 @@ metadata:
 6. **Agent → have it store one thing worth knowing next time** (a preference, or where a project stands), then ask for it back in a later session. *Artifact: one memory that comes back.*
 7. **Agents page → look at the three places.** Your working space, the archive, and the agent's own space. The own-space list shows what the agent keeps for itself; move anything you want to keep into your workspace. *Artifact: one visible, movable own-space list.*
 
-## Artifacts
+## You end with
 
 One named agent key · one note written by the agent and showing the agent as its author · one memory the agent recalled in a later session · one list of what the agent keeps in its own space, visible to you.
 

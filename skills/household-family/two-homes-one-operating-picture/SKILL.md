@@ -25,10 +25,10 @@ Someone with a self-hosted Glassy and a hosted account who wants continuity with
 ## Works with
 A paired home/cloud setup with selective Cloud Sync. Content and supported review state can travel; public state, agent keys, notices, plan limits, and environment-specific capabilities remain local.
 
-## Surfaces
+## Where in Glassy
 Cloud Sync · Notes · Documents · Calendar · Decisions · Health/status
 
-## Choose your route
+## Choose your way
 | Situation | Route |
 |---|---|
 | You want selected content everywhere | Two-way sync for only those types |
@@ -53,7 +53,7 @@ Cloud Sync · Notes · Documents · Calendar · Decisions · Health/status
 6. **Boundary → verify excluded content and local-only settings stayed put.** Check public/private state independently on each instance.
 7. **Close → record cursors/pending state, conflicts, and rollback.** Remove only the fresh fixture after the evidence is readable.
 
-## Artifacts
+## You end with
 Written sync map · paired selective configuration · one note and document present on both · boundary evidence · conflict/rollback record.
 
 ## Customize

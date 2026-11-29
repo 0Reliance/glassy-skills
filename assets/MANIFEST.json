@@ -1,7 +1,7 @@
 {
   "schema": "glassy-skills.media/v1",
   "collection": "Workflow examples",
-  "provenance": "P2 \u2014 Glassy project-owned, agent-authored boards. No third-party imagery.",
+  "provenance": "P2 — Glassy project-owned, agent-authored boards. No third-party imagery.",
   "rights": "Glassy project media. Public-repository use requires the owner release decision.",
   "processing": "Bottom capture footer and unused board margin removed; resized to 1600 px wide; final 1600x500; WebP quality 84.",
   "review": "Visually screened for account chips, email addresses, credentials, personal names, and internal host data. Owner publication review still required.",
@@ -9,7 +9,7 @@
     {
       "slug": "sunday-plan",
       "title": "Sunday plan",
-      "alt": "A Glassy board titled Twenty minutes, Sunday \u2014 and the week plans itself, showing five weekly blocks, three outcomes, and one non-negotiable.",
+      "alt": "A Glassy board titled Twenty minutes, Sunday — and the week plans itself, showing five weekly blocks, three outcomes, and one non-negotiable.",
       "caption": "A weekly plan built from real notes: five blocks, three outcomes, and one thing that is not negotiable.",
       "demonstrates": "Planning a week as a visible board instead of a list that goes stale.",
       "workflow": "skills/projects-tasks/plan-your-week/SKILL.md",
@@ -65,13 +65,517 @@
         500
       ],
       "processing": "cropped bottom capture footer and unused board margin; resized to 1600 px wide; final 1600x500; WebP quality 84"
+    },
+    {
+      "slug": "decision-journal",
+      "title": "Decisions to revisit (desktop)",
+      "alt": "The \"Decisions to revisit\" board from the decision journal template, filled with made-up example data, at desktop width.",
+      "caption": "The board this template gives you, shown with its made-up example data.",
+      "demonstrates": "What the decision journal board looks like in use.",
+      "workflow": "templates/decision-journal/README.md",
+      "file": "assets/templates/decision-journal.webp",
+      "source": "templates/decision-journal/board.html with made-up example data, rendered in Chrome at desktop width on 2026-11-29",
+      "source_provenance": "P2",
+      "output_bytes": 20214,
+      "output_sha256": "1e5e18ef7f04259fb0276d237b81b6e714d079ef13e03e73aaafd430f1329e32",
+      "output_dimensions": [
+        1280,
+        279
+      ],
+      "processing": "rendered from the template page with made-up example data; empty margin trimmed; WebP quality 84"
+    },
+    {
+      "slug": "decision-journal-phone",
+      "title": "Decisions to revisit (phone)",
+      "alt": "The \"Decisions to revisit\" board from the decision journal template, filled with made-up example data, at phone width.",
+      "caption": "The board this template gives you, shown with its made-up example data.",
+      "demonstrates": "What the decision journal board looks like in use.",
+      "workflow": "templates/decision-journal/README.md",
+      "file": "assets/templates/decision-journal-phone.webp",
+      "source": "templates/decision-journal/board.html with made-up example data, rendered in Chrome at phone width on 2026-11-29",
+      "source_provenance": "P2",
+      "output_bytes": 20488,
+      "output_sha256": "fab053e6fe8cfa8d06d18b051473b8d2de7e863615b72399177c8fdfe763d9d8",
+      "output_dimensions": [
+        390,
+        606
+      ],
+      "processing": "rendered from the template page with made-up example data; empty margin trimmed; WebP quality 84"
+    },
+    {
+      "slug": "overwhelm-triage",
+      "title": "Today, and what can wait (desktop)",
+      "alt": "The \"Today, and what can wait\" board from the overwhelm triage template, filled with made-up example data, at desktop width.",
+      "caption": "The board this template gives you, shown with its made-up example data.",
+      "demonstrates": "What the overwhelm triage board looks like in use.",
+      "workflow": "templates/overwhelm-triage/README.md",
+      "file": "assets/templates/overwhelm-triage.webp",
+      "source": "templates/overwhelm-triage/board.html with made-up example data, rendered in Chrome at desktop width on 2026-11-29",
+      "source_provenance": "P2",
+      "output_bytes": 25862,
+      "output_sha256": "f552291669194875b66b6399a67dc829ab204546ee3dadfc1b6b555cae0c4736",
+      "output_dimensions": [
+        1280,
+        525
+      ],
+      "processing": "rendered from the template page with made-up example data; empty margin trimmed; WebP quality 84"
+    },
+    {
+      "slug": "overwhelm-triage-phone",
+      "title": "Today, and what can wait (phone)",
+      "alt": "The \"Today, and what can wait\" board from the overwhelm triage template, filled with made-up example data, at phone width.",
+      "caption": "The board this template gives you, shown with its made-up example data.",
+      "demonstrates": "What the overwhelm triage board looks like in use.",
+      "workflow": "templates/overwhelm-triage/README.md",
+      "file": "assets/templates/overwhelm-triage-phone.webp",
+      "source": "templates/overwhelm-triage/board.html with made-up example data, rendered in Chrome at phone width on 2026-11-29",
+      "source_provenance": "P2",
+      "output_bytes": 24958,
+      "output_sha256": "5e7970ed0bf0d65b58fd281648bc90dfe2d36b70f6ca207b9d4415a9ab9abb03",
+      "output_dimensions": [
+        390,
+        731
+      ],
+      "processing": "rendered from the template page with made-up example data; empty margin trimmed; WebP quality 84"
+    },
+    {
+      "slug": "career-evidence-locker",
+      "title": "Wins by theme and month (desktop)",
+      "alt": "The \"Wins by theme and month\" board from the career evidence locker template, filled with made-up example data, at desktop width.",
+      "caption": "The board this template gives you, shown with its made-up example data.",
+      "demonstrates": "What the career evidence locker board looks like in use.",
+      "workflow": "templates/career-evidence-locker/README.md",
+      "file": "assets/templates/career-evidence-locker.webp",
+      "source": "templates/career-evidence-locker/board.html with made-up example data, rendered in Chrome at desktop width on 2026-11-29",
+      "source_provenance": "P2",
+      "output_bytes": 44712,
+      "output_sha256": "2050b9a3f4852d92cafd8be5a1ec65490f5fa66be1701ba51ce599ec5ee0ace9",
+      "output_dimensions": [
+        1280,
+        819
+      ],
+      "processing": "rendered from the template page with made-up example data; empty margin trimmed; WebP quality 84"
+    },
+    {
+      "slug": "career-evidence-locker-phone",
+      "title": "Wins by theme and month (phone)",
+      "alt": "The \"Wins by theme and month\" board from the career evidence locker template, filled with made-up example data, at phone width.",
+      "caption": "The board this template gives you, shown with its made-up example data.",
+      "demonstrates": "What the career evidence locker board looks like in use.",
+      "workflow": "templates/career-evidence-locker/README.md",
+      "file": "assets/templates/career-evidence-locker-phone.webp",
+      "source": "templates/career-evidence-locker/board.html with made-up example data, rendered in Chrome at phone width on 2026-11-29",
+      "source_provenance": "P2",
+      "output_bytes": 34258,
+      "output_sha256": "03ad74477eec498fd621c8abe8961a676d12d7ab5723cf73662cfd13da0b04e0",
+      "output_dimensions": [
+        390,
+        1438
+      ],
+      "processing": "rendered from the template page with made-up example data; empty margin trimmed; WebP quality 84"
+    },
+    {
+      "slug": "paperwork-inbox",
+      "title": "Paperwork inbox (desktop)",
+      "alt": "The \"Paperwork inbox\" board from the paperwork inbox template, filled with made-up example data, at desktop width.",
+      "caption": "The board this template gives you, shown with its made-up example data.",
+      "demonstrates": "What the paperwork inbox board looks like in use.",
+      "workflow": "templates/paperwork-inbox/README.md",
+      "file": "assets/templates/paperwork-inbox.webp",
+      "source": "templates/paperwork-inbox/board.html with made-up example data, rendered in Chrome at desktop width on 2026-11-29",
+      "source_provenance": "P2",
+      "output_bytes": 38816,
+      "output_sha256": "2426cbace33df80cc1c67933026f35a3bbb0218284aade46433dea2a43d608df",
+      "output_dimensions": [
+        1280,
+        555
+      ],
+      "processing": "rendered from the template page with made-up example data; empty margin trimmed; WebP quality 84"
+    },
+    {
+      "slug": "paperwork-inbox-phone",
+      "title": "Paperwork inbox (phone)",
+      "alt": "The \"Paperwork inbox\" board from the paperwork inbox template, filled with made-up example data, at phone width.",
+      "caption": "The board this template gives you, shown with its made-up example data.",
+      "demonstrates": "What the paperwork inbox board looks like in use.",
+      "workflow": "templates/paperwork-inbox/README.md",
+      "file": "assets/templates/paperwork-inbox-phone.webp",
+      "source": "templates/paperwork-inbox/board.html with made-up example data, rendered in Chrome at phone width on 2026-11-29",
+      "source_provenance": "P2",
+      "output_bytes": 37446,
+      "output_sha256": "2fcc535b57fac6a5fda6b7658f5a581bad250d1f917e4ee50ffd5906864dbf17",
+      "output_dimensions": [
+        390,
+        1025
+      ],
+      "processing": "rendered from the template page with made-up example data; empty margin trimmed; WebP quality 84"
+    },
+    {
+      "slug": "paper-trail",
+      "title": "Paper trail: open promises (desktop)",
+      "alt": "The \"Paper trail: open promises\" board from the paper trail template, filled with made-up example data, at desktop width.",
+      "caption": "The board this template gives you, shown with its made-up example data.",
+      "demonstrates": "What the paper trail board looks like in use.",
+      "workflow": "templates/paper-trail/README.md",
+      "file": "assets/templates/paper-trail.webp",
+      "source": "templates/paper-trail/board.html with made-up example data, rendered in Chrome at desktop width on 2026-11-29",
+      "source_provenance": "P2",
+      "output_bytes": 48664,
+      "output_sha256": "3ec8390989dfd876a06c3dfc76997b13509219064014b9f7ea51b1f6d1e5d5e0",
+      "output_dimensions": [
+        1280,
+        555
+      ],
+      "processing": "rendered from the template page with made-up example data; empty margin trimmed; WebP quality 84"
+    },
+    {
+      "slug": "paper-trail-phone",
+      "title": "Paper trail: open promises (phone)",
+      "alt": "The \"Paper trail: open promises\" board from the paper trail template, filled with made-up example data, at phone width.",
+      "caption": "The board this template gives you, shown with its made-up example data.",
+      "demonstrates": "What the paper trail board looks like in use.",
+      "workflow": "templates/paper-trail/README.md",
+      "file": "assets/templates/paper-trail-phone.webp",
+      "source": "templates/paper-trail/board.html with made-up example data, rendered in Chrome at phone width on 2026-11-29",
+      "source_provenance": "P2",
+      "output_bytes": 46672,
+      "output_sha256": "05d3329d6ed531bde49250d18366dbe64e78ed7147b4f09842c0ba5b2033028a",
+      "output_dimensions": [
+        390,
+        1128
+      ],
+      "processing": "rendered from the template page with made-up example data; empty margin trimmed; WebP quality 84"
+    },
+    {
+      "slug": "continuity-file",
+      "title": "Continuity at a glance (desktop)",
+      "alt": "The \"Continuity at a glance\" board from the continuity file template, filled with made-up example data, at desktop width.",
+      "caption": "The board this template gives you, shown with its made-up example data.",
+      "demonstrates": "What the continuity file board looks like in use.",
+      "workflow": "templates/continuity-file/README.md",
+      "file": "assets/templates/continuity-file.webp",
+      "source": "templates/continuity-file/board.html with made-up example data, rendered in Chrome at desktop width on 2026-11-29",
+      "source_provenance": "P2",
+      "output_bytes": 43408,
+      "output_sha256": "e60162388af455a5db27c76124ccae3de0ee4eb0c17ac38a185209b458749a51",
+      "output_dimensions": [
+        1280,
+        570
+      ],
+      "processing": "rendered from the template page with made-up example data; empty margin trimmed; WebP quality 84"
+    },
+    {
+      "slug": "continuity-file-phone",
+      "title": "Continuity at a glance (phone)",
+      "alt": "The \"Continuity at a glance\" board from the continuity file template, filled with made-up example data, at phone width.",
+      "caption": "The board this template gives you, shown with its made-up example data.",
+      "demonstrates": "What the continuity file board looks like in use.",
+      "workflow": "templates/continuity-file/README.md",
+      "file": "assets/templates/continuity-file-phone.webp",
+      "source": "templates/continuity-file/board.html with made-up example data, rendered in Chrome at phone width on 2026-11-29",
+      "source_provenance": "P2",
+      "output_bytes": 42992,
+      "output_sha256": "d16b1338f7a94625e238525628dc4cbbc98133409330e39fea524268d889adfa",
+      "output_dimensions": [
+        390,
+        1317
+      ],
+      "processing": "rendered from the template page with made-up example data; empty margin trimmed; WebP quality 84"
+    },
+    {
+      "slug": "ai-provider-switch",
+      "title": "Agents and drills (desktop)",
+      "alt": "The \"Agents and drills\" board from the AI provider switch template, filled with made-up example data, at desktop width.",
+      "caption": "The board this template gives you, shown with its made-up example data.",
+      "demonstrates": "What the AI provider switch board looks like in use.",
+      "workflow": "templates/ai-provider-switch/README.md",
+      "file": "assets/templates/ai-provider-switch.webp",
+      "source": "templates/ai-provider-switch/board.html with made-up example data, rendered in Chrome at desktop width on 2026-11-29",
+      "source_provenance": "P2",
+      "output_bytes": 48406,
+      "output_sha256": "14d9391d622a562e6f77609cc1f13c517dadd1326fa160ed08aa57345989fdb0",
+      "output_dimensions": [
+        1280,
+        701
+      ],
+      "processing": "rendered from the template page with made-up example data; empty margin trimmed; WebP quality 84"
+    },
+    {
+      "slug": "ai-provider-switch-phone",
+      "title": "Agents and drills (phone)",
+      "alt": "The \"Agents and drills\" board from the AI provider switch template, filled with made-up example data, at phone width.",
+      "caption": "The board this template gives you, shown with its made-up example data.",
+      "demonstrates": "What the AI provider switch board looks like in use.",
+      "workflow": "templates/ai-provider-switch/README.md",
+      "file": "assets/templates/ai-provider-switch-phone.webp",
+      "source": "templates/ai-provider-switch/board.html with made-up example data, rendered in Chrome at phone width on 2026-11-29",
+      "source_provenance": "P2",
+      "output_bytes": 47328,
+      "output_sha256": "f3aacf10fb08dcd4b116e02a9132baeda1baa39d50756b1555dd6a1d4e00b4c0",
+      "output_dimensions": [
+        390,
+        1323
+      ],
+      "processing": "rendered from the template page with made-up example data; empty margin trimmed; WebP quality 84"
+    },
+    {
+      "slug": "return-path",
+      "title": "Welcome back (desktop)",
+      "alt": "The \"Welcome back\" board from the Return path template, filled with made-up example data, at desktop width.",
+      "caption": "The board this template gives you, shown with its made-up example data.",
+      "demonstrates": "What the Return path board looks like in use.",
+      "workflow": "templates/return-path/README.md",
+      "file": "assets/templates/return-path.webp",
+      "source": "templates/return-path/board.html with made-up example data, rendered in Chrome at desktop width on 2026-11-29",
+      "source_provenance": "P2",
+      "output_bytes": 40626,
+      "output_sha256": "7d3be2ecceed9d66a175788019b4d55a3c3450159fd2a10a0aa3a9d2daf15338",
+      "output_dimensions": [
+        1280,
+        832
+      ],
+      "processing": "rendered from the template page with made-up example data; empty margin trimmed; WebP quality 84"
+    },
+    {
+      "slug": "return-path-phone",
+      "title": "Welcome back (phone)",
+      "alt": "The \"Welcome back\" board from the Return path template, filled with made-up example data, at phone width.",
+      "caption": "The board this template gives you, shown with its made-up example data.",
+      "demonstrates": "What the Return path board looks like in use.",
+      "workflow": "templates/return-path/README.md",
+      "file": "assets/templates/return-path-phone.webp",
+      "source": "templates/return-path/board.html with made-up example data, rendered in Chrome at phone width on 2026-11-29",
+      "source_provenance": "P2",
+      "output_bytes": 40660,
+      "output_sha256": "d0baf20faf54a27c8890cebbbdf4cfcea36eeea9bef063f7a8ba4ac4de6a985a",
+      "output_dimensions": [
+        390,
+        1053
+      ],
+      "processing": "rendered from the template page with made-up example data; empty margin trimmed; WebP quality 84"
+    },
+    {
+      "slug": "second-opinion",
+      "title": "Second opinions: open (desktop)",
+      "alt": "The \"Second opinions: open\" board from the Second opinion template, filled with made-up example data, at desktop width.",
+      "caption": "The board this template gives you, shown with its made-up example data.",
+      "demonstrates": "What the Second opinion board looks like in use.",
+      "workflow": "templates/second-opinion/README.md",
+      "file": "assets/templates/second-opinion.webp",
+      "source": "templates/second-opinion/board.html with made-up example data, rendered in Chrome at desktop width on 2026-11-29",
+      "source_provenance": "P2",
+      "output_bytes": 25772,
+      "output_sha256": "2e36a5d662500f87b925e2fd4711d68a02c2e13fad97f73745b2fabbc373226e",
+      "output_dimensions": [
+        1280,
+        377
+      ],
+      "processing": "rendered from the template page with made-up example data; empty margin trimmed; WebP quality 84"
+    },
+    {
+      "slug": "second-opinion-phone",
+      "title": "Second opinions: open (phone)",
+      "alt": "The \"Second opinions: open\" board from the Second opinion template, filled with made-up example data, at phone width.",
+      "caption": "The board this template gives you, shown with its made-up example data.",
+      "demonstrates": "What the Second opinion board looks like in use.",
+      "workflow": "templates/second-opinion/README.md",
+      "file": "assets/templates/second-opinion-phone.webp",
+      "source": "templates/second-opinion/board.html with made-up example data, rendered in Chrome at phone width on 2026-11-29",
+      "source_provenance": "P2",
+      "output_bytes": 25300,
+      "output_sha256": "bd1c18c10ae92e1decd353eceb921f9e23821751e549cfab530e3b9d7d2b267b",
+      "output_dimensions": [
+        390,
+        433
+      ],
+      "processing": "rendered from the template page with made-up example data; empty margin trimmed; WebP quality 84"
+    },
+    {
+      "slug": "learn-anything-map",
+      "title": "Learning board (desktop)",
+      "alt": "The \"Learning board\" board from the Learn anything map template, filled with made-up example data, at desktop width.",
+      "caption": "The board this template gives you, shown with its made-up example data.",
+      "demonstrates": "What the Learn anything map board looks like in use.",
+      "workflow": "templates/learn-anything-map/README.md",
+      "file": "assets/templates/learn-anything-map.webp",
+      "source": "templates/learn-anything-map/board.html with made-up example data, rendered in Chrome at desktop width on 2026-11-29",
+      "source_provenance": "P2",
+      "output_bytes": 39596,
+      "output_sha256": "083792db81d2b0df1bcac1e3fbd1f646335e05e328b354a47673df23ff9cdf63",
+      "output_dimensions": [
+        1280,
+        752
+      ],
+      "processing": "rendered from the template page with made-up example data; empty margin trimmed; WebP quality 84"
+    },
+    {
+      "slug": "learn-anything-map-phone",
+      "title": "Learning board (phone)",
+      "alt": "The \"Learning board\" board from the Learn anything map template, filled with made-up example data, at phone width.",
+      "caption": "The board this template gives you, shown with its made-up example data.",
+      "demonstrates": "What the Learn anything map board looks like in use.",
+      "workflow": "templates/learn-anything-map/README.md",
+      "file": "assets/templates/learn-anything-map-phone.webp",
+      "source": "templates/learn-anything-map/board.html with made-up example data, rendered in Chrome at phone width on 2026-11-29",
+      "source_provenance": "P2",
+      "output_bytes": 38250,
+      "output_sha256": "c11b9ac896cde266266a6dcf2b0e48ae592a487875e334c2d9157e309c8e2f7b",
+      "output_dimensions": [
+        390,
+        1047
+      ],
+      "processing": "rendered from the template page with made-up example data; empty margin trimmed; WebP quality 84"
+    },
+    {
+      "slug": "access-map",
+      "title": "Access map (desktop)",
+      "alt": "The \"Access map\" board from the Access map template, filled with made-up example data, at desktop width.",
+      "caption": "The board this template gives you, shown with its made-up example data.",
+      "demonstrates": "What the Access map board looks like in use.",
+      "workflow": "templates/access-map/README.md",
+      "file": "assets/templates/access-map.webp",
+      "source": "templates/access-map/board.html with made-up example data, rendered in Chrome at desktop width on 2026-11-29",
+      "source_provenance": "P2",
+      "output_bytes": 101418,
+      "output_sha256": "78e92574d9d174c35b210742c094e28835338aef552da876d9ab0e34588ea1e5",
+      "output_dimensions": [
+        1264,
+        1575
+      ],
+      "processing": "rendered from the template page with made-up example data; empty margin trimmed; WebP quality 84"
+    },
+    {
+      "slug": "access-map-phone",
+      "title": "Access map (phone)",
+      "alt": "The \"Access map\" board from the Access map template, filled with made-up example data, at phone width.",
+      "caption": "The board this template gives you, shown with its made-up example data.",
+      "demonstrates": "What the Access map board looks like in use.",
+      "workflow": "templates/access-map/README.md",
+      "file": "assets/templates/access-map-phone.webp",
+      "source": "templates/access-map/board.html with made-up example data, rendered in Chrome at phone width on 2026-11-29",
+      "source_provenance": "P2",
+      "output_bytes": 98090,
+      "output_sha256": "176cf708f7903b52aad220856341e0f3f978863265854a74b7442dd0922dd3ff",
+      "output_dimensions": [
+        390,
+        2566
+      ],
+      "processing": "rendered from the template page with made-up example data; empty margin trimmed; WebP quality 84"
+    },
+    {
+      "slug": "renewals-watch",
+      "title": "Renewals: next 60 days (desktop)",
+      "alt": "The \"Renewals: next 60 days\" board from the Renewals watch template, filled with made-up example data, at desktop width.",
+      "caption": "The board this template gives you, shown with its made-up example data.",
+      "demonstrates": "What the Renewals watch board looks like in use.",
+      "workflow": "templates/renewals-watch/README.md",
+      "file": "assets/templates/renewals-watch.webp",
+      "source": "templates/renewals-watch/board.html with made-up example data, rendered in Chrome at desktop width on 2026-11-29",
+      "source_provenance": "P2",
+      "output_bytes": 69416,
+      "output_sha256": "ac557e04b77bfe2667308cbb2e1f6f0865fda568fa5b9a93c43e351cfe06d216",
+      "output_dimensions": [
+        1264,
+        997
+      ],
+      "processing": "rendered from the template page with made-up example data; empty margin trimmed; WebP quality 84"
+    },
+    {
+      "slug": "renewals-watch-phone",
+      "title": "Renewals: next 60 days (phone)",
+      "alt": "The \"Renewals: next 60 days\" board from the Renewals watch template, filled with made-up example data, at phone width.",
+      "caption": "The board this template gives you, shown with its made-up example data.",
+      "demonstrates": "What the Renewals watch board looks like in use.",
+      "workflow": "templates/renewals-watch/README.md",
+      "file": "assets/templates/renewals-watch-phone.webp",
+      "source": "templates/renewals-watch/board.html with made-up example data, rendered in Chrome at phone width on 2026-11-29",
+      "source_provenance": "P2",
+      "output_bytes": 68430,
+      "output_sha256": "24c685510e6af9f1cafaf15f6ddc4df5e5cf6b22b86a3c117f4c567b38a49be3",
+      "output_dimensions": [
+        390,
+        1261
+      ],
+      "processing": "rendered from the template page with made-up example data; empty margin trimmed; WebP quality 84"
+    },
+    {
+      "slug": "interview-story-bank",
+      "title": "Stories by question type (desktop)",
+      "alt": "The \"Stories by question type\" board from the Interview story bank template, filled with made-up example data, at desktop width.",
+      "caption": "The board this template gives you, shown with its made-up example data.",
+      "demonstrates": "What the Interview story bank board looks like in use.",
+      "workflow": "templates/interview-story-bank/README.md",
+      "file": "assets/templates/interview-story-bank.webp",
+      "source": "templates/interview-story-bank/board.html with made-up example data, rendered in Chrome at desktop width on 2026-11-29",
+      "source_provenance": "P2",
+      "output_bytes": 56998,
+      "output_sha256": "04245473c3d97899558c28b1c6881c886e59b1d9574cb41d06538162c5c6af57",
+      "output_dimensions": [
+        1280,
+        709
+      ],
+      "processing": "rendered from the template page with made-up example data; empty margin trimmed; WebP quality 84"
+    },
+    {
+      "slug": "interview-story-bank-phone",
+      "title": "Stories by question type (phone)",
+      "alt": "The \"Stories by question type\" board from the Interview story bank template, filled with made-up example data, at phone width.",
+      "caption": "The board this template gives you, shown with its made-up example data.",
+      "demonstrates": "What the Interview story bank board looks like in use.",
+      "workflow": "templates/interview-story-bank/README.md",
+      "file": "assets/templates/interview-story-bank-phone.webp",
+      "source": "templates/interview-story-bank/board.html with made-up example data, rendered in Chrome at phone width on 2026-11-29",
+      "source_provenance": "P2",
+      "output_bytes": 56284,
+      "output_sha256": "7fd56ed74bf60ac27c10852d62472c7283d518d65419d3a7d1d5344367f76810",
+      "output_dimensions": [
+        390,
+        1399
+      ],
+      "processing": "rendered from the template page with made-up example data; empty margin trimmed; WebP quality 84"
+    },
+    {
+      "slug": "first-90-days",
+      "title": "First 90 days (desktop)",
+      "alt": "The \"First 90 days\" board from the First 90 days template, filled with made-up example data, at desktop width.",
+      "caption": "The board this template gives you, shown with its made-up example data.",
+      "demonstrates": "What the First 90 days board looks like in use.",
+      "workflow": "templates/first-90-days/README.md",
+      "file": "assets/templates/first-90-days.webp",
+      "source": "templates/first-90-days/board.html with made-up example data, rendered in Chrome at desktop width on 2026-11-29",
+      "source_provenance": "P2",
+      "output_bytes": 51472,
+      "output_sha256": "64ac83694b2669892f3522a32dc6d94be70df9f911a9982e6fbda3655d45e182",
+      "output_dimensions": [
+        1280,
+        423
+      ],
+      "processing": "rendered from the template page with made-up example data; empty margin trimmed; WebP quality 84"
+    },
+    {
+      "slug": "first-90-days-phone",
+      "title": "First 90 days (phone)",
+      "alt": "The \"First 90 days\" board from the First 90 days template, filled with made-up example data, at phone width.",
+      "caption": "The board this template gives you, shown with its made-up example data.",
+      "demonstrates": "What the First 90 days board looks like in use.",
+      "workflow": "templates/first-90-days/README.md",
+      "file": "assets/templates/first-90-days-phone.webp",
+      "source": "templates/first-90-days/board.html with made-up example data, rendered in Chrome at phone width on 2026-11-29",
+      "source_provenance": "P2",
+      "output_bytes": 52032,
+      "output_sha256": "06ac2a60cb23beda8e0d0099dfb0196b53cc436d1403a9edbd3916e73740d1f3",
+      "output_dimensions": [
+        390,
+        1106
+      ],
+      "processing": "rendered from the template page with made-up example data; empty margin trimmed; WebP quality 84"
     }
   ],
   "brand": [
     {
       "file": "assets/brand/glassy-wordmark.svg",
       "title": "Glassy wordmark",
-      "provenance": "P1 \u2014 upstream Glassy product brand asset",
+      "provenance": "P1 — upstream Glassy product brand asset",
       "source": "glassy-www/public/brand/glassy-wordmark.svg",
       "sha256": "db65fef301209b7a92901cb98c75c743e74ca824df06ee46e9867f11ff4dcd1c",
       "use": "README header only; do not alter the mark or gradient"

@@ -31,11 +31,11 @@ If you simply want to save a thought or a link, use **capture-without-sorting**.
 
 Cloud or self-host. **No agent and no AI is needed** for the base loop: a durable note and a dated log note are enough on their own. The agent routes are optional and add two things — a small set of memories that survive a conversation, and a dated session record.
 
-## Surfaces
+## Where in Glassy
 
 Notes · Documents · Agent memory · Session digests · Tags · Search · Archive
 
-## Choose your route
+## Choose your way
 
 | If this is true now | Use this path |
 |---|---|
@@ -65,7 +65,7 @@ Notes · Documents · Agent memory · Session digests · Tags · Search · Archi
 8. **Prune the durable note.** Read it once a month. Delete or rewrite any rule you no longer hold to. A durable note full of stale rules is worse than a short one, because it gets obeyed. *Artifact: a pruned durable note and a date you last pruned it.*
 9. **Verify the split holds.** Search for a rule you wrote months ago. If it comes back, the durable half works. Search for a dated event from last month. If that comes back too, the log half works. *Artifact: one rule found, one log entry found.*
 
-## Artifacts
+## You end with
 
 One durable note — title, tag `rules`, pinned, one rule per line, with a prune date · dated log notes · a handful of agent memories, each one rule and its reason · a session digest · the last-prune date.
 

@@ -25,10 +25,10 @@ A person with one active project whose actions, notes, and decisions live in sep
 ## Works with
 Self-host or cloud with an agent that may create notes and a canvas. A no-agent route produces a linked project text note, not a canvas.
 
-## Surfaces
+## Where in Glassy
 Notes · Documents · Decisions · Canvas · Search
 
-## Choose your route
+## Choose your way
 | Situation | Route |
 |---|---|
 | Agent can write notes and canvas | Build the full board |
@@ -51,7 +51,7 @@ Notes · Documents · Decisions · Canvas · Search
 5. **Review → ask the owner what changed or what is missing.** Record the answer as a note or decision outcome.
 6. **Close → leave the board and source links.** Mark any unverified refresh behavior explicitly.
 
-## Artifacts
+## You end with
 Backing notes/checklist · one linked canvas or text fallback · one verification note · an explicit next-action list.
 
 ## Customize

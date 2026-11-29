@@ -25,10 +25,10 @@ An admin creating a common display for a household, club, workspace, or team. Th
 ## Works with
 Self-hosted Glassy with People, an admin, and a shared device/display. Shared-screen access and PIN sign-in have separate limits and counters.
 
-## Surfaces
+## Where in Glassy
 People · Screens and devices · Shared board · PIN sign-in · Activity
 
-## Choose your route
+## Choose your way
 | Situation | Route |
 |---|---|
 | One common checklist/board | Create one shared screen for that board |
@@ -52,7 +52,7 @@ People · Screens and devices · Shared board · PIN sign-in · Activity
 6. **Protect → understand the controls.** Wrong PIN attempts escalate through delays and eventual admin reset; wrong PINs, invites, and screen requests have separate counters.
 7. **Retire → turn off the screen when finished and verify it no longer answers.** Record the admin action in activity.
 
-## Artifacts
+## You end with
 One scoped shared screen · one visible board · one verified tick/add action · revocable display record · audit evidence.
 
 ## Customize

@@ -23,9 +23,9 @@ metadata:
 
 **Works with** — our cloud, your machine, or your own server. **No AI or connected agent is needed** for the base loop: you can read your own notes and calendar and write the page yourself. A calendar connection makes the day section real rather than typed by hand; an agent can assemble the page for you.
 
-**Surfaces** — Notes · Calendar · Decisions (the question queue) · Search
+**Where in Glassy** — Notes · Calendar · Decisions (the question queue) · Search
 
-## Choose your route
+## Choose your way
 
 | If this is true now | Use this path |
 |---|---|
@@ -58,7 +58,7 @@ metadata:
 6. **Say what changed out loud in the change section.** If nothing changed, write that. An empty change section on a quiet day is a fact, not a failure.
 7. **Save the page and stop.** One page, refreshed. If you keep a dated note per day instead, the previous day's page stays as the baseline for tomorrow's.
 
-## Artifacts
+## You end with
 
 One morning page with four stable sections · today's commitments with times · a specific change list against yesterday · the open questions with what they unblock · yesterday's page, kept as the baseline.
 

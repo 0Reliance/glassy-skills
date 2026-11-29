@@ -9,6 +9,7 @@ Start from the outcome. The right card is the one that produces the artifact you
 | I save things and cannot find them again | [Capture without sorting](../skills/personal-knowledge/capture-without-sorting/SKILL.md) | A capture you can retrieve by description |
 | I know what I saved but not its title | [Find it when you forgot the title](../skills/personal-knowledge/find-it-when-you-forgot-the-title/SKILL.md) | The right item, verified before you rely on it |
 | My saved links are a pile | [Reading pile you can see](../skills/personal-knowledge/reading-pile-you-can-see/SKILL.md) | One visible reading pile with states |
+| I have an appointment soon and always forget my questions | [Bring questions, keep answers](../skills/personal-knowledge/bring-questions-keep-answers/SKILL.md) | Your questions in order before, and each answer written down after |
 | My notes do not connect | [Knowledge gardening with the graph](../skills/personal-knowledge/knowledge-gardening-with-the-graph/SKILL.md) | Hubs, orphans, and deliberate links |
 | I need to bring in an existing library | [Move in with your notes](../skills/personal-knowledge/move-in-with-your-notes/SKILL.md) | Imported material and a record of what arrived |
 | My week is crowded and shapeless | [Plan your week](../skills/projects-tasks/plan-your-week/SKILL.md) | Three outcomes, next actions, a weekly close |

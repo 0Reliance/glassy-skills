@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Welcome back</title>
+<style>
+  :root { --ink:#1f2328; --soft:#59636e; --line:#d8dee4; --card:#ffffff; --page:#f6f8fa; --calm:#1f6f5c; --calm-bg:#eef7f4; }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink:#e6edf3; --soft:#9198a1; --line:#30363d; --card:#161b22; --page:#0d1117; --calm:#7ee0c3; --calm-bg:#10241f; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; padding:24px; font:16px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; color:var(--ink); background:var(--page); }
+  @media (max-width: 480px) { body { padding:16px; } }
+  h1 { font-size:22px; margin:0 0 4px; }
+  .lede { color:var(--soft); margin:0 0 20px; }
+  .cols { display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:16px; }
+  section { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px 16px; }
+  section.first { background:var(--calm-bg); border-color:var(--calm); }
+  h2 { font-size:16px; margin:0 0 10px; }
+  section.first h2 { color:var(--calm); }
+  h3 { font-size:14px; margin:14px 0 6px; color:var(--soft); font-weight:600; }
+  h3:first-of-type { margin-top:0; }
+  ul { list-style:none; margin:0; padding:0; }
+  li { padding:8px 0; border-top:1px solid var(--line); }
+  li:first-child { border-top:0; }
+  .when { display:block; color:var(--soft); font-size:13px; }
+  .big { font-size:18px; font-weight:600; margin:0; }
+  .soft { color:var(--soft); font-size:15px; margin:6px 0 0; }
+  .later { margin-top:16px; background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px 16px; }
+  .later p { margin:0; }
+  .start { background:var(--card); border:1px dashed var(--line); border-radius:10px; padding:16px; }
+  .start ol { margin:8px 0 0; padding-left:20px; }
+  a { color:inherit; font-weight:600; }
+  .foot { color:var(--soft); font-size:12px; margin-top:16px; }
+</style>
+</head>
+<body>
+<h1>Welcome back</h1>
+<p class="lede">One thing first. Everything else can wait.</p>
+<div id="board"></div>
+<div class="later" id="later"></div>
+<p class="foot" id="foot"></p>
+
+<script>
+  // Your agent rewrites the lines below from your latest "Welcome back" page (tag return-path).
+  // pageDoc: the Welcome back document id, so the board can link to it.
+  // first: your first thing. text: the thing. chosen: true once you chose it.
+  //   If you have not chosen yet, text is the suggestion and chosen is false.
+  // decisions: questions waiting under Decisions on Today, a few words each.
+  // calendar: the next two weeks. day: YYYY-MM-DD, time: "" or "10:00", text: the title.
+  // waiting: things you tagged as waiting. id: the note id, or "" if none.
+  // What changed while you were away is on the page, not here, on purpose.
+  const updated = "";
+  const pageDoc = "";
+  const first = { text: "", chosen: false };
+  const decisions = [
+    // { text: "Archive the old shopping list note?" },
+  ];
+  const calendar = [
+    // { day: "2026-12-02", time: "", text: "Boiler visit" },
+  ];
+  const waiting = [
+    // { text: "Return the borrowed drill", id: "" },
+  ];
+
+  const board = document.getElementById("board");
+  const d = new Date();
+  const now = d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[c]));
+  }
+  function li(text, note, id) {
+    const label = id ? '<a href="/#/notes/' + encodeURIComponent(id) + '">' + esc(text) + '</a>' : esc(text);
+    return '<li>' + label + (note ? '<span class="when">' + esc(note) + '</span>' : '') + '</li>';
+  }
+  const pageLink = pageDoc
+    ? '<a href="/#/documents/' + encodeURIComponent(pageDoc) + '">Open the Welcome back page</a>'
+    : 'Open the document "Welcome back"';
+
+  // Dates that have passed are left off, quietly.
+  const ahead = calendar.filter(e => e.day >= now).sort((a, b) => (a.day + a.time).localeCompare(b.day + b.time));
+  const nothingYet = !first.text && !decisions.length && !calendar.length && !waiting.length;
+
+  if (nothingYet) {
+    board.innerHTML =
+      '<div class="start"><strong>Nothing gathered yet.</strong>' +
+      '<ol><li>Tell your agent roughly when you went away. A rough date is fine.</li>' +
+      '<li>It writes one Welcome back page and suggests one small first thing. You choose.</li>' +
+      '<li>Or make the page by hand, and this board can wait.</li></ol></div>';
+  } else {
+    let f = '<section class="first"><h2>Your first thing</h2>';
+    if (first.text && first.chosen) {
+      f += '<p class="big">' + esc(first.text) + '</p>';
+    } else if (first.text) {
+      f += '<p class="big">' + esc(first.text) + '</p>' +
+           '<p class="soft">A suggestion. You choose this one, another, or not yet.</p>';
+    } else {
+      f += '<p class="soft">Not chosen yet, and that is fine. Pick one small thing when you are ready.</p>';
+    }
+    f += '<p class="soft">' + pageLink + '</p></section>';
+
+    let w = '<section><h2>Waiting on you</h2>';
+    if (!decisions.length && !ahead.length && !waiting.length) {
+      w += '<p class="soft">Nothing is waiting on you.</p>';
+    } else {
+      if (decisions.length) {
+        w += '<h3>Questions in Decisions</h3><ul>' + decisions.map(x => li(x.text)).join("") + '</ul>' +
+             '<p class="soft">Decisions on Today shows every question waiting for you, including any not listed here.</p>';
+      }
+      if (ahead.length) {
+        w += '<h3>In your calendar, the next two weeks</h3><ul>' +
+             ahead.map(x => li(x.text, x.day + (x.time ? " " + x.time : ""))).join("") + '</ul>';
+      }
+      if (waiting.length) {
+        w += '<h3>Things you tagged as waiting</h3><ul>' + waiting.map(x => li(x.text, "", x.id)).join("") + '</ul>';
+      }
+    }
+    w += '</section>';
+
+    board.innerHTML = '<div class="cols">' + f + w + '</div>';
+  }
+
+  document.getElementById("later").innerHTML =
+    '<p><strong>Everything else is safe to look at later.</strong></p>' +
+    '<p class="soft">It is all still where you left it. Nothing has been moved, answered or removed.</p>';
+
+  document.getElementById("foot").textContent =
+    "Calendar dates are checked against today each time you open this board." +
+    (updated ? " Gathered " + updated + "." : "");
+</script>
+</body>
+</html>

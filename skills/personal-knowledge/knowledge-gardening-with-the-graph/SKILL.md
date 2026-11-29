@@ -31,11 +31,11 @@ If the problem is too much material and no decisions, use **clear-the-desk** ins
 
 Cloud or self-host. **No agent and no AI is needed** for the base loop. The link graph spans notes, documents, saved bookmarks, and Obsidian vault files, and is built from wikilinks in the body of a note. It reads from the index, so it works with Obsidian closed.
 
-## Surfaces
+## Where in Glassy
 
 Knowledge-base view (graph panel) · Notes · Documents · Keep · Vault Browser · Search
 
-## Choose your route
+## Choose your way
 
 | If this is true now | Use this path |
 |---|---|
@@ -65,7 +65,7 @@ Knowledge-base view (graph panel) · Notes · Documents · Keep · Vault Browser
 8. **Find one path that proves the work.** Pick two notes that should now be connected, and look for the path between them. An empty result means they are not connected, whatever the counts say. *Artifact: one demonstrated path.*
 9. **Record the session.** Add a dated line to a gardening note: what you linked, what you left, and what you will do next time. *Artifact: the gardening note.*
 
-## Artifacts
+## You end with
 
 Before- and after-numbers from the graph panel · one anchor classified and, if it is a map, a map note with links and a line per link · five orphans with a proposed home or an explicit "not yet" · links that resolve · one demonstrated path · a dated gardening note.
 

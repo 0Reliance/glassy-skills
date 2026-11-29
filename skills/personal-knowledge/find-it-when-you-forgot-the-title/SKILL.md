@@ -31,11 +31,11 @@ If the problem is that you never saved it in the first place, use **capture-with
 
 Cloud or self-host. **No agent is required.** One search surface covers notes, documents, Keep bookmarks, Obsidian vault files, and voice transcripts. Meaning search needs an available model; where it cannot run, Glassy answers with word matches and reports that state, and this card's word-search route covers the gap.
 
-## Surfaces
+## Where in Glassy
 
 Search · Notes · Documents · Keep · Vault Browser · Voice recordings · Tags · Archive
 
-## Choose your route
+## Choose your way
 
 | If this is true now | Use this path |
 |---|---|
@@ -66,7 +66,7 @@ Search · Notes · Documents · Keep · Vault Browser · Voice recordings · Tag
 8. **Confirm before you rely on it.** Open it, check it is the thing you meant, and note where it lives — collection, tag, or file path. *Artifact: a confirmed item and its location.*
 9. **Fix the reason line while you are there.** If it was a saved link with no note of your own, that is why you could not find it. Open its **Edit** view and add one line in the **Notes** field now, so the next search finds it. *Artifact: one saved item that is now findable by description.*
 
-## Artifacts
+## You end with
 
 A query sentence you wrote · a judged candidate list · the confirmed item, opened · the source and archive scope you searched · a reason line added to one saved item that lacked one.
 

@@ -31,11 +31,11 @@ If there is only one Glassy, answer at that origin directly. If you only need to
 
 A paired home-and-cloud setup with Cloud Sync and supported review synchronization. The agent works on the **origin** instance. Notes, documents, agent memories, questions, and answers can travel; keys, notices, public state, and plan limits remain instance-specific.
 
-## Surfaces
+## Where in Glassy
 
 Notes · Documents · Decisions · Cloud Sync · Agent status · Public/publish state
 
-## Choose your route
+## Choose your way
 
 | Situation | Route |
 |---|---|
@@ -64,7 +64,7 @@ Notes · Documents · Decisions · Cloud Sync · Agent status · Public/publish 
 6. **Verify both sides.** On the origin, read the item's state and review outcome. On the answering instance, confirm the same decision is shown. Check the actual public/private state rather than relying on a toast.
 7. **Close → leave a receipt.** Record origin, answering instance, choice, artifact link, and any pending sync. Do not leave an agent retrying after the result is already correct.
 
-## Artifacts
+## You end with
 
 The private or published origin item · one Decisions question and answer · the origin's recorded outcome · synchronized decision state on the other instance · a receipt naming any pending work.
 

@@ -23,9 +23,9 @@ metadata:
 
 **Works with** — our cloud, your machine, or your own server. **No agent or AI is needed.** A checksum is optional: where you have a hashing tool on your own machine, the manifest records a hash; where you do not, it records a weaker fingerprint and says so. The manifest lives in a document; the assets stay wherever they already live.
 
-**Surfaces** — Documents · Notes · Search · your own files on disk
+**Where in Glassy** — Documents · Notes · Search · your own files on disk
 
-## Choose your route
+## Choose your way
 
 | If this is true now | Use this path |
 |---|---|
@@ -66,7 +66,7 @@ metadata:
 8. **Write the shelf index.** A short list of what is on the shelf and what each one is for, so you can find it without opening the manifest. *Artifact: one index.*
 9. **Use one asset in a real piece, then check it back.** Make the thing, then verify the asset you used is the one the row describes — same bytes, same permission class. *Artifact: one used-and-checked asset.*
 
-## Artifacts
+## You end with
 
 One candidate list · one asset in one home · one manifest row per asset with name, location, provenance, permission class, checksum and last-verified date · one compared row · one updated row · a separate "to make" list · one redacted asset with the redaction noted · one shelf index · one used-and-checked asset.
 

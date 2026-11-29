@@ -1,0 +1,1830 @@
+{
+  "schema": "glassy-skills.capabilities/v1",
+  "glassy_version_read": "v2.67.4",
+  "read_from": "glassy server/mcp/tools/*.mjs and server/mcp/index.js (CLOUD_GATED_TOOL_NAMES)",
+  "how_to_regenerate": "python3 scripts/capmap.py <path to a glassy checkout> > capabilities.json",
+  "notes": [
+    "Our cloud serves 42 tools; the 13 marked self-host only are refused there with a message naming where they work.",
+    "The four Obsidian tools are served everywhere but need a connected Obsidian vault, which in practice means a Glassy you run.",
+    "A board is a canvas note (type \"canvas\") holding one self-contained HTML page; see the glassy_note_create description."
+  ],
+  "count": 55,
+  "tools": [
+    {
+      "tool": "glassy_admin_audit",
+      "file": "adminAudit.mjs",
+      "where": "self-host only",
+      "description": "Read the activity log for the people on this Glassy, newest first: who did what, each as a plain sentence. What an agent did names the agent and the admin it worked for. ${REACH_NOTE}",
+      "params": [
+        {
+          "name": "limit",
+          "type": "number",
+          "required": false,
+          "about": "How many entries (default 50)."
+        }
+      ]
+    },
+    {
+      "tool": "glassy_admin_devices",
+      "file": "adminDevices.mjs",
+      "where": "self-host only",
+      "description": "Run shared devices and shared screens as an admin would: make a device one people sign in to with a PIN, put a board on a shared screen, list both and turn either off. ${REACH_NOTE}",
+      "params": [
+        {
+          "name": "label",
+          "type": "string",
+          "required": false,
+          "about": "register or add_screen: a name for it."
+        },
+        {
+          "name": "deviceId",
+          "type": "string",
+          "required": false,
+          "about": "revoke: the device, by id from action list."
+        },
+        {
+          "name": "noteId",
+          "type": "string",
+          "required": false,
+          "about": "add_screen: the board, which the admin who owns your key can open."
+        },
+        {
+          "name": "displayId",
+          "type": "string",
+          "required": false,
+          "about": "remove_screen: the screen, by id from action list_screens."
+        }
+      ]
+    },
+    {
+      "tool": "glassy_admin_groups",
+      "file": "adminGroups.mjs",
+      "where": "self-host only",
+      "description": "Run the groups on this Glassy as an admin would: list them, make, rename and remove groups, and set exactly who is in each. Everyone holds every person and can't be changed. ${REACH_NOTE}",
+      "params": [
+        {
+          "name": "groupId",
+          "type": "string",
+          "required": false,
+          "about": "The group, by id from action list."
+        },
+        {
+          "name": "name",
+          "type": "string",
+          "required": false,
+          "about": "create or rename: the group’s name."
+        },
+        {
+          "name": "color",
+          "type": "string",
+          "required": false,
+          "about": "create: a colour like #8B5CF6."
+        },
+        {
+          "name": "userIds",
+          "type": "array",
+          "required": false,
+          "about": "set_members: everyone who should be in the group, by id from glassy_admin_people list."
+        }
+      ]
+    },
+    {
+      "tool": "glassy_admin_invites",
+      "file": "adminInvites.mjs",
+      "where": "self-host only",
+      "description": "Invite people to this Glassy as members, with starting options, groups and a starting setup, and list or withdraw open invites. create returns link: the join link to send the person (APP_URL plus path; path alone when APP_URL is not set). They choose their own password, or a PIN for a shared device. An agent can’t invite an admin, and never joins with an invite. Each invite holds a seat until it is used or withdrawn. ${REACH_NOTE}",
+      "params": [
+        {
+          "name": "name",
+          "type": "string",
+          "required": false,
+          "about": "create: who the invite is for."
+        },
+        {
+          "name": "email",
+          "type": "string",
+          "required": false,
+          "about": "create: their email, if they have one."
+        },
+        {
+          "name": "admin",
+          "type": "boolean",
+          "required": false,
+          "about": "create: leave out or false. An agent can’t invite an admin; once they have joined, glassy_admin_people update with admin true asks an admin to make them one."
+        },
+        {
+          "name": "options",
+          "type": "object",
+          "required": false,
+          "about": "create: the options they start with (the defaults when left out)."
+        },
+        {
+          "name": "setupId",
+          "type": "string",
+          "required": false,
+          "about": "create: a starting setup, by id from glassy_admin_setups list. Given to them when they join."
+        },
+        {
+          "name": "groupIds",
+          "type": "array",
+          "required": false,
+          "about": "create: groups they join besides Everyone, by id from glassy_admin_groups list."
+        },
+        {
+          "name": "inviteId",
+          "type": "string",
+          "required": false,
+          "about": "revoke: the invite, by id from action list."
+        }
+      ]
+    },
+    {
+      "tool": "glassy_admin_people",
+      "file": "adminPeople.mjs",
+      "where": "self-host only",
+      "description": "Run the people on this Glassy: list them, change a person’s name, options or colour, make an admin a member, take someone out, close or reopen the account of someone who left and bring them back. Making someone an admin, downloading a closed account’s things and deleting one for good are the admin’s to do: you can only ask, and the admin sees the request in People. The last admin always stays. Every change is logged as you, for the admin who owns your key. ${REACH_NOTE}",
+      "params": [
+        {
+          "name": "name",
+          "type": "string",
+          "required": false,
+          "about": "update: the person’s new name."
+        },
+        {
+          "name": "admin",
+          "type": "boolean",
+          "required": false,
+          "about": "update: false makes an admin a member (the last admin stays an admin). true asks the admin to make them an admin: nothing changes until the admin does it in People."
+        },
+        {
+          "name": "options",
+          "type": "object",
+          "required": false,
+          "about": "update or bring_back: shareMode direct (shares without an approval step), approval or off; supervised (admins may look after their space); sharedDevice (signs in with a PIN on a shared device)."
+        },
+        {
+          "name": "color",
+          "type": "string",
+          "required": false,
+          "about": "update: a colour like #8B5CF6."
+        },
+        {
+          "name": "handOver",
+          "type": "boolean",
+          "required": false,
+          "about": "close: hand what they shared to an admin (default true)."
+        },
+        {
+          "name": "reason",
+          "type": "string",
+          "required": false,
+          "about": "delete_for_good: why, shown to the admin."
+        }
+      ]
+    },
+    {
+      "tool": "glassy_admin_seats",
+      "file": "adminSeats.mjs",
+      "where": "self-host only",
+      "description": "Read the seats on this Glassy: how many are in use, the cap (null when there is none), how many are free and how many are held for open invites. ${REACH_NOTE}",
+      "params": []
+    },
+    {
+      "tool": "glassy_admin_settings",
+      "file": "adminSettings.mjs",
+      "where": "self-host only",
+      "description": "Read or set the name of the group on this Glassy, the way an admin names it in People. ${REACH_NOTE}",
+      "params": [
+        {
+          "name": "name",
+          "type": "string",
+          "required": false,
+          "about": "set_name: the name, at most 60 characters."
+        }
+      ]
+    },
+    {
+      "tool": "glassy_admin_setups",
+      "file": "adminSetups.mjs",
+      "where": "self-host only",
+      "description": "Run starting setups as an admin would: save a person’s look, and optionally one board, as a named setup, give a setup to someone, list and delete setups. ${REACH_NOTE}",
+      "params": [
+        {
+          "name": "setupId",
+          "type": "string",
+          "required": false,
+          "about": "delete or apply: the setup, by id from action list."
+        },
+        {
+          "name": "name",
+          "type": "string",
+          "required": false,
+          "about": "save: the setup’s name."
+        },
+        {
+          "name": "includeBoard",
+          "type": "string",
+          "required": false,
+          "about": "save: the id of one board to include, which the admin can already open."
+        }
+      ]
+    },
+    {
+      "tool": "glassy_assign",
+      "file": "assign.mjs",
+      "where": "self-host only",
+      "description": "Assign a note, board or checklist item to people. Each gets a notification now and a reminder at dueAt and sees it under \"Assigned to you\" on Today. Someone who can't open the note yet gets edit access only when the key's owner owns it (when the key's owner shares with approval, they are asked to accept first; otherwise the call is refused with NOT_YOURS_TO_SHARE). Ticking the item completes it. Needs reach. Self-host only.",
+      "params": [
+        {
+          "name": "noteId",
+          "type": "string",
+          "required": true,
+          "about": "The note or board (canvas) with the task."
+        },
+        {
+          "name": "itemId",
+          "type": "string",
+          "required": false,
+          "about": "A checklist item’s id, to assign one item rather than the whole note."
+        },
+        {
+          "name": "people",
+          "type": "union",
+          "required": true,
+          "about": "Who: names, or a group’s name. See glassy_list_members."
+        },
+        {
+          "name": "dueAt",
+          "type": "string",
+          "required": false,
+          "about": "ISO 8601 time it is due. A reminder goes out then."
+        },
+        {
+          "name": "onBehalfOf",
+          "type": "string",
+          "required": false,
+          "about": "The member who asked you to do this, by name."
+        }
+      ]
+    },
+    {
+      "tool": "glassy_bookmark_delete",
+      "file": "bookmarkDelete.mjs",
+      "where": "cloud and self-host",
+      "description": "Delete a bookmark from the user's GlassyKeep library. Defaults to archiving (recoverable from the library's archive filter — NOT from Trash, which is notes-only). permanent=true hard-deletes, and is refused unless the bookmark is already archived, so an unrecoverable removal always takes two deliberate calls.",
+      "params": [
+        {
+          "name": "id",
+          "type": "number",
+          "required": true,
+          "about": "Bookmark ID (required)"
+        },
+        {
+          "name": "permanent",
+          "type": "boolean",
+          "required": false,
+          "about": "If true, permanently deletes an ALREADY-ARCHIVED bookmark. Default: false (archive). Refused on a live bookmark."
+        }
+      ]
+    },
+    {
+      "tool": "glassy_bookmark_update",
+      "file": "bookmarkUpdate.mjs",
+      "where": "cloud and self-host",
+      "description": "Update a bookmark in the person’s GlassyKeep library (title, description, tags and the other listed fields). Only the fields you send change. Find the id with glassy_search (sources [\"bookmarks\"]) or glassy_get_recent.",
+      "params": [
+        {
+          "name": "id",
+          "type": "number",
+          "required": true,
+          "about": "Bookmark ID (required)"
+        },
+        {
+          "name": "title",
+          "type": "string",
+          "required": false,
+          "about": "New title (max 500 chars)"
+        },
+        {
+          "name": "description",
+          "type": "string",
+          "required": false,
+          "about": "New description / note (max 5000 chars)"
+        },
+        {
+          "name": "tags",
+          "type": "array",
+          "required": false,
+          "about": "Replace tags (max 20, each max 64 chars)"
+        }
+      ]
+    },
+    {
+      "tool": "glassy_add_capture",
+      "file": "capture.mjs",
+      "where": "cloud and self-host",
+      "description": "Save a web page as a bookmark in the person’s GlassyKeep library, with an optional title, note and tags. Use it for a link worth keeping; to write about a page, make a note instead (glassy_note_create). To change or remove a bookmark later: glassy_bookmark_update, glassy_bookmark_delete. The person sees it in GlassyKeep and search finds it.",
+      "params": [
+        {
+          "name": "url",
+          "type": "string",
+          "required": true,
+          "about": "The URL to save as a bookmark"
+        },
+        {
+          "name": "title",
+          "type": "string",
+          "required": false,
+          "about": "Optional title override for the bookmark"
+        },
+        {
+          "name": "note",
+          "type": "string",
+          "required": false,
+          "about": "Optional personal note to attach"
+        },
+        {
+          "name": "tags",
+          "type": "array",
+          "required": false,
+          "about": "Optional tags (max 20, each max 64 chars)"
+        }
+      ]
+    },
+    {
+      "tool": "glassy_capture_voice",
+      "file": "captureVoice.mjs",
+      "where": "cloud and self-host",
+      "description": "Save a voice memo to Glassy as a voice recording from its transcript (required), with an optional summary and tags. Use it when you already hold a transcript of something the person said; for typed text make a note. The transcript is indexed, so glassy_search finds it (sources [\"voice\"]), and the person sees it with their recordings.",
+      "params": [
+        {
+          "name": "title",
+          "type": "string",
+          "required": true,
+          "about": "Title for the voice memo (required, 1-1000 chars)"
+        },
+        {
+          "name": "transcript",
+          "type": "string",
+          "required": true,
+          "about": "The transcribed text of the voice memo (required)"
+        },
+        {
+          "name": "summary",
+          "type": "string",
+          "required": false,
+          "about": "Optional summary of the voice memo (max 5000 chars)"
+        },
+        {
+          "name": "tags",
+          "type": "array",
+          "required": false,
+          "about": "Optional tags (max ${noteTags.MAX_TAGS}, each max ${noteTags.MAX_TAG_LENGTH} chars)"
+        },
+        {
+          "name": "duration",
+          "type": "number",
+          "required": false,
+          "about": "Duration in seconds (default 0)"
+        },
+        {
+          "name": "audio_url",
+          "type": "string",
+          "required": false,
+          "about": "Optional URL referencing the original audio file"
+        },
+        {
+          "name": "audio_format",
+          "type": "string",
+          "required": false,
+          "about": "Audio format hint (e.g. \"webm\", \"mp3\"). Default \"webm\"."
+        }
+      ]
+    },
+    {
+      "tool": "glassy_checkin",
+      "file": "checkin.mjs",
+      "where": "self-host only",
+      "description": "Set up a recurring check-in. At each run everyone in the audience is asked (notification and Today); their answers appear together on a board shared with them to read. Returns the board’s note id and the next run time. Needs reach. Self-host only.",
+      "params": [
+        {
+          "name": "question",
+          "type": "string",
+          "required": true,
+          "about": "What to ask, in a friendly sentence."
+        },
+        {
+          "name": "audience",
+          "type": "string",
+          "required": true,
+          "about": "Who answers: \"everyone\", a group or a person."
+        },
+        {
+          "name": "cadence",
+          "type": "enum",
+          "required": false,
+          "values": [
+            "daily",
+            "weekly",
+            "monthly"
+          ],
+          "about": "Default weekly."
+        },
+        {
+          "name": "weekday",
+          "type": "number",
+          "required": false,
+          "about": "For weekly: 0 Sunday … 6 Saturday. Default 0."
+        },
+        {
+          "name": "dayOfMonth",
+          "type": "number",
+          "required": false,
+          "about": "For monthly. Default 1."
+        },
+        {
+          "name": "hour",
+          "type": "number",
+          "required": false,
+          "about": "Local hour to ask. Default 18."
+        },
+        {
+          "name": "timezone",
+          "type": "string",
+          "required": false,
+          "about": "IANA time zone, e.g. \"America/New_York\". Default the server’s."
+        },
+        {
+          "name": "onBehalfOf",
+          "type": "string",
+          "required": false,
+          "about": "The member who asked you to set this up, by name."
+        }
+      ]
+    },
+    {
+      "tool": "glassy_create_digest",
+      "file": "createDigest.mjs",
+      "where": "cloud and self-host",
+      "description": "Post an end-of-session digest: a note, tagged \"digest\" and signed with your name, that says what you did and what it means. It is the durable record of a work session the person can read and search. Use glassy_notify for a short ping that needs no record, glassy_request_review when you need a decision, and glassy_remember for state only you need.",
+      "params": [
+        {
+          "name": "title",
+          "type": "string",
+          "required": false,
+          "about": "Optional digest title; the note is auto-titled \"Digest — YYYY-MM-DD — <title>\""
+        },
+        {
+          "name": "sections",
+          "type": "array",
+          "required": true,
+          "about": "The digest body, one or more sections rendered as markdown headings"
+        }
+      ]
+    },
+    {
+      "tool": "glassy_create_event",
+      "file": "createEvent.mjs",
+      "where": "cloud and self-host",
+      "description": "Create a calendar event. Without `confirm:true` it returns a proposal only and writes nothing: show the person the proposal, then call again with confirm:true. Event creation on local calendars is available on all tiers. On a self-hosted Glassy with several people, `calendar_id` may be a shared calendar the key’s owner can edit, and `for` names who the event is for; both need reach.",
+      "params": [
+        {
+          "name": "title",
+          "type": "string",
+          "required": true,
+          "about": "Event title"
+        },
+        {
+          "name": "start_at",
+          "type": "string",
+          "required": true,
+          "about": "Start timestamp (ISO)"
+        },
+        {
+          "name": "end_at",
+          "type": "string",
+          "required": false,
+          "about": "End timestamp (ISO). For an all-day event: the midnight AFTER the last day (exclusive, as in iCalendar); omit for a one-day event."
+        },
+        {
+          "name": "all_day",
+          "type": "boolean",
+          "required": false,
+          "about": "All-day event"
+        },
+        {
+          "name": "calendar_id",
+          "type": "string",
+          "required": false,
+          "about": "Target calendar (defaults to first local calendar)"
+        },
+        {
+          "name": "note_id",
+          "type": "string",
+          "required": false,
+          "about": "Optional linked note id"
+        },
+        {
+          "name": "location",
+          "type": "string",
+          "required": false,
+          "about": "Optional location"
+        },
+        {
+          "name": "description",
+          "type": "string",
+          "required": false,
+          "about": "Optional description"
+        },
+        {
+          "name": "for",
+          "type": "array",
+          "required": false,
+          "about": "People the event is for, by name (self-host, needs reach). Shown as their colours on the shared calendar."
+        },
+        {
+          "name": "confirm",
+          "type": "boolean",
+          "required": false,
+          "about": "Set true to actually create the event. Without it, only a proposal is returned."
+        }
+      ]
+    },
+    {
+      "tool": "glassy_delete_event",
+      "file": "deleteEvent.mjs",
+      "where": "cloud and self-host",
+      "description": "Delete a calendar event. It moves to the trash by default and can be restored from there. Ask first when the event is the person’s rather than one you made.",
+      "params": [
+        {
+          "name": "id",
+          "type": "string",
+          "required": true,
+          "about": "Event id"
+        }
+      ]
+    },
+    {
+      "tool": "glassy_create_document",
+      "file": "documentCreate.mjs",
+      "where": "cloud and self-host",
+      "description": "Create a document: long-form writing such as a report, plan, journal or draft. Notes hold short captures; documents hold the longer work. It is recorded as written by you (your agent key) and filed in the \"Agent work\" folder unless you pass folder_id, so the person’s own documents stay in front; name their folder when it belongs with their work. place \"own\" keeps it in your own space. Archive working papers (plans, receipts, reports) with glassy_update_document once their job is done.",
+      "params": [
+        {
+          "name": "title",
+          "type": "string",
+          "required": true,
+          "about": "Document title (required, max 500 characters)"
+        },
+        {
+          "name": "content",
+          "type": "string",
+          "required": false,
+          "about": "Document body. Stored AS AUTHORED: Markdown stays Markdown and HTML stays HTML; reads return the authored format unless another is requested."
+        },
+        {
+          "name": "tags",
+          "type": "array",
+          "required": false,
+          "about": "Optional tags (max 20, each max 64 chars). Invalid tags are rejected with an INVALID_TAGS error."
+        },
+        {
+          "name": "folder_id",
+          "type": "string",
+          "required": false,
+          "about": "Folder id. Without one, the document goes into the \"Agent work\" folder, so the person's own documents stay in front."
+        },
+        {
+          "name": "is_public",
+          "type": "boolean",
+          "required": false,
+          "about": "Publish into the owner's Public Window (paid feature)."
+        },
+        {
+          "name": "place",
+          "type": "enum",
+          "required": false,
+          "values": [
+            "shared",
+            "own"
+          ],
+          "about": "Where it lives: \"shared\" (default, the working space the person sees) or \"own\" (your own space: hidden from the person's everyday views, search and assistant, but listed for them in Settings → Agent access (MCP)). Use own for scratch, run state and notes to yourself."
+        },
+        {
+          "name": "content_format",
+          "type": "enum",
+          "required": false,
+          "values": [
+            "markdown",
+            "html"
+          ],
+          "about": "Format of content. Both are detected, but stating it makes the stored contract explicit."
+        }
+      ]
+    },
+    {
+      "tool": "glassy_delete_document",
+      "file": "documentDelete.mjs",
+      "where": "cloud and self-host",
+      "description": "Delete a document. By default it moves to the trash; permanent=true removes it for good. To tidy your own finished work, prefer glassy_update_document with archived: true, which you can undo. Delete only what you made or were asked to delete, and ask first when it is the person’s.",
+      "params": [
+        {
+          "name": "id",
+          "type": "string",
+          "required": true,
+          "about": "Document ID (required)"
+        },
+        {
+          "name": "permanent",
+          "type": "boolean",
+          "required": false,
+          "about": "If true, permanently deletes the document instead of moving to trash. Default: false"
+        }
+      ]
+    },
+    {
+      "tool": "glassy_update_document",
+      "file": "documentUpdate.mjs",
+      "where": "cloud and self-host",
+      "description": "Update a document by id or ref. Partial: only the fields you pass change, and the edit is recorded as yours. Use this to append, rewrite, retitle, tag, pin, publish, or archive (archived: true) and unarchive; place moves it between shared, archive and your own space. A content change re-indexes it for search.",
+      "params": [
+        {
+          "name": "id",
+          "type": "string",
+          "required": true,
+          "about": "Document ID or short ref (e.g. 7K3MQPZ2, or doc:7K3MQPZ2)"
+        },
+        {
+          "name": "title",
+          "type": "string",
+          "required": false,
+          "about": "New title"
+        },
+        {
+          "name": "content",
+          "type": "string",
+          "required": false,
+          "about": "New body (replaces the whole content). Stored AS AUTHORED: Markdown stays Markdown and HTML stays HTML, and `content_format` records which."
+        },
+        {
+          "name": "content_format",
+          "type": "enum",
+          "required": false,
+          "values": [
+            "markdown",
+            "html"
+          ],
+          "about": "Format of the content you are sending. Both are detected; stating it is explicit."
+        },
+        {
+          "name": "tags",
+          "type": "array",
+          "required": false,
+          "about": "Replacement tag list (max 20, each max 64 chars)"
+        },
+        {
+          "name": "folder_id",
+          "type": "string",
+          "required": false,
+          "about": "Move the document to this folder id"
+        },
+        {
+          "name": "pinned",
+          "type": "boolean",
+          "required": false,
+          "about": "Pin or unpin the document"
+        },
+        {
+          "name": "is_public",
+          "type": "boolean",
+          "required": false,
+          "about": "Publish or unpublish the Public Window copy (paid feature)"
+        },
+        {
+          "name": "excerpt",
+          "type": "string",
+          "required": false,
+          "about": "Short summary shown in lists"
+        },
+        {
+          "name": "color",
+          "type": "string",
+          "required": false,
+          "about": "Colour theme"
+        },
+        {
+          "name": "icon",
+          "type": "string",
+          "required": false,
+          "about": "Icon name"
+        },
+        {
+          "name": "cover_image",
+          "type": "string",
+          "required": false,
+          "about": "Cover image URL or /uploads path. Absent = unchanged."
+        },
+        {
+          "name": "transparency",
+          "type": "string",
+          "required": false,
+          "about": "Glass/transparency value. Absent = unchanged; an empty string clears it."
+        },
+        {
+          "name": "place",
+          "type": "enum",
+          "required": false,
+          "values": [
+            "shared",
+            "archive",
+            "own"
+          ],
+          "about": "Move the document: \"shared\" (the working space the person sees), \"archive\" (filed away, still searchable), or \"own\" (your own space: hidden from the person's everyday views, search and assistant, but listed for them in Settings → Agent access (MCP)). Do not send together with archived. Absent = unchanged."
+        },
+        {
+          "name": "archived",
+          "type": "boolean",
+          "required": false,
+          "about": "File the document away (true) or bring it back (false). REVERSIBLE, unlike glassy_delete_document: an archived document keeps its content, its id and its search index, is hidden from glassy_list_documents unless you pass include_archived, and is still readable with glassy_read_document. Use this to tidy your own output instead of deleting it. Absent = unchanged."
+        }
+      ]
+    },
+    {
+      "tool": "glassy_find_free_slots",
+      "file": "findFreeSlots.mjs",
+      "where": "cloud and self-host",
+      "description": "Find free time windows in a range across the person’s visible calendars, optionally of a minimum length. Use it before proposing a time with glassy_create_event. Always available on a self-host; on Glassy’s cloud it answers only for a paid plan and otherwise returns an error that says so. Read-only.",
+      "params": [
+        {
+          "name": "from",
+          "type": "string",
+          "required": true,
+          "about": "Range start (ISO)"
+        },
+        {
+          "name": "to",
+          "type": "string",
+          "required": true,
+          "about": "Range end (ISO)"
+        },
+        {
+          "name": "duration_min",
+          "type": "number",
+          "required": false,
+          "about": "Minimum window length in minutes"
+        }
+      ]
+    },
+    {
+      "tool": "glassy_get_folders",
+      "file": "getFolders.mjs",
+      "where": "cloud and self-host",
+      "description": "List the person’s bookmark collections and document folders, with item counts. Use it to find the folder_id for glassy_create_document when a document belongs with the person’s own work (without one it goes to \"Agent work\"). Read-only.",
+      "params": []
+    },
+    {
+      "tool": "glassy_get_review",
+      "file": "getReview.mjs",
+      "where": "cloud and self-host",
+      "description": "Poll a review request you asked for: returns status, the context and choice_notes you supplied, plus the owner's answer_choice, answer_comment, answered_by and answered_at. status is open, answered, withdrawn or expired (expired as soon as your deadline passes — run your fallback). An expired request can still gain a late answer from the owner: answer_choice is then set, answered_late is true and status stays expired, so treat it as input after the fact, not as the decision your fallback replaced.",
+      "params": [
+        {
+          "name": "id",
+          "type": "string",
+          "required": true,
+          "about": "The review request id returned by glassy_request_review"
+        }
+      ]
+    },
+    {
+      "tool": "glassy_get_schedule",
+      "file": "getSchedule.mjs",
+      "where": "cloud and self-host",
+      "description": "Get the person’s calendar events in a time range: a preset (`range`: `today`, `this_week`, `next_week`) or a window of your own (`from` and `to`, ISO dates, with no `range`). With nothing given, today. Includes calendar names/colors and linked note ids. Read the schedule before creating or moving an event; for open time use glassy_find_free_slots. Read-only.",
+      "params": [
+        {
+          "name": "range",
+          "type": "enum",
+          "required": false,
+          "values": [
+            "today",
+            "this_week",
+            "next_week",
+            "explicit"
+          ],
+          "about": "Preset range. Leave it out and give from/to for a window of your own; with neither, today."
+        },
+        {
+          "name": "from",
+          "type": "string",
+          "required": false,
+          "about": "Window start (ISO). Give it together with `to`; no `range` needed."
+        },
+        {
+          "name": "to",
+          "type": "string",
+          "required": false,
+          "about": "Window end (ISO timestamp, inclusive). Give it together with `from`."
+        },
+        {
+          "name": "calendar_id",
+          "type": "string",
+          "required": false,
+          "about": "Only events of this calendar."
+        },
+        {
+          "name": "include_note_links",
+          "type": "boolean",
+          "required": false,
+          "about": "Include note_id links in results."
+        }
+      ]
+    },
+    {
+      "tool": "glassy_get_tags",
+      "file": "getTags.mjs",
+      "where": "cloud and self-host",
+      "description": "List every tag in use across notes, bookmarks, documents and voice recordings, with its count and the kinds of item it appears on. Check it before you tag, so you reuse the person’s tags instead of inventing near-duplicates, and before filtering glassy_list_notes by tag. Read-only.",
+      "params": [
+        {
+          "name": "source_type",
+          "type": "enum",
+          "required": false,
+          "values": [
+            "notes",
+            "bookmarks",
+            "documents",
+            "voice",
+            "all"
+          ],
+          "about": "Aggregate tags from a single source type, or all sources. Default: all"
+        }
+      ]
+    },
+    {
+      "tool": "glassy_get_backlinks",
+      "file": "graphBacklinks.mjs",
+      "where": "cloud and self-host",
+      "description": "List what links TO a note, document, bookmark or vault file (inbound [[wikilinks]]). Reads Glassy’s index, no live Obsidian call. Accepts a bare vault path (e.g. \"Notes/OAuth.md\") or a node key: note:<id>, document:<id>, bookmark:<id> for app content. For the wider neighbourhood use glassy_graph_context. Read-only.",
+      "params": [
+        {
+          "name": "path",
+          "type": "string",
+          "required": true,
+          "about": "Vault-relative path of the note"
+        }
+      ]
+    },
+    {
+      "tool": "glassy_get_central_notes",
+      "file": "graphCentral.mjs",
+      "where": "cloud and self-host",
+      "description": "Rank the most central items by link degree and PageRank: the maps of content, index notes and hubs, across notes, documents, bookmarks and vault files. Good starting points when you are new to someone’s Glassy. Read-only.",
+      "params": [
+        {
+          "name": "limit",
+          "type": "number",
+          "required": false,
+          "about": "Maximum notes to return (1-100)."
+        }
+      ]
+    },
+    {
+      "tool": "glassy_graph_context",
+      "file": "graphContext.mjs",
+      "where": "cloud and self-host",
+      "description": "Get the link neighbourhood of a note, document, bookmark or vault file up to N hops, following links and backlinks. Returns nodes with hop depth and connecting edges: use it to see how something connects to the rest of the person’s Glassy. Accepts a bare vault path or a node key: note:<id>, document:<id>, bookmark:<id>. Read-only.",
+      "params": [
+        {
+          "name": "path",
+          "type": "string",
+          "required": true,
+          "about": "Vault-relative path of the note to center on"
+        },
+        {
+          "name": "depth",
+          "type": "number",
+          "required": false,
+          "about": "Maximum hops to traverse (1-5)."
+        }
+      ]
+    },
+    {
+      "tool": "glassy_get_forward_links",
+      "file": "graphForwardLinks.mjs",
+      "where": "cloud and self-host",
+      "description": "List what a note, document, bookmark or vault file links TO (outbound [[wikilinks]]), and whether each link resolves. Reads Glassy’s index. Accepts a bare vault path or a node key: note:<id>, document:<id>, bookmark:<id>. Read-only.",
+      "params": [
+        {
+          "name": "path",
+          "type": "string",
+          "required": true,
+          "about": "Vault-relative path of the note"
+        }
+      ]
+    },
+    {
+      "tool": "glassy_get_orphans",
+      "file": "graphOrphans.mjs",
+      "where": "cloud and self-host",
+      "description": "List indexed items with no inbound or outbound [[wikilinks]] (orphans), across notes, documents, bookmarks and vault files. Useful for spotting captured material that was never connected; suggest links to the person rather than editing their notes unasked. Read-only.",
+      "params": []
+    },
+    {
+      "tool": "glassy_find_paths",
+      "file": "graphPaths.mjs",
+      "where": "cloud and self-host",
+      "description": "Find how two items are connected through [[wikilinks]]: returns all shortest link paths between them. An empty result means they are not connected. Accepts bare vault paths or node keys: note:<id>, document:<id>, bookmark:<id>. Read-only.",
+      "params": [
+        {
+          "name": "from",
+          "type": "string",
+          "required": true,
+          "about": "Vault-relative path of the starting note"
+        },
+        {
+          "name": "to",
+          "type": "string",
+          "required": true,
+          "about": "Vault-relative path of the target note"
+        },
+        {
+          "name": "maxDepth",
+          "type": "number",
+          "required": false,
+          "about": "Maximum hops to search (1-8)."
+        }
+      ]
+    },
+    {
+      "tool": "glassy_graph_stats",
+      "file": "graphStats.mjs",
+      "where": "cloud and self-host",
+      "description": "Get a snapshot of the link graph: node count, edge count, density, average degree, orphan count and the top hub, across notes, documents, bookmarks and vault files. Use it to gauge how connected the person’s Glassy is. Read-only.",
+      "params": []
+    },
+    {
+      "tool": "glassy_list_documents",
+      "file": "listDocuments.mjs",
+      "where": "cloud and self-host",
+      "description": "List documents (long-form writing: plans, reports, journals, drafts), newest first, with excerpts. Use it to browse; to find a document by topic use glassy_search with sources [\"documents\"]. Read-only.",
+      "params": [
+        {
+          "name": "folder_id",
+          "type": "string",
+          "required": false,
+          "about": "Filter to one folder id. Omit for all folders."
+        },
+        {
+          "name": "include_archived",
+          "type": "boolean",
+          "required": false,
+          "about": "Whether to include archived documents. Default: false"
+        },
+        {
+          "name": "limit",
+          "type": "number",
+          "required": false,
+          "about": "Max items to return (1-100, default 50)"
+        }
+      ]
+    },
+    {
+      "tool": "glassy_list_members",
+      "file": "listMembers.mjs",
+      "where": "self-host only",
+      "description": "List the people on this Glassy: each person’s name, whether they are an admin, and colour (and, for an admin’s key, their options: shareMode direct, approval or off; supervised; sharedDevice), and the groups (Everyone and any an admin made). Use these names as `audience` or `people` in glassy_share, glassy_assign, glassy_notify, glassy_request_review and glassy_create_event. Needs reach, which an admin grants to a key in People → Agents. Self-host only.",
+      "params": []
+    },
+    {
+      "tool": "glassy_list_notes",
+      "file": "listNotes.mjs",
+      "where": "cloud and self-host",
+      "description": "List notes, newest first, with filters (type, tag, archived and the other listed fields) and pagination. Use it to browse or enumerate, for example every board with type \"canvas\" or your unfinished notes; to find notes by topic use glassy_search. A tag filter matches the whole tag exactly (see glassy_get_tags for the tags that exist). Read-only.",
+      "params": [
+        {
+          "name": "tag",
+          "type": "string",
+          "required": false,
+          "about": "Filter to notes carrying this EXACT tag (case-insensitive, whitespace trimmed). A whole tag must match, so \"ship\" does NOT return notes tagged \"shipped\" or \"status:shipped\" — use glassy_get_tags to see the tags that exist."
+        },
+        {
+          "name": "type",
+          "type": "enum",
+          "required": false,
+          "values": [
+            "text",
+            "checklist",
+            "draw",
+            "youtube",
+            "music",
+            "rss",
+            "spotify",
+            "vimeo",
+            "canvas"
+          ],
+          "about": "Filter by note type"
+        },
+        {
+          "name": "color",
+          "type": "string",
+          "required": false,
+          "about": "Filter by color theme"
+        },
+        {
+          "name": "include_archived",
+          "type": "boolean",
+          "required": false,
+          "about": "Whether to include archived notes. Default: false"
+        },
+        {
+          "name": "limit",
+          "type": "number",
+          "required": false,
+          "about": "Max items to return (1-100, default 50)"
+        },
+        {
+          "name": "cursor",
+          "type": "string",
+          "required": false,
+          "about": "Pagination cursor — the `createdAt` (`timestamp`) of the last item from the previous page (ISO string). Used as `WHERE timestamp < ?`"
+        }
+      ]
+    },
+    {
+      "tool": "glassy_note_create",
+      "file": "note.mjs",
+      "where": "cloud and self-host",
+      "description": "Create a note: a short capture, a checklist or a board (a canvas note), recorded as written by you. Types: text, checklist, draw, youtube, music, rss, spotify, vimeo and canvas. Unknown types default to text. It lands in the person’s working space (place \"shared\", the default) where they see it; place \"own\" keeps it in your own space. For long-form writing use glassy_create_document; for a memory only you need, glassy_remember; for an end-of-session record, glassy_create_digest. A board or dashboard is a canvas note: set type \"canvas\" and put one self-contained HTML page in content (inline CSS and inline script are allowed; content_format is ignored for a canvas). Content with no HTML in it (markdown, plain words) shows as plain text, not a board, and the result carries a CANVAS_NOT_HTML warning. A canvas renders in a sandboxed frame: scripts and forms run, but it cannot open pop-ups or reach the app. A plain <a href> is opened by Glassy on click (a link into this Glassy, such as /#/notes/<id>, opens in the same window; another site opens a new tab). Every absolute URL in the page (src, href) must be on this instance's canvas origin allowlist, or the whole canvas refuses to render; the result then carries a CANVAS_ORIGIN_BLOCKED warning naming the origin. Relative and same-origin URLs are always allowed. To show a picture stored in this Glassy on a board, use /widget/image/<path under uploads>, e.g. <img src=\"/widget/image/images/abc.webp\"> (an upload returns it as canvasUrl); a /uploads/... path is rewritten to that lane when the board renders. Change a board later with glassy_note_update; a board the person has open redraws.",
+      "params": [
+        {
+          "name": "title",
+          "type": "string",
+          "required": true,
+          "about": "Note title (required, 1-1000 characters)"
+        },
+        {
+          "name": "content",
+          "type": "string",
+          "required": false,
+          "about": "Body content (Markdown or plain text, max 100,000 chars). Stored AS AUTHORED."
+        },
+        {
+          "name": "content_format",
+          "type": "enum",
+          "required": false,
+          "values": [
+            "html",
+            "json",
+            "markdown",
+            "checklist",
+            "plaintext",
+            "unknown"
+          ],
+          "about": "Format of content. Defaults to plaintext. Declare markdown when the body is Markdown so readers get it back unchanged."
+        },
+        {
+          "name": "tags",
+          "type": "array",
+          "required": false,
+          "about": "Optional tags (max 20, each max 64 chars)"
+        },
+        {
+          "name": "place",
+          "type": "enum",
+          "required": false,
+          "values": [
+            "shared",
+            "own"
+          ],
+          "about": "Where it lives: \"shared\" (default, the working space the person sees) or \"own\" (your own space: hidden from the person's everyday views, search and assistant, but listed for them in Settings → Agent access (MCP)). Use own for scratch, run state and notes to yourself."
+        },
+        {
+          "name": "type",
+          "type": "enum",
+          "required": false,
+          "values": [
+            "text",
+            "checklist",
+            "draw",
+            "youtube",
+            "music",
+            "rss",
+            "spotify",
+            "vimeo",
+            "canvas"
+          ],
+          "about": "Note type. Default: text. Use canvas for a board or dashboard (one HTML page in content)."
+        },
+        {
+          "name": "color",
+          "type": "string",
+          "required": false,
+          "about": "Note color theme (e.g., \"default\", \"blue\", \"green\"). Default: \"default\"."
+        },
+        {
+          "name": "images",
+          "type": "array",
+          "required": false,
+          "about": "Image URL or /uploads path"
+        },
+        {
+          "name": "is_public",
+          "type": "boolean",
+          "required": false,
+          "about": ""
+        }
+      ]
+    },
+    {
+      "tool": "glassy_note_delete",
+      "file": "noteDelete.mjs",
+      "where": "cloud and self-host",
+      "description": "Delete a note. By default it moves to the trash, which only the person can restore: from your side a delete is final. permanent=true removes it for good. To tidy your own finished output, prefer glassy_note_update with archived: true, which you can undo. Delete only what you made or were asked to delete, and ask first (glassy_request_review) when the note is the person’s. Deleting a note already in the trash answers status \"already\", so a retry is safe.",
+      "params": [
+        {
+          "name": "id",
+          "type": "string",
+          "required": true,
+          "about": "Note ID (required)"
+        },
+        {
+          "name": "permanent",
+          "type": "boolean",
+          "required": false,
+          "about": "If true, permanently deletes instead of moving to trash. Default: false"
+        }
+      ]
+    },
+    {
+      "tool": "glassy_note_update",
+      "file": "noteUpdate.mjs",
+      "where": "cloud and self-host",
+      "description": "Update a note by id or ref. Only the fields you send change, and the edit is recorded as yours. Use archived: true to file away your finished working papers (reversible with archived: false, unlike delete); place moves a note between shared, archive and your own space (send place or archived, not both). needs_review: true flags a note you left unfinished. To change a board (a canvas note), send the whole HTML page again in content; a board the person has open redraws. Fields this tool does not write come back as IGNORED_FIELD warnings, never silently dropped.",
+      "params": [
+        {
+          "name": "id",
+          "type": "string",
+          "required": true,
+          "about": "Note ID or short ref (e.g. 7K3MQPZ2, or note:7K3MQPZ2)"
+        },
+        {
+          "name": "title",
+          "type": "string",
+          "required": false,
+          "about": "New title (max 1000 chars)"
+        },
+        {
+          "name": "content",
+          "type": "string",
+          "required": false,
+          "about": "New body content (max 100,000 chars)"
+        },
+        {
+          "name": "tags",
+          "type": "array",
+          "required": false,
+          "about": "Replace tags (max 20, each max 64 chars)"
+        },
+        {
+          "name": "color",
+          "type": "string",
+          "required": false,
+          "about": "New color theme"
+        },
+        {
+          "name": "images",
+          "type": "array",
+          "required": false,
+          "about": "Image URL or /uploads path"
+        },
+        {
+          "name": "is_public",
+          "type": "boolean",
+          "required": false,
+          "about": "Publish (true) or unpublish (false) the note to the owner's Public Window. Turning it ON enforces the same paid entitlement as the REST routes (blockPublicShareForFree / canShareIPublic); turning it OFF is always allowed. Absent = unchanged."
+        },
+        {
+          "name": "needs_review",
+          "type": "boolean",
+          "required": false,
+          "about": "Raise (true) or clear (false) the unfinished-work flag. Raise it on a note you left half-done so the owner sees the note needs their attention; the owner clears it. Absent = unchanged."
+        },
+        {
+          "name": "place",
+          "type": "enum",
+          "required": false,
+          "values": [
+            "shared",
+            "archive",
+            "own"
+          ],
+          "about": "Move the note: \"shared\" (the working space the person sees), \"archive\" (filed away, still searchable), or \"own\" (your own space: hidden from the person's everyday views, search and assistant, but listed for them in Settings → Agent access (MCP)). Do not send together with archived. Absent = unchanged."
+        },
+        {
+          "name": "archived",
+          "type": "boolean",
+          "required": false,
+          "about": "File the note away (true) or bring it back (false). REVERSIBLE, unlike glassy_note_delete: an archived note keeps its content, its embeddings and its id, is hidden from glassy_list_notes unless you pass include_archived, and is still readable with glassy_read_note. Use this to tidy your own output instead of deleting it. Absent = unchanged."
+        },
+        {
+          "name": "items",
+          "type": "array",
+          "required": false,
+          "about": "Replace the note's checklist items (max 500). Absent = unchanged; an empty array clears them. For checklist notes these ARE the body."
+        },
+        {
+          "name": "pinned",
+          "type": "boolean",
+          "required": false,
+          "about": "Pin (true) or unpin (false) the note. Absent = unchanged."
+        },
+        {
+          "name": "timestamp",
+          "type": "string",
+          "required": false,
+          "about": "Override the note's displayed timestamp (ISO or any date string). Absent = unchanged."
+        },
+        {
+          "name": "show_border",
+          "type": "boolean",
+          "required": false,
+          "about": "Show (true) or hide (false) the note's border. Absent = unchanged."
+        },
+        {
+          "name": "border_style",
+          "type": "string",
+          "required": false,
+          "about": "Border style name. Absent = unchanged."
+        },
+        {
+          "name": "transparency",
+          "type": "string",
+          "required": false,
+          "about": "Glass/transparency value. Absent = unchanged; an empty string clears it."
+        },
+        {
+          "name": "content_format",
+          "type": "enum",
+          "required": false,
+          "values": [
+            "html",
+            "json",
+            "markdown",
+            "checklist",
+            "plaintext",
+            "unknown"
+          ],
+          "about": "How the content is encoded: one of html, json, markdown, checklist, plaintext, unknown. Absent = unchanged."
+        },
+        {
+          "name": "is_hidden",
+          "type": "boolean",
+          "required": false,
+          "about": "Hide (true) or show (false) the note from default listings. Absent = unchanged."
+        },
+        {
+          "name": "reminder_at",
+          "type": "string",
+          "required": false,
+          "about": "Reminder datetime (ISO). Absent = unchanged; an empty string clears it."
+        },
+        {
+          "name": "background_image",
+          "type": "string",
+          "required": false,
+          "about": "Background image URL or /uploads path. Absent = unchanged; an empty string clears it."
+        }
+      ]
+    },
+    {
+      "tool": "glassy_notify",
+      "file": "notify.mjs",
+      "where": "cloud and self-host",
+      "description": "Send the owner a low-stakes awareness notification (at most ${MAX_PER_WINDOW} a minute on a self-hosted Glassy; fewer on a free cloud account). Use for \"this happened\" pings that need no decision — anything needing a choice goes through glassy_request_review. With `audience`, send to people instead (\"everyone\", a group or a name; needs reach; 20 an hour); each can tap Seen.",
+      "params": [
+        {
+          "name": "message",
+          "type": "string",
+          "required": true,
+          "about": "What happened, in one or two sentences"
+        },
+        {
+          "name": "level",
+          "type": "enum",
+          "required": false,
+          "values": [
+            "info",
+            "warn",
+            "error"
+          ],
+          "about": "Severity. Default info."
+        },
+        {
+          "name": "audience",
+          "type": "string",
+          "required": false,
+          "about": "Send to \"everyone\", a group or a person instead of only the owner. Needs reach. Each person can tap Seen; glassy_notify returns the message id."
+        },
+        {
+          "name": "title",
+          "type": "string",
+          "required": false,
+          "about": "With audience: a short headline; `message` becomes the detail."
+        },
+        {
+          "name": "link",
+          "type": "string",
+          "required": false,
+          "about": "With audience: an in-app link to open, e.g. \"#/notes/<id>\"."
+        },
+        {
+          "name": "onBehalfOf",
+          "type": "string",
+          "required": false,
+          "about": "With audience: the member who asked you to send it, by name."
+        }
+      ]
+    },
+    {
+      "tool": "glassy_obsidian_query",
+      "file": "obsidian.mjs",
+      "where": "needs a connected Obsidian vault",
+      "description": "Search only the Obsidian vault files Glassy has indexed, by meaning and by words. Use it when the person asks about their Obsidian notes specifically; glassy_search covers these files and everything else. It reads Glassy’s index, so it works with Obsidian closed and reflects the last sync; for a file’s current text use glassy_vault_read. Read-only.",
+      "params": [
+        {
+          "name": "query",
+          "type": "string",
+          "required": true,
+          "about": "Natural language search query for vault files (min 2 characters)"
+        },
+        {
+          "name": "limit",
+          "type": "number",
+          "required": false,
+          "about": "Maximum results to return (1-50)."
+        }
+      ]
+    },
+    {
+      "tool": "glassy_obsidian_proxy",
+      "file": "obsidianProxy.mjs",
+      "where": "needs a connected Obsidian vault",
+      "description": "Forward a tool call to the person’s live Obsidian vault through the Local REST API plugin (v4.0+), for Obsidian features the other tools don’t cover. Prefer glassy_vault_read / glassy_vault_append for reading and appending. Requires the full Obsidian stack (app + plugin, or the Glassy Capture extension’s bridge); unlike glassy_vault_read/glassy_vault_append, it never routes to a vault-provider agent. Proxies to Obsidian's /mcp/ endpoint with SSRF protection.",
+      "params": [
+        {
+          "name": "obsidianTool",
+          "type": "string",
+          "required": true,
+          "about": "Name of the Obsidian MCP tool to call (e.g., \"obsidian_search\", \"obsidian_get_active_file\")"
+        },
+        {
+          "name": "arguments",
+          "type": "record",
+          "required": false,
+          "about": "Arguments to pass to the Obsidian tool"
+        }
+      ]
+    },
+    {
+      "tool": "glassy_read_document",
+      "file": "readDocument.mjs",
+      "where": "cloud and self-host",
+      "description": "Read one document in full by id or by its 8-character ref (bare or \"doc:\"-prefixed): content, tags, folder and who wrote it. Read-only.",
+      "params": [
+        {
+          "name": "id",
+          "type": "string",
+          "required": true,
+          "about": "Document ID or short ref (e.g. 7K3MQPZ2, or doc:7K3MQPZ2)"
+        },
+        {
+          "name": "format",
+          "type": "enum",
+          "required": false,
+          "values": [
+            "markdown",
+            "html"
+          ],
+          "about": "Body format to return. Defaults to markdown, which an agent can read and edit. A document authored in Markdown comes back byte-identical; one a person edited in the rich editor is converted. Pass html for exact structure (inline styles, alignment, sub/superscript)."
+        }
+      ]
+    },
+    {
+      "tool": "glassy_read_note",
+      "file": "readNote.mjs",
+      "where": "cloud and self-host",
+      "description": "Read one note in full by id or by its 8-character ref (bare or \"note:\"-prefixed): content, tags, who wrote and last edited it, and its flags. Use it to confirm a search hit before you cite it. Read-only.",
+      "params": [
+        {
+          "name": "id",
+          "type": "string",
+          "required": true,
+          "about": "Note ID or short ref (e.g. 7K3MQPZ2, or note:7K3MQPZ2)"
+        }
+      ]
+    },
+    {
+      "tool": "glassy_recall",
+      "file": "recall.mjs",
+      "where": "cloud and self-host",
+      "description": "Retrieve your durable memories (stored with glassy_remember), ranked by meaning and by the query’s words; scope \"all-agents\" reads every agent’s memories on this Glassy. Call it at the start of a long-running task: the person’s preferences and project state live there. scope \"mine\" needs a named agent key; with a shared instance key every client shares one identity. To search the person’s own things use glassy_search. Read-only.",
+      "params": [
+        {
+          "name": "query",
+          "type": "string",
+          "required": true,
+          "about": "What to recall — matched against memory titles and bodies"
+        },
+        {
+          "name": "limit",
+          "type": "number",
+          "required": false,
+          "about": "Max memories to return (default 20)"
+        },
+        {
+          "name": "scope",
+          "type": "enum",
+          "required": false,
+          "values": [
+            "mine",
+            "all-agents"
+          ],
+          "about": "mine: only this agentu0027s memories (default). all-agents: every agentu0027s memories on this instance."
+        }
+      ]
+    },
+    {
+      "tool": "glassy_get_recent",
+      "file": "recent.mjs",
+      "where": "cloud and self-host",
+      "description": "Get the person’s most recent bookmarks and notes, newest first (source_type bookmarks, notes or all). Use it to catch up on what changed lately or to gather a day for a brief; to find something by topic use glassy_search. Archived and deleted items are left out. Read-only.",
+      "params": [
+        {
+          "name": "source_type",
+          "type": "enum",
+          "required": false,
+          "values": [
+            "bookmarks",
+            "notes",
+            "all"
+          ],
+          "about": "Type of items to fetch. Default: all."
+        },
+        {
+          "name": "limit",
+          "type": "number",
+          "required": false,
+          "about": "Maximum items to return (1-50)."
+        }
+      ]
+    },
+    {
+      "tool": "glassy_remember",
+      "file": "remember.mjs",
+      "where": "cloud and self-host",
+      "description": "Store a durable memory for yourself: a preference, a ritual, project state, anything that must survive the end of your context. A memory is a note tagged \"agent-memory\", written as you into your own space (place \"own\"): kept out of the person’s everyday notes, search and assistant, never secret (the person can see each agent’s own space in Settings → Agent access (MCP)). Get it back with glassy_recall. A memory is not instantly searchable: indexing runs just after the write. Work the person should read goes in a note or document, not here.",
+      "params": [
+        {
+          "name": "text",
+          "type": "string",
+          "required": true,
+          "about": "The memory body (markdown accepted; stored as note content)"
+        },
+        {
+          "name": "title",
+          "type": "string",
+          "required": false,
+          "about": "Optional short title; defaults to a truncation of the text"
+        }
+      ]
+    },
+    {
+      "tool": "glassy_report_review_outcome",
+      "file": "reportReviewOutcome.mjs",
+      "where": "cloud and self-host",
+      "description": "Record what you did after the owner answered a review request — the closed-loop half of the review queue. Refused with NOT_ANSWERED until the request is answered or expired (on an expired request, report what your fallback did). A second call overwrites the previous outcome. The person sees your outcome on the answered card.",
+      "params": [
+        {
+          "name": "id",
+          "type": "string",
+          "required": true,
+          "about": "The review request id"
+        },
+        {
+          "name": "outcome",
+          "type": "string",
+          "required": true,
+          "about": "What you then did with the owner's answer, e.g. \"published the note to the public window\""
+        }
+      ]
+    },
+    {
+      "tool": "glassy_request_review",
+      "file": "requestReview.mjs",
+      "where": "cloud and self-host",
+      "description": "Ask the owner a question about your work and get a click back. Include linked_type/linked_id (note, document or canvas) when the question is about a specific item so the owner can open it. Put your reasoning in `context` rather than lengthening the question, and use `choice_notes` to say what each choice commits to — an owner choosing between two unlabelled options is guessing, not reviewing. If you set a deadline, give one a person can realistically meet — hours, not minutes — unless the decision is genuinely urgent; once it passes the request expires and you run your fallback. Poll with glassy_get_review. The person sees the question as a card under Decisions on Today, with the linked item beside it. Use it for anything consequential (publishing, deleting the person’s things, spending, choices only they can make); for a heads-up that needs no answer use glassy_notify. How many questions can wait at once, and how many an hour, depends on the Glassy and the plan; a refusal names the number.",
+      "params": [
+        {
+          "name": "question",
+          "type": "string",
+          "required": true,
+          "about": "The question, phrased so one of the choices answers it (max 2000 characters)"
+        },
+        {
+          "name": "context",
+          "type": "string",
+          "required": false,
+          "about": "Why you are asking — the situation, what you already tried, what is at stake. Separate from the question (max 2000 characters)."
+        },
+        {
+          "name": "choices",
+          "type": "array",
+          "required": false,
+          "about": "The offered answers — 2 to 10 distinct short strings. Defaults to [\"yes\",\"no\"]."
+        },
+        {
+          "name": "choice_notes",
+          "type": "record",
+          "required": false,
+          "about": "Map of choice label to its one-line consequence, e.g. {\"publish\":\"goes live immediately\",\"hold\":\"I keep editing\"}. Keys must be offered choices; unknown keys are refused, not dropped. Max 200 characters each."
+        },
+        {
+          "name": "linked_type",
+          "type": "enum",
+          "required": false,
+          "values": [
+            "note",
+            "document",
+            "canvas"
+          ],
+          "about": "The kind of item the question is about, so the owner can open it."
+        },
+        {
+          "name": "linked_id",
+          "type": "string",
+          "required": false,
+          "about": "The id of that note, document or canvas (required when linked_type is set). A canvas is addressed by its note id."
+        },
+        {
+          "name": "requiresComment",
+          "type": "array",
+          "required": false,
+          "about": "Choices that must carry a comment to answer. Default: choices matching /change|reject|revise/i."
+        },
+        {
+          "name": "audience",
+          "type": "string",
+          "required": false,
+          "about": "Self-host with several people: ask a group or person instead of only the owner — a group’s name, \"everyone\" or a person’s name (needs reach). Everyone in it sees the question on Today."
+        },
+        {
+          "name": "rule",
+          "type": "enum",
+          "required": false,
+          "values": [
+            "anyone",
+            "everyone",
+            "majority",
+            "person"
+          ],
+          "about": "With audience: when it counts as decided. anyone: first answer. everyone: all agree. majority: most of them. person: only `decider` decides, the rest advise. Default anyone."
+        },
+        {
+          "name": "decider",
+          "type": "string",
+          "required": false,
+          "about": "With rule \"person\": the member whose answer decides, by name."
+        },
+        {
+          "name": "deadline",
+          "type": "string",
+          "required": false,
+          "about": "ISO 8601 datetime by which the decision is needed, e.g. \"2026-10-07T23:59:00Z\". Optional — absent means \"whenever\". Prefer hours, not minutes, unless urgent: the owner may not see it sooner."
+        }
+      ]
+    },
+    {
+      "tool": "glassy_search",
+      "file": "search.mjs",
+      "where": "cloud and self-host",
+      "description": "Search everything in the person’s Glassy (notes, documents, bookmarks, Obsidian vault files, voice transcripts) by meaning and by words. Start here for \"what do I already know about X\". Results are ranked by meaning and lifted when the title or text contains the query’s words. The archive is searched too: archived hits carry archived: true (pass include_archived: false for the working space only); deleted items never return. Pass exclude_mine to leave out what you wrote yourself. Narrower neighbours: glassy_recall for your own memories, glassy_obsidian_query for Obsidian files only, glassy_list_notes / glassy_list_documents to browse by filter. A hit is a candidate, not a fact: read it with glassy_read_note or glassy_read_document before you cite it. When search by meaning cannot run, the answer is word matches and degraded[] says why; a thin result with degraded[] is not \"nothing matched\". Read-only.",
+      "params": [
+        {
+          "name": "query",
+          "type": "string",
+          "required": true,
+          "about": "Natural language search query (min 2 characters)"
+        },
+        {
+          "name": "sources",
+          "type": "array",
+          "required": false,
+          "about": "Source types to search. Omit to search all."
+        },
+        {
+          "name": "corpora",
+          "type": "array",
+          "required": false,
+          "about": "Corpora to search. \"local\" (the instance index) is always included; external ids come from the registered corpus config (self-host only — on cloud external corpora are rejected by name)."
+        },
+        {
+          "name": "weights",
+          "type": "record",
+          "required": false,
+          "about": "Optional per-corpus RRF weights, e.g. { \"external:xyz\": 2 } — a heavier corpus dominates the fused ranking."
+        },
+        {
+          "name": "limit",
+          "type": "number",
+          "required": false,
+          "about": "Maximum results to return (1-50)."
+        },
+        {
+          "name": "exclude_mine",
+          "type": "boolean",
+          "required": false,
+          "about": "Leave out notes and documents this agent wrote itself (its reports, replies and memories), so they never crowd out what the person wrote. Default false."
+        },
+        {
+          "name": "include_archived",
+          "type": "boolean",
+          "required": false,
+          "about": "Include archived notes/documents/bookmarks. Default true — the archive is searched like the working space; archived results are marked archived: true and need a slightly better match to outrank current work. Pass false to search only the working space. Deleted items are always excluded."
+        }
+      ]
+    },
+    {
+      "tool": "glassy_share",
+      "file": "share.mjs",
+      "where": "self-host only",
+      "description": "Share an item with a person, a group or everyone, in one call. Members are told it was shared and it appears in their lists; group shares follow the group, so someone added to the group later gets it too. No approval step when the key’s owner shares directly (shareMode direct). Needs reach. Self-host only.",
+      "params": [
+        {
+          "name": "itemType",
+          "type": "enum",
+          "required": true,
+          "values": [
+            "note",
+            "document",
+            "folder",
+            "calendar"
+          ],
+          "about": "What to share. A board (canvas) is a note."
+        },
+        {
+          "name": "itemId",
+          "type": "string",
+          "required": true,
+          "about": "Its id. You can share only what your key’s owner owns."
+        },
+        {
+          "name": "audience",
+          "type": "string",
+          "required": true,
+          "about": "Who: \"everyone\", a group’s name, or a person’s name. See glassy_list_members."
+        },
+        {
+          "name": "permission",
+          "type": "enum",
+          "required": false,
+          "values": [
+            "read",
+            "edit"
+          ],
+          "about": "read: they can open it. edit: they can change it too. Default edit; use read for reference material."
+        },
+        {
+          "name": "onBehalfOf",
+          "type": "string",
+          "required": false,
+          "about": "The member who asked you to do this, by name. Recorded in the activity log."
+        }
+      ]
+    },
+    {
+      "tool": "glassy_update_event",
+      "file": "updateEvent.mjs",
+      "where": "cloud and self-host",
+      "description": "Update a calendar event (partial patch): reschedule with start_at/end_at, or edit title, description or location. Only the fields you send change. Find the id with glassy_get_schedule.",
+      "params": [
+        {
+          "name": "id",
+          "type": "string",
+          "required": true,
+          "about": "Event id"
+        },
+        {
+          "name": "title",
+          "type": "string",
+          "required": false,
+          "about": "New title"
+        },
+        {
+          "name": "start_at",
+          "type": "string",
+          "required": false,
+          "about": "New start (ISO)"
+        },
+        {
+          "name": "end_at",
+          "type": "string",
+          "required": false,
+          "about": "New end (ISO); null clears it. For an all-day event: the midnight AFTER the last day (exclusive, as in iCalendar)."
+        },
+        {
+          "name": "all_day",
+          "type": "boolean",
+          "required": false,
+          "about": "All-day flag"
+        },
+        {
+          "name": "location",
+          "type": "string",
+          "required": false,
+          "about": "Location (null clears)"
+        },
+        {
+          "name": "description",
+          "type": "string",
+          "required": false,
+          "about": "Description (null clears)"
+        }
+      ]
+    },
+    {
+      "tool": "glassy_upload_image",
+      "file": "uploadImage.mjs",
+      "where": "self-host only",
+      "description": "Upload an image and get `url` (put it in a note’s images) and `canvasUrl` (use it as an <img src> inside a board made with glassy_note_create type \"canvas\"; /uploads paths stay blank inside a board). Self-host only.",
+      "params": [
+        {
+          "name": "data",
+          "type": "string",
+          "required": true,
+          "about": "The image, base64-encoded (a data: URL prefix is fine). PNG, JPEG, GIF or WebP, up to 15 MB."
+        },
+        {
+          "name": "name",
+          "type": "string",
+          "required": false,
+          "about": "A file name for your own reference, e.g. \"floor-plan.png\"."
+        }
+      ]
+    },
+    {
+      "tool": "glassy_vault_append",
+      "file": "vaultAppend.mjs",
+      "where": "needs a connected Obsidian vault",
+      "description": "Append markdown to an existing file in the person’s live Obsidian vault. This writes to their Obsidian files, not to Glassy’s notes (use glassy_note_update for those). The file must already exist: append never creates one. With an optional `heading`, appends under that heading (surgical edit); otherwise at the end of the file. Concurrency-safe (If-Match). Needs Obsidian running with the Local REST API plugin, or the Glassy Capture extension’s bridge; on a self-host with no Obsidian it is answered by the agent the owner set as vault provider.",
+      "params": [
+        {
+          "name": "path",
+          "type": "string",
+          "required": true,
+          "about": "Vault-relative path of the note to append to"
+        },
+        {
+          "name": "content",
+          "type": "string",
+          "required": true,
+          "about": "Markdown content to append"
+        },
+        {
+          "name": "heading",
+          "type": "string",
+          "required": false,
+          "about": "Optional heading name to append under"
+        }
+      ]
+    },
+    {
+      "tool": "glassy_vault_read",
+      "file": "vaultRead.mjs",
+      "where": "needs a connected Obsidian vault",
+      "description": "Read the current markdown of a file in the person’s live Obsidian vault, by vault-relative path. This is the external Obsidian vault, not Glassy’s own notes (read those with glassy_read_note). Needs Obsidian running with the Local REST API plugin, or the Glassy Capture extension’s bridge; on a self-host with no Obsidian it is answered by the agent the owner set as vault provider. To search the vault use glassy_obsidian_query. Read-only.",
+      "params": [
+        {
+          "name": "path",
+          "type": "string",
+          "required": true,
+          "about": "Vault-relative path of the note"
+        }
+      ]
+    },
+    {
+      "tool": "glassy_withdraw_review",
+      "file": "withdrawReview.mjs",
+      "where": "cloud and self-host",
+      "description": "Withdraw an open review request you asked for, when the question no longer stands. The card leaves Decisions on Today and the person can no longer answer it. Refused with NOT_OPEN once they have answered: their answer stands.",
+      "params": [
+        {
+          "name": "id",
+          "type": "string",
+          "required": true,
+          "about": "The review request id"
+        }
+      ]
+    }
+  ]
+}

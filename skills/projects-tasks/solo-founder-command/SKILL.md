@@ -25,10 +25,10 @@ A solo builder carrying launch state in their head. This is not a team dashboard
 ## Works with
 Cloud or self-host. The text version needs no agent; the canvas version needs an agent with note/canvas write access.
 
-## Surfaces
+## Where in Glassy
 Notes · Calendar · Decisions · Canvas
 
-## Choose your route
+## Choose your way
 | Situation | Route |
 |---|---|
 | No agent | Keep one structured founder text note |
@@ -51,7 +51,7 @@ Notes · Calendar · Decisions · Canvas
 5. **Verify → open each source link and correct stale evidence.** Record the review time in the backing note.
 6. **Close → choose one next founder action and one safe agent assignment.**
 
-## Artifacts
+## You end with
 Founder text note or canvas · current evidence links · decision queue · one human action and one scoped agent task.
 
 ## Customize

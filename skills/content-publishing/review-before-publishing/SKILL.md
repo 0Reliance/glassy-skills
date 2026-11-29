@@ -23,9 +23,9 @@ metadata:
 
 **Works with** — our cloud, your machine, or your own server. **No agent or AI is needed.** The destination is wherever you already publish — a site you control, a channel you have, a mailing list, a room, or your own Glassy public window. This card assumes no particular service, no account you do not already have, and no permission you have not already been given. It does not publish for you; it makes the check explicit and leaves the act yours.
 
-**Surfaces** — Documents · Notes · Public Window · Search · agent activity
+**Where in Glassy** — Documents · Notes · Public Window · Search · agent activity
 
-## Choose your route
+## Choose your way
 
 | If this is true now | Use this path |
 |---|---|
@@ -68,7 +68,7 @@ metadata:
 9. **Read it back where it lives.** Open the live piece and confirm it says what you approved and that the media and captions are right. Then check the side effects you listed actually happened the way you expected. *Artifact: one read-back, plus a side-effect check.*
 10. **Keep the record.** One note: what went out, where, when, and what you checked. A publish you cannot find again is a publish you cannot take back deliberately. *Artifact: one record.*
 
-## Artifacts
+## You end with
 
 One artifact read as published · a checked edge list · checked claims · a clearance list · one side-effect list · descriptions, captions and a text version · one yes against one artifact · one published artifact · one read-back and side-effect check · one record of what went out, where and when.
 

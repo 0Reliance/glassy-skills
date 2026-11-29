@@ -23,9 +23,9 @@ metadata:
 
 **Works with** — our cloud, your machine, or your own server. **No agent or AI is needed** for the base loop. Search by meaning needs a search model; where that is unavailable the card falls back to exact words and tags, and says so.
 
-**Surfaces** — Notes · Documents · Glassy Keep · Voice Studio · Search · agent activity
+**Where in Glassy** — Notes · Documents · Glassy Keep · Voice Studio · Search · agent activity
 
-## Choose your route
+## Choose your way
 
 | If this is true now | Use this path |
 |---|---|
@@ -58,7 +58,7 @@ metadata:
 8. **Open every cited source and confirm it says what you said it says.** A citation you did not open is a claim, not a source. *Artifact: a checked trail.*
 9. **Name what is still missing.** The gaps belong in the draft, not in your head. *Artifact: one line of gaps.*
 
-## Artifacts
+## You end with
 
 One sentence of intent · one line of shape · a source list with a reason per entry · a link per source · an outline in your own words · one draft document with an inline source trail · a checked trail · a line naming what is still missing.
 

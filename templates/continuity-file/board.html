@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Continuity at a glance</title>
+<style>
+  :root { --ink:#1f2328; --soft:#59636e; --line:#d8dee4; --warn:#9a3412; --warn-bg:#fff4ed; --ok:#1a7f37; --card:#ffffff; --page:#f6f8fa; }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink:#e6edf3; --soft:#9198a1; --line:#30363d; --warn:#fdba74; --warn-bg:#2d1a0e; --ok:#3fb950; --card:#161b22; --page:#0d1117; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; padding:24px; font:15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; color:var(--ink); background:var(--page); }
+  h1 { font-size:22px; margin:0 0 4px; }
+  .lede { color:var(--soft); margin:0 0 16px; }
+  .links { margin:0 0 20px; font-size:14px; }
+  .links a { margin-right:16px; }
+  .cols { display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:16px; }
+  section { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px 16px; }
+  section.warn { background:var(--warn-bg); border-color:var(--warn); }
+  h2 { font-size:15px; margin:0 0 10px; }
+  section.warn h2 { color:var(--warn); }
+  ul { list-style:none; margin:0; padding:0; }
+  li { padding:8px 0; border-top:1px solid var(--line); }
+  li:first-child { border-top:0; }
+  a { color:inherit; font-weight:600; text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  .when { display:block; color:var(--soft); font-size:13px; }
+  .late { color:var(--warn); font-weight:600; }
+  .empty { color:var(--soft); font-size:14px; }
+  .good { color:var(--ok); font-size:14px; }
+  table { width:100%; border-collapse:collapse; font-size:14px; }
+  th, td { text-align:left; padding:6px 4px; border-top:1px solid var(--line); }
+  th { color:var(--soft); font-weight:600; border-top:0; }
+  .start { background:var(--card); border:1px dashed var(--line); border-radius:10px; padding:16px; }
+  .start ol { margin:8px 0 0; padding-left:20px; }
+  .foot { color:var(--soft); font-size:12px; margin-top:16px; }
+</style>
+</head>
+<body>
+<h1>Continuity at a glance</h1>
+<p class="lede">What is coming due, and what would be missing if someone you trust had to step in.</p>
+<p class="links" id="links"></p>
+<div id="board"></div>
+<p class="foot" id="foot"></p>
+
+<script>
+  // Your agent fills these from the document "Continuity file" and the note "Continuity drill".
+  // This page holds no passwords, codes or recovery places: only names, dates and yes/no.
+  const updated = "";       // the day this list was last filled in (YYYY-MM-DD)
+  const fileId = "";        // the document id of "Continuity file"
+  const drillId = "";       // the note id of "Continuity drill"
+  const lastDrill = "";     // date of the last drill (YYYY-MM-DD), "" if never
+  const fileChanged = "";   // date of the last change to the file (YYYY-MM-DD)
+  const copyOutside = "";   // date on the copy outside Glassy (YYYY-MM-DD), "" if none
+  const people = [
+    // { who: "Friend A", knows: true },
+  ];
+  const due = [
+    // { what: "Home insurance renewal", date: "2027-01-15", repeats: "yearly", stepIn: "Friend A" },
+  ];
+  const accounts = [
+    // { name: "Email", recovery: true, backup: "Friend A" },
+  ];
+
+  const DRILL_DAYS = 92;
+  const SOON_DAYS = 30;
+  const board = document.getElementById("board");
+  const now = new Date();
+  const today = now.getFullYear() + "-" + String(now.getMonth() + 1).padStart(2, "0") + "-" +
+                String(now.getDate()).padStart(2, "0");
+
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[c]));
+  }
+  function addDays(iso, n) {
+    const d = new Date(iso + "T00:00:00Z"); d.setUTCDate(d.getUTCDate() + n);
+    return d.getUTCFullYear() + "-" + String(d.getUTCMonth() + 1).padStart(2, "0") + "-" + String(d.getUTCDate()).padStart(2, "0");
+  }
+  function section(cls, heading, body) {
+    return '<section class="' + cls + '"><h2>' + heading + '</h2>' + body + '</section>';
+  }
+  function list(items, emptyHtml) {
+    return items.length ? '<ul>' + items.join("") + '</ul>' : emptyHtml;
+  }
+
+  const links = [];
+  if (fileId) links.push('<a href="/#/documents/' + encodeURIComponent(fileId) + '">Open the continuity file</a>');
+  if (drillId) links.push('<a href="/#/notes/' + encodeURIComponent(drillId) + '">Open the drill</a>');
+  document.getElementById("links").innerHTML = links.join("");
+
+  if (!people.length && !due.length && !accounts.length) {
+    board.innerHTML =
+      '<div class="start"><strong>Nothing here yet.</strong>' +
+      '<ol><li>In the continuity file, add your email account and your phone number under Accounts, with where each recovery method is kept.</li>' +
+      '<li>Add one person to call, and ask them first.</li>' +
+      '<li>Add the next thing that is due.</li>' +
+      '<li>Ask your agent to update this board.</li></ol></div>';
+  } else {
+    // What is due
+    const sorted = due.slice().sort((a, b) => a.date.localeCompare(b.date));
+    const soonLimit = addDays(today, SOON_DAYS);
+    const late = sorted.filter(d => d.date < today);
+    const soon = sorted.filter(d => d.date >= today && d.date <= soonLimit);
+    const later = sorted.filter(d => d.date > soonLimit);
+    function dueItem(d, cls) {
+      const who = d.stepIn ? "Can step in: " + d.stepIn : "Nobody can step in yet";
+      return '<li>' + esc(d.what) + '<span class="when"><span class="' + cls + '">' + esc(d.date) + '</span>' +
+             (d.repeats ? " · " + esc(d.repeats) : "") + " · " + esc(who) + '</span></li>';
+    }
+    const dueHtml =
+      (late.length ? '<p class="late">Date passed: check it was done, then move it to the next date.</p>' + list(late.map(d => dueItem(d, "late")), "") : "") +
+      list(soon.map(d => dueItem(d, "")), late.length ? "" : '<p class="empty">Nothing in the next ' + SOON_DAYS + ' days.</p>') +
+      (later.length ? '<p class="empty">Later: ' + later.length + ' more, next on ' + esc(later[0].date) + '.</p>' : "");
+
+    // Gaps
+    const gaps = [];
+    accounts.filter(a => !a.backup).forEach(a => gaps.push('<li>' + esc(a.name) + '<span class="when">No backup person</span></li>'));
+    accounts.filter(a => !a.recovery).forEach(a => gaps.push('<li>' + esc(a.name) + '<span class="when">No recovery method written down</span></li>'));
+    people.filter(p => !p.knows).forEach(p => gaps.push('<li>' + esc(p.who) + '<span class="when">Does not know yet that they are listed</span></li>'));
+    due.filter(d => !d.stepIn).forEach(d => gaps.push('<li>' + esc(d.what) + '<span class="when">Nobody can step in</span></li>'));
+    if (!people.length) gaps.push('<li>People to call<span class="when">Nobody listed yet</span></li>');
+    if (!lastDrill) gaps.push('<li>Drill<span class="when">Never run</span></li>');
+    else if (addDays(lastDrill, DRILL_DAYS) < today) gaps.push('<li>Drill<span class="when">Drill due: last run ' + esc(lastDrill) + '</span></li>');
+    if (!copyOutside) gaps.push('<li>Copy outside Glassy<span class="when">None made yet</span></li>');
+    else if (fileChanged && copyOutside < fileChanged) gaps.push('<li>Copy outside Glassy<span class="when">Dated ' + esc(copyOutside) + ', but the file changed on ' + esc(fileChanged) + '</span></li>');
+
+    // Accounts
+    const rows = accounts.map(a =>
+      '<tr><td>' + esc(a.name) + '</td><td>' + (a.recovery ? "written down" : '<span class="late">missing</span>') +
+      '</td><td>' + (a.backup ? esc(a.backup) : '<span class="late">none</span>') + '</td></tr>').join("");
+    const accountsHtml = accounts.length
+      ? '<table><tr><th>Account</th><th>Recovery method</th><th>Backup person</th></tr>' + rows + '</table>'
+      : '<p class="empty">No accounts listed yet. Start with your email and your phone number.</p>';
+
+    const nextDrill = lastDrill ? addDays(lastDrill, DRILL_DAYS) : "";
+    board.innerHTML = '<div class="cols">' +
+      section(gaps.length ? "warn" : "", "Gaps (" + gaps.length + ")", list(gaps, '<p class="good">No gaps found.</p>')) +
+      section(late.length ? "warn" : "", "Due soon", dueHtml) +
+      section("", "Accounts (" + accounts.length + ")", accountsHtml) +
+      section("", "Drill", '<p class="empty">' + (lastDrill ? "Last run " + esc(lastDrill) + ". Next due by " + esc(nextDrill) + "." : "Not run yet.") +
+              '</p><p class="empty">People to call: ' + people.length + '.</p>') +
+      '</div>';
+  }
+
+  document.getElementById("foot").textContent =
+    "Dates are checked against today each time you open this board." +
+    (updated ? " List last filled in " + updated + "; a change to the file since then shows after the next update." : "");
+</script>
+</body>
+</html>

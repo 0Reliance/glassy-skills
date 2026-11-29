@@ -23,7 +23,7 @@ metadata:
 
 **Works with** — our cloud, your machine, or your own server. A question reaches you as a card under Decisions with the item it is about beside it. How many questions can wait at once, and how many can be asked in an hour, depend on your plan — the manifest states them, and a refusal names the number. On a self-hosted instance with several people, a question can go to a group with a rule for when it counts as decided. Cheapest base path: one note listing your open decisions, each with two choices and their consequences.
 
-**Surfaces** — Decisions · Notes · Calendar · agent activity · Search
+**Where in Glassy** — Decisions · Notes · Calendar · agent activity · Search
 
 ## What a good decision looks like
 
@@ -38,7 +38,7 @@ metadata:
 
 **Default:** a question with two real choices, one line of consequence for each, and no deadline unless the work really has one.
 
-## Choose your route
+## Choose your way
 
 | If this is true now | Use this path |
 |---|---|
@@ -69,7 +69,7 @@ metadata:
 8. **Agent → record the outcome.** Say what was done because of each answer, so the next queue does not ask again. *Artifact: one recorded outcome per decision.*
 9. **Close the queue.** Anything nobody will answer is withdrawn, not left open. An unanswered question is still a question someone sees. *Artifact: one closed queue.*
 
-## Artifacts
+## You end with
 
 One list of open decisions · one question per decision, in a sentence · two to ten real choices each · one consequence line per choice · the item each decision is about, linked · deadlines where they are real · your answers, recorded · one recorded outcome per decision · one closed queue with nothing left open.
 

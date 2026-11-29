@@ -25,10 +25,10 @@ A solo worker or group whose meetings produce vague follow-through. If there is 
 ## Works with
 Cloud or self-host for notes and decisions. Assigning other people requires a self-host People setup, sharing, and appropriate reach.
 
-## Surfaces
+## Where in Glassy
 Notes · Decisions · Calendar · Today · People
 
-## Choose your route
+## Choose your way
 | Situation | Route |
 |---|---|
 | Solo or no People setup | Record your own next action and reminder |
@@ -51,7 +51,7 @@ Notes · Decisions · Calendar · Today · People
 5. **Share → give participants access to the same outcome record.** Check acceptance requirements.
 6. **Verify → read the note, decision outcome, and assignments back.** Link them for the next meeting.
 
-## Artifacts
+## You end with
 Outcome note · decisions or open review · accepted actions/owners · optional reminder · next-review link.
 
 ## Customize

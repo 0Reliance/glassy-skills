@@ -23,9 +23,9 @@ metadata:
 
 **Works with** — our cloud, your machine, or your own server. The brief can be a note your agent writes and you read, or a message the agent sends you. How many questions can wait at once, and how many notices you can receive, depend on your plan — the manifest states them, and a refusal names the limit. Cheapest base path: one note, three headings, no notification.
 
-**Surfaces** — Notes · Search · Decisions · agent activity · notifications
+**Where in Glassy** — Notes · Search · Decisions · agent activity · notifications
 
-## Choose your route
+## Choose your way
 
 | If this is true now | Use this path |
 |---|---|
@@ -55,7 +55,7 @@ metadata:
 7. **Agent → record the outcome.** When it acts on your answer, it says what it did, so the next brief can tell you that the thing is finished rather than asking again. *Artifact: one recorded outcome.*
 8. **You → check the brief once a week.** Did it tell you something you did not know? If not, the brief is gathering the wrong things. *Artifact: one weekly judgement.*
 
-## Artifacts
+## You end with
 
 One brief note per period with three headings and a lead line · optionally one short notice pointing at it · your answer recorded where the agent looks · one recorded outcome per answered question · one weekly judgement about the brief itself.
 

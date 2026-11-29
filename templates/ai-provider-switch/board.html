@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agents and drills</title>
+<style>
+  :root { --ink:#1f2328; --soft:#59636e; --line:#d8dee4; --warn:#9a3412; --warn-bg:#fff4ed; --ok:#1a7f37; --card:#ffffff; --page:#f6f8fa; }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink:#e6edf3; --soft:#9198a1; --line:#30363d; --warn:#fdba74; --warn-bg:#2d1a0e; --ok:#3fb950; --card:#161b22; --page:#0d1117; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; padding:24px; font:15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; color:var(--ink); background:var(--page); }
+  h1 { font-size:22px; margin:0 0 4px; }
+  .lede { color:var(--soft); margin:0 0 16px; }
+  .links { margin:0 0 20px; font-size:14px; }
+  .links a { margin-right:16px; }
+  .cols { display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:16px; }
+  section { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px 16px; }
+  section.warn { background:var(--warn-bg); border-color:var(--warn); }
+  h2 { font-size:15px; margin:0 0 10px; }
+  section.warn h2 { color:var(--warn); }
+  ul { list-style:none; margin:0; padding:0; }
+  li { padding:8px 0; border-top:1px solid var(--line); }
+  li:first-child { border-top:0; }
+  a { color:inherit; font-weight:600; text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  .when { display:block; color:var(--soft); font-size:13px; }
+  .due { color:var(--warn); font-weight:600; }
+  .empty { color:var(--soft); font-size:14px; }
+  .good { color:var(--ok); font-size:14px; }
+  .agents { display:grid; grid-template-columns:repeat(auto-fit, minmax(240px, 1fr)); gap:12px; margin-top:16px; }
+  .agent { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:12px 14px; }
+  .agent h3 { font-size:15px; margin:0 0 2px; }
+  .agent p { margin:4px 0 0; font-size:14px; }
+  .start { background:var(--card); border:1px dashed var(--line); border-radius:10px; padding:16px; }
+  .start ol { margin:8px 0 0; padding-left:20px; }
+  .foot { color:var(--soft); font-size:12px; margin-top:16px; }
+</style>
+</head>
+<body>
+<h1>Agents and drills</h1>
+<p class="lede">Each agent you use, its job, and when a different agent last did that job from Glassy alone.</p>
+<p class="links" id="links"></p>
+<div id="board"></div>
+<p class="foot" id="foot"></p>
+
+<script>
+  // Your agent fills these from the document "Switch plan" and the note "Switch drill".
+  // This page holds no keys: only key names, jobs, a few words about each app, and dates.
+  const updated = "";   // the day this list was last filled in (YYYY-MM-DD)
+  const planId = "";    // the document id of "Switch plan"
+  const drillId = "";   // the note id of "Switch drill"
+  const agents = [
+    // { name: "inbox-helper", job: "Sorts new letters into the paperwork inbox", app: "A chat app from AI company A",
+    //   brief: "Hand-off brief: paperwork inbox", briefId: "", allInGlassy: true, lastDrill: "2026-10-04" },
+  ];
+
+  const DRILL_DAYS = 92;
+  const board = document.getElementById("board");
+  const now = new Date();
+  const today = now.getFullYear() + "-" + String(now.getMonth() + 1).padStart(2, "0") + "-" +
+                String(now.getDate()).padStart(2, "0");
+
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[c]));
+  }
+  function addDays(iso, n) {
+    const d = new Date(iso + "T00:00:00Z"); d.setUTCDate(d.getUTCDate() + n);
+    return d.getUTCFullYear() + "-" + String(d.getUTCMonth() + 1).padStart(2, "0") + "-" + String(d.getUTCDate()).padStart(2, "0");
+  }
+  function section(cls, heading, body) {
+    return '<section class="' + cls + '"><h2>' + heading + '</h2>' + body + '</section>';
+  }
+  function list(items, emptyHtml) {
+    return items.length ? '<ul>' + items.join("") + '</ul>' : emptyHtml;
+  }
+  function drillDue(a) { return !a.lastDrill || addDays(a.lastDrill, DRILL_DAYS) <= today; }
+
+  const links = [];
+  if (planId) links.push('<a href="/#/documents/' + encodeURIComponent(planId) + '">Open the switch plan</a>');
+  if (drillId) links.push('<a href="/#/notes/' + encodeURIComponent(drillId) + '">Open the drill</a>');
+  document.getElementById("links").innerHTML = links.join("");
+
+  if (!agents.length) {
+    board.innerHTML =
+      '<div class="start"><strong>Nothing here yet.</strong>' +
+      '<ol><li>In the switch plan, add each agent you use: its key name, its job and the app it runs in.</li>' +
+      '<li>For one job, write its hand-off brief.</li>' +
+      '<li>Put the first drill in your calendar.</li>' +
+      '<li>Ask your agent to update this board.</li></ol></div>';
+  } else {
+    // What is missing
+    const missing = [];
+    agents.filter(a => !a.brief).forEach(a => missing.push('<li>' + esc(a.name) + '<span class="when">No hand-off brief yet</span></li>'));
+    agents.filter(a => !a.allInGlassy).forEach(a => missing.push('<li>' + esc(a.name) + '<span class="when">Some instructions live only in its app</span></li>'));
+    agents.filter(a => !a.lastDrill).forEach(a => missing.push('<li>' + esc(a.name) + '<span class="when">No drill yet</span></li>'));
+    agents.filter(a => a.lastDrill && drillDue(a)).forEach(a => missing.push('<li>' + esc(a.name) + '<span class="when">Drill due: last one ' + esc(a.lastDrill) + '</span></li>'));
+
+    // Next drills
+    const next = agents.filter(a => a.lastDrill && !drillDue(a))
+      .map(a => ({ name: a.name, date: addDays(a.lastDrill, DRILL_DAYS) }))
+      .sort((x, y) => x.date.localeCompare(y.date));
+    const nextHtml = list(next.map(n => '<li>' + esc(n.name) + '<span class="when">Next drill due by ' + esc(n.date) + '</span></li>'),
+      '<p class="empty">Every agent has a drill due now. One small job is enough.</p>');
+
+    const cards = agents.map(a => {
+      const brief = a.brief
+        ? (a.briefId ? '<a href="/#/documents/' + encodeURIComponent(a.briefId) + '">' + esc(a.brief) + '</a>' : esc(a.brief))
+        : '<span class="due">No brief yet</span>';
+      const drill = a.lastDrill
+        ? (drillDue(a) ? '<span class="due">Last drill ' + esc(a.lastDrill) + ': drill due</span>' : 'Last drill ' + esc(a.lastDrill))
+        : '<span class="due">No drill yet</span>';
+      return '<div class="agent"><h3>' + esc(a.name) + '</h3>' +
+        '<span class="when">' + esc(a.app || "App not written down") + '</span>' +
+        '<p>' + esc(a.job || "Job not written down") + '</p>' +
+        '<p>Brief: ' + brief + '</p>' +
+        '<p>Instructions: ' + (a.allInGlassy ? "all in Glassy" : '<span class="due">some only in its app</span>') + '</p>' +
+        '<p>' + drill + '</p></div>';
+    }).join("");
+
+    board.innerHTML = '<div class="cols">' +
+      section(missing.length ? "warn" : "", "Missing (" + missing.length + ")", list(missing, '<p class="good">Every job has a brief, and every drill is current.</p>')) +
+      section("", "Next drills", nextHtml) +
+      '</div><div class="agents">' + cards + '</div>';
+  }
+
+  document.getElementById("foot").textContent =
+    "Dates are checked against today each time you open this board. A drill is due three months after the last one." +
+    (updated ? " List last filled in " + updated + "." : "");
+</script>
+</body>
+</html>

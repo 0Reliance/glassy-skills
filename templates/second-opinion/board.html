@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Second opinions: open</title>
+<style>
+  :root { --ink:#1f2328; --soft:#59636e; --line:#d8dee4; --due:#9a3412; --due-bg:#fff4ed; --card:#ffffff; --page:#f6f8fa; }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink:#e6edf3; --soft:#9198a1; --line:#30363d; --due:#fdba74; --due-bg:#2d1a0e; --card:#161b22; --page:#0d1117; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; padding:24px; font:15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; color:var(--ink); background:var(--page); }
+  @media (max-width: 480px) { body { padding:16px; } }
+  h1 { font-size:22px; margin:0 0 4px; }
+  .lede { color:var(--soft); margin:0 0 20px; }
+  section { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:6px 16px; max-width:720px; }
+  ul { list-style:none; margin:0; padding:0; }
+  li { padding:10px 0; border-top:1px solid var(--line); }
+  li:first-child { border-top:0; }
+  li.passed .when { color:var(--due); font-weight:600; }
+  a { color:inherit; font-weight:600; text-decoration:none; overflow-wrap:anywhere; }
+  a:hover { text-decoration:underline; }
+  .when { display:block; color:var(--soft); font-size:13px; }
+  .start { background:var(--card); border:1px dashed var(--line); border-radius:10px; padding:16px; max-width:720px; }
+  .start ol { margin:8px 0 0; padding-left:20px; }
+  .foot { color:var(--soft); font-size:12px; margin-top:16px; max-width:720px; }
+</style>
+</head>
+<body>
+<h1>Second opinions: open</h1>
+<p class="lede">Plans you are still weighing, and the date you want to decide by. You decide; each document only sets out the case for and against.</p>
+<div id="board"></div>
+<p class="foot" id="foot"></p>
+
+<script>
+  // One line per document tagged second-opinion. Your agent rewrites this list when a second
+  // opinion is started, changed or decided. id: the document id. decideBy: the decide-by date
+  // (YYYY-MM-DD), or "" if there is none yet. status: "open", "decided" or "set aside".
+  const updated = "";
+  const opinions = [
+    // { id: "DOCUMENT_ID", title: "Move to a one-bedroom flat on the east side", decideBy: "2026-12-12", status: "open" },
+  ];
+
+  const board = document.getElementById("board");
+  const now = new Date();
+  const today = now.getFullYear() + "-" + String(now.getMonth() + 1).padStart(2, "0") + "-" +
+                String(now.getDate()).padStart(2, "0");
+
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[c]));
+  }
+
+  function daysUntil(date) {
+    return Math.round((Date.parse(date) - Date.parse(today)) / 86400000);
+  }
+
+  function label(o) {
+    if (!o.decideBy) return "No decide-by date yet";
+    const d = daysUntil(o.decideBy);
+    if (d < 0) return "The decide-by date has passed: " + o.decideBy;
+    if (d === 0) return "Decide by today, " + o.decideBy;
+    return "Decide by " + o.decideBy + ", in " + d + (d === 1 ? " day" : " days");
+  }
+
+  function order(a, b) {
+    if (!a.decideBy && !b.decideBy) return a.title.localeCompare(b.title);
+    if (!a.decideBy) return 1;
+    if (!b.decideBy) return -1;
+    return a.decideBy.localeCompare(b.decideBy);
+  }
+
+  const open = opinions.filter(o => o.status === "open").sort(order);
+  const closed = opinions.length - open.length;
+
+  if (!open.length) {
+    board.innerHTML =
+      '<div class="start"><strong>' + (opinions.length ? "No open second opinions." : "No second opinions here yet.") + '</strong>' +
+      '<ol><li>Before a big step (a move, a purchase, a job change, a commitment), write the plan down in your own words, with the date you want to decide by.</li>' +
+      '<li>Ask your agent for a second opinion on it: the strongest case against, drawn from your own notes and saved links.</li>' +
+      '<li>It shows here until you mark it decided or set aside.</li></ol></div>';
+  } else {
+    board.innerHTML = '<section><ul>' + open.map(o =>
+      '<li class="' + (o.decideBy && o.decideBy < today ? "passed" : "") + '">' +
+      '<a href="/#/documents/' + encodeURIComponent(o.id) + '">' + esc(o.title) + '</a>' +
+      '<span class="when">' + esc(label(o)) + '</span></li>').join("") + '</ul></section>';
+  }
+
+  document.getElementById("foot").textContent =
+    (closed ? closed + " decided or set aside, not shown here. " : "") +
+    "Dates are checked against today each time you open this board." +
+    (updated ? " List last updated " + updated + "; a second opinion started since then shows after the next update." : "");
+</script>
+</body>
+</html>

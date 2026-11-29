@@ -23,7 +23,7 @@ metadata:
 
 **Works with** — our cloud, your machine, or your own server. **Plans are not identical here, so do not guess.** On our cloud, whether publishing is available at all depends on your plan; whether an agent asks first or publishes straight away depends on your instance's rule for publishing, and on whether you have set that agent's key to publish without asking. On a self-hosted Glassy, publishing is available and the instance's own rule applies. Read the manifest and your plan page; a refusal names the reason.
 
-**Surfaces** — Decisions · Agent keys settings · Public Window · Notes · Documents · plan and settings pages
+**Where in Glassy** — Decisions · Agent keys settings · Public Window · Notes · Documents · plan and settings pages
 
 ## What actually happens
 
@@ -37,7 +37,7 @@ metadata:
 
 **Default:** nothing an agent writes is public until you say so. The ask is the normal path, not a failure.
 
-## Choose your route
+## Choose your way
 
 | If this is true now | Use this path |
 |---|---|
@@ -66,7 +66,7 @@ metadata:
 7. **You → review after the first one.** Read what the trusted agent published. If it was not what you would have published, take the setting back. *Artifact: one review.*
 8. **You → keep un-publishing easy.** Publishing can always be undone; know how before you need it. *Artifact: one known route back.*
 
-## Artifacts
+## You end with
 
 One stated meaning of "published" · one private item · one question with choices and their consequences · your answer in Decisions · one verified public state · one per-key setting, if you chose one · one review of the first trusted publish · one known route to un-publish.
 

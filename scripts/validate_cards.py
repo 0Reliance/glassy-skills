@@ -29,8 +29,8 @@ REQUIRED_METADATA = (
     "risk", "owner", "reviewer", "last_verified",
 )
 REQUIRED_SECTIONS = (
-    "Promise", "For", "Works with", "Surfaces", "Choose your route", "Before you start",
-    "The loop", "Artifacts", "Customize", "Done when", "Variants", "If it didn't work", "Do not",
+    "Promise", "For", "Works with", "Where in Glassy", "Choose your way", "Before you start",
+    "The loop", "You end with", "Customize", "Done when", "Variants", "If it didn't work", "Do not",
 )
 
 

@@ -25,10 +25,10 @@ A writer or creator with an existing draft and a purpose. If no draft exists, us
 ## Works with
 Cloud or self-host. A self-review checklist works without AI; an agent or chosen AI can provide the critique.
 
-## Surfaces
+## Where in Glassy
 Documents · Notes · Decisions · Search
 
-## Choose your route
+## Choose your way
 | Situation | Route |
 |---|---|
 | No AI/agent | Use the purpose/reader/evidence checklist yourself |
@@ -51,7 +51,7 @@ Documents · Notes · Decisions · Search
 5. **Edit → make the chosen changes yourself or authorize a scoped edit.** Preserve the original version.
 6. **Verify → reread for purpose and voice.** Save the reviewed artifact and decision record.
 
-## Artifacts
+## You end with
 Review note with quoted evidence · prioritized choices · revised or deliberately unchanged draft · original/version link.
 
 ## Customize
