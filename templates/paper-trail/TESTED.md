@@ -4,11 +4,11 @@
 
 **Current state:** draft
 
-**Decision and date:** NOT RUN. Written 2026-11-28 against `capabilities.json` (read from glassy
-v2.67.4); no agent or human has built it in a Glassy yet. The board script was run once outside
-Glassy (see below); that is not a run in a Glassy.
+**Decision and date:** AGENT RUN, PASS WITH NOTES, 2026-11-29: run end to end by an agent on a
+test Glassy (Glassy 2.67.4) with made-up data; the findings were fixed (see the studio run below).
+Not yet used by a person on their own data.
 
-**Blockers:** none; the open questions below need a run on a test Glassy.
+**Blockers:** none. Next: a person tries it with their own information.
 
 ## Product and environment
 

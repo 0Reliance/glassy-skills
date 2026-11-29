@@ -69,7 +69,7 @@ key's name, never the key, and tell me you left it out.
    `tags: ["ai-provider-switch"]`, `place: "shared"`.
    **When I am away:** save the draft in your own space first (the same call with
    `place: "own"`), then ask one `glassy_request_review` with `linked_type: "document"` and
-   `linked_id` the draft, `choices: ["looks right", "I'll change it in chat"]`. Do nothing more
+   `linked_id` the draft, `choices: ["looks right", "I'll change it in chat"]`, `requiresComment: []`. Do nothing more
    with it until I answer. After "looks right", move it with `glassy_update_document` (`id`,
    `place: "shared"`); after "I'll change it in chat", wait until I am here.
 4. Only once the brief is in my working space: in the plan, fill in the "Brief" cell for that

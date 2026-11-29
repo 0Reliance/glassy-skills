@@ -26,7 +26,7 @@ my own win notes, matched to the questions I am likely to be asked, and never sh
 - My tags, with `glassy_get_tags`, and my document folders, with `glassy_get_folders`, to find a
   folder I name.
 - The Story bank document, with `glassy_read_document`. To find it: your memory of its id
-  (`glassy_recall`, `scope: "mine"`), or `glassy_search` with `query: "Story bank"` and
+  (`glassy_recall`, `scope: "mine"`, `query: "story bank"`), or `glassy_search` with `query: "Story bank"` and
   `sources: ["documents"]`, then read it and check it carries the tag `interview-story-bank`.
 - My Before this interview notes, with `glassy_list_notes` (`tag: "interview-prep"`) and
   `glassy_read_note`.
@@ -116,7 +116,7 @@ ask **one question per pass**, never one per story or per gap: a free cloud acco
 10 waiting questions.
 - **Reading the Story bank** after you write or change it. Ask once with
   `linked_type: "document"`, `linked_id` the document, `question: "Is anything in these stories
-  wrong, overstated or not yours to say?"`, `choices: ["looks right", "needs changes"]`, and
+  wrong, overstated or not yours to say?"`, `choices: ["looks right", "needs changes"]`, `requiresComment: []`, and
   `choice_notes` saying what each does. List the open gaps in `context`. Do not call it finished
   until I answer.
 - **Anything about another person.** If a win names someone, ask before writing their name; offer

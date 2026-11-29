@@ -13,7 +13,7 @@ can see, instead of a pile of pages you read once.
 
 **You end with:**
 - One note per idea you have learned, tagged `learn-idea`, in your own words, with a
-  [[link]] to the related ideas and to the saved pages you learned it from.
+  [[link]] to the related ideas, and the titles of the saved pages you learned it from.
 - A document, **Map: [the field]**, with the field's main areas, what you know in each, the
   three ideas you want to learn next, and the questions you are stuck on.
 - A board, **Learning board: [the field]**, showing how many ideas you have in each area, the
@@ -82,9 +82,10 @@ link checks (central ideas, unlinked ideas) work on both, and they need an agent
 1. Make a new document called **Map: [the field]** and paste in the Map part of
    [TEMPLATE.md](TEMPLATE.md).
 2. For each idea, make a new note, paste in the idea part, write it in your own words and add the
-   tag `learn-idea`. Type [[ ]] around the title of a related idea or a saved page to link it.
-3. Save the pages you learn from to your bookmarks with a short title, and use that title inside
-   [[ ]] in the idea note.
+   tag `learn-idea`. Type [[ ]] around the title of a related idea to link it.
+3. Save the pages you learn from to your bookmarks with a short title, and write that title (without
+   [[ ]]) under **Learned from** in the idea note. Links to saved pages do not join up the way links
+   between notes do.
 4. To see your ideas, filter your notes by the tag `learn-idea`. An idea with nothing under
    **Links** is not connected yet: find one idea it relates to and add a link.
 5. To test yourself, read a note's title, say the idea out loud or write it down, then open the

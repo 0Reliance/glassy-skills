@@ -33,12 +33,12 @@ to link to it)
 ## Links
 <!-- Related ideas, and how they relate: "the opposite of", "needs", "a kind of",
      "easy to mix up with". Type the other idea's title inside [[ ]]. -->
-- [[[related idea]]]: [how it relates]
+- [[related idea]]: [how it relates]
 
 ## Learned from
 <!-- The saved page, video or lesson, by its bookmark title inside [[ ]]. Add where in it
      (a minute, a page, a section) if that helps you find it again. -->
-- [[[saved page title]]]
+- [saved page title] (a link to a saved page shows as not yet linked; that is expected)
 
 ## Still unsure
 <!-- Optional. Anything about this idea you have not got yet. Copy a real question to the Map. -->

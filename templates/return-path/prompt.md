@@ -51,7 +51,7 @@ else, and never read another person's agents' memories.
 - **Calendar:** `glassy_get_schedule` with `from` today and `to` the end of the day two weeks from
   today, both in my local date and time. Nothing before today.
 - **Things I tagged as waiting:** `glassy_list_notes` (`tag`: my waiting tag), and documents from
-  `glassy_list_documents` that carry that tag,.
+  `glassy_list_documents` that carry that tag.
 - Leave out the board, this template's own documents, and anything with a tag or in a folder the
   document says to leave off the page.
 

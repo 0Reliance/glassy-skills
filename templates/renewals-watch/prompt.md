@@ -45,8 +45,8 @@ Keep the board up to date from one Glassy only, and use the same agent name on b
 1. Check with `glassy_list_notes` (`tag: "renewals-watch"`) that there is no Renewals note yet. If
    there is, use it and do not make a second one.
 2. `glassy_note_create` with `title: "Renewals"`, the note from TEMPLATE.md as `content`,
-   `content_format: "markdown"`, `tags: ["renewals-watch"]`, `place: "shared"`. Leave the example
-   line inside its comment; my own lines go under **The list**.
+   `content_format: "markdown"`, `tags: ["renewals-watch"]`, `place: "shared"`. Remove the example
+   line, as TEMPLATE.md says; my own lines go under **The list**.
 3. `glassy_note_create` with `type: "canvas"`, `title: "Renewals: next 60 days"`, the whole page
    from board.html as `content` with `listId` set to the Renewals note's id,
    `tags: ["renewals-watch-board"]`, `place: "shared"`. Keep the board's tag different from the

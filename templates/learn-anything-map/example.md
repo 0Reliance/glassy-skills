@@ -42,7 +42,7 @@ right now).
 - [[Adjectives usually come after the noun]]: an adjective often comes after ser or estar too
 
 ## Learned from
-- [[Video: ser and estar]], first five minutes
+- Video: ser and estar (saved page), first five minutes
 
 ## Still unsure
 Where an event takes place uses ser, not estar. I do not see why yet.

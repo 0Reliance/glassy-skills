@@ -96,7 +96,7 @@
     board.innerHTML =
       '<div class="start"><strong>No ideas here yet.</strong>' +
       '<ol><li>Start ' + mapLink + ': the field, its main areas as you see them today, and three ideas to learn next.</li>' +
-      '<li>After you learn something, write it as a note in your own words, tag it <code>learn-idea</code>, and add a [[link]] to a related idea or to the saved page you learned it from.</li>' +
+      '<li>After you learn something, write it as a note in your own words, tag it <code>learn-idea</code>, and add a [[link]] to a related idea.</li>' +
       '<li>Ask your agent to update this board, and the idea will show here under its area.</li></ol></div>';
   } else {
     const names = areas.slice();
@@ -135,7 +135,7 @@
       : '<p class="empty">Nothing chosen yet. Add three ideas under What is next on ' + mapLink + '.</p>') + '</section>';
     html += '<section><h2>No links yet</h2>' + (lonely.length
       ? '<ul class="unlinked">' + lonely.map(i => '<li>' + link(i) + '<span class="meta">' + esc(i.area || "Not sorted yet") + ': which idea does it relate to?</span></li>').join("") + '</ul>'
-      : '<p class="empty">Every idea links to at least one other idea or saved page.</p>') + '</section>';
+      : '<p class="empty">Every idea links to at least one other idea.</p>') + '</section>';
     html += '</div>';
     board.innerHTML = html;
   }

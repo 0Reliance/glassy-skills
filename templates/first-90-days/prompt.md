@@ -133,13 +133,14 @@ answer, with **one question per pass**, never one per item. Ask before any of th
 - **The week's focuses.** In chat, or when I am away, `glassy_request_review` with
   `question: "Use these three focuses for this week?"`, `context` listing the three with their
   reasons, `linked_type: "document"`, `linked_id` the document,
-  `choices: ["use them", "I'll change them"]` and `choice_notes`: "use them" writes them into the
+  `choices: ["use them", "I'll change them"]`, `requiresComment: []` and `choice_notes`: "use them" writes them into the
   document and the board; "I'll change them" changes nothing and asks you to say what to change.
   Apply exactly what I write, show them again and ask once more. After you act, record what you
   did with `glassy_report_review_outcome`.
 - **A name.** Writing anyone's name, anywhere. Offer the role instead.
 - **Calendar events (optional).** Offer once, at set-up, three all-day events for me only: the
-  start of stage 2 (day 15), the start of stage 3 (day 46) and the day 90 look-back. First call
+  start of stage 2 (day 15), the start of stage 3 (day 46) and the day 90 look-back, offering only
+  the ones still ahead of today's local date. First call
   `glassy_create_event` without `confirm` for each: that returns a proposal and writes nothing.
   Use `title: "First 90 days: stage 2"`, `"First 90 days: stage 3"` and
   `"First 90 days: look back"` (nothing more in the title), `all_day: true`, `start_at` the date (my local date, `YYYY-MM-DD`).
