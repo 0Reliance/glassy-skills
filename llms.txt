@@ -455,6 +455,146 @@
 - Prompt: skills/working-with-agents/work-here-answer-there/prompt.md
 - Use when: Answer an agent's publish question on either your home or hosted Glassy and have the originating instance carry out your choice. Use when Cloud Sync links the two and the agent has prepared something private to publish.
 
+## Templates
+14 self-reliance templates (notes, a board, a filled example and an agent prompt). Status is copied from each TESTED.md. No person has yet used a template on their own data.
+
+### access-map
+- Path: templates/access-map/README.md
+- Kind: template
+- Status: AGENT RUN, PASS WITH NOTES, 2026-11-29
+- Works with: Our cloud and a Glassy you run, the same way, for the notes, the board and the optional calendar reminder.
+- Evidence: templates/access-map/TESTED.md
+- Prompt: templates/access-map/prompt.md
+- Use when: you are not sure how many accounts you have, which one is the key to the others, or which one would lock you out of the rest if you lost it.
+
+### ai-provider-switch
+- Path: templates/ai-provider-switch/README.md
+- Kind: template
+- Status: AGENT RUN, PASS WITH NOTES, 2026-11-29
+- Works with: Our cloud and a Glassy you run, the same way.
+- Evidence: templates/ai-provider-switch/TESTED.md
+- Prompt: templates/ai-provider-switch/prompt.md
+- Use when: you want to know you could move your work to a different AI agent in an afternoon, whether your AI company goes down, raises its prices, or you simply want to change.
+
+### career-evidence-locker
+- Path: templates/career-evidence-locker/README.md
+- Kind: template
+- Status: AGENT RUN, PASS WITH NOTES, 2026-11-29. Checked in part in a studio run on 2026-11-29. Not run: the win notes, the stories document, the board.
+- Works with: Our cloud and a Glassy you run, the same way.
+- Evidence: templates/career-evidence-locker/TESTED.md
+- Prompt: templates/career-evidence-locker/prompt.md
+- Use when: a review, an application or a conversation about pay or a new role is coming, sooner or later, and you want to be able to say what you did, what changed because of it and how you know, without relying on memory.
+
+### continuity-file
+- Path: templates/continuity-file/README.md
+- Kind: template
+- Status: AGENT RUN, PASS WITH NOTES, 2026-11-29
+- Works with: Our cloud and a Glassy you run, the same way, for the document, the drill note, the board and the calendar reminder for the drill.
+- Evidence: templates/continuity-file/TESTED.md
+- Prompt: templates/continuity-file/prompt.md
+- Use when: you want things to keep going if you are out of reach for a while (in hospital, travelling, out of contact), or if your phone, an account or your AI tool (if you use one) stops working.
+
+### decision-journal
+- Path: templates/decision-journal/README.md
+- Kind: template
+- Status: AGENT RUN, PASS WITH NOTES, 2026-11-29
+- Works with: Our cloud and a Glassy you run, the same way.
+- Evidence: templates/decision-journal/TESTED.md
+- Prompt: templates/decision-journal/prompt.md
+- Use when: you are making a decision you will want to look back on, and you want a record of your reasons and expectations from before you knew the outcome.
+
+### first-90-days
+- Path: templates/first-90-days/README.md
+- Kind: template
+- Status: AGENT RUN, PASS WITH NOTES, 2026-11-29
+- Works with: Our cloud and a Glassy you run, the same way.
+- Evidence: templates/first-90-days/TESTED.md
+- Prompt: templates/first-90-days/prompt.md
+- Use when: you are starting something new and want to find your feet on purpose: know who to ask, keep track of what you promised, and by day 90 have one thing that is yours.
+
+### interview-story-bank
+- Path: templates/interview-story-bank/README.md
+- Kind: template
+- Status: AGENT RUN, PASS WITH NOTES, 2026-11-29
+- Works with: Our cloud and a Glassy you run, the same way.
+- Evidence: templates/interview-story-bank/TESTED.md
+- Prompt: templates/interview-story-bank/prompt.md
+- Use when: an interview, an application or a conversation about a role is coming up, and you want a handful of true stories ready to tell, each matched to the kinds of question you are likely to be asked.
+
+### learn-anything-map
+- Path: templates/learn-anything-map/README.md
+- Kind: template
+- Status: AGENT RUN, PASS WITH NOTES, 2026-11-29
+- Works with: Our cloud and a Glassy you run, the same way.
+- Evidence: templates/learn-anything-map/TESTED.md
+- Prompt: templates/learn-anything-map/prompt.md
+- Use when: you are teaching yourself a new field and want what you learn to add up to something you can see, instead of a pile of pages you read once.
+
+### overwhelm-triage
+- Path: templates/overwhelm-triage/README.md
+- Kind: template
+- Status: AGENT RUN, PASS WITH NOTES, 2026-11-29. Checked in part in a studio run on 2026-11-29. Not run: the sort, the board, the next-day step.
+- Works with: Our cloud and a Glassy you run, the same way.
+- Evidence: templates/overwhelm-triage/TESTED.md
+- Prompt: templates/overwhelm-triage/prompt.md
+- Use when: everything feels urgent at once, and you freeze instead of starting.
+
+### paper-trail
+- Path: templates/paper-trail/README.md
+- Kind: template
+- Status: AGENT RUN, PASS WITH NOTES, 2026-11-29. Checked in part in a studio run on 2026-11-29. Not run: the problem document, contact notes, letter draft, board.
+- Works with: Our cloud and a Glassy you run, the same way.
+- Evidence: templates/paper-trail/TESTED.md
+- Prompt: templates/paper-trail/prompt.md
+- Use when: you have a problem with an organisation that is not being sorted, and you want a record that shows exactly what was said, promised and done, so you are taken seriously.
+
+### paperwork-inbox
+- Path: templates/paperwork-inbox/README.md
+- Kind: template
+- Status: AGENT RUN, PASS WITH NOTES, 2026-11-29. Checked in part in a studio run on 2026-11-29. Not run: the paperwork notes, the board, the last-four rule on a real transcript.
+- Works with: Our cloud and a Glassy you run, the same way.
+- Evidence: templates/paperwork-inbox/TESTED.md
+- Prompt: templates/paperwork-inbox/prompt.md
+- Use when: letters, bills, notices and forms are piling up, and not knowing what is in them, or what is due, has become a weight.
+
+### renewals-watch
+- Path: templates/renewals-watch/README.md
+- Kind: template
+- Status: AGENT RUN, PASS WITH NOTES, 2026-11-29
+- Works with: Our cloud and a Glassy you run, the same way.
+- Evidence: templates/renewals-watch/TESTED.md
+- Prompt: templates/renewals-watch/prompt.md
+- Use when: subscriptions, contracts, insurance, memberships, warranties and passports renew or run out, and you keep finding out after the money has gone or the date has passed.
+
+### return-path
+- Path: templates/return-path/README.md
+- Kind: template
+- Status: AGENT RUN, PASS WITH NOTES, 2026-11-29
+- Works with: Our cloud and a Glassy you run, the same way.
+- Evidence: templates/return-path/TESTED.md
+- Prompt: templates/return-path/prompt.md
+- Use when: you have been away from your own admin and projects for a while, and coming back feels like a wall.
+
+### second-opinion
+- Path: templates/second-opinion/README.md
+- Kind: template
+- Status: AGENT RUN, PASS WITH NOTES, 2026-11-29
+- Works with: Our cloud and a Glassy you run, the same way.
+- Evidence: templates/second-opinion/TESTED.md
+- Prompt: templates/second-opinion/prompt.md
+- Use when: you are about to take a big step (a move, a purchase, a job change, a commitment) and you want to see the strongest honest case against your plan, from your own notes and sources, before you commit.
+
+## Agent skills
+1 skill an agent installs. Status is copied from each TESTED.md.
+
+### agent-review-day
+- Path: agent-skills/agent-review-day/SKILL.md
+- Kind: agent skill
+- Status: NOT RUN. Checked in part in a studio run on 2026-11-29. Not run: the full review.
+- Works with: our cloud and a Glassy you run.
+- Evidence: agent-skills/agent-review-day/TESTED.md
+- Use when: the person asks for their monthly agent review, an "agent review day", or a check of what their agents wrote and remember in Glassy, or when a monthly schedule they set up for this review comes round.
+
 ## Adjacent collections
 - helpers/README.md — reusable procedures for capability checks, evidence, safety, accessibility, and cleanup
 - integrations/catalog.json — source-backed integration support and prerequisites

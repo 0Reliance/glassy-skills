@@ -1,7 +1,7 @@
 {
   "schema": "glassy-skills.catalog/v1",
   "audience": "public preview and agent discovery",
-  "publication": "Preview library. Contains drafts; status is not evidence of a successful run.",
+  "publication": "Preview library. The workflow cards are drafts. Templates and agent skills carry the status their own TESTED.md records. No person has yet used a template on their own data. Status is not evidence of a successful run: read each TESTED.md.",
   "card_count": 40,
   "cards": [
     {
@@ -1124,6 +1124,205 @@
       "last_verified": "2026-11-27",
       "prompt": "skills/working-with-agents/work-here-answer-there/prompt.md",
       "evidence": "skills/working-with-agents/work-here-answer-there/TESTED.md"
+    }
+  ],
+  "template_count": 14,
+  "templates": [
+    {
+      "name": "access-map",
+      "title": "Access map",
+      "kind": "template",
+      "path": "templates/access-map/README.md",
+      "status": "AGENT RUN, PASS WITH NOTES, 2026-11-29",
+      "evidence_note": "",
+      "not_yet_used_by_a_person": true,
+      "works_with": "Our cloud and a Glassy you run, the same way, for the notes, the board and the optional calendar reminder.",
+      "use_when": "you are not sure how many accounts you have, which one is the key to the others, or which one would lock you out of the rest if you lost it.",
+      "prompt": "templates/access-map/prompt.md",
+      "evidence": "templates/access-map/TESTED.md"
+    },
+    {
+      "name": "ai-provider-switch",
+      "title": "AI provider switch",
+      "kind": "template",
+      "path": "templates/ai-provider-switch/README.md",
+      "status": "AGENT RUN, PASS WITH NOTES, 2026-11-29",
+      "evidence_note": "",
+      "not_yet_used_by_a_person": true,
+      "works_with": "Our cloud and a Glassy you run, the same way.",
+      "use_when": "you want to know you could move your work to a different AI agent in an afternoon, whether your AI company goes down, raises its prices, or you simply want to change.",
+      "prompt": "templates/ai-provider-switch/prompt.md",
+      "evidence": "templates/ai-provider-switch/TESTED.md"
+    },
+    {
+      "name": "career-evidence-locker",
+      "title": "Career evidence locker",
+      "kind": "template",
+      "path": "templates/career-evidence-locker/README.md",
+      "status": "AGENT RUN, PASS WITH NOTES, 2026-11-29",
+      "evidence_note": "Checked in part in a studio run on 2026-11-29. Not run: the win notes, the stories document, the board.",
+      "not_yet_used_by_a_person": true,
+      "works_with": "Our cloud and a Glassy you run, the same way.",
+      "use_when": "a review, an application or a conversation about pay or a new role is coming, sooner or later, and you want to be able to say what you did, what changed because of it and how you know, without relying on memory.",
+      "prompt": "templates/career-evidence-locker/prompt.md",
+      "evidence": "templates/career-evidence-locker/TESTED.md"
+    },
+    {
+      "name": "continuity-file",
+      "title": "Continuity file",
+      "kind": "template",
+      "path": "templates/continuity-file/README.md",
+      "status": "AGENT RUN, PASS WITH NOTES, 2026-11-29",
+      "evidence_note": "",
+      "not_yet_used_by_a_person": true,
+      "works_with": "Our cloud and a Glassy you run, the same way, for the document, the drill note, the board and the calendar reminder for the drill.",
+      "use_when": "you want things to keep going if you are out of reach for a while (in hospital, travelling, out of contact), or if your phone, an account or your AI tool (if you use one) stops working.",
+      "prompt": "templates/continuity-file/prompt.md",
+      "evidence": "templates/continuity-file/TESTED.md"
+    },
+    {
+      "name": "decision-journal",
+      "title": "Decision journal",
+      "kind": "template",
+      "path": "templates/decision-journal/README.md",
+      "status": "AGENT RUN, PASS WITH NOTES, 2026-11-29",
+      "evidence_note": "",
+      "not_yet_used_by_a_person": true,
+      "works_with": "Our cloud and a Glassy you run, the same way.",
+      "use_when": "you are making a decision you will want to look back on, and you want a record of your reasons and expectations from before you knew the outcome.",
+      "prompt": "templates/decision-journal/prompt.md",
+      "evidence": "templates/decision-journal/TESTED.md"
+    },
+    {
+      "name": "first-90-days",
+      "title": "First 90 days",
+      "kind": "template",
+      "path": "templates/first-90-days/README.md",
+      "status": "AGENT RUN, PASS WITH NOTES, 2026-11-29",
+      "evidence_note": "",
+      "not_yet_used_by_a_person": true,
+      "works_with": "Our cloud and a Glassy you run, the same way.",
+      "use_when": "you are starting something new and want to find your feet on purpose: know who to ask, keep track of what you promised, and by day 90 have one thing that is yours.",
+      "prompt": "templates/first-90-days/prompt.md",
+      "evidence": "templates/first-90-days/TESTED.md"
+    },
+    {
+      "name": "interview-story-bank",
+      "title": "Interview story bank",
+      "kind": "template",
+      "path": "templates/interview-story-bank/README.md",
+      "status": "AGENT RUN, PASS WITH NOTES, 2026-11-29",
+      "evidence_note": "",
+      "not_yet_used_by_a_person": true,
+      "works_with": "Our cloud and a Glassy you run, the same way.",
+      "use_when": "an interview, an application or a conversation about a role is coming up, and you want a handful of true stories ready to tell, each matched to the kinds of question you are likely to be asked.",
+      "prompt": "templates/interview-story-bank/prompt.md",
+      "evidence": "templates/interview-story-bank/TESTED.md"
+    },
+    {
+      "name": "learn-anything-map",
+      "title": "Learn anything map",
+      "kind": "template",
+      "path": "templates/learn-anything-map/README.md",
+      "status": "AGENT RUN, PASS WITH NOTES, 2026-11-29",
+      "evidence_note": "",
+      "not_yet_used_by_a_person": true,
+      "works_with": "Our cloud and a Glassy you run, the same way.",
+      "use_when": "you are teaching yourself a new field and want what you learn to add up to something you can see, instead of a pile of pages you read once.",
+      "prompt": "templates/learn-anything-map/prompt.md",
+      "evidence": "templates/learn-anything-map/TESTED.md"
+    },
+    {
+      "name": "overwhelm-triage",
+      "title": "Overwhelm triage",
+      "kind": "template",
+      "path": "templates/overwhelm-triage/README.md",
+      "status": "AGENT RUN, PASS WITH NOTES, 2026-11-29",
+      "evidence_note": "Checked in part in a studio run on 2026-11-29. Not run: the sort, the board, the next-day step.",
+      "not_yet_used_by_a_person": true,
+      "works_with": "Our cloud and a Glassy you run, the same way.",
+      "use_when": "everything feels urgent at once, and you freeze instead of starting.",
+      "prompt": "templates/overwhelm-triage/prompt.md",
+      "evidence": "templates/overwhelm-triage/TESTED.md"
+    },
+    {
+      "name": "paper-trail",
+      "title": "Paper trail",
+      "kind": "template",
+      "path": "templates/paper-trail/README.md",
+      "status": "AGENT RUN, PASS WITH NOTES, 2026-11-29",
+      "evidence_note": "Checked in part in a studio run on 2026-11-29. Not run: the problem document, contact notes, letter draft, board.",
+      "not_yet_used_by_a_person": true,
+      "works_with": "Our cloud and a Glassy you run, the same way.",
+      "use_when": "you have a problem with an organisation that is not being sorted, and you want a record that shows exactly what was said, promised and done, so you are taken seriously.",
+      "prompt": "templates/paper-trail/prompt.md",
+      "evidence": "templates/paper-trail/TESTED.md"
+    },
+    {
+      "name": "paperwork-inbox",
+      "title": "Paperwork inbox",
+      "kind": "template",
+      "path": "templates/paperwork-inbox/README.md",
+      "status": "AGENT RUN, PASS WITH NOTES, 2026-11-29",
+      "evidence_note": "Checked in part in a studio run on 2026-11-29. Not run: the paperwork notes, the board, the last-four rule on a real transcript.",
+      "not_yet_used_by_a_person": true,
+      "works_with": "Our cloud and a Glassy you run, the same way.",
+      "use_when": "letters, bills, notices and forms are piling up, and not knowing what is in them, or what is due, has become a weight.",
+      "prompt": "templates/paperwork-inbox/prompt.md",
+      "evidence": "templates/paperwork-inbox/TESTED.md"
+    },
+    {
+      "name": "renewals-watch",
+      "title": "Renewals watch",
+      "kind": "template",
+      "path": "templates/renewals-watch/README.md",
+      "status": "AGENT RUN, PASS WITH NOTES, 2026-11-29",
+      "evidence_note": "",
+      "not_yet_used_by_a_person": true,
+      "works_with": "Our cloud and a Glassy you run, the same way.",
+      "use_when": "subscriptions, contracts, insurance, memberships, warranties and passports renew or run out, and you keep finding out after the money has gone or the date has passed.",
+      "prompt": "templates/renewals-watch/prompt.md",
+      "evidence": "templates/renewals-watch/TESTED.md"
+    },
+    {
+      "name": "return-path",
+      "title": "Return path",
+      "kind": "template",
+      "path": "templates/return-path/README.md",
+      "status": "AGENT RUN, PASS WITH NOTES, 2026-11-29",
+      "evidence_note": "",
+      "not_yet_used_by_a_person": true,
+      "works_with": "Our cloud and a Glassy you run, the same way.",
+      "use_when": "you have been away from your own admin and projects for a while, and coming back feels like a wall.",
+      "prompt": "templates/return-path/prompt.md",
+      "evidence": "templates/return-path/TESTED.md"
+    },
+    {
+      "name": "second-opinion",
+      "title": "Second opinion",
+      "kind": "template",
+      "path": "templates/second-opinion/README.md",
+      "status": "AGENT RUN, PASS WITH NOTES, 2026-11-29",
+      "evidence_note": "",
+      "not_yet_used_by_a_person": true,
+      "works_with": "Our cloud and a Glassy you run, the same way.",
+      "use_when": "you are about to take a big step (a move, a purchase, a job change, a commitment) and you want to see the strongest honest case against your plan, from your own notes and sources, before you commit.",
+      "prompt": "templates/second-opinion/prompt.md",
+      "evidence": "templates/second-opinion/TESTED.md"
+    }
+  ],
+  "agent_skill_count": 1,
+  "agent_skills": [
+    {
+      "name": "agent-review-day",
+      "kind": "agent-skill",
+      "path": "agent-skills/agent-review-day/SKILL.md",
+      "status": "NOT RUN",
+      "evidence_note": "Checked in part in a studio run on 2026-11-29. Not run: the full review.",
+      "works_with": "our cloud and a Glassy you run.",
+      "use_when": "the person asks for their monthly agent review, an \"agent review day\", or a check of what their agents wrote and remember in Glassy, or when a monthly schedule they set up for this review comes round.",
+      "prompt": null,
+      "evidence": "agent-skills/agent-review-day/TESTED.md"
     }
   ]
 }

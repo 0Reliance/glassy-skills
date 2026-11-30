@@ -7,7 +7,7 @@ from pathlib import Path
 import re
 import sys
 
-from build_catalog import main as build_catalog_main
+from build_catalog import main as build_catalog_main, missing_collection_entries
 from check_public_surface import check_public_surface
 from validate_cards import validate_card
 
@@ -55,6 +55,9 @@ def main(root: Path | None = None) -> int:
         check("catalog JSON and disk reconciliation", False, str(exc))
 
     check("generated catalogs current", build_catalog_main([str(root), "--check"]) == 0)
+
+    unlisted = missing_collection_entries(root)
+    check("every template and agent skill is in catalog.json and llms.txt", not unlisted, str(unlisted))
 
     missing_links = []
     for p in root.rglob("*.md"):

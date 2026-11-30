@@ -84,6 +84,35 @@
 | [the-trust-ladder](skills/working-with-agents/the-trust-ladder/SKILL.md) | My agent can do exactly what its job needs, and I can tell which rung it is standing on. | cloud, self-host | agent | draft |
 | [work-here-answer-there](skills/working-with-agents/work-here-answer-there/SKILL.md) | I can answer an agent's publish question on either Glassy, and the Glassy that asked carries out my choice. | cloud, self-host | agent, cloud-sync | draft |
 
+## Self-reliance templates
+
+**14 templates.** The status in the last column is copied from each template's `TESTED.md`; an agent run on a test Glassy is not the same as proven for your setup. No person has yet used a template on their own data.
+
+| Template | Use it when | Works with | Status |
+|---|---|---|---|
+| [Access map](templates/access-map/README.md) | you are not sure how many accounts you have, which one is the key to the others, or which one would lock you out of the rest if you lost it. | Our cloud and a Glassy you run, the same way, for the notes, the board and the optional calendar reminder. | AGENT RUN, PASS WITH NOTES, 2026-11-29 ([TESTED.md](templates/access-map/TESTED.md)) |
+| [AI provider switch](templates/ai-provider-switch/README.md) | you want to know you could move your work to a different AI agent in an afternoon, whether your AI company goes down, raises its prices, or you simply want to change. | Our cloud and a Glassy you run, the same way. | AGENT RUN, PASS WITH NOTES, 2026-11-29 ([TESTED.md](templates/ai-provider-switch/TESTED.md)) |
+| [Career evidence locker](templates/career-evidence-locker/README.md) | a review, an application or a conversation about pay or a new role is coming, sooner or later, and you want to be able to say what you did, what changed because of it and how you know, without relying on memory. | Our cloud and a Glassy you run, the same way. | AGENT RUN, PASS WITH NOTES, 2026-11-29 ([TESTED.md](templates/career-evidence-locker/TESTED.md)) |
+| [Continuity file](templates/continuity-file/README.md) | you want things to keep going if you are out of reach for a while (in hospital, travelling, out of contact), or if your phone, an account or your AI tool (if you use one) stops working. | Our cloud and a Glassy you run, the same way, for the document, the drill note, the board and the calendar reminder for the drill. | AGENT RUN, PASS WITH NOTES, 2026-11-29 ([TESTED.md](templates/continuity-file/TESTED.md)) |
+| [Decision journal](templates/decision-journal/README.md) | you are making a decision you will want to look back on, and you want a record of your reasons and expectations from before you knew the outcome. | Our cloud and a Glassy you run, the same way. | AGENT RUN, PASS WITH NOTES, 2026-11-29 ([TESTED.md](templates/decision-journal/TESTED.md)) |
+| [First 90 days](templates/first-90-days/README.md) | you are starting something new and want to find your feet on purpose: know who to ask, keep track of what you promised, and by day 90 have one thing that is yours. | Our cloud and a Glassy you run, the same way. | AGENT RUN, PASS WITH NOTES, 2026-11-29 ([TESTED.md](templates/first-90-days/TESTED.md)) |
+| [Interview story bank](templates/interview-story-bank/README.md) | an interview, an application or a conversation about a role is coming up, and you want a handful of true stories ready to tell, each matched to the kinds of question you are likely to be asked. | Our cloud and a Glassy you run, the same way. | AGENT RUN, PASS WITH NOTES, 2026-11-29 ([TESTED.md](templates/interview-story-bank/TESTED.md)) |
+| [Learn anything map](templates/learn-anything-map/README.md) | you are teaching yourself a new field and want what you learn to add up to something you can see, instead of a pile of pages you read once. | Our cloud and a Glassy you run, the same way. | AGENT RUN, PASS WITH NOTES, 2026-11-29 ([TESTED.md](templates/learn-anything-map/TESTED.md)) |
+| [Overwhelm triage](templates/overwhelm-triage/README.md) | everything feels urgent at once, and you freeze instead of starting. | Our cloud and a Glassy you run, the same way. | AGENT RUN, PASS WITH NOTES, 2026-11-29 ([TESTED.md](templates/overwhelm-triage/TESTED.md)) |
+| [Paper trail](templates/paper-trail/README.md) | you have a problem with an organisation that is not being sorted, and you want a record that shows exactly what was said, promised and done, so you are taken seriously. | Our cloud and a Glassy you run, the same way. | AGENT RUN, PASS WITH NOTES, 2026-11-29 ([TESTED.md](templates/paper-trail/TESTED.md)) |
+| [Paperwork inbox](templates/paperwork-inbox/README.md) | letters, bills, notices and forms are piling up, and not knowing what is in them, or what is due, has become a weight. | Our cloud and a Glassy you run, the same way. | AGENT RUN, PASS WITH NOTES, 2026-11-29 ([TESTED.md](templates/paperwork-inbox/TESTED.md)) |
+| [Renewals watch](templates/renewals-watch/README.md) | subscriptions, contracts, insurance, memberships, warranties and passports renew or run out, and you keep finding out after the money has gone or the date has passed. | Our cloud and a Glassy you run, the same way. | AGENT RUN, PASS WITH NOTES, 2026-11-29 ([TESTED.md](templates/renewals-watch/TESTED.md)) |
+| [Return path](templates/return-path/README.md) | you have been away from your own admin and projects for a while, and coming back feels like a wall. | Our cloud and a Glassy you run, the same way. | AGENT RUN, PASS WITH NOTES, 2026-11-29 ([TESTED.md](templates/return-path/TESTED.md)) |
+| [Second opinion](templates/second-opinion/README.md) | you are about to take a big step (a move, a purchase, a job change, a commitment) and you want to see the strongest honest case against your plan, from your own notes and sources, before you commit. | Our cloud and a Glassy you run, the same way. | AGENT RUN, PASS WITH NOTES, 2026-11-29 ([TESTED.md](templates/second-opinion/TESTED.md)) |
+
+## Agent skills
+
+Skills an agent installs. Status is copied from each skill's `TESTED.md`.
+
+| Skill | Use it when | Works with | Status |
+|---|---|---|---|
+| [agent-review-day](agent-skills/agent-review-day/SKILL.md) | the person asks for their monthly agent review, an "agent review day", or a check of what their agents wrote and remember in Glassy, or when a monthly schedule they set up for this review comes round. | our cloud and a Glassy you run. | NOT RUN. Checked in part in a studio run on 2026-11-29. Not run: the full review. ([TESTED.md](agent-skills/agent-review-day/TESTED.md)) |
+
 ## Adjacent collections
 
 - [Universal helpers](helpers/README.md) — reusable building blocks, not standalone skill claims
