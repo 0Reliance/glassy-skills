@@ -1,5 +1,10 @@
 # Changelog
 
+## Links — 2026-11-30
+
+- The front door links the new Glassy Learn lesson that walks through setting up a template with your agent.
+- Glassy's own agent instructions (the MCP server's and the self-host AGENTS.md) now point agents to the templates here, from the next Glassy release.
+
 ## Content review — 2026-11-30
 
 - The catalogs (`catalog.json`, `llms.txt`, `INDEX.md`) now list the 14 templates and the agent skill, with each one's status copied from its `TESTED.md`. A repository check fails if a `templates/` or `agent-skills/` folder is missing from them.

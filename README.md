@@ -54,7 +54,7 @@ adds anything to your calendar, and never stores a password or an account number
 | Be ready for anything | [Continuity file](templates/continuity-file/README.md) · [AI provider switch](templates/ai-provider-switch/README.md) | [Ready for anything](kits/ready-for-anything/README.md) |
 
 They work the same on the Glassy cloud, a self-hosted Glassy and the Zero Reliance Pair.
-[All templates and how they are built →](templates/README.md) · [Templates on Glassy Learn →](https://learn.glassy.fyi/templates)
+[All templates and how they are built →](templates/README.md) · [Templates on Glassy Learn →](https://learn.glassy.fyi/templates) · [Set one up with your agent, step by step →](https://learn.glassy.fyi/lessons/second-brain/08-start-from-a-template)
 
 ## Choose by what you need
 
