@@ -9,6 +9,8 @@ you write, call or complain, you can point to dates and words instead of memory.
 
 *The board, with made-up example data. [On a phone](../../assets/templates/paper-trail-phone.webp).*
 
+Part of the templates on Glassy Learn: [learn.glassy.fyi/templates](https://learn.glassy.fyi/templates).
+
 **For:** you have a problem with an organisation that is not being sorted, and you want a record
 that shows exactly what was said, promised and done, so you are taken seriously.
 

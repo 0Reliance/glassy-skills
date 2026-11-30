@@ -8,6 +8,8 @@ out, which is hard to remember honestly after the fact.
 
 *The board, with made-up example data. [On a phone](../../assets/templates/decision-journal-phone.webp).*
 
+Part of the templates on Glassy Learn: [learn.glassy.fyi/templates](https://learn.glassy.fyi/templates).
+
 **For:** you are making a decision you will want to look back on, and you want a record of your
 reasons and expectations from before you knew the outcome.
 

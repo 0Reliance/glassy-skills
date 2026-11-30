@@ -9,6 +9,8 @@ so you are telling what happened, not what you think they want to hear.
 
 *The board, with made-up example data. [On a phone](../../assets/templates/interview-story-bank-phone.webp).*
 
+Part of the templates on Glassy Learn: [learn.glassy.fyi/templates](https://learn.glassy.fyi/templates).
+
 **For:** an interview, an application or a conversation about a role is coming up, and you want a
 handful of true stories ready to tell, each matched to the kinds of question you are likely to be
 asked.

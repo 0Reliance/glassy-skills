@@ -10,6 +10,8 @@ holds a password or a code.
 
 *The board, with made-up example data. [On a phone](../../assets/templates/access-map-phone.webp).*
 
+Part of the templates on Glassy Learn: [learn.glassy.fyi/templates](https://learn.glassy.fyi/templates).
+
 **For:** you are not sure how many accounts you have, which one is the key to the others, or which
 one would lock you out of the rest if you lost it.
 

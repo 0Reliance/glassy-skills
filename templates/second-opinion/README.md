@@ -10,6 +10,8 @@ do.
 
 *The board, with made-up example data. [On a phone](../../assets/templates/second-opinion-phone.webp).*
 
+Part of the templates on Glassy Learn: [learn.glassy.fyi/templates](https://learn.glassy.fyi/templates).
+
 **For:** you are about to take a big step (a move, a purchase, a job change, a commitment) and
 you want to see the strongest honest case against your plan, from your own notes and sources,
 before you commit.

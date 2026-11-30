@@ -9,6 +9,8 @@ paper stops being a pile you avoid and becomes a short list you can finish.
 
 *The board, with made-up example data. [On a phone](../../assets/templates/paperwork-inbox-phone.webp).*
 
+Part of the templates on Glassy Learn: [learn.glassy.fyi/templates](https://learn.glassy.fyi/templates).
+
 **For:** letters, bills, notices and forms are piling up, and not knowing what is in them, or what
 is due, has become a weight.
 

@@ -10,6 +10,8 @@ contributions, own something.
 
 *The board, with made-up example data. [On a phone](../../assets/templates/first-90-days-phone.webp).*
 
+Part of the templates on Glassy Learn: [learn.glassy.fyi/templates](https://learn.glassy.fyi/templates).
+
 **For:** you are starting something new and want to find your feet on purpose: know who to ask,
 keep track of what you promised, and by day 90 have one thing that is yours.
 

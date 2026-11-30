@@ -8,6 +8,8 @@ know, what comes next and where the gaps are.
 
 *The board, with made-up example data. [On a phone](../../assets/templates/learn-anything-map-phone.webp).*
 
+Part of the templates on Glassy Learn: [learn.glassy.fyi/templates](https://learn.glassy.fyi/templates).
+
 **For:** you are teaching yourself a new field and want what you learn to add up to something you
 can see, instead of a pile of pages you read once.
 

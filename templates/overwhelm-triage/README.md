@@ -8,6 +8,8 @@ Tomorrow you start again, and nothing is lost.
 
 *The board, with made-up example data. [On a phone](../../assets/templates/overwhelm-triage-phone.webp).*
 
+Part of the templates on Glassy Learn: [learn.glassy.fyi/templates](https://learn.glassy.fyi/templates).
+
 **For:** everything feels urgent at once, and you freeze instead of starting.
 
 **You end with:**

@@ -9,6 +9,8 @@ days, soonest first, so you hear about it while there is still time to choose.
 
 *The board, with made-up example data. [On a phone](../../assets/templates/renewals-watch-phone.webp).*
 
+Part of the templates on Glassy Learn: [learn.glassy.fyi/templates](https://learn.glassy.fyi/templates).
+
 **For:** subscriptions, contracts, insurance, memberships, warranties and passports renew or run
 out, and you keep finding out after the money has gone or the date has passed.
 

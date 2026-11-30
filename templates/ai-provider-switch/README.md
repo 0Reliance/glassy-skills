@@ -12,6 +12,8 @@ date of its last drill.
 
 *The board, with made-up example data. [On a phone](../../assets/templates/ai-provider-switch-phone.webp).*
 
+Part of the templates on Glassy Learn: [learn.glassy.fyi/templates](https://learn.glassy.fyi/templates).
+
 **For:** you want to know you could move your work to a different AI agent in an afternoon, whether
 your AI company goes down, raises its prices, or you simply want to change.
 

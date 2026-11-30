@@ -9,6 +9,8 @@ thing. Everything else can wait, and nothing is lost.
 
 *The board, with made-up example data. [On a phone](../../assets/templates/return-path-phone.webp).*
 
+Part of the templates on Glassy Learn: [learn.glassy.fyi/templates](https://learn.glassy.fyi/templates).
+
 **For:** you have been away from your own admin and projects for a while, and coming back feels
 like a wall.
 

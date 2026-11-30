@@ -8,6 +8,8 @@ Paid work, school and volunteer roles all count.
 
 *The board, with made-up example data. [On a phone](../../assets/templates/career-evidence-locker-phone.webp).*
 
+Part of the templates on Glassy Learn: [learn.glassy.fyi/templates](https://learn.glassy.fyi/templates).
+
 **For:** a review, an application or a conversation about pay or a new role is coming, sooner or
 later, and you want to be able to say what you did, what changed because of it and how you know,
 without relying on memory.

@@ -11,6 +11,8 @@ year checks that it is all still true.
 
 *The board, with made-up example data. [On a phone](../../assets/templates/continuity-file-phone.webp).*
 
+Part of the templates on Glassy Learn: [learn.glassy.fyi/templates](https://learn.glassy.fyi/templates).
+
 **For:** you want things to keep going if you are out of reach for a while (in hospital, travelling,
 out of contact), or if your phone, an account or your AI tool (if you use one) stops working.
 
