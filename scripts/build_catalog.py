@@ -110,6 +110,24 @@ def read_template(folder: Path, root: Path) -> dict:
     }
 
 
+def read_kit(folder: Path, root: Path) -> dict:
+    readme = folder / "README.md"
+    if not readme.is_file():
+        raise ValueError(f"{folder}: a kit folder needs a README.md")
+    text = readme.read_text(encoding="utf-8")
+    title = re.search(r"^# (.+)$", text, re.M)
+    if not title:
+        raise ValueError(f"{readme}: needs a title")
+    status = re.search(r"\*\*Status:\s*([^.*\n]+)", text)
+    return {
+        "name": folder.name,
+        "title": title.group(1).strip(),
+        "kind": "kit",
+        "path": readme.relative_to(root).as_posix(),
+        "status": _flat(status.group(1)) if status else "no status recorded",
+    }
+
+
 def read_agent_skill(path: Path, root: Path) -> dict:
     text = path.read_text(encoding="utf-8")
     match = re.match(r"\A---\s*\n(.*?)\n---\s*\n", text, re.S)
@@ -152,7 +170,12 @@ def missing_collection_entries(root: Path) -> list[str]:
     listed = {
         "templates": {e["path"] for e in data.get("templates", [])},
         "agent-skills": {e["path"] for e in data.get("agent_skills", [])},
+        "kits": {e["path"] for e in data.get("kits", [])},
     }
+    for folder in collection_folders(root, "kits"):
+        rel = (folder / "README.md").relative_to(root).as_posix()
+        if rel not in listed["kits"]:
+            problems.append(f"{rel} missing from catalog.json")
     for collection, entry_file in (("templates", "README.md"), ("agent-skills", "SKILL.md")):
         for folder in collection_folders(root, collection):
             rel = (folder / entry_file).relative_to(root).as_posix()
@@ -163,9 +186,10 @@ def missing_collection_entries(root: Path) -> list[str]:
     return problems
 
 
-def render(cards: list[dict], templates: list[dict] | None = None, agent_skills: list[dict] | None = None) -> dict[str, str]:
+def render(cards: list[dict], templates: list[dict] | None = None, agent_skills: list[dict] | None = None, kits: list[dict] | None = None) -> dict[str, str]:
     templates = templates or []
     agent_skills = agent_skills or []
+    kits = kits or []
     # Say "no person has used one yet" only while every template's TESTED.md says so.
     person_note = (
         " No person has yet used a template on their own data."
@@ -184,6 +208,8 @@ def render(cards: list[dict], templates: list[dict] | None = None, agent_skills:
         "templates": templates,
         "agent_skill_count": len(agent_skills),
         "agent_skills": agent_skills,
+        "kit_count": len(kits),
+        "kits": kits,
     }
     lines = [
         "# Workflow library",
@@ -338,13 +364,14 @@ def main(argv: list[str] | None = None) -> int:
             if (folder / "SKILL.md").is_file()
         ]
         skill_less = [f.name for f in collection_folders(root, "agent-skills") if not (f / "SKILL.md").is_file()]
+        kits = [read_kit(folder, root) for folder in collection_folders(root, "kits")]
     except ValueError as exc:
         print(str(exc), file=sys.stderr)
         return 1
     if skill_less:
         print(f"agent-skills folders without a SKILL.md: {skill_less}", file=sys.stderr)
         return 1
-    outputs = render(cards, templates, agent_skills)
+    outputs = render(cards, templates, agent_skills, kits)
     stale = [name for name, content in outputs.items() if not (root / name).is_file() or (root / name).read_text(encoding="utf-8") != content]
     if args.check:
         if stale:

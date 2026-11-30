@@ -13,6 +13,10 @@ Short guides for using the library. Start with the first one.
 | [FAQ](faq.md) | You have a practical question before starting |
 | [Glossary](glossary.md) | A word in a card needs a plain definition |
 
+## Use it from Glassy
+
+The [Templates and skills page in the Glassy docs](https://docs.glassy.fyi/02-core-features/templates-and-skills/) explains how to use these from inside Glassy. [Templates on Glassy Learn](https://learn.glassy.fyi/templates) is the gentler front door.
+
 ## The short version
 
 1. Choose one real thing you want to finish.

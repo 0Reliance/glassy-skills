@@ -137,6 +137,10 @@ The workflow keeps you in charge of publication, deletion, spending, shared stat
 | **[31 integrations](integrations/README.md)** | Supported connections, their direction, prerequisites, and limits |
 | **Agent prompts and evidence** | Every card carries an exact `prompt.md` and a `TESTED.md` record |
 
+## Use it from Glassy
+
+The [Templates and skills page in the Glassy docs](https://docs.glassy.fyi/02-core-features/templates-and-skills/) explains how to use these from inside Glassy, and [Templates on Glassy Learn](https://learn.glassy.fyi/templates) is the gentler front door.
+
 ## Trust is visible
 
 A workflow’s status is not decoration.

@@ -1324,5 +1324,106 @@
       "prompt": null,
       "evidence": "agent-skills/agent-review-day/TESTED.md"
     }
+  ],
+  "kit_count": 14,
+  "kits": [
+    {
+      "name": "cloud-and-home",
+      "title": "Cloud and home",
+      "kind": "kit",
+      "path": "kits/cloud-and-home/README.md",
+      "status": "draft"
+    },
+    {
+      "name": "content-creator",
+      "title": "Content creator",
+      "kind": "kit",
+      "path": "kits/content-creator/README.md",
+      "status": "draft"
+    },
+    {
+      "name": "existing-vault",
+      "title": "Existing vault",
+      "kind": "kit",
+      "path": "kits/existing-vault/README.md",
+      "status": "draft"
+    },
+    {
+      "name": "fast-moving-brain",
+      "title": "Fast-moving brain",
+      "kind": "kit",
+      "path": "kits/fast-moving-brain/README.md",
+      "status": "draft"
+    },
+    {
+      "name": "first-week-solo",
+      "title": "First week solo",
+      "kind": "kit",
+      "path": "kits/first-week-solo/README.md",
+      "status": "draft"
+    },
+    {
+      "name": "group-admin",
+      "title": "Group admin",
+      "kind": "kit",
+      "path": "kits/group-admin/README.md",
+      "status": "draft"
+    },
+    {
+      "name": "paperwork-and-rights",
+      "title": "Taking control of the paperwork",
+      "kind": "kit",
+      "path": "kits/paperwork-and-rights/README.md",
+      "status": "draft"
+    },
+    {
+      "name": "privacy-first",
+      "title": "Privacy first",
+      "kind": "kit",
+      "path": "kits/privacy-first/README.md",
+      "status": "draft"
+    },
+    {
+      "name": "ready-for-anything",
+      "title": "Ready for anything",
+      "kind": "kit",
+      "path": "kits/ready-for-anything/README.md",
+      "status": "draft"
+    },
+    {
+      "name": "solo-founder",
+      "title": "Solo founder",
+      "kind": "kit",
+      "path": "kits/solo-founder/README.md",
+      "status": "draft"
+    },
+    {
+      "name": "starting-something-new",
+      "title": "Starting something new",
+      "kind": "kit",
+      "path": "kits/starting-something-new/README.md",
+      "status": "draft"
+    },
+    {
+      "name": "steady-when-overwhelmed",
+      "title": "Steady when overwhelmed",
+      "kind": "kit",
+      "path": "kits/steady-when-overwhelmed/README.md",
+      "status": "draft"
+    },
+    {
+      "name": "student-researcher",
+      "title": "Student researcher",
+      "kind": "kit",
+      "path": "kits/student-researcher/README.md",
+      "status": "draft"
+    },
+    {
+      "name": "writer-creator",
+      "title": "Writer creator",
+      "kind": "kit",
+      "path": "kits/writer-creator/README.md",
+      "status": "draft"
+    }
   ]
 }

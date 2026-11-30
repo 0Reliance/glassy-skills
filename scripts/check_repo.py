@@ -88,6 +88,34 @@ def main(root: Path | None = None) -> int:
             kit_errors.append(f"{p.parent.name}: {absent}")
     check("kit context and proof sections", not kit_errors, str(kit_errors))
 
+    kit_folders = sorted(p.name for p in (root / "kits").iterdir() if p.is_dir() and not p.name.startswith("."))
+    kit_listing_errors = []
+    # Each file links kits its own way: kits/README.md relative to itself, README.md from the repo root.
+    for listing, link_re in (
+        ("kits/README.md", re.compile(r"\]\(([a-z0-9-]+)/README\.md\)")),
+        ("README.md", re.compile(r"\]\(kits/([a-z0-9-]+)/README\.md\)")),
+    ):
+        listed_here = set(link_re.findall((root / listing).read_text(encoding="utf-8")))
+        for kit in sorted(listed_here):
+            if not (root / "kits" / kit / "README.md").is_file():
+                kit_listing_errors.append(f"{listing} lists kits/{kit}, which does not exist")
+        if listing == "kits/README.md":
+            for kit in kit_folders:
+                if kit not in listed_here:
+                    kit_listing_errors.append(f"kits/{kit} is not listed in kits/README.md")
+    stated = re.search(r"\*\*\[(\d+) context kits\]\(kits/README\.md\)\*\*", (root / "README.md").read_text(encoding="utf-8"))
+    if stated and int(stated.group(1)) != len(kit_folders):
+        kit_listing_errors.append(f"README.md says {stated.group(1)} context kits, kits/ has {len(kit_folders)}")
+    try:
+        catalog_kits = {e["path"] for e in json.loads((root / "catalog.json").read_text(encoding="utf-8")).get("kits", [])}
+    except Exception as exc:
+        catalog_kits = set()
+        kit_listing_errors.append(f"catalog.json unreadable: {exc}")
+    for kit in kit_folders:
+        if f"kits/{kit}/README.md" not in catalog_kits:
+            kit_listing_errors.append(f"kits/{kit} is not in catalog.json")
+    check("every listed kit exists and every kit folder is listed and in catalog.json", not kit_listing_errors, str(kit_listing_errors))
+
     try:
         integration_data = json.loads((root / "integrations/catalog.json").read_text())
         entries = integration_data if isinstance(integration_data, list) else integration_data.get("entries", [])
