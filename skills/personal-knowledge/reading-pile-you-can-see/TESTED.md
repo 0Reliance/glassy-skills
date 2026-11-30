@@ -4,7 +4,7 @@
 
 **Current state:** draft · **source-reviewed only, NOT RUN** · **HOLD (not published)**
 
-**Decision and date:** 2026-11-27 — HOLD as a draft. The card's claims were read from the current product source (Keep's collection, star, archive and filter behaviour, the reader view, the Following view) and the app's own help copy. No run against a live Glassy and no participant observation.
+**Decision and date:** 2026-11-27 — HOLD as a draft. The card's claims were read from the current product source (Keep's collection, star, archive and filter behavior, the reader view, the Following view) and the app's own help copy. No run against a live Glassy and no participant observation.
 
 **Blockers:** none recorded; the whole evidence lane is outstanding. The first-run cases below name the smallest proofs.
 

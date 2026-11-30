@@ -38,7 +38,7 @@ Three helpers, one card. Each helper is short enough to read in a minute and spe
 Composition rules:
 
 1. **One helper per mechanical decision.** If a step contains two questions ("what kind of thing?" and "where does it live?"), that is one helper with two inputs, not two helpers.
-2. **Helpers never take the card's judgement.** The card decides *whether* to publish; the helper explains *how* to ask, confirm, and record.
+2. **Helpers never take the card's judgment.** The card decides *whether* to publish; the helper explains *how* to ask, confirm, and record.
 3. **A card's route table decides whether a helper runs at all.** A no-agent card still runs the human-readable helpers (choose-current-context, artifact-read-back). An agent-assisted card runs all of them.
 4. **The card keeps the artifact promise.** Helpers produce records; the card promises the artifact.
 5. **Helpers do not chain into workflows on their own.** A helper never says "then go and do the next card."
@@ -87,7 +87,7 @@ Slugs follow the capability map's candidate titles, lowercased and hyphenated. W
 | `give-your-agent-a-desk` | authored | Named identity, correct key and scope, its own working space, a first note found again. |
 | `the-trust-ladder` | authored | Read, propose, ask before acting, act with receipts. |
 | `run-a-decision-queue` | authored | Collect real choices, show consequences, answer in one sitting, record what happened. |
-| `house-rules-for-an-agent` | authored | Three behavioural constraints that survive into a later session. |
+| `house-rules-for-an-agent` | authored | Three behavioral constraints that survive into a later session. |
 | `daily-agent-brief` | authored | What changed, what finished, what needs you, and links to the artifacts. |
 | `hand-off-with-a-receipt` | authored | Scope, expected result, evidence, correction path, and outcome in one unit. |
 | `publish-without-a-surprise` | authored | The agent drafts privately; the person publishes or keeps it private; the outcome is visible. |
@@ -123,7 +123,7 @@ Slugs follow the capability map's candidate titles, lowercased and hyphenated. W
 | Slug | Card | Outcome |
 |---|---|---|
 | `idea-to-draft` | authored | Capture a half-formed thought, find related material, make a structured draft, keep the source trail. |
-| `draft-to-decision` | authored | Link the draft to labelled choices; record what was approved and what changed. |
+| `draft-to-decision` | authored | Link the draft to labeled choices; record what was approved and what changed. |
 | `reusable-asset-shelf` | authored | Manifest-backed images, clips, and templates with provenance, checksums, and what each proves. |
 | `capture-to-lesson` | authored | A real loop becomes steps, captions, a short video, and a matching skill card. |
 | `review-before-publishing` | authored | Inspect the actual artifact, verify side effects, then request the publish decision. |

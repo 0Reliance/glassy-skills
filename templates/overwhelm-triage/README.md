@@ -67,7 +67,7 @@ the board unless you share them. When a thing is someone else's, write who, and 
 do, not what you think of them. Never put passwords, ID numbers, or full card or account numbers in
 it; for a reference that works like an account number, keep the last four digits at most.
 
-**Not advice:** This organises your own information and questions. It is not medical, legal or
+**Not advice:** This organizes your own information and questions. It is not medical, legal or
 financial advice.
 
 ## Works with

@@ -73,14 +73,14 @@ notes or the board unless you share them, and the agent never shares them.
   place so you can find it, not so that the note alone opens anything.
 - The board shows account names and yes or no only. It never shows where codes are kept, who could
   help, or any number.
-- Name accounts the way you recognise them ("Main email", "Phone: mobile"). You do not need the
+- Name accounts the way you recognize them ("Main email", "Phone: mobile"). You do not need the
   full address or number; for a phone number, the last four digits are enough.
 - Ask a person before you write them down as someone who could help.
 
 Never put passwords, ID numbers, or full card or account numbers in it; for a reference that works
 like an account number, keep the last four digits at most.
 
-**Not advice:** This organises your own information and questions. It is not medical, legal or
+**Not advice:** This organizes your own information and questions. It is not medical, legal or
 financial advice, and it is not a security review: what each provider allows for recovery is up to
 them. Questions for a provider go in that account's notes.
 

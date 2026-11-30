@@ -12,7 +12,7 @@ no backup code, no account number. Each account says only where its way back in 
 # Continuity file
 
 **Last checked:** 2026-09-14
-**Copy outside Glassy:** printed, in the grey folder (see Where things are kept), dated 2026-09-14
+**Copy outside Glassy:** printed, in the gray folder (see Where things are kept), dated 2026-09-14
 **Shared in Glassy with:** nobody
 
 ## Read this first
@@ -31,7 +31,7 @@ permission to act for me; it is my own notes.
 | Who | What they can help with | How to reach them | Knows they are listed? |
 |---|---|---|---|
 | Friend A | Has my spare house key; can check the post and the plants | 000 0000 0001 | yes |
-| Neighbour B | Can let someone in; knows where the water stopcock is | 000 0000 0002 | yes |
+| Neighbor B | Can let someone in; knows where the water stopcock is | 000 0000 0002 | yes |
 | Work contact C | Can tell my clients I am away and pause my work | 000 0000 0003 | yes |
 | Bookkeeper D | Knows my tax dates and can tell you what is urgent | 000 0000 0004 | not yet |
 
@@ -49,19 +49,19 @@ permission to act for me; it is my own notes.
 
 | What | Where | Who else knows |
 |---|---|---|
-| Grey folder: papers, this file printed, backup codes | Study cupboard, top shelf | Friend A |
-| Spare house key | With Friend A | Friend A, Neighbour B |
+| Gray folder: papers, this file printed, backup codes | Study closet, top shelf | Friend A |
+| Spare house key | With Friend A | Friend A, Neighbor B |
 | Old phone (signed in to my authenticator app as a second device) | Desk drawer, left side | Friend A |
-| Glassy export, on a small drive | In the grey folder | Friend A |
-| Legal papers | With my solicitor; their details are in the grey folder | Friend A |
+| Glassy export, on a small drive | In the gray folder | Friend A |
+| Legal papers | With my lawyer; their details are in the gray folder | Friend A |
 
 ## 4. Accounts and how each is recovered
 
 | Account | What depends on it | Recovery method lives at | Backup person | Notes |
 |---|---|---|---|---|
-| Email: main personal address | Most other accounts | Backup codes in the grey folder; recovery phone number is my mobile | Friend A (named as recovery contact) | |
-| Phone number: mobile | Sign-in texts for bank and email | The phone company's shop with ID; account details in the grey folder | | Gap: nobody can help with this one |
-| Password manager | Every saved password | Recovery kit printed, in the grey folder | Friend A (emergency access set up in the app) | |
+| Email: main personal address | Most other accounts | Backup codes in the gray folder; recovery phone number is my cell | Friend A (named as recovery contact) | |
+| Phone number: mobile | Sign-in texts for bank and email | The phone company's store with ID; account details in the gray folder | | Gap: nobody can help with this one |
+| Password manager | Every saved password | Recovery kit printed, in the gray folder | Friend A (emergency access set up in the app) | |
 | Main bank | Rent, bills | The bank's app on my phone; branch with ID | | Gap: ask the bank whether anyone else can help; see part 8 |
 | Glassy (our cloud) | This file, my notes and agents | Signs in with my main email | Friend A, through the email | |
 | AI tool | My research agent | Signs in with my main email | Friend A, through the email | |
@@ -74,7 +74,7 @@ the desk drawer has the same app signed in. The phone backs itself up every nigh
 storage.
 
 ### My main account
-If my email is locked: use a backup code from the grey folder, then check the password manager and
+If my email is locked: use a backup code from the gray folder, then check the password manager and
 the bank still let me in. Friend A is the named recovery contact and can start recovery from their
 side.
 
@@ -86,7 +86,7 @@ by hand from my saved links in Glassy. Friend A can help set it up again once my
 - **Where it runs:** our cloud
 - **How I sign in, and how that sign-in is recovered:** see the Glassy row in part 4
 - **My latest export:** an export of my Glassy, made on 2026-09-14, kept on the small drive in the
-  grey folder
+  gray folder
 - **For a Glassy I run:** does not apply
 - **How to tell it is back:** this file and the board "Continuity at a glance" open, and the
   drill note shows my last drill.
@@ -110,7 +110,7 @@ What each agent kept in its own space is listed in Glassy where you made its key
 - Post: Friend A opens anything from the bank, the insurer or the tax office and tells me, or
   Bookkeeper D if it is about tax.
 - Clients: Work contact C tells them I am away and when I expect to be back, nothing more.
-- Anything that needs my signature waits. The legal papers with my solicitor cover the rest.
+- Anything that needs my signature waits. The legal papers with my lawyer cover the rest.
 
 ## Changes since the last drill
 - 2026-10-03: added the dentist appointment.
@@ -126,7 +126,7 @@ What each agent kept in its own space is listed in Glassy where you made its key
 (the checklist from TEMPLATE.md, unticked again for the next drill)
 
 ## Drill log
-- 2026-06-12: Neighbour B had a new number; fixed. Domain name has nobody to step in.
+- 2026-06-12: Neighbor B had a new number; fixed. Domain name has nobody to step in.
 - 2026-09-14: made a fresh Glassy export and a new printed copy. Still gaps: the phone number and
   the bank have no backup person; Bookkeeper D not yet asked.
 ```

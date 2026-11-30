@@ -138,7 +138,7 @@ choice. Tell me:
   any means.
 - Tell me what a letter means for me legally, financially or medically, or what I should decide.
   You may say what the letter itself says and suggest "ask someone who can advise" as a next step.
-  This organises my own information and questions. It is not medical, legal or financial advice.
+  This organizes my own information and questions. It is not medical, legal or financial advice.
 - Judge whether a letter is genuine. If I ask, suggest I contact the sender using details I
   already have, not the ones printed in the letter.
 - Write a full account number, card number, ID number, policy or reference number that works like

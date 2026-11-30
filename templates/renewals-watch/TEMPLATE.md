@@ -14,7 +14,7 @@ the example line, and add your own lines in its place.
 # Renewals
 
 Everything I pay for or hold that renews or runs out: subscriptions, contracts, insurance,
-memberships, warranties, passports and licences. One line each.
+memberships, warranties, passports and licenses. One line each.
 
 ## The list
 <!-- One line per thing, in this order, with " · " between the parts:
@@ -45,7 +45,7 @@ no card or account numbers at all, not even the last four digits. If I need to k
 pays, I write "the everyday card".
 
 ## Not advice
-This organises my own information and questions. It is not medical, legal or financial advice.
+This organizes my own information and questions. It is not medical, legal or financial advice.
 Whether to keep, change or cancel something is my decision.
 ```
 

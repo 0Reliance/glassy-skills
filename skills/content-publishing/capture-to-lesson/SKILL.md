@@ -1,6 +1,6 @@
 ---
 name: capture-to-lesson
-description: Turn one finished piece of work into a lesson someone else can follow — the whole loop, written out, with captions for any media, and each image labelled as the real thing or a plan. Use when you have done something twice and want to hand it on without re-explaining it.
+description: Turn one finished piece of work into a lesson someone else can follow — the whole loop, written out, with captions for any media, and each image labeled as the real thing or a plan. Use when you have done something twice and want to hand it on without re-explaining it.
 compatibility: Glassy cloud or self-host; no agent or AI required. Captions and a written transcript can be produced by hand; a recorder or transcription tool is optional.
 metadata:
   status: draft

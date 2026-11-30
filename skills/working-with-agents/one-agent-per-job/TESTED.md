@@ -24,7 +24,7 @@ tags: [glassy, skills, tested, agents, evaluation, card]
 | Different jobs can need different scopes, so one key cannot be right for both | Key service: a key is minted with a scope, read-only or full | supported by source |
 | A publishing job needs its own key and its own trust | Product source: the per-key publish setting belongs to a named key | supported by source |
 | An agent's memory accumulates understanding across sessions | Self-host agent brief: the agent's memory holds the person's preferences and where a task stands | supported by source |
-| Agents can be given work to pick up and run | Product source: dispatch connections and an activity record exist per agent | supported by source; live manifest confirmed the dispatch catalogue is published |
+| Agents can be given work to pick up and run | Product source: dispatch connections and an activity record exist per agent | supported by source; live manifest confirmed the dispatch catalog is published |
 | The activity record shows what each agent did | Product source: the agents page records what an agent wrote, asked, and called | supported by source |
 
 **Not checked by source review:** whether the three scoring questions (corrections, interruptions, rework) can be judged consistently by one person across two runs; whether the same-key sequential variant is a fair substitute when the key cap prevents a parallel test; how long a fair test needs for a job that occurs weekly.

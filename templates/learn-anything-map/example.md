@@ -12,7 +12,7 @@ pages, and the Map. The web addresses are example addresses, not real pages.
 |---|---|---|
 | Course week 2 handout | https://example.org/course/week-2 | Spanish: present tense of -ar verbs, with a table |
 | Video: ser and estar | https://example.com/videos/ser-estar | Spanish: two verbs for "to be", with examples |
-| Phrase book: describing things | https://example.org/phrases/describing | Spanish: colours and adjectives, not written up yet |
+| Phrase book: describing things | https://example.org/phrases/describing | Spanish: colors and adjectives, not written up yet |
 
 ---
 

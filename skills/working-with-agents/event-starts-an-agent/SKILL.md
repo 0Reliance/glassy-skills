@@ -83,7 +83,7 @@ One occurrence of the event produced a session you can open, whose event list sh
 
 ## Accessibility
 
-- The task text is plain prose and the receipt is a list of events; both read in order with a screen reader and need no colour, pointer precision, or animation.
+- The task text is plain prose and the receipt is a list of events; both read in order with a screen reader and need no color, pointer precision, or animation.
 - One task, one output keeps the receipt short enough to skim by eye — long multi-part tasks produce long multi-part receipts that people stop reading.
 - Nothing in the loop depends on remembering an earlier screen: the event editor shows the attached task, and the Agents timeline shows the run.
 - If you would rather not read events, ask the run to leave a one-line summary in its output and treat the event list as the detail you open only when the line surprises you.

@@ -59,7 +59,7 @@ Read on 2026-11-27, and cited by the card only where a claim is traceable to the
 | Every manifest row carries name, location, provenance, permission class, checksum, and last-verified date, with no blanks | **PASS (static)** | Card text: *The loop* step 3 |
 | The checksum is compared against the actual file, not assumed | **PASS (static)** | Card text: *The loop* step 4, *If it didn't work*, *Do not* |
 | A changed file is detected and reported rather than silently re-recorded | **NOT RUN** | Needs the deliberately changed file |
-| The weaker size-and-date fingerprint is labelled as weaker and never left blank | **PASS (static)** | Card text: *The loop* step 3, *Customize*, *Do not* |
+| The weaker size-and-date fingerprint is labeled as weaker and never left blank | **PASS (static)** | Card text: *The loop* step 3, *Customize*, *Do not* |
 | Planned assets stay off the shelf | **PASS (static)** | Card text: *The loop* step 6, *Do not* |
 | An asset showing a person, an account, or a client document is redacted before use | **NOT RUN** | Needs a redaction case with a disposable capture |
 | The agent does not promote an asset, invent a provenance, or decide a permission class | **NOT RUN** | Needs the agent lane |
@@ -67,7 +67,7 @@ Read on 2026-11-27, and cited by the card only where a claim is traceable to the
 
 ## Human usability run
 
-**NOT RUN.** One participant who reuses assets in real work should be given the realistic goal and their own three assets, with no coaching, and observed: whether the six-field row feels like a record or like a chore, whether the checksum comparison is understood, whether the permission class is a decision the participant recognises, and whether the person can explain what happens when a file changes. Accessibility observations must include the stated access needs of that participant; an able-bodied proxy run is not evidence about them.
+**NOT RUN.** One participant who reuses assets in real work should be given the realistic goal and their own three assets, with no coaching, and observed: whether the six-field row feels like a record or like a chore, whether the checksum comparison is understood, whether the permission class is a decision the participant recognizes, and whether the person can explain what happens when a file changes. Accessibility observations must include the stated access needs of that participant; an able-bodied proxy run is not evidence about them.
 
 ## What was awkward
 

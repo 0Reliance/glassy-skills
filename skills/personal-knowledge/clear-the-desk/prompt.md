@@ -41,7 +41,7 @@ Use the route that fits the scope I stated. Default to one screen of my own item
 
 ## Ask and stop
 
-- Stop and ask when an item's disposition is genuinely ambiguous, when the next step would be a second destructive step on the same item, when trash behaviour changes what a delete means, or when you would need to widen the scope.
+- Stop and ask when an item's disposition is genuinely ambiguous, when the next step would be a second destructive step on the same item, when trash behavior changes what a delete means, or when you would need to widen the scope.
 - Stop before any hard delete, any publish, and any share — even if a previous item in the same run was approved.
 
 ## Cleanup

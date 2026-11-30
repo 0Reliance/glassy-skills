@@ -51,10 +51,10 @@ remember, not what you expected.
 Decisions often touch money, health, work and other people. Everything here stays in your own
 working space. On a Glassy with several people, nobody else sees these notes, the document or the
 board unless you share them. When a decision involves someone else, write about your choice and your
-reasons, not judgements about them. Never put passwords, ID numbers, or full card or account numbers
+reasons, not judgments about them. Never put passwords, ID numbers, or full card or account numbers
 in it; for a reference that works like an account number, keep the last four digits at most.
 
-**Not advice:** This organises your own information and questions. It is not medical, legal or
+**Not advice:** This organizes your own information and questions. It is not medical, legal or
 financial advice.
 
 ## Works with

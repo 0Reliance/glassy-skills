@@ -130,5 +130,5 @@ choice. Tell me:
 - anything you could not check, and why;
 - anything waiting for my answer under Decisions on Today.
 
-This file organises my own information. Do not tell me what I should do about money, health or
+This file organizes my own information. Do not tell me what I should do about money, health or
 the law; if a question like that comes up, add it to the file as a question for a professional.

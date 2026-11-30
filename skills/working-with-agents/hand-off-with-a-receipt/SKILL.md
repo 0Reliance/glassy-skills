@@ -72,7 +72,7 @@ One sentence naming what finished · one receipt note with five parts · one rea
 - **Voice** — default: text you can skim, and available to read aloud. The same words either way.
 - **Where it lives** — default: your working space, then archived once accepted.
 - **Who sees it** — default: you. Share it, or the items it names, only when work is actually passing to someone.
-- **How it reads** — default: one item per line, plain words, no colour or symbols carrying the meaning. A receipt you can read aloud in a minute is a receipt you will actually check.
+- **How it reads** — default: one item per line, plain words, no color or symbols carrying the meaning. A receipt you can read aloud in a minute is a receipt you will actually check.
 - **Access / presentation:** state any current typing, reading, vision, hearing, motor, attention, or language needs. Offer plain text, shorter chunks, fewer choices, or a non-visual/non-speaking alternative where relevant; keep the same artifact and check it with the person using it.
 
 ## Done when

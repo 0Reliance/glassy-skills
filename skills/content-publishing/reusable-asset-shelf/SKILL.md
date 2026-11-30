@@ -72,7 +72,7 @@ One candidate list · one asset in one home · one manifest row per asset with n
 
 ## Customize
 
-- **The checksum** — default: a hash of the file's bytes. Without a hashing tool, size in bytes plus the last-change date, labelled as the weaker check. Never leave it blank.
+- **The checksum** — default: a hash of the file's bytes. Without a hashing tool, size in bytes plus the last-change date, labeled as the weaker check. Never leave it blank.
 - **Where the manifest lives** — default: one document, one row per asset, in a table you can scan. A note per asset is fine if the count is small.
 - **Permission classes** — default: three — yours only, yours plus a named group, open web. Add more only if a real case needs it.
 - **What counts as an asset** — default: things used twice or more. A one-off belongs in the piece, not the shelf.

@@ -24,7 +24,7 @@ again. Advertising and anything I can recycle straight away stays out.
 
 ## Where the paper goes
 <!-- One physical place for new paper, and where filed paper goes.
-     For example: "New paper: the tray by the door. Filed: the grey box, one folder per sender." -->
+     For example: "New paper: the tray by the door. Filed: the gray box, one folder per sender." -->
 
 ## The weekly pass (15 minutes)
 <!-- Pick a day and time you can keep. For example: "Sunday, after breakfast." -->
@@ -49,7 +49,7 @@ reference numbers that work like an account number. To tell two accounts apart I
 four digits at most ("account ending 4821"). No photos of the paper in the notes.
 
 ## Not advice
-This organises my own information and questions. It is not medical, legal or financial advice.
+This organizes my own information and questions. It is not medical, legal or financial advice.
 When I am not sure what a letter means or what to do, the next step is to ask someone who can
 advise, and to bring the paper and my questions.
 
@@ -99,14 +99,14 @@ number in the title.
 
 ## Waiting on
 <!-- Only for the waiting pile. Delete the lines otherwise. -->
-**Who:** [the person or organisation]
+**Who:** [the person or organization]
 
 **Since:** [date]
 
 **Chase on:** [date]
 
 ## Where the paper is
-<!-- "In the tray." "Grey box, folder W." "Recycled after noting it." "Only came by email." -->
+<!-- "In the tray." "Gray box, folder W." "Recycled after noting it." "Only came by email." -->
 
 ## Reference (last four at most)
 <!-- Only if you need to tell two accounts or letters apart: "account ending 4821".

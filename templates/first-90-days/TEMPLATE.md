@@ -55,7 +55,7 @@ Choose one thing that is yours to look after, and say so.
 
 ## People to meet
 <!-- By role, not by name: "the person who runs the rota", "my course tutor",
-     "the neighbour who organises the street group".
+     "the neighbor who organizes the street group".
      Add a name only when you choose to. -->
 - open: [role] (why: [what they could help me understand])
 <!-- When you have met, change the line to:

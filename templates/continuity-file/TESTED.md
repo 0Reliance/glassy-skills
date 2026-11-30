@@ -62,7 +62,7 @@ and once with the example data from `example.md` and today set to 2026-11-28.
 | Empty lists | The "Nothing here yet" start steps; no links | Matches |
 | Example data | Gaps (5): phone number and bank with no backup person, Bookkeeper D not told, domain name with nobody to step in, copy outside Glassy older than the last change; rent due soon; four later items, next 2027-01-15; drill next due by 2026-12-15 | Matches |
 
-Not seen: the page rendering inside a Glassy canvas, the dark colours, or the in-app links.
+Not seen: the page rendering inside a Glassy canvas, the dark colors, or the in-app links.
 
 ## Open questions
 

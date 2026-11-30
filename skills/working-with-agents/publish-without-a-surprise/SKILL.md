@@ -77,7 +77,7 @@ One stated meaning of "published" · one private item · one question with choic
 - **What the consequence line says** — default: what each answer actually does to the item and who can see it afterwards.
 - **The review rhythm** — default: read the first one, then check periodically while the trust stands.
 - **Audience** — default: your own people on a self-hosted instance; the open web only when that is the point.
-- **How the choice is presented** — default: two choices, each with a one-line consequence, in plain words. No colour or icon carries the meaning; the words do. If you want one choice instead, decide it yourself rather than letting the agent assume.
+- **How the choice is presented** — default: two choices, each with a one-line consequence, in plain words. No color or icon carries the meaning; the words do. If you want one choice instead, decide it yourself rather than letting the agent assume.
 - **Access / presentation:** state any current typing, reading, vision, hearing, motor, attention, or language needs. Offer plain text, shorter chunks, fewer choices, or a non-visual/non-speaking alternative where relevant; keep the same artifact and check it with the person using it.
 
 ## Done when

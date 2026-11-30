@@ -12,7 +12,7 @@ Merged and de-duplicated to 75. Each scored 1 to 5 on: how often people need it,
 
 **Wave 3:** research with a source trail and brain-dump catcher (deepen v1's question-to-brief and capture-without-sorting) · skills hand-over ledger · project bible · mistake library · explain-it-back journal · care circle hub · household runbook.
 
-**Held for a careful pass** (high value, sensitive): after a death admin organiser, separation untangling, symptom diary, medication schedule, new country starter. Each needs a plain-words review by someone outside the build, and a stronger privacy section.
+**Held for a careful pass** (high value, sensitive): after a death admin organizer, separation untangling, symptom diary, medication schedule, new country starter. Each needs a plain-words review by someone outside the build, and a stronger privacy section.
 
 **Product gap found:** no agent tool edits or removes a memory, so "own your agents" can audit memories but not fully tidy them. Logged for the app backlog, not built here.
 
@@ -51,7 +51,7 @@ Merged and de-duplicated to 75. Each scored 1 to 5 on: how often people need it,
 | 30 | Personal operating manual | Agency | 3 | 4 | 5 | 5 | 5 | 4 | **26** |
 | 31 | Own your context (scheduled export) | Agents / resilience | 3 | 4 | 5 | 5 | 5 | 4 | **26** |
 | 32 | Manager-change pack (what I own and why) | Work | 3 | 4 | 5 | 5 | 5 | 4 | **26** |
-| 33 | Job search command centre | Work | 4 | 4 | 4 | 5 | 5 | 4 | **26** |
+| 33 | Job search command center | Work | 4 | 4 | 4 | 5 | 5 | 4 | **26** |
 | 34 | Household or home runbook (how things work here) | Resilience | 4 | 4 | 4 | 5 | 5 | 4 | **26** |
 | 35 | Care circle hub | Care | 4 | 5 | 5 | 4 | 3 | 5 | **26** |
 | 36 | Agent-free day drill | Agents | 2 | 5 | 5 | 5 | 5 | 4 | **26** |
@@ -70,7 +70,7 @@ Merged and de-duplicated to 75. Each scored 1 to 5 on: how often people need it,
 | 49 | Group agreements charter | Groups | 3 | 4 | 4 | 4 | 5 | 4 | **24** |
 | 50 | Freelance client book | Work | 3 | 4 | 4 | 5 | 4 | 4 | **24** |
 | 51 | Form memory (my facts for forms, no ID numbers) | Paperwork | 4 | 4 | 4 | 5 | 3 | 4 | **24** |
-| 52 | Event organiser kit | Groups | 4 | 4 | 3 | 4 | 5 | 4 | **24** |
+| 52 | Event organizer kit | Groups | 4 | 4 | 3 | 4 | 5 | 4 | **24** |
 | 53 | Energy budget board | Attention | 3 | 4 | 4 | 4 | 5 | 4 | **24** |
 | 54 | Complaint ladder | Advocacy | 3 | 4 | 5 | 4 | 4 | 4 | **24** |
 | 55 | Caregiver's own ledger | Care | 3 | 4 | 5 | 4 | 4 | 4 | **24** |
@@ -89,8 +89,8 @@ Merged and de-duplicated to 75. Each scored 1 to 5 on: how often people need it,
 | 68 | New country starter | Transitions | 2 | 4 | 5 | 4 | 3 | 4 | **22** |
 | 69 | Hard conversation prep | Groups | 3 | 3 | 5 | 4 | 4 | 3 | **22** |
 | 70 | Emergency grab sheet | Resilience | 3 | 3 | 4 | 5 | 4 | 3 | **22** |
-| 71 | After a death: admin organiser | Transitions | 3 | 4 | 5 | 4 | 2 | 4 | **22** |
+| 71 | After a death: admin organizer | Transitions | 3 | 4 | 5 | 4 | 2 | 4 | **22** |
 | 72 | Symptom and pattern diary | Care | 3 | 4 | 4 | 4 | 2 | 4 | **21** |
 | 73 | Separation untangling board | Transitions | 2 | 4 | 5 | 4 | 2 | 3 | **20** |
-| 74 | Neighbours directory (opt-in) | Civic | 2 | 4 | 4 | 3 | 3 | 4 | **20** |
+| 74 | Neighbors directory (opt-in) | Civic | 2 | 4 | 4 | 3 | 3 | 4 | **20** |
 | 75 | Medication and supplies schedule (no doses) | Care | 3 | 4 | 3 | 4 | 2 | 3 | **19** |

@@ -6,7 +6,7 @@ This kit describes a **situation**, not a kind of person: you already have a lib
 
 ## Use this when
 
-- You have more existing material than you want to retype, and more of it than you want to reorganise by hand.
+- You have more existing material than you want to retype, and more of it than you want to reorganize by hand.
 - You want to bring a library in and still keep your own ways of finding things.
 - You are deciding what "moved successfully" means before you move anything.
 
@@ -44,7 +44,7 @@ One imported set of notes you can find again by words or by link, with enough of
 
 ## What not to add yet
 
-- Do not reorganise the whole vault at once. The graph card works better on a slice.
+- Do not reorganize the whole vault at once. The graph card works better on a slice.
 - Do not rebuild your old folder tree inside Glassy. Findability beats structure here.
 - Do not add an agent yet. You do not need one to import — see the [trust ladder](../../skills/working-with-agents/the-trust-ladder/SKILL.md) when you do.
 - Do not delete from the old location before you have read back the imported result.

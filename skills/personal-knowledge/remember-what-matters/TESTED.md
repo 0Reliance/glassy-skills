@@ -4,7 +4,7 @@
 
 **Current state:** draft · **source-reviewed only, NOT RUN** · **HOLD (not published)**
 
-**Decision and date:** 2026-11-27 — HOLD as a draft. The card's claims were read from the current product source (how a durable memory is stored and scoped, how memories are recalled and ranked, that indexing runs just after a write, that a digest is a signed dated note, the recurring check-in route and its prerequisites, and the archiving and tagging behaviour) and the app's help copy. No run against a live Glassy and no participant observation.
+**Decision and date:** 2026-11-27 — HOLD as a draft. The card's claims were read from the current product source (how a durable memory is stored and scoped, how memories are recalled and ranked, that indexing runs just after a write, that a digest is a signed dated note, the recurring check-in route and its prerequisites, and the archiving and tagging behavior) and the app's help copy. No run against a live Glassy and no participant observation.
 
 **Blockers:** none recorded; the whole evidence lane is outstanding. The first-run cases below name the smallest proofs.
 

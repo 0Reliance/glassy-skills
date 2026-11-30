@@ -4,7 +4,7 @@ A **template** is a ready structure a person keeps in their Glassy: a few notes,
 usually a board, with a filled example and the prompt an agent uses to build it. Workflow cards
 say how to do a loop; a template is the thing you keep using afterwards.
 
-Templates help a person organise their own information and questions. They never give medical,
+Templates help a person organize their own information and questions. They never give medical,
 legal or financial advice, never assume a kind of family or group, and are private unless the
 person chooses otherwise.
 
@@ -60,7 +60,7 @@ notes for search by meaning until a reindex runs, so templates do not use it as 
 4. **Works with:** cloud and self-host, and which parts need a Glassy you run.
 5. **Without AI:** the by-hand route always works.
 6. **After a week:** the one check that shows it is working.
-7. **Not advice:** for anything touching health, money or law, it organises the person's own information and questions for a professional.
+7. **Not advice:** for anything touching health, money or law, it organizes the person's own information and questions for a professional.
 
 ## Where it runs (every template, every place)
 

@@ -48,7 +48,7 @@
   // promise changes. Nothing here is the record itself: the problem documents and contact notes are.
   //
   // matters: one per problem document.
-  //   id: the document id. title: "<organisation>, <the problem>". status: as written in the
+  //   id: the document id. title: "<organization>, <the problem>". status: as written in the
   //   document. lastContact: the date of the latest contact (YYYY-MM-DD), or "".
   // promises: one per line in a document's "Promises and deadlines" list.
   //   matter: the document id. who: "them", "me" or "rule". what: a few words.
@@ -108,7 +108,7 @@
   if (!matters.length) {
     board.innerHTML =
       '<div class="start"><strong>No problems recorded yet.</strong>' +
-      '<ol><li>Start a document for the problem: the organisation, what you want, and what has happened so far, with dates.</li>' +
+      '<ol><li>Start a document for the problem: the organization, what you want, and what has happened so far, with dates.</li>' +
       '<li>After each call, meeting, letter or email, write a contact note the same day: who, what was said, what was promised by when, and what happens next. A voice memo straight after a call counts.</li>' +
       '<li>Ask your agent to update this board, and every open promise will show here with its date.</li></ol></div>';
   } else {

@@ -1,6 +1,6 @@
 ---
 name: find-it-when-you-forgot-the-title
-description: Find a note, document, saved link, vault file, or voice memo you saved when you only remember what it was about — not what it was called — and prove it is the right one before you rely on it. Use when you know the material exists but cannot recall its name, when a search came back empty and you suspect the search, not the material, or when you need to reach something you filed under a tag you no longer remember using. Not for organising what you find afterwards.
+description: Find a note, document, saved link, vault file, or voice memo you saved when you only remember what it was about — not what it was called — and prove it is the right one before you rely on it. Use when you know the material exists but cannot recall its name, when a search came back empty and you suspect the search, not the material, or when you need to reach something you filed under a tag you no longer remember using. Not for organizing what you find afterwards.
 compatibility: Glassy cloud or self-host; the base loop needs no agent. Search covers notes, documents, Keep bookmarks, Obsidian vault files, and voice transcripts. Meaning search needs an available model; when it cannot run the answer degrades to word matches and says why, and the card includes the word-search route.
 metadata:
   status: draft

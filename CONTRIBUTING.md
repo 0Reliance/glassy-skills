@@ -59,6 +59,6 @@ python3 scripts/check_repo.py
 
 A maintainer reviews the card, its evidence, and the public surface before publication. Contributions do not publish automatically. Public creation, publication, and external submissions require the owner’s explicit approval.
 
-## Licence
+## License
 
-By contributing you agree that your contribution is shared under the repository's licences: [CC BY 4.0](LICENSE) for words and [MIT](LICENSE-CODE) for code. Pictures follow [assets/LICENSE.md](assets/LICENSE.md).
+By contributing you agree that your contribution is shared under the repository's licenses: [CC BY 4.0](LICENSE) for words and [MIT](LICENSE-CODE) for code. Pictures follow [assets/LICENSE.md](assets/LICENSE.md).

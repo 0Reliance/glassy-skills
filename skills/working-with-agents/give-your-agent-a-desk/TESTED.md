@@ -13,7 +13,7 @@ tags: [glassy, skills, tested, agents, card]
 
 # `give-your-agent-a-desk` — TESTED (source-reviewed, not run)
 
-**Gate decision:** **HOLD.** Source-reviewed only. No run of any kind has been performed, so no behaviour, artifact, permission, or recovery path is proven.
+**Gate decision:** **HOLD.** Source-reviewed only. No run of any kind has been performed, so no behavior, artifact, permission, or recovery path is proven.
 
 ## Source review — what was read and what it supports
 
@@ -37,10 +37,10 @@ None. No participant, no scenario, no run.
 ## Cases to run when this card is scheduled
 
 1. **First-time setup, self-host.** Fresh workspace, one agent with a write key. Expected: the note the agent writes shows the agent's name as author; the person finds it with the search bar's author filter; the agent's own space lists the one memory.
-2. **First-time setup, cloud.** Same as above on a cloud account. Expected: identical authorship behaviour. This path is where named keys, publish-asking, and question limits first appeared on cloud, so it is the path most likely to have drifted.
+2. **First-time setup, cloud.** Same as above on a cloud account. Expected: identical authorship behavior. This path is where named keys, publish-asking, and question limits first appeared on cloud, so it is the path most likely to have drifted.
 3. **Read-only key.** The agent is asked to write a note. Expected: the write is refused with a scope message; the agent does not fall back to writing through the person's sign-in.
 4. **Recall after a restart.** The agent stores one memory, the session ends, a later session asks for it. Expected: the memory is returned. Record whether it was missing on the first search and found on a second, since that is a timing fact the card mentions.
-5. **Same name, two clients.** Two clients declare the same agent name. Expected: the shared-identity behaviour described in source, and the person can tell it happened.
+5. **Same name, two clients.** Two clients declare the same agent name. Expected: the shared-identity behavior described in source, and the person can tell it happened.
 6. **Own-space visibility and move.** The person opens the agent's own space and moves one item into the workspace. Expected: the item appears in the person's workspace and disappears from the agent's own list.
 7. **Near-miss trigger.** "Give my assistant a job" should not select this card (it is a task-assignment request, not an identity-and-space request). "Set up my agent so I can see what it writes" should.
 

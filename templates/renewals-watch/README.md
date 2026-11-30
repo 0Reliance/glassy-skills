@@ -36,7 +36,7 @@ out, and you keep finding out after the money has gone or the date has passed.
 
 1. **Start the list.** Go through the last year of bank and card statements and renewal emails,
    and look for anything that comes round every month or every year. Add the end dates on a
-   passport, a driving licence and any warranty you still care about. One line each; "not sure"
+   passport, a driver's license and any warranty you still care about. One line each; "not sure"
    is a fine answer for the cost.
 2. **Keep it current.** When something new starts, or a renewal letter arrives, add or change its
    line. When a date passes, write the next date, or take the line out if it has stopped.
@@ -73,7 +73,7 @@ even the last four digits: a passport line has its end date, never the passport 
 need to know which card pays, write "the everyday card". Calendar reminders carry only the name,
 never an amount.
 
-**Not advice:** This organises your own information and questions. It is not medical, legal or
+**Not advice:** This organizes your own information and questions. It is not medical, legal or
 financial advice. Whether to keep, change or cancel something is your decision.
 
 ## Works with

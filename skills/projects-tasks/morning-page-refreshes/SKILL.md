@@ -19,7 +19,7 @@ metadata:
 
 **Promise** — "One page I open in the morning tells me what is on today, what changed since yesterday, and what is still waiting for my decision."
 
-**For** — someone whose day starts with an archaeology dig through a calendar and a pile of notes, and who would rather open one page that has already done that work. If you want the week decided rather than the day summarised, use a weekly planning card; if you want the evening's work reviewed rather than the morning's day prepared, use an end-of-day card.
+**For** — someone whose day starts with an archaeology dig through a calendar and a pile of notes, and who would rather open one page that has already done that work. If you want the week decided rather than the day summarized, use a weekly planning card; if you want the evening's work reviewed rather than the morning's day prepared, use an end-of-day card.
 
 **Works with** — our cloud, your machine, or your own server. **No AI or connected agent is needed** for the base loop: you can read your own notes and calendar and write the page yourself. A calendar connection makes the day section real rather than typed by hand; an agent can assemble the page for you.
 
@@ -86,7 +86,7 @@ You can open today's page and answer three questions from it without leaving it:
 
 ## Accessibility
 
-- Four headings, same order every day, so a reader who knows yesterday's page knows today's. Structure carries the meaning; nothing depends on colour, layout, or an icon.
+- Four headings, same order every day, so a reader who knows yesterday's page knows today's. Structure carries the meaning; nothing depends on color, layout, or an icon.
 - Times written plainly, not as a grid or a chart, so the page reads correctly aloud and in a plain-text view.
 - The change section is a short list, one line per change, so it can be read in order or skimmed without losing the thread.
 - Nothing in the loop depends on remembering an earlier screen: yesterday's page is the only memory required, and it is written down.

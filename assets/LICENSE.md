@@ -1,6 +1,6 @@
 # Media and brand in this repository
 
-The repository's licences (CC BY 4.0 for the words, MIT for the code; see [LICENSE](../LICENSE))
+The repository's licenses (CC BY 4.0 for the words, MIT for the code; see [LICENSE](../LICENSE))
 do not cover what is in this folder.
 
 - **The Glassy name and wordmark** (`assets/brand/`) belong to Poziverse, LLC. You may use them to

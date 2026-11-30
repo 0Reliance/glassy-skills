@@ -14,7 +14,7 @@ This kit describes a **situation**, not a kind of person: material arrives faste
 
 - **Volume** — a few items a day, or dozens?
 - **Window** — minutes at a time, or a block you can protect?
-- **Read-back** — do you want an agent to summarise what changed, or would you rather read your own list?
+- **Read-back** — do you want an agent to summarize what changed, or would you rather read your own list?
 - **Definition of done** — for a captured item, is it a reply, a decision, or nothing at all?
 - **Agent access** — none, read-only, or read-write?
 

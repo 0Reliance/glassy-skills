@@ -30,7 +30,7 @@ Notice when a claim, a card, or an artifact no longer matches the product it des
 4. **Classify what happened.** Unchanged — the old evidence stands. Changed but the outcome is the same — re-run the affected step. Changed and the outcome differs — the card needs an edit and the affected path needs re-running. Changed and the capability is gone — the card needs a fallback.
 5. **Keep the old evidence.** Do not overwrite a dated record with a new one. Keep the historical evidence with its date, and add what the rerun found. The history is what shows the change happened and when the card last matched reality.
 6. **Mark the state, not the prose.** A card whose product dependency changed is no longer current. Move it out of the published set, or mark it as needing re-verification, with the date and the reason. Do not quietly edit the wording so that it stays true.
-7. **Re-run the smallest thing that proves the change.** One step, on fresh data, with the read-back that shows the new behaviour. A full rerun is not required to establish that one step changed; a full rerun is required before you re-claim the whole card.
+7. **Re-run the smallest thing that proves the change.** One step, on fresh data, with the read-back that shows the new behavior. A full rerun is not required to establish that one step changed; a full rerun is required before you re-claim the whole card.
 8. **Update every dependent claim.** If the capability change affects a helper, a kit, a prompt, or a catalog entry, those change too. A fix to one card that leaves the shared helper stale has moved the problem, not solved it.
 9. **Record the re-verification.** Date, what was checked, what changed, what was re-run, and what the current state now is.
 

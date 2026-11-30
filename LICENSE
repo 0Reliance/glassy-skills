@@ -1,7 +1,7 @@
 Glassy Skills & Workflows
 Copyright (c) 2026 Poziverse, LLC
 
-This repository is shared with everyone under two licences, by kind of file.
+This repository is shared with everyone under two licenses, by kind of file.
 
 1. Words: Creative Commons Attribution 4.0 International (CC BY 4.0)
    https://creativecommons.org/licenses/by/4.0/legalcode
@@ -17,8 +17,8 @@ This repository is shared with everyone under two licences, by kind of file.
    Covers the board pages (board.html), the scripts in scripts/ and the
    generated data files (capabilities.json, catalog.json, llms.txt).
 
-Not covered by either licence: the Glassy name, the Glassy wordmark and the
+Not covered by either license: the Glassy name, the Glassy wordmark and the
 pictures in assets/. See assets/LICENSE.md.
 
-Glassy itself is not covered by this repository's licences; it has its own
-licence, at https://www.glassy.fyi/legal/terms.
+Glassy itself is not covered by this repository's licenses; it has its own
+license, at https://www.glassy.fyi/legal/terms.

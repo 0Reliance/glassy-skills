@@ -71,7 +71,7 @@ You can explain which recommendations you accepted and why, and the draft still 
 ## If it didn't work
 - **The critique is generic:** require quoted draft evidence or stop.
 - **The agent rewrites instead of reviewing:** discard the unauthorized variant and restore the original.
-- **Everything is labelled critical:** re-scope to the reader and purpose.
+- **Everything is labeled critical:** re-scope to the reader and purpose.
 
 ## Do not
 - Do not let review become silent authorship.

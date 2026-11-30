@@ -48,7 +48,7 @@ Not yet used by a person on their own data.
 
 The script in `board.html` was run under Node with its DOM calls stubbed, three times. The page
 filled with the example data was also opened in headless Chrome at 1280 px and 390 px width, light
-colours only.
+colors only.
 
 | Case | Expected | Result |
 |---|---|---|
@@ -57,7 +57,7 @@ colours only.
 | Loop fixture (Email A and Email B recover only each other, plus a forum and a name with `<x>` in it) | One "recover only each other" line for the pair; the `<` is shown as text, not markup | Matches |
 | Desktop and phone width | Cards fit, nothing cut off, one column on a phone | Matches |
 
-Not seen: the page inside a Glassy canvas, the dark colours, or the in-app links.
+Not seen: the page inside a Glassy canvas, the dark colors, or the in-app links.
 
 ## Open questions
 

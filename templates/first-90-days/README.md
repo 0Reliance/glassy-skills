@@ -46,7 +46,7 @@ keep track of what you promised, and by day 90 have one thing that is yours.
    - **Days 46 to 90, own something.** Choose one thing that is yours to look after, and say so.
 3. **Each week, choose up to three focuses.** Fewer is fine.
 4. **After a conversation worth keeping, write a short note:** who by role, what you learned, what
-   you promised and by when, and the follow-up. Tick off people met and questions answered in the
+   you promised and by when, and the follow-up. Check off people met and questions answered in the
    document as you go.
 5. **On or after day 90,** fill in the look-back: what you own now, what you learned about how
    things work, what you would do again.
@@ -67,7 +67,7 @@ its information elsewhere, follow them and keep its own material in its own syst
 passwords, ID numbers, or full card or account numbers in it; for a reference that works like an
 account number, keep the last four digits at most.
 
-**Not advice:** This organises your own information and questions. It is not medical, legal or
+**Not advice:** This organizes your own information and questions. It is not medical, legal or
 financial advice.
 
 ## Works with

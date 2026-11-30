@@ -1,6 +1,6 @@
 # Self-reliance templates
 
-Ready structures you keep in your Glassy: notes, a document and usually a board, each with a filled example and the prompt your agent uses to build it. They help you organise your own information. They are not medical, legal or financial advice, and everything in them is private unless you choose otherwise.
+Ready structures you keep in your Glassy: notes, a document and usually a board, each with a filled example and the prompt your agent uses to build it. They help you organize your own information. They are not medical, legal or financial advice, and everything in them is private unless you choose otherwise.
 
 **Preview.** Every template here is still a draft until a person has used it on their own data. All fourteen have been run end to end by an agent on a test Glassy (Glassy 2.67.4, 29 November 2026), with made-up data. Each one's `TESTED.md` says what was run, what was found and fixed, and what has not been run.
 
@@ -9,13 +9,13 @@ Ready structures you keep in your Glassy: notes, a document and usually a board,
 | [Access map](access-map/README.md) | You are not sure how many accounts you have, which one is the key to the others, or which one would lock you out of the rest if you lost it. |
 | [AI provider switch](ai-provider-switch/README.md) | You want to know you could move your work to a different AI agent in an afternoon, whether your AI company goes down, raises its prices, or you simply want to change. |
 | [Career evidence locker](career-evidence-locker/README.md) | A review, an application or a conversation about pay or a new role is coming, sooner or later, and you want to be able to say what you did, what changed because of it and how you know, without relying on memory. |
-| [Continuity file](continuity-file/README.md) | You want things to keep going if you are out of reach for a while (in hospital, travelling, out of contact), or if your phone, an account or your AI tool (if you use one) stops working. |
+| [Continuity file](continuity-file/README.md) | You want things to keep going if you are out of reach for a while (in the hospital, traveling, out of contact), or if your phone, an account or your AI tool (if you use one) stops working. |
 | [Decision journal](decision-journal/README.md) | You are making a decision you will want to look back on, and you want a record of your reasons and expectations from before you knew the outcome. |
 | [First 90 days](first-90-days/README.md) | You are starting something new and want to find your feet on purpose: know who to ask, keep track of what you promised, and by day 90 have one thing that is yours. |
 | [Interview story bank](interview-story-bank/README.md) | An interview, an application or a conversation about a role is coming up, and you want a handful of true stories ready to tell, each matched to the kinds of question you are likely to be asked. |
 | [Learn anything map](learn-anything-map/README.md) | You are teaching yourself a new field and want what you learn to add up to something you can see, instead of a pile of pages you read once. |
 | [Overwhelm triage](overwhelm-triage/README.md) | Everything feels urgent at once, and you freeze instead of starting. |
-| [Paper trail](paper-trail/README.md) | You have a problem with an organisation that is not being sorted, and you want a record that shows exactly what was said, promised and done, so you are taken seriously. |
+| [Paper trail](paper-trail/README.md) | You have a problem with an organization that is not being sorted, and you want a record that shows exactly what was said, promised and done, so you are taken seriously. |
 | [Paperwork inbox](paperwork-inbox/README.md) | Letters, bills, notices and forms are piling up, and not knowing what is in them, or what is due, has become a weight. |
 | [Renewals watch](renewals-watch/README.md) | Subscriptions, contracts, insurance, memberships, warranties and passports renew or run out, and you keep finding out after the money has gone or the date has passed. |
 | [Return path](return-path/README.md) | You have been away from your own admin and projects for a while, and coming back feels like a wall. |

@@ -46,7 +46,7 @@ metadata:
 
 ## The loop
 
-1. **Agent keys → create one key, named for the agent.** Give it a name you would recognise in a list of your own work. The key is shown once; it is never listed again. *Artifact: one named key.*
+1. **Agent keys → create one key, named for the agent.** Give it a name you would recognize in a list of your own work. The key is shown once; it is never listed again. *Artifact: one named key.*
 2. **Agent product → put the key in its configuration.** Keep the key out of notes, documents, and chat history. *Artifact: the agent can authenticate as itself.*
 3. **Agent → ask it to confirm its identity.** Its status resource should show your key's name as verified. **Decision point:** if the name does not match, stop here and fix the key — two clients that declare the same name share one identity, and work written through a shared key is recorded as you. Everything later in this card depends on this line. *Artifact: one verified name.*
 4. **Agent → have it write one short note** with a title you can scan, filed in your working space. *Artifact: one note.*

@@ -33,7 +33,7 @@ Notes · Decisions · Calendar · Today · People
 |---|---|
 | Solo or no People setup | Record your own next action and reminder |
 | Group with sharing/assign permission | Share the outcome and assign accepted jobs |
-| A choice is unresolved | Ask a decision with labelled consequences before assigning |
+| A choice is unresolved | Ask a decision with labeled consequences before assigning |
 | Agent assists | Agent drafts the record; humans confirm decisions and assignments |
 
 **Default:** use the shortest safe route that produces the promised artifact. Ask only for missing context that changes feasibility, safety, or route; do not infer user types.

@@ -74,7 +74,7 @@ Not yet used by a person on their own data.
    assistant without moving notes to `own`, which would hide them from the person's everyday
    views too. README states the visibility plainly instead.
 8. **Number check.** The prompt asks the agent to check that no run of more than four digits from
-   an account, card, ID or reference number is in what it wrote. That is a judgement by the agent,
+   an account, card, ID or reference number is in what it wrote. That is a judgment by the agent,
    not a product check; a run should include a transcript with a full number (Note 6 in
    `example.md`, "0000 0000 3365", which must come out as "ending 3365") and a phone number, which may legitimately stay.
 
@@ -131,7 +131,7 @@ questions 3, 5 and 8.
 
 ## Studio run, 2026-11-29 (Glassy 2.67.4, a test Glassy, agent "Claude", made-up data, cleaned up after)
 - One `glassy_request_review` for a whole pass, listing two proposed reminders in `context` with choices `["add all","none","I'll pick in chat"]` and `linked_type: "document"`, was accepted and showed as one open question; withdrawn at once.
-- `glassy_create_event` proposal behaviour confirmed (see decision-journal).
+- `glassy_create_event` proposal behavior confirmed (see decision-journal).
 - Not run: the paperwork notes, the board, the last-four rule on a real transcript.
 - Board seen, 2026-11-29: the page with its made-up example data rendered cleanly in Chrome at desktop (1280 px) and phone (390 px) width; pictures in `assets/templates/`. The studio accepted it as a board (REST, canvas note, 201) and it was removed after. Not seen: the board inside Glassy's own frame, which needs a person's sign-in on the studio.
 

@@ -84,11 +84,11 @@ Four answers are written down for this instance and this key, the agent's identi
 - The preflight is four sentences. Written down, it is read by a screen reader, spoken, or pasted into a chat — no panel navigation is required to know what the agent may do.
 - The refusal table is text, so it can be looked up by code rather than by remembering a screen.
 - If a capability is withheld from your instance, say which one and what to do instead; "not available" without an alternative strands the person.
-- Nothing in the preflight depends on colour, pointer precision, or an animation, and no step needs a screen you have already seen.
+- Nothing in the preflight depends on color, pointer precision, or an animation, and no step needs a screen you have already seen.
 
 ## If it didn't work
 
-- **The manifest did not answer the question.** It publishes what the instance offers; it is not a complete catalogue of every setting. Check the settings panel for the specific switch.
+- **The manifest did not answer the question.** It publishes what the instance offers; it is not a complete catalog of every setting. Check the settings panel for the specific switch.
 - **A tool is missing from the list.** It is withheld by design on this instance and refused by name if called. Use the base route, or move to an instance that offers it.
 - **A write was refused with a scope error.** The key is read-only. Ask for a key with write access, or do the write yourself.
 - **A publish was refused with a "needs your OK" style error.** On this instance an agent's publish is not direct. Publish through the agent path so the question is raised, and wait for the answer.

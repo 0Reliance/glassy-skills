@@ -38,7 +38,7 @@ can see, instead of a pile of pages you read once.
    eight is plenty; they will change). If you do not know the areas yet, start with one called
    *Not sorted yet*.
 2. **Save where you learn from.** When a page, video or lesson teaches you something, save it to
-   your bookmarks with a short title you will recognise (your agent can tag it `learn-source`).
+   your bookmarks with a short title you will recognize (your agent can tag it `learn-source`).
 3. **One note per idea.** After you learn something, write it in your own words, as if explaining
    it to a friend: what it is, an example, and how it connects. Add a [[link]] to any related idea
    and to the saved page you learned it from. A note that is three lines long is fine.
@@ -69,7 +69,7 @@ whole pages, course handouts or paid material. Never put passwords, ID numbers, 
 account numbers in it; for a reference that works like an account number, keep the last four
 digits at most.
 
-**Not advice:** This organises your own information and questions. It is not medical, legal or
+**Not advice:** This organizes your own information and questions. It is not medical, legal or
 financial advice. If the field touches health, money or law, check what matters with a qualified
 person.
 

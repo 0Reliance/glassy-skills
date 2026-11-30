@@ -50,7 +50,7 @@ and keep using the same ones:
 - **Time or money saved**
 - **Fixing a problem**: something broken or stuck got sorted
 - **Helping others learn**: teaching, mentoring, writing it down for the next person
-- **Leading**: organising people, taking charge, making a call
+- **Leading**: organizing people, taking charge, making a call
 - **Learning**: a new skill, a course, a qualification, or something that went wrong and what
   you did differently after it
 

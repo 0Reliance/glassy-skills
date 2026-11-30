@@ -11,13 +11,13 @@ shows everything about one problem.
 
 ## Part 1: the problem document (one per problem)
 
-**Title:** Paper trail: [organisation], [the problem in a few words]
+**Title:** Paper trail: [organization], [the problem in a few words]
 **Tags:** `paper-trail`, `matter-[a few words]`
 
 ```markdown
-# Paper trail: [organisation], [the problem in a few words]
+# Paper trail: [organization], [the problem in a few words]
 
-**Organisation:** [name, and the part of it you deal with, e.g. "repairs team"]
+**Organization:** [name, and the part of it you deal with, e.g. "repairs team"]
 
 **Their reference for this:** [case or complaint reference they gave you; for an account number, the last four digits at most; or "none yet"]
 
@@ -85,11 +85,11 @@ shows everything about one problem.
 Write it the same day if you can. A voice memo recorded straight after the contact counts: keep
 the memo, and the note says it came from it.
 
-**Title:** Contact: [organisation], [date], [call / meeting / letter / email]
+**Title:** Contact: [organization], [date], [call / meeting / letter / email]
 **Tags:** `paper-trail-contact`, `matter-[the same tag as the problem]`
 
 ```markdown
-# Contact: [organisation], [date], [call / meeting / letter / email]
+# Contact: [organization], [date], [call / meeting / letter / email]
 
 **Problem:** [the problem document's title]
 
@@ -139,11 +139,11 @@ A letter you will send yourself: to confirm what was said on a call, to chase a 
 not kept, or to complain through their process. Every fact in it comes from your problem document
 or contact notes. Anything missing stays in square brackets until you fill it in.
 
-**Title:** Letter draft: [organisation], [date], [purpose in a few words]
+**Title:** Letter draft: [organization], [date], [purpose in a few words]
 **Tags:** `paper-trail-letter`, `matter-[the same tag as the problem]`
 
 ```markdown
-# Letter draft: [organisation], [date], [purpose in a few words]
+# Letter draft: [organization], [date], [purpose in a few words]
 
 > DRAFT for you to check and send yourself. Not sent.
 > Check every date, name and amount against your notes before sending.

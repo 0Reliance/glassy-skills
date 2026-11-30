@@ -23,7 +23,7 @@ You know which of your notes anchor everything, which material nothing connects 
 
 ## For
 
-Your notes are all there, but nothing points at anything. You cannot tell which notes are the load-bearing ones, and you cannot find the material you saved in February that has never been connected to anything. You want to fix the shape, not to reorganise the content.
+Your notes are all there, but nothing points at anything. You cannot tell which notes are the load-bearing ones, and you cannot find the material you saved in February that has never been connected to anything. You want to fix the shape, not to reorganize the content.
 
 If the problem is too much material and no decisions, use **clear-the-desk** instead. If you want to bring material in from elsewhere, use **move-in-with-your-notes**.
 

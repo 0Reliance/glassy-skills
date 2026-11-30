@@ -31,7 +31,7 @@ my own win notes, matched to the questions I am likely to be asked, and never sh
 - My Before this interview notes, with `glassy_list_notes` (`tag: "interview-prep"`) and
   `glassy_read_note`.
 - What I give you about an opportunity: an advert, a job description, what I was told. Do not
-  look the organisation up or bring in what is typical for the role unless I ask.
+  look the organization up or bring in what is typical for the role unless I ask.
 - Nothing else of mine unless I point you to it.
 
 ## What you may write, and where
@@ -123,7 +123,7 @@ ask **one question per pass**, never one per story or per gap: a free cloud acco
   their role instead. The same for the people I will meet.
 - **A calendar event** to prepare before the date, if I want one, with no other people on it.
   First call `glassy_create_event` without `confirm`: that returns a proposal and writes nothing.
-  Use `title: "Prepare for my conversation"` (no organisation, role or other detail in the title),
+  Use `title: "Prepare for my conversation"` (no organization, role or other detail in the title),
   `all_day: true`, `start_at` the date (my local date, `YYYY-MM-DD`). Show me the proposed date and title, in chat or in the
   review request's `context` with choices such as `["add event", "no event"]`. Only after my yes,
   call it again with the same values and `confirm: true`.

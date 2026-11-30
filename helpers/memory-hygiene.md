@@ -17,14 +17,14 @@ Keep an agent's durable memory small, current, and worth having, so that what it
 | Input | Notes |
 |---|---|
 | The candidate memory | The sentence you are about to keep. |
-| Does it change future behaviour | The test. If acting on it would not change anything you do next time, it is not a memory. |
+| Does it change future behavior | The test. If acting on it would not change anything you do next time, it is not a memory. |
 | Whose scope it belongs to | This agent only, or every agent on the instance. |
 | Whether it supersedes something | The memory it replaces, if any. |
 | Whether it belongs in memory at all | Work the person should read goes in a note or a document; a session record goes in a digest. |
 
 ## Procedure
 
-1. **Test it against future behaviour.** Ask: next week, when the same situation comes up, will this change what I do? If not, do not store it. A transcript of what happened is not a memory.
+1. **Test it against future behavior.** Ask: next week, when the same situation comes up, will this change what I do? If not, do not store it. A transcript of what happened is not a memory.
 2. **Choose the right kind of record.** A durable fact about the person or the project goes in memory. Something the person should read and possibly edit goes in a note or document. A record of a work session goes in a digest. A question for the person goes in the review queue. A short ping needing no record goes as a notification.
 3. **Write it as a rule, not an event.** "The person prefers a comparison of options before a recommendation" is memory. "On Tuesday the person asked for a comparison before I recommended" is an event, and the second one ages into noise.
 4. **Scope it deliberately.** Store it for yourself by default. Share it across agents only when every agent needs it and the content is not sensitive to a role. A reviewer that inherits a publisher's preferences is a reviewer that cannot be trusted.
@@ -43,7 +43,7 @@ Keep an agent's durable memory small, current, and worth having, so that what it
 
 ## Check
 
-- Read every surviving memory as a sentence. Would acting on it change behaviour? Any that would not get pruned.
+- Read every surviving memory as a sentence. Would acting on it change behavior? Any that would not get pruned.
 - Does each memory state one rule, with no contradictions anywhere in the set?
 - Is every memory scoped to the agent that needs it?
 - Did you confirm a memory works by recalling it in a later session and letting it change what you did?

@@ -136,6 +136,6 @@ choice. Tell me:
 - anything you could not check, and why;
 - anything waiting for my answer under Decisions on Today.
 
-This map organises my own information. Do not tell me what I should do about money, health or the
+This map organizes my own information. Do not tell me what I should do about money, health or the
 law; if a question like that comes up, add it to the account's notes as a question for the
 provider or a professional.

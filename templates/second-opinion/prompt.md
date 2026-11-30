@@ -177,4 +177,4 @@ Never put passwords, ID numbers, or full card or account numbers in a second opi
 reference that works like an account number, keep the last four digits at most. Tell me if a
 source you would quote contains one, and leave it out.
 
-This organises my own information and questions. It is not medical, legal or financial advice.
+This organizes my own information and questions. It is not medical, legal or financial advice.

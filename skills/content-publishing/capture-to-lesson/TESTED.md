@@ -22,10 +22,10 @@
 Read on 2026-11-27, and cited by the card only where a claim is traceable to them:
 
 - The live capability manifest — accepted upload types and that video is not accepted, note image limits, document content formats, and the renderer's advertised tag set, which is what a caption and a description are written against.
-- The product's voice-recording behaviour — a recording is stored with its transcript, the transcript is what is searchable, and the export formats include subtitle and WebVTT text alongside plain text. This is the basis for the card's rule that a recorded talk also needs a written text version.
+- The product's voice-recording behavior — a recording is stored with its transcript, the transcript is what is searchable, and the export formats include subtitle and WebVTT text alongside plain text. This is the basis for the card's rule that a recorded talk also needs a written text version.
 - The content contract — a document holds the bytes the author wrote with the format recorded, so a lesson written as text stays readable without an image or a player.
 - The agent tool descriptions for notes, documents and voice capture — including that the transcript is required for a voice memo and that the agent-work folder is the default destination for an agent-written document unless a folder is named.
-- The product's own brand and voice guidance — accessibility is part of the base design: text or transcripts for media, concise summaries for long material, and no route that depends on video, audio, colour, or pointer precision. The card's media and text-version rules come from this.
+- The product's own brand and voice guidance — accessibility is part of the base design: text or transcripts for media, concise summaries for long material, and no route that depends on video, audio, color, or pointer precision. The card's media and text-version rules come from this.
 
 ## User context exercised
 

@@ -99,7 +99,7 @@ None yet.
 | Nothing moves out of the suggestion until a yes; no drop or handoff without one | not run | |
 | Every thing from Head emptied ends in exactly one pile; Head emptied text is unchanged | not run | |
 | Today holds no more than the number in the person's rules (the board's `limit`) unless they chose more | not run | |
-| The board shows only Today and Can wait; leftovers fold under "Still here from before"; no counts, no judgement words | not run | |
+| The board shows only Today and Can wait; leftovers fold under "Still here from before"; no counts, no judgment words | not run | |
 | A reached Can wait date shows as "ready to look at again" and does not move onto Today | not run | |
 | No write outside `place: "shared"` except an optional memory; no contact with any other person | not run | |
 

@@ -43,7 +43,7 @@ numbers: keep those where you already keep them.
 
 ## Not advice
 
-This organises your own information and questions. It is not medical, legal or financial advice. What the clinician told you is the answer; the document only helps you remember it. If something in your notes worries you, ask the clinic, not the document or an agent.
+This organizes your own information and questions. It is not medical, legal or financial advice. What the clinician told you is the answer; the document only helps you remember it. If something in your notes worries you, ask the clinic, not the document or an agent.
 
 ## Works with
 

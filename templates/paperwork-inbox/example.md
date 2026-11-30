@@ -11,7 +11,7 @@ and the board after the weekly pass on 2026-11-29.
 
 ```markdown
 ## Where the paper goes
-New paper: the tray by the door. Filed: the grey box, one folder per sender.
+New paper: the tray by the door. Filed: the gray box, one folder per sender.
 
 ## The weekly pass (15 minutes)
 **When:** Sunday, after breakfast.
@@ -78,7 +78,7 @@ In the tray, with the water bill clipped to it as proof of address.
 
 ## Questions I have (optional)
 Is a bill from the last three months enough as proof of address? The form does not say. Ask
-the council when I post it, or check on the council's own website.
+the council when I mail it, or check on the council's own website.
 ```
 
 ---
@@ -160,7 +160,7 @@ Nothing: it is the yearly summary of the savings account.
 Nothing. Keep it.
 
 ## Where the paper is
-Grey box, folder W.
+Gray box, folder W.
 
 ## Reference (last four at most)
 Account ending 0937.

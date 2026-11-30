@@ -1,6 +1,6 @@
 ---
 name: move-in-with-your-notes
-description: Bring existing notes into Glassy — from a JSON export, loose Markdown files, a browser bookmark file, or an Obsidian vault you already use — keeping tags and dates, and recording exactly what arrived. Use when starting Glassy with an existing library, moving between Glassy instances, or deciding what to keep in Obsidian and what to work on in Glassy. Not for capturing new material and not for reorganising what is already in Glassy.
+description: Bring existing notes into Glassy — from a JSON export, loose Markdown files, a browser bookmark file, or an Obsidian vault you already use — keeping tags and dates, and recording exactly what arrived. Use when starting Glassy with an existing library, moving between Glassy instances, or deciding what to keep in Obsidian and what to work on in Glassy. Not for capturing new material and not for reorganizing what is already in Glassy.
 compatibility: Glassy cloud or self-host; no agent or AI required for the base loop. Import and export live in Settings → Connections & data → Import & export. Obsidian routes need the Local REST API plugin (or the Glassy Capture bridge) running against the same machine; the bulk zip route needs no live Obsidian connection.
 metadata:
   status: draft
@@ -62,7 +62,7 @@ Settings → Connections & data → Import & export · Notes · Keep · Vault Br
    - *Obsidian, whole vault:* in **Settings → Connections & data → Import & export**, use **import obsidian vault (.zip)** with a zip of your markdown files. Glassy parses the frontmatter and recreates the notes with tags, dates, and metadata preserved.
    - *Obsidian, selected files:* open the **Vault Browser**, open a file, click **Pull to Glassy**. The file becomes a Glassy note with its frontmatter converted to note properties.
    - *Another Glassy:* use **import json backup** with the exported JSON file.
-   - *Loose markdown files:* zip them and use the vault-zip import above. The help centre also lists a Markdown import under Import Data — if your build shows that button, use it; if it does not, the zip route and Pull to Glassy are the ones that exist.
+   - *Loose markdown files:* zip them and use the vault-zip import above. The help center also lists a Markdown import under Import Data — if your build shows that button, use it; if it does not, the zip route and Pull to Glassy are the ones that exist.
    - *Bookmarks:* in Keep, import a Glassy Keep JSON export, a browser's HTML bookmark file, or a plain list of URLs, one per line.
    *Artifact: the notes, in Glassy, with their tags and dates.*
 4. **Read the count, not the green tick.** The vault-zip import tells you how many arrived and how many could not be read; a JSON-backup import tells you how many arrived, and a rejected file stops that whole file rather than arriving half-copied. Files that could not be read are usually the ones that were too large or not text. *Artifact: a number you have actually read, and the list of failures if there were any.*
@@ -92,7 +92,7 @@ Three old notes open with their tags and dates intact, one of them is found by d
 ## Variants
 
 - **You keep using Obsidian.** Obsidian stays your vault; Glassy indexes it and searches it even when Obsidian is closed, reflecting the last sync. Copy individual files into Glassy only when you want to work on them there. Glassy is not a replacement for Obsidian — it is a second place to read, search, and act on the same material.
-- **Moving between two Glassy instances.** JSON round-trip through **export notes (json)** and **import json backup**. Tags, dates, checklist items, colours, and pins are in the export; published state is not carried across, so anything you published stays private on arrival.
+- **Moving between two Glassy instances.** JSON round-trip through **export notes (json)** and **import json backup**. Tags, dates, checklist items, colors, and pins are in the export; published state is not carried across, so anything you published stays private on arrival.
 - **You only want links.** A browser bookmark file imports into Keep on its own, without any notes.
 - **Reduced route (ten minutes).** Import one folder, spot-check three notes, write the record. Repeat per folder; do not attempt a whole vault in one sitting.
 - **With an agent.** The agent pulls selected vault files or imports on your instruction, and reports counts and failures. It does not delete or overwrite anything in your source.

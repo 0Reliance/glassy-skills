@@ -15,7 +15,7 @@ Use the base route. Ask only for the facts that change the route: whether my mat
 - Read the graph: node count, edge count, density, average connections, orphan count, and the most-connected notes.
 - List orphaned material — notes, documents, bookmarks, and vault files with no inbound or outbound link.
 - List the links out of a note and the links into it.
-- Trace the neighbourhood of one item, and find the path between two items.
+- Trace the neighborhood of one item, and find the path between two items.
 - Read a note's full body before judging it.
 - Search my library to confirm that a link target exists.
 

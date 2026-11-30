@@ -40,7 +40,7 @@ One captured item that stays inside the environment you chose, one named agent w
 
 - **No-agent base:** card 1 alone is a complete, private workflow. The other three are opt-in and are added one at a time.
 - **Local-only route:** cards 2 through 4 work against a self-host Glassy with a local model, and the material never leaves your machine.
-- **Boundary is yours to set:** each card's read-back shows what was actually kept or sent. A stated approval boundary is honoured by the card, not by hope.
+- **Boundary is yours to set:** each card's read-back shows what was actually kept or sent. A stated approval boundary is honored by the card, not by hope.
 - **Reduced version:** one item, one agent, one remembered constraint, one approval.
 - **Stopping is allowed:** completing card 1 and stopping is a finished outcome for this kit, not a partial one.
 - **Presentation:** the read-backs are plain lists you can scan by keyboard; nothing in this kit depends on video or audio.
@@ -56,6 +56,6 @@ One captured item that stays inside the environment you chose, one named agent w
 
 One item captured and retrieved, one agent key scope you can read back and narrow, one remembered entry deleted on request, and one publish request that stayed a question until you answered it.
 
-Privacy proof is behavioural, not a document: the thing you would not have wanted did not happen.
+Privacy proof is behavioral, not a document: the thing you would not have wanted did not happen.
 
 Back to [kits](../README.md).

@@ -19,13 +19,13 @@ line each.
 - **Recovered by:** Phone: mobile
 - **Two-step sign-in:** on
 - **Second step comes from:** an authenticator app on Phone: mobile
-- **Backup codes are kept at:** the grey paper folder, study cupboard, top shelf
+- **Backup codes are kept at:** the gray paper folder, study closet, top shelf
 - **These depend on it:** Password manager; Streaming service; Cloud photos; Glassy
 - **Who could help:** Friend A (named in the email's settings as a recovery contact)
 - **Last checked:** 2026-11-29
 
 ## Notes
-The recovery phone in its settings is the mobile, ending 0001.
+The recovery phone in its settings is the cell, ending 0001.
 ```
 
 ## Account: Phone: mobile
@@ -86,7 +86,7 @@ Question for later: move the shopping site to Main email, or add a recovery phon
 
 | Account | A key? | Recovered by | Two-step | Second step comes from | Backup codes kept at | Who could help |
 |---|---|---|---|---|---|---|
-| Password manager | yes | Main email | on | Phone: mobile | recovery kit, grey paper folder | Friend A |
+| Password manager | yes | Main email | on | Phone: mobile | recovery kit, gray paper folder | Friend A |
 | Shopping site | no | Old email | off | | none made | nobody yet |
 | Main bank | no | Phone: mobile; the bank, at a branch, with ID | on | Phone: mobile | none made | the bank's branch |
 | Streaming service | no | Main email | off | | none made | nobody yet |

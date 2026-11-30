@@ -24,7 +24,7 @@
 - Capabilities: notes, documents, voice, search
 - Evidence: skills/content-publishing/capture-to-lesson/TESTED.md
 - Prompt: skills/content-publishing/capture-to-lesson/prompt.md
-- Use when: Turn one finished piece of work into a lesson someone else can follow — the whole loop, written out, with captions for any media, and each image labelled as the real thing or a plan. Use when you have done something twice and want to hand it on without re-explaining it.
+- Use when: Turn one finished piece of work into a lesson someone else can follow — the whole loop, written out, with captions for any media, and each image labeled as the real thing or a plan. Use when you have done something twice and want to hand it on without re-explaining it.
 
 ### draft-to-decision
 - Path: skills/content-publishing/draft-to-decision/SKILL.md
@@ -244,7 +244,7 @@
 - Capabilities: search, notes, documents, keep, vault, voice, tags
 - Evidence: skills/personal-knowledge/find-it-when-you-forgot-the-title/TESTED.md
 - Prompt: skills/personal-knowledge/find-it-when-you-forgot-the-title/prompt.md
-- Use when: Find a note, document, saved link, vault file, or voice memo you saved when you only remember what it was about — not what it was called — and prove it is the right one before you rely on it. Use when you know the material exists but cannot recall its name, when a search came back empty and you suspect the search, not the material, or when you need to reach something you filed under a tag you no longer remember using. Not for organising what you find afterwards.
+- Use when: Find a note, document, saved link, vault file, or voice memo you saved when you only remember what it was about — not what it was called — and prove it is the right one before you rely on it. Use when you know the material exists but cannot recall its name, when a search came back empty and you suspect the search, not the material, or when you need to reach something you filed under a tag you no longer remember using. Not for organizing what you find afterwards.
 
 ### knowledge-gardening-with-the-graph
 - Path: skills/personal-knowledge/knowledge-gardening-with-the-graph/SKILL.md
@@ -266,7 +266,7 @@
 - Capabilities: notes, documents, keep, search, import, export
 - Evidence: skills/personal-knowledge/move-in-with-your-notes/TESTED.md
 - Prompt: skills/personal-knowledge/move-in-with-your-notes/prompt.md
-- Use when: Bring existing notes into Glassy — from a JSON export, loose Markdown files, a browser bookmark file, or an Obsidian vault you already use — keeping tags and dates, and recording exactly what arrived. Use when starting Glassy with an existing library, moving between Glassy instances, or deciding what to keep in Obsidian and what to work on in Glassy. Not for capturing new material and not for reorganising what is already in Glassy.
+- Use when: Bring existing notes into Glassy — from a JSON export, loose Markdown files, a browser bookmark file, or an Obsidian vault you already use — keeping tags and dates, and recording exactly what arrived. Use when starting Glassy with an existing library, moving between Glassy instances, or deciding what to keep in Obsidian and what to work on in Glassy. Not for capturing new material and not for reorganizing what is already in Glassy.
 
 ### reading-pile-you-can-see
 - Path: skills/personal-knowledge/reading-pile-you-can-see/SKILL.md
@@ -492,7 +492,7 @@
 - Works with: Our cloud and a Glassy you run, the same way, for the document, the drill note, the board and the calendar reminder for the drill.
 - Evidence: templates/continuity-file/TESTED.md
 - Prompt: templates/continuity-file/prompt.md
-- Use when: you want things to keep going if you are out of reach for a while (in hospital, travelling, out of contact), or if your phone, an account or your AI tool (if you use one) stops working.
+- Use when: you want things to keep going if you are out of reach for a while (in the hospital, traveling, out of contact), or if your phone, an account or your AI tool (if you use one) stops working.
 
 ### decision-journal
 - Path: templates/decision-journal/README.md
@@ -546,7 +546,7 @@
 - Works with: Our cloud and a Glassy you run, the same way.
 - Evidence: templates/paper-trail/TESTED.md
 - Prompt: templates/paper-trail/prompt.md
-- Use when: you have a problem with an organisation that is not being sorted, and you want a record that shows exactly what was said, promised and done, so you are taken seriously.
+- Use when: you have a problem with an organization that is not being sorted, and you want a record that shows exactly what was said, promised and done, so you are taken seriously.
 
 ### paperwork-inbox
 - Path: templates/paperwork-inbox/README.md

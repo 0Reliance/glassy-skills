@@ -5,7 +5,7 @@
 **Execution:** NOT RUN. Source and current capability documentation were reviewed; no human or agent runtime pass is claimed.
 
 ## First-run cases
-Fresh project produces a real founder note · agent and no-agent routes preserve owner choices · external action is gated · stale evidence is labelled and refreshed.
+Fresh project produces a real founder note · agent and no-agent routes preserve owner choices · external action is gated · stale evidence is labeled and refreshed.
 
 ## Required evidence
 - Named human/agent surface and current product revision.

@@ -6,7 +6,7 @@ Help me get ready for a health appointment and then keep track of what was said,
 
 I walk into the appointment with my most important questions at the top of one document, and afterwards each question has what I was told written next to it, with a short list of what to do next.
 
-This organises my own information and questions. It is not medical, legal or financial advice, and you do not give any.
+This organizes my own information and questions. It is not medical, legal or financial advice, and you do not give any.
 
 ## My current context
 

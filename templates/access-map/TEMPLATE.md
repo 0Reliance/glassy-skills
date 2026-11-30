@@ -35,7 +35,7 @@ note that is recovered through it says "Main email".
 - **Second step comes from:** [e.g. "an authenticator app on Phone: mobile", "texts to Phone: mobile",
   "a security key"]; empty if two-step sign-in is off
   <!-- If it comes from another account or device on this map, use its name. -->
-- **Backup codes are kept at:** [the place, e.g. "the paper folder in the study cupboard"], or
+- **Backup codes are kept at:** [the place, e.g. "the paper folder in the study closet"], or
   "none made", or "not sure"
   <!-- The place only. Never the codes. If you keep a continuity file, you can write
        "see Where things are kept in my continuity file". -->

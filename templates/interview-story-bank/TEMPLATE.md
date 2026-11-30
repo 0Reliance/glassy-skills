@@ -18,7 +18,7 @@ honestly answer, and keep using the same names so the board can group them.
 | **A hard problem** | "Tell me about a difficult problem you solved." "Something that was stuck." |
 | **Working with others** | "A time you worked with a team, or with someone you found hard to work with." |
 | **A mistake** | "Tell me about a mistake you made, or something that did not go to plan." |
-| **Leading** | "A time you took charge, organised people or made a call, with or without the title." |
+| **Leading** | "A time you took charge, organized people or made a call, with or without the title." |
 | **Learning fast** | "A time you had to pick something up quickly." |
 
 Add your own kind if the role calls for one (for example *customers* or *a deadline*), and use it
@@ -105,7 +105,7 @@ from this?" in brackets until you answer]
 
 **What it is:** [an interview, an application, an informal conversation, an internal move]
 
-**With:** [the organisation or team; the people by role unless you choose names]
+**With:** [the organization or team; the people by role unless you choose names]
 
 **What they say they want:** [from the advert, the job description or what you were told, in
 their words or yours; nothing guessed]

@@ -34,7 +34,7 @@ Not yet used by a person on their own data.
 | `glassy_update_document` `content` replaces the whole body (prompt 1: "send the whole plan") | its `content` param | Matches |
 | `glassy_read_document`, `glassy_read_note`, `glassy_get_tags`, `glassy_get_folders`, `glassy_get_schedule` are read-only and take the params used (prompts) | their descriptions and params | Matches |
 | `glassy_list_notes` `tag` matches the whole tag, so `ai-provider-switch-board` is not returned for `ai-provider-switch` (prompt 1, TEMPLATE) | `glassy_list_notes` param `tag` | Matches |
-| `glassy_search` with `query` and `sources: ["documents"]` finds a document by title (prompt 2) | `glassy_search` and `glassy_list_documents` descriptions | Matches; `sources` has no fixed list in `capabilities.json`, "documents" is the value its neighbours name |
+| `glassy_search` with `query` and `sources: ["documents"]` finds a document by title (prompt 2) | `glassy_search` and `glassy_list_documents` descriptions | Matches; `sources` has no fixed list in `capabilities.json`, "documents" is the value its neighbors name |
 | A board is a canvas note: `type: "canvas"`, one self-contained HTML page, inline script allowed, absolute URLs must be allowlisted, `/#/notes/<id>` opens in place (board.html, prompt 1) | `glassy_note_create` description; `templates/FORMAT.md` board rules | Matches; board.html has no absolute URLs |
 | `/#/documents/<id>` opens in place (board.html) | `templates/FORMAT.md` board rules | Taken from FORMAT.md; not run |
 | `CANVAS_NOT_HTML` / `CANVAS_ORIGIN_BLOCKED` warnings (prompt 1) | `glassy_note_create` description | Matches |
@@ -67,7 +67,7 @@ The script in `board.html` was run under Node with its DOM calls stubbed and tod
 
 The filled page was also rendered in headless Chrome at 1280 px and 390 px width with today fixed
 to 2026-11-29; it fits both, and the pictures are `assets/templates/ai-provider-switch.webp` and
-`ai-provider-switch-phone.webp`. Not seen: the page inside a Glassy canvas, the dark colours, or
+`ai-provider-switch-phone.webp`. Not seen: the page inside a Glassy canvas, the dark colors, or
 the in-app links.
 
 ## Open questions
@@ -86,7 +86,7 @@ the in-app links.
 4. **Agents that cannot connect.** The template assumes the second agent can connect to Glassy.
    Which apps that run open models can, and how, is on the linked docs page; not checked here.
 5. **`sources` values for `glassy_search`.** `capabilities.json` gives no fixed list; "documents"
-   follows the neighbouring descriptions.
+   follows the neighboring descriptions.
 6. **Tags on Markdown zip import.** As in decision-journal: unknown whether a tag in an imported
    `.md` file becomes a Glassy tag. README's by-hand path tags by hand.
 

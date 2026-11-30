@@ -47,17 +47,17 @@ metadata:
 ## The loop
 
 1. **Decide what the brief covers.** The last day, or since the last brief. Default: since your last brief, so nothing is skipped and nothing repeats. *Artifact: one stated window.*
-2. **Agent → gather, do not summarise from memory.** It reads what changed recently, what is waiting for you in Decisions, and what its own space says it was in the middle of. *Artifact: one gathered set, drawn from the workspace rather than from recall alone.*
+2. **Agent → gather, do not summarize from memory.** It reads what changed recently, what is waiting for you in Decisions, and what its own space says it was in the middle of. *Artifact: one gathered set, drawn from the workspace rather than from recall alone.*
 3. **Agent → write one note with three headings.** *Changed since last time* — what is new or different. *Waiting on you* — the decisions and questions only you can answer. *Stuck or blocked* — what the agent needs and why. *Artifact: one brief note with three headings.*
 4. **Agent → lead with the answer.** The first line is the one thing that matters today, then the three headings. Do not open with a description of what the brief covers. *Artifact: one lead line.*
 5. **Agent → optionally send one short notice** saying the brief is ready and pointing at the note. A notice is a pointer, not a copy. Default: on, but one a day, and never the brief's content. *Artifact: one notice.*
 6. **You → read and act.** Open the note, answer anything under "waiting on you" in Decisions, and tell the agent what to do next. *Artifact: your answer, in the place the agent will look.*
 7. **Agent → record the outcome.** When it acts on your answer, it says what it did, so the next brief can tell you that the thing is finished rather than asking again. *Artifact: one recorded outcome.*
-8. **You → check the brief once a week.** Did it tell you something you did not know? If not, the brief is gathering the wrong things. *Artifact: one weekly judgement.*
+8. **You → check the brief once a week.** Did it tell you something you did not know? If not, the brief is gathering the wrong things. *Artifact: one weekly judgment.*
 
 ## You end with
 
-One brief note per period with three headings and a lead line · optionally one short notice pointing at it · your answer recorded where the agent looks · one recorded outcome per answered question · one weekly judgement about the brief itself.
+One brief note per period with three headings and a lead line · optionally one short notice pointing at it · your answer recorded where the agent looks · one recorded outcome per answered question · one weekly judgment about the brief itself.
 
 ## Customize
 

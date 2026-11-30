@@ -66,7 +66,7 @@ One list of corrections in your own words · one rules note under a page, with t
 - **Which rules are hard** — default: publishing, deleting or overwriting your work, spending, anything leaving Glassy, and shared or admin state. Everything else is a preference the agent may bend.
 - **Where they live** — default: your shared space, with a copy in the agent's own space when the rules are specific to one job.
 - **Who else reads them** — default: you and the agent. People rules are a separate note so you can share them without sharing the rest.
-- **How they read** — default: short lines, one rule each, no tables and no colour to carry meaning. An agent that has to scroll back to check a rule will not check it.
+- **How they read** — default: short lines, one rule each, no tables and no color to carry meaning. An agent that has to scroll back to check a rule will not check it.
 - **Access / presentation:** state any current typing, reading, vision, hearing, motor, attention, or language needs. Offer plain text, shorter chunks, fewer choices, or a non-visual/non-speaking alternative where relevant; keep the same artifact and check it with the person using it.
 
 ## Done when
@@ -83,8 +83,8 @@ One note holds the rules, the agent read them back correctly, and a real task ca
 ## If it didn't work
 
 - **What the user sees:** the agent keeps asking about the same thing, or files work in the wrong place again.
-- **What to do:** the rule is probably too vague to act on. "Be more organised" cannot be followed; "a finished plan goes to the archive, a working note stays in the agent's own space" can. Rewrite that one line and run the task again. If the agent says it cannot find the rules note, the note may not be where the agent looks — check that it is in the shared space and that the agent has read access.
-- **The agent read the rules and disagreed.** Ask it which rule it thinks conflicts and why. A rule that always loses to the agent's judgement is not a rule; either sharpen it or drop it.
+- **What to do:** the rule is probably too vague to act on. "Be more organized" cannot be followed; "a finished plan goes to the archive, a working note stays in the agent's own space" can. Rewrite that one line and run the task again. If the agent says it cannot find the rules note, the note may not be where the agent looks — check that it is in the shared space and that the agent has read access.
+- **The agent read the rules and disagreed.** Ask it which rule it thinks conflicts and why. A rule that always loses to the agent's judgment is not a rule; either sharpen it or drop it.
 
 ## Do not
 

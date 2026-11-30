@@ -69,7 +69,7 @@ you were away; the page never asks. Never put passwords, ID numbers, or full car
 numbers in it; for a reference that works like an account number, keep the last four digits at
 most.
 
-**Not advice:** This organises your own information and questions. It is not medical, legal or
+**Not advice:** This organizes your own information and questions. It is not medical, legal or
 financial advice.
 
 ## Works with

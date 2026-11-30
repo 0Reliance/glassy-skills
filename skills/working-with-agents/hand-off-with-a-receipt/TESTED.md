@@ -59,7 +59,7 @@ None. No participant, no scenario, no run.
 
 ## Human usability run
 
-Not run. No participant has checked a receipt written by an agent, so the two-minute claim and the "is this enough to trust" judgement are untested.
+Not run. No participant has checked a receipt written by an agent, so the two-minute claim and the "is this enough to trust" judgment are untested.
 
 ## Cleanup and residue
 

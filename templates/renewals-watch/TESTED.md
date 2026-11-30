@@ -91,7 +91,7 @@ Not yet used by a person on their own data.
    says whether it notifies on cloud and self-host. Not used; calendar events instead.
 8. **Tags on Markdown zip import.** Unknown whether a tag in an imported `.md` file becomes a
    Glassy tag. README tells the person to check and add it, which is true either way.
-9. **Number check.** "No card or account number, not even the last four digits" is a judgement by
+9. **Number check.** "No card or account number, not even the last four digits" is a judgment by
    the agent, not a product check. A run should use the example message with "0000 4417" and a
    line whose "how" holds a provider's phone number, which may legitimately stay.
 

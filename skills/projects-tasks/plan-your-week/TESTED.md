@@ -16,7 +16,7 @@ populated workspace.
 **Time:** about 3 minutes to the point where the note existed and was fillable; the twenty minutes the card
 promises is for thinking, not clicking.
 **Awkward:** a populated calendar returns a lot of events, so step 2 needs the "only fixed commitments"
-instruction emphasised — without it, the note becomes a second calendar. The test note was deleted after
+instruction emphasized — without it, the note becomes a second calendar. The test note was deleted after
 the run (`deleted: true`, Trash for 30 days).
 
 ## 2026-11-27 formal revision — NOT A RERUN

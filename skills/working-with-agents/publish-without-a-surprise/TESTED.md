@@ -29,7 +29,7 @@ tags: [glassy, skills, tested, agents, publish, trust, card]
 | Un-publishing is always allowed | Product source: the publish flag can be cleared | supported by source |
 | The instance publishes what it supports in its capability manifest | Self-host agent brief: read the manifest; it names the lanes and limits | supported by source; live manifest confirmed a self-hosted instance publishes directly, and that a per-key publish setting exists |
 
-**Not checked by source review:** the exact wording a cloud account shows when the plan does not include publishing; whether the per-key publish trust is offered on every plan whose entitlement permits publishing; the exact behaviour when the entitlement changes between the question and the answer; what a cloud account's public window exposes by default.
+**Not checked by source review:** the exact wording a cloud account shows when the plan does not include publishing; whether the per-key publish trust is offered on every plan whose entitlement permits publishing; the exact behavior when the entitlement changes between the question and the answer; what a cloud account's public window exposes by default.
 
 ## User context exercised
 

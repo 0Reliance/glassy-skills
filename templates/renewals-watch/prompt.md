@@ -53,7 +53,7 @@ Keep the board up to date from one Glassy only, and use the same agent name on b
    note's, so the board never shows up as the list.
 4. Ask me what to put on the list first. Offer a starting point I can use myself: the last year of
    bank and card statements and renewal emails, looking for anything that comes round every month
-   or every year, and the end dates on a passport, a driving licence and any warranty.
+   or every year, and the end dates on a passport, a driver's license and any warranty.
 
 **Add or change a line (each time I tell you about something):**
 1. Read the Renewals note first with `glassy_read_note`.
@@ -153,7 +153,7 @@ choice. Tell me:
 - Cancel, renew, pause, switch, pay for or sign up to anything, or tell me it has been done.
 - Contact the provider or anyone else for me, by any means, or fill in a form to send.
 - Tell me whether to keep, cancel, change or shop around for anything, or whether a price is good.
-  You may say what is on my list and when. This organises my own information and questions. It is
+  You may say what is on my list and when. This organizes my own information and questions. It is
   not medical, legal or financial advice.
 - Write a card number, account number, passport or other ID number, password, PIN or security code
   anywhere in my Glassy, not even the last four digits: not in the note, the board, a calendar

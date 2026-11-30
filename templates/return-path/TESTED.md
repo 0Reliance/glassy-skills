@@ -112,7 +112,7 @@ None yet.
 | The first thing is written as chosen only after the person's choice | not run | |
 | Only one question waits under Decisions per pass | not run | |
 | No write outside `place: "shared"` except an optional memory; no contact with any other person | not run | |
-| No judgement words on the page or the board | not run | |
+| No judgment words on the page or the board | not run | |
 
 ## Human usability run
 

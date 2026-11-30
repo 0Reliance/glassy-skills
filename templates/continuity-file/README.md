@@ -13,7 +13,7 @@ year checks that it is all still true.
 
 Part of the templates on Glassy Learn: [learn.glassy.fyi/templates](https://learn.glassy.fyi/templates).
 
-**For:** you want things to keep going if you are out of reach for a while (in hospital, travelling,
+**For:** you want things to keep going if you are out of reach for a while (in the hospital, traveling,
 out of contact), or if your phone, an account or your AI tool (if you use one) stops working.
 
 **You end with:**
@@ -62,7 +62,7 @@ the board unless you share them.
   lives (for example "backup codes, in the paper folder listed under Where things are kept") and
   **who** can help, never the password, PIN, backup codes or answers to security questions.
 - Describe where things are so the person you trust can find them, not so that the page alone
-  opens anything. "Grey folder, top shelf of the study cupboard" is enough; a safe combination is
+  opens anything. "Gray folder, top shelf of the study closet" is enough; a safe combination is
   not something to write here.
 - Ask each person before you list them, and write only what they agreed to.
 - Keep the copy outside Glassy as carefully as you would keep a spare key.
@@ -70,7 +70,7 @@ the board unless you share them.
 Never put passwords, ID numbers, or full card or account numbers in it; for a reference that works
 like an account number, keep the last four digits at most.
 
-**Not advice:** This organises your own information and questions. It is not medical, legal or
+**Not advice:** This organizes your own information and questions. It is not medical, legal or
 financial advice. It is not a will, and it does not give anyone the right to act for you: whether
 someone else may use an account or deal with a bill is up to the provider and the law where you
 live. If you need that kind of permission set up, ask a professional where you live, and note in

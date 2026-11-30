@@ -26,7 +26,7 @@ Read in full on 2026-11-27, and cited by the card only where a claim is traceabl
 - `docs/MCP_OPERATIONS.md` — the manifest as the published truth an agent reads instead of probing, the four restrictions on the named-key lane, the agent identity block and its fields, the plan rows and their per-person sharing, the review and notification lanes, the separation of the knowledge plane from the dispatch plane, and the rule that every count in the documentation is derived rather than re-typed.
 - `docs/AGENT_HARNESSES.md` — the harness, transport, and placement vocabulary, the local transports refused on hosted instances, and the honesty rule that a transport which cannot do something reports that rather than advertising it.
 - `docs/CALENDAR_AUTOMATION.md` — the flag posture that automation is off by default and the capability split between the two instance kinds.
-- `server/routes/capabilities.js`, `server/mcp/index.js`, `server/mcp/publishAsk.mjs`, `server/config/agentPolicy.js` — the manifest's actual fields, the withheld-tool list and the refusal it produces, the per-plan rows, and the publish-asks-first behaviour.
+- `server/routes/capabilities.js`, `server/mcp/index.js`, `server/mcp/publishAsk.mjs`, `server/config/agentPolicy.js` — the manifest's actual fields, the withheld-tool list and the refusal it produces, the per-plan rows, and the publish-asks-first behavior.
 
 ## User context exercised
 
@@ -83,4 +83,4 @@ Not applicable yet. Corrections already folded in before any run: the card requi
 
 ## Next gate
 
-The smallest remaining proof: against one live instance of each kind, read the manifest and the status resource, write down the four answers, then attempt one write, one publish, and one withheld tool, and confirm that each produces the behaviour the card describes rather than a workaround. That run also needs its agent-lane baseline and its target-user observation before the card can move past draft.
+The smallest remaining proof: against one live instance of each kind, read the manifest and the status resource, write down the four answers, then attempt one write, one publish, and one withheld tool, and confirm that each produces the behavior the card describes rather than a workaround. That run also needs its agent-lane baseline and its target-user observation before the card can move past draft.

@@ -59,7 +59,7 @@ metadata:
 
 ## The loop
 
-1. **Write the job in one sentence.** "Summarises my week" or "answers questions about my notes." A job you cannot write down cannot have a rung. *Artifact: one sentence.*
+1. **Write the job in one sentence.** "Summarizes my week" or "answers questions about my notes." A job you cannot write down cannot have a rung. *Artifact: one sentence.*
 2. **Pick the lowest rung that can finish it.** Use the table above. **Decision point:** if the sentence contains "and also," you have two jobs and probably two rungs — or one rung and one agent. *Artifact: one chosen rung.*
 3. **Set the key to that rung's scope.** Read-only is a real choice and it is reversible; widening is also reversible. *Artifact: one key at the chosen scope.*
 4. **Give the agent a written boundary** it can act on: what to do without asking, what to ask about, what never to touch. One short note, in the agent's own space or a shared note, whichever the job needs. *Artifact: one boundary note.*
@@ -87,7 +87,7 @@ The agent's job is one sentence, its key sits at the rung that job needs, its bo
 
 ## Variants
 
-- **A research agent** — rung 1. It reads and summarises; every word it produces is yours to keep.
+- **A research agent** — rung 1. It reads and summarizes; every word it produces is yours to keep.
 - **A publishing agent** — rung 4, on an instance and plan that offers it. Give it one narrow thing to publish, and watch the first one.
 - **Several agents, one job each** — one key and one rung per job; a shared key makes the work unreadable.
 - **Lowering without losing memory** — narrowing the scope keeps the agent's own space; revoking the key ends it. Choose which one you actually want.

@@ -16,7 +16,7 @@ question it sent while the person was away, and the board.
 # Renewals
 
 Everything I pay for or hold that renews or runs out: subscriptions, contracts, insurance,
-memberships, warranties, passports and licences. One line each.
+memberships, warranties, passports and licenses. One line each.
 
 ## The list
 - Website name (Lumen Domains) · renews 2026-11-20 · about 15 a year · their website, account page · reminder not wanted

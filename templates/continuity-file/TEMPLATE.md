@@ -48,7 +48,7 @@ permission to act for me; it is my own notes.
 
 ## 2. What is due and when
 <!-- Bills, renewals, appointments, deadlines, and anything that stops or costs more if nobody
-     acts: insurance, rent or mortgage, a subscription, a domain name, a licence, a tax date,
+     acts: insurance, rent or mortgage, a subscription, a domain name, a license, a tax date,
      anything living that needs looking after. "Who can step in" is a person, or "nobody yet". -->
 
 | What | Next due | Repeats | How it is paid or done | Who can step in |
@@ -144,7 +144,7 @@ What each agent kept in its own space is listed in Glassy where you made its key
 ```markdown
 # Continuity drill
 
-Every three months, about twenty minutes. Tick as you go; fix the file as you find things.
+Every three months, about twenty minutes. Check things off as you go; fix the file as you find things.
 Then add a dated line to the drill log at the bottom and change "Last checked" in the file.
 
 ## People

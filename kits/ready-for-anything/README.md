@@ -2,7 +2,7 @@
 
 **Status: draft.** The templates below are drafts and this kit has not been run end to end as a kit. A kit does not make a draft proven.
 
-This kit describes a **situation**, not a kind of person: you want your life admin to survive a bad week: you in hospital or out of contact, a lost phone, a locked account, or an AI tool that stops working.
+This kit describes a **situation**, not a kind of person: you want your life admin to survive a bad week: you in the hospital or out of contact, a lost phone, a locked account, or an AI tool that stops working.
 
 ## Use this when
 

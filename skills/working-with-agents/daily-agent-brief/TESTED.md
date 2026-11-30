@@ -59,7 +59,7 @@ None. No participant, no scenario, no run.
 
 ## Human usability run
 
-Not run. No participant has read a brief written by an agent, so the one-minute claim and the "did I learn something" judgement are untested.
+Not run. No participant has read a brief written by an agent, so the one-minute claim and the "did I learn something" judgment are untested.
 
 ## Cleanup and residue
 

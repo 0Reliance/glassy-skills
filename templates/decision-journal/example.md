@@ -44,7 +44,7 @@ On the review date in each entry. Default: three months after deciding.
 **Status:** reviewed
 
 ## The decision
-Repair the old bike (new chain, brakes and tyres) and keep riding it to work.
+Repair the old bike (new chain, brakes and tires) and keep riding it to work.
 
 ## The options I had
 - Repair the old bike.

@@ -1,6 +1,6 @@
 # Paper trail: a filled example
 
-Everything below is made up to show the structure in use: the organisations, the people, the
+Everything below is made up to show the structure in use: the organizations, the people, the
 references and the dates. One problem in full (a repair in a rented flat), with two contact notes,
 one of them tidied from a voice memo, and a letter draft. A second problem appears only on the
 board. "Today" in this example is 28 November 2026.
@@ -14,7 +14,7 @@ board. "Today" in this example is 28 November 2026.
 ```markdown
 # Paper trail: Northgate Lettings, heating not working
 
-**Organisation:** Northgate Lettings (made up), repairs team
+**Organization:** Northgate Lettings (made up), repairs team
 **Their reference for this:** R-4471
 **Started:** 2026-10-30
 **Status:** waiting for them

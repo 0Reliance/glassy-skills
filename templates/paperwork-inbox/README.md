@@ -72,7 +72,7 @@ like an account number, keep the last four digits at most. That includes policy 
 security codes. When you need to tell two accounts apart, write "account ending 4821". Keep photos
 of the paper out of these notes too: a photo shows the full numbers even when the note does not.
 
-**Not advice:** This organises your own information and questions. It is not medical, legal or
+**Not advice:** This organizes your own information and questions. It is not medical, legal or
 financial advice. When a letter is about a debt, a court, tax, benefits, your housing or your
 health and you are not sure what it means or what to do, a good next step is "ask someone who can
 advise", and the note helps you bring the right paper and your questions. If you are unsure

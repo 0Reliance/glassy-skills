@@ -1,7 +1,7 @@
 # Paper trail
 
 A place in your Glassy to keep a clear, dated record of a problem you are having with an
-organisation: a landlord, an employer, an insurer, a school, a utility, a seller or a council. It
+organization: a landlord, an employer, an insurer, a school, a utility, a seller or a council. It
 holds what you want, what happened and when, and what each side promised by when, so that when
 you write, call or complain, you can point to dates and words instead of memory.
 
@@ -11,11 +11,11 @@ you write, call or complain, you can point to dates and words instead of memory.
 
 Part of the templates on Glassy Learn: [learn.glassy.fyi/templates](https://learn.glassy.fyi/templates).
 
-**For:** you have a problem with an organisation that is not being sorted, and you want a record
+**For:** you have a problem with an organization that is not being sorted, and you want a record
 that shows exactly what was said, promised and done, so you are taken seriously.
 
 **You end with:**
-- One document per problem, **Paper trail: <organisation>, <the problem in a few words>**, with
+- One document per problem, **Paper trail: <organization>, <the problem in a few words>**, with
   what you want, a short summary, a dated timeline, a list of what was promised by when, the
   evidence you hold, and a log of the letters you sent.
 - One note per contact (a call, a meeting, a letter, an email), tagged `paper-trail-contact`:
@@ -23,7 +23,7 @@ that shows exactly what was said, promised and done, so you are taken seriously.
   memo you record straight after a call counts, and your agent can tidy it into a note.
 - Letter drafts, if you want them, written from your own record for you to check and send
   yourself.
-- A board, **Paper trail: open promises**, showing what the organisation promised and has not
+- A board, **Paper trail: open promises**, showing what the organization promised and has not
   done, your own deadlines, and how long each problem has gone without an answer, each linking
   to its note or document.
 
@@ -62,7 +62,7 @@ where each one is.
 Your agent can set this up, tidy what you tell it or a voice memo into a contact note, keep the
 timeline and the promises list in step, update the board, and draft letters from your record.
 
-It never sends anything, never contacts the organisation or anyone else, and never adds a fact
+It never sends anything, never contacts the organization or anyone else, and never adds a fact
 you did not give it. Where something is missing or unclear (a date, a name, an amount), it leaves
 a gap marked `[not given]` or `[unclear]` and asks you. Every letter it drafts is marked as a
 draft for you to check and send yourself.
@@ -72,13 +72,13 @@ draft for you to check and send yourself.
 A dispute record can hold your address, money, health or work details, and the names of people you
 dealt with. Everything here stays in your own working space. On a Glassy with several people, nobody
 else sees these notes, documents or the board unless you share them. Write what happened and what
-was said, not judgements about the people involved. Their case or complaint reference is useful to
+was said, not judgments about the people involved. Their case or complaint reference is useful to
 keep; for an account number, the last four digits at most. Your own ID numbers, bank details and
 card numbers do not belong here: if a letter needs one, add it yourself when you send it. Never put
 passwords, ID numbers, or full card or account numbers in it; for a reference that works like an
 account number, keep the last four digits at most.
 
-**Not advice:** This organises your own information and questions. It is not medical, legal or
+**Not advice:** This organizes your own information and questions. It is not medical, legal or
 financial advice. If you have been told about a time limit (for example, to complain or appeal),
 write down where you read or heard it, and check it with an adviser.
 
@@ -89,7 +89,7 @@ A calendar event on a deadline is optional, and your agent asks before adding on
 
 ## Without AI
 
-1. For each problem, make a new document called **Paper trail: <organisation>, <the problem>**
+1. For each problem, make a new document called **Paper trail: <organization>, <the problem>**
    and paste in the document part of [TEMPLATE.md](TEMPLATE.md).
 2. After each contact, make a new note, paste in the contact part, fill it in, and add the tags
    `paper-trail-contact` and the problem's own tag (for example `matter-heating-repair`).

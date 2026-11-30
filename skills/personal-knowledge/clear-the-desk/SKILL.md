@@ -66,7 +66,7 @@ Notes · Keep (saved links) · Documents · Archive · Trash · Tags · Search
 
 ## You end with
 
-A dated sweep note (kept, filed away, deleted, and anything to reconsider) · the kept set visible under one tag or up to three pins · archived items still searchable · deleted items in Trash with the auto-empty behaviour understood.
+A dated sweep note (kept, filed away, deleted, and anything to reconsider) · the kept set visible under one tag or up to three pins · archived items still searchable · deleted items in Trash with the auto-empty behavior understood.
 
 ## Customize
 

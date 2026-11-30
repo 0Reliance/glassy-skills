@@ -6,7 +6,7 @@
   "cards": [
     {
       "name": "capture-to-lesson",
-      "description": "Turn one finished piece of work into a lesson someone else can follow — the whole loop, written out, with captions for any media, and each image labelled as the real thing or a plan. Use when you have done something twice and want to hand it on without re-explaining it.",
+      "description": "Turn one finished piece of work into a lesson someone else can follow — the whole loop, written out, with captions for any media, and each image labeled as the real thing or a plan. Use when you have done something twice and want to hand it on without re-explaining it.",
       "promise": "The thing I explained for the third time is now a lesson someone else can follow from start to finish, with captions and a record of what each image really is.",
       "path": "skills/content-publishing/capture-to-lesson/SKILL.md",
       "family": "content-publishing",
@@ -564,7 +564,7 @@
     },
     {
       "name": "find-it-when-you-forgot-the-title",
-      "description": "Find a note, document, saved link, vault file, or voice memo you saved when you only remember what it was about — not what it was called — and prove it is the right one before you rely on it. Use when you know the material exists but cannot recall its name, when a search came back empty and you suspect the search, not the material, or when you need to reach something you filed under a tag you no longer remember using. Not for organising what you find afterwards.",
+      "description": "Find a note, document, saved link, vault file, or voice memo you saved when you only remember what it was about — not what it was called — and prove it is the right one before you rely on it. Use when you know the material exists but cannot recall its name, when a search came back empty and you suspect the search, not the material, or when you need to reach something you filed under a tag you no longer remember using. Not for organizing what you find afterwards.",
       "promise": "You find the thing you know you saved, by describing it, and you open it and confirm it before you use it.",
       "path": "skills/personal-knowledge/find-it-when-you-forgot-the-title/SKILL.md",
       "family": "personal-knowledge",
@@ -621,7 +621,7 @@
     },
     {
       "name": "move-in-with-your-notes",
-      "description": "Bring existing notes into Glassy — from a JSON export, loose Markdown files, a browser bookmark file, or an Obsidian vault you already use — keeping tags and dates, and recording exactly what arrived. Use when starting Glassy with an existing library, moving between Glassy instances, or deciding what to keep in Obsidian and what to work on in Glassy. Not for capturing new material and not for reorganising what is already in Glassy.",
+      "description": "Bring existing notes into Glassy — from a JSON export, loose Markdown files, a browser bookmark file, or an Obsidian vault you already use — keeping tags and dates, and recording exactly what arrived. Use when starting Glassy with an existing library, moving between Glassy instances, or deciding what to keep in Obsidian and what to work on in Glassy. Not for capturing new material and not for reorganizing what is already in Glassy.",
       "promise": "Your existing notes are in Glassy, searchable, with their tags and dates intact — and you know which ones arrived, which were skipped, and what stayed where it was.",
       "path": "skills/personal-knowledge/move-in-with-your-notes/SKILL.md",
       "family": "personal-knowledge",
@@ -1176,7 +1176,7 @@
       "evidence_note": "",
       "not_yet_used_by_a_person": true,
       "works_with": "Our cloud and a Glassy you run, the same way, for the document, the drill note, the board and the calendar reminder for the drill.",
-      "use_when": "you want things to keep going if you are out of reach for a while (in hospital, travelling, out of contact), or if your phone, an account or your AI tool (if you use one) stops working.",
+      "use_when": "you want things to keep going if you are out of reach for a while (in the hospital, traveling, out of contact), or if your phone, an account or your AI tool (if you use one) stops working.",
       "prompt": "templates/continuity-file/prompt.md",
       "evidence": "templates/continuity-file/TESTED.md"
     },
@@ -1254,7 +1254,7 @@
       "evidence_note": "Checked in part in a studio run on 2026-11-29. Not run: the problem document, contact notes, letter draft, board.",
       "not_yet_used_by_a_person": true,
       "works_with": "Our cloud and a Glassy you run, the same way.",
-      "use_when": "you have a problem with an organisation that is not being sorted, and you want a record that shows exactly what was said, promised and done, so you are taken seriously.",
+      "use_when": "you have a problem with an organization that is not being sorted, and you want a record that shows exactly what was said, promised and done, so you are taken seriously.",
       "prompt": "templates/paper-trail/prompt.md",
       "evidence": "templates/paper-trail/TESTED.md"
     },

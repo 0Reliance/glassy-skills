@@ -50,7 +50,7 @@ to link to it)
 
 Save the page, video or lesson to your bookmarks, with:
 
-- **A short title** you will recognise and can type inside [[ ]], such as *Course week 2 handout*
+- **A short title** you will recognize and can type inside [[ ]], such as *Course week 2 handout*
   or *Video: ser and estar*.
 - **A note** saying which field it is for and what it covered.
 - **The tag** `learn-source` (your agent can add it).

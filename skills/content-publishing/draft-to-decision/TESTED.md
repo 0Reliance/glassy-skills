@@ -22,7 +22,7 @@
 Read on 2026-11-27, and cited by the card only where a claim is traceable to them:
 
 - The live capability manifest — the review surface's choice counts, question length limit, default choices, and the artifact types a question may be linked to.
-- The review service's documented behaviour — that an outcome may only be recorded once the question is answered or expired, that a second outcome replaces the first, that a change-type choice carries a comment requirement by default, and that a question which is no longer wanted is withdrawn rather than left open.
+- The review service's documented behavior — that an outcome may only be recorded once the question is answered or expired, that a second outcome replaces the first, that a change-type choice carries a comment requirement by default, and that a question which is no longer wanted is withdrawn rather than left open.
 - The agent tool descriptions for raising a review and for recording its outcome — including that the outcome is what the person sees on the answered card, which is why the card insists on recording it.
 - The search tool description — a hit is a candidate, not a fact, and must be read before it is cited; degraded meaning search returns word matches and says why.
 - The content contract — a document keeps the bytes its author wrote, with the format recorded, so a review that writes an accepted-changes list into the artifact does not silently reformat the piece.

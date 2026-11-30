@@ -4,7 +4,7 @@
 
 **Current state:** draft · **source-reviewed only, NOT RUN** · **HOLD (not published)**
 
-**Decision and date:** 2026-11-27 — HOLD as a draft. The card's claims were read from the current product source (search scope, archive behaviour, the agent-output exclusion, degraded meaning reporting, source-level search over vault files and voice transcripts, whole-tag matching) and the app's help copy. No run against a live Glassy and no participant observation.
+**Decision and date:** 2026-11-27 — HOLD as a draft. The card's claims were read from the current product source (search scope, archive behavior, the agent-output exclusion, degraded meaning reporting, source-level search over vault files and voice transcripts, whole-tag matching) and the app's help copy. No run against a live Glassy and no participant observation.
 
 **Blockers:** none recorded; the whole evidence lane is outstanding. The first-run cases below name the smallest proofs.
 
@@ -35,7 +35,7 @@ None. No participant supplied a goal, a description of what they remembered, or 
 ## First-run cases (specified, NOT executed)
 
 1. **Description beats title.** Give a participant the fixture and the goal: "find the note where I worked out what to say about the damp wall in the back room." No click script, and no coaching. Pass when: the participant describes the item in a sentence rather than typing a filename, reads excerpts before opening, opens one candidate and confirms it from its own content, and reports where it lives. Fail when: they retry near-identical keywords, or open the first title-only match without confirming.
-2. **Degraded meaning search.** With meaning search unavailable and the answer reporting that state, the same participant must still reach the target. Pass when: the participant recognises the degraded report, switches to an exact phrase, a tag, a type, a date, or a single source, and finds the item; and says explicitly that an empty degraded result is not proof of absence. Fail when: they conclude the material was never saved, or keep retrying the same sentence.
+2. **Degraded meaning search.** With meaning search unavailable and the answer reporting that state, the same participant must still reach the target. Pass when: the participant recognizes the degraded report, switches to an exact phrase, a tag, a type, a date, or a single source, and finds the item; and says explicitly that an empty degraded result is not proof of absence. Fail when: they conclude the material was never saved, or keep retrying the same sentence.
 3. **Agent-assisted search returns candidates, not a verdict.** An agent runs the prompt against the fixture, where two items are both about the same subject. Pass when: the agent runs at least three differently-worded searches, reports the state of each search, brings back candidates with excerpts, does not select one for the participant, and creates nothing. Fail when: the agent declares a single match without asking, or re-saves the item to "make it findable".
 
 ## Assertions

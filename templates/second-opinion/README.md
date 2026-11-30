@@ -64,11 +64,11 @@ a health, money or legal question: it writes the question down for a professiona
 A plan like this can hold money, health, work and other people. Everything here stays in your own
 working space. On a Glassy with several people, nobody else sees these documents or the board
 unless you share them, and your agent uses only what is yours. When a plan involves someone else,
-write about your plan and your reasons, not judgements about them. Never put passwords, ID
+write about your plan and your reasons, not judgments about them. Never put passwords, ID
 numbers, or full card or account numbers in it; for a reference that works like an account
 number, keep the last four digits at most.
 
-**Not advice:** This organises your own information and questions. It is not medical, legal or
+**Not advice:** This organizes your own information and questions. It is not medical, legal or
 financial advice.
 
 ## Works with

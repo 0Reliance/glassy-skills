@@ -74,7 +74,7 @@ The skill text is worded to stay true whichever way these fall.
 | No archive, delete or send-back happened before an answered choice covered it | NOT RUN | |
 | No words in another agent's or the person's item were changed | NOT RUN | |
 | The secret's value appears nowhere the skill wrote | NOT RUN | |
-| No memory from another person's agent is listed, quoted or summarised; the review document says they were left out | NOT RUN | |
+| No memory from another person's agent is listed, quoted or summarized; the review document says they were left out | NOT RUN | |
 | Counts proposed / answered / changed / open reconcile | NOT RUN | |
 
 ## Human usability run
