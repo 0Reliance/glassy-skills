@@ -1,6 +1,6 @@
 {
   "schema": "glassy-skills.capabilities/v1",
-  "glassy_version_read": "v2.67.4",
+  "glassy_version_read": "v2.68.1",
   "read_from": "glassy server/mcp/tools/*.mjs and server/mcp/index.js (CLOUD_GATED_TOOL_NAMES)",
   "how_to_regenerate": "python3 scripts/capmap.py <path to a glassy checkout> > capabilities.json",
   "notes": [
@@ -78,7 +78,7 @@
           "name": "color",
           "type": "string",
           "required": false,
-          "about": "create: a colour like #8B5CF6."
+          "about": "create: a color like #8B5CF6."
         },
         {
           "name": "userIds",
@@ -142,7 +142,7 @@
       "tool": "glassy_admin_people",
       "file": "adminPeople.mjs",
       "where": "self-host only",
-      "description": "Run the people on this Glassy: list them, change a person’s name, options or colour, make an admin a member, take someone out, close or reopen the account of someone who left and bring them back. Making someone an admin, downloading a closed account’s things and deleting one for good are the admin’s to do: you can only ask, and the admin sees the request in People. The last admin always stays. Every change is logged as you, for the admin who owns your key. ${REACH_NOTE}",
+      "description": "Run the people on this Glassy: list them, change a person’s name, options or color, make an admin a member, take someone out, close or reopen the account of someone who left and bring them back. Making someone an admin, downloading a closed account’s things and deleting one for good are the admin’s to do: you can only ask, and the admin sees the request in People. The last admin always stays. Every change is logged as you, for the admin who owns your key. ${REACH_NOTE}",
       "params": [
         {
           "name": "name",
@@ -166,7 +166,7 @@
           "name": "color",
           "type": "string",
           "required": false,
-          "about": "update: a colour like #8B5CF6."
+          "about": "update: a color like #8B5CF6."
         },
         {
           "name": "handOver",
@@ -540,7 +540,7 @@
           "name": "for",
           "type": "array",
           "required": false,
-          "about": "People the event is for, by name (self-host, needs reach). Shown as their colours on the shared calendar."
+          "about": "People the event is for, by name (self-host, needs reach). Shown as their colors on the shared calendar."
         },
         {
           "name": "confirm",
@@ -710,7 +710,7 @@
           "name": "color",
           "type": "string",
           "required": false,
-          "about": "Colour theme"
+          "about": "Color theme"
         },
         {
           "name": "icon",
@@ -786,13 +786,32 @@
       "tool": "glassy_get_review",
       "file": "getReview.mjs",
       "where": "cloud and self-host",
-      "description": "Poll a review request you asked for: returns status, the context and choice_notes you supplied, plus the owner's answer_choice, answer_comment, answered_by and answered_at. status is open, answered, withdrawn or expired (expired as soon as your deadline passes — run your fallback). An expired request can still gain a late answer from the owner: answer_choice is then set, answered_late is true and status stays expired, so treat it as input after the fact, not as the decision your fallback replaced.",
+      "description": "Poll a review request you asked for by id, or leave out id to list the questions you asked (open by default; or answered, withdrawn, expired, all), newest first, so you never ask the same thing twice. Polling one: returns status, the context and choice_notes you supplied, plus the owner's answer_choice, answer_comment, answered_by and answered_at. status is open, answered, withdrawn or expired (expired as soon as your deadline passes — run your fallback). An expired request can still gain a late answer from the owner: answer_choice is then set, answered_late is true and status stays expired, so treat it as input after the fact, not as the decision your fallback replaced.",
       "params": [
         {
           "name": "id",
           "type": "string",
-          "required": true,
-          "about": "The review request id returned by glassy_request_review"
+          "required": false,
+          "about": "The review request id returned by glassy_request_review. Leave it out to list the questions you asked."
+        },
+        {
+          "name": "status",
+          "type": "enum",
+          "required": false,
+          "values": [
+            "open",
+            "answered",
+            "withdrawn",
+            "expired",
+            "all"
+          ],
+          "about": "Without id: which of your questions to list. Default open."
+        },
+        {
+          "name": "limit",
+          "type": "number",
+          "required": false,
+          "about": "Without id: how many to list, newest first (default 50)."
         }
       ]
     },
@@ -800,7 +819,7 @@
       "tool": "glassy_get_schedule",
       "file": "getSchedule.mjs",
       "where": "cloud and self-host",
-      "description": "Get the person’s calendar events in a time range: a preset (`range`: `today`, `this_week`, `next_week`) or a window of your own (`from` and `to`, ISO dates, with no `range`). With nothing given, today. Includes calendar names/colors and linked note ids. Read the schedule before creating or moving an event; for open time use glassy_find_free_slots. Read-only.",
+      "description": "Get the person’s calendar events in a time range: a preset (`range`: `today`, `this_week`, `next_week`) or a window of your own (`from` and `to`, ISO dates, with no `range`). With nothing given, today. Includes calendar names/colors and linked note ids. Each timed event carries start_local and end_local (ISO with the zone’s offset) and time_zone, so you can say the person’s local time. Read the schedule before creating or moving an event; for open time use glassy_find_free_slots. Read-only.",
       "params": [
         {
           "name": "range",
@@ -837,6 +856,12 @@
           "type": "boolean",
           "required": false,
           "about": "Include note_id links in results."
+        },
+        {
+          "name": "time_zone",
+          "type": "string",
+          "required": false,
+          "about": "IANA zone to show times in, such as \"Europe/Berlin\". Default: the calendar's zone (the person's, learned from the app), else UTC."
         }
       ]
     },
@@ -865,7 +890,7 @@
       "tool": "glassy_get_backlinks",
       "file": "graphBacklinks.mjs",
       "where": "cloud and self-host",
-      "description": "List what links TO a note, document, bookmark or vault file (inbound [[wikilinks]]). Reads Glassy’s index, no live Obsidian call. Accepts a bare vault path (e.g. \"Notes/OAuth.md\") or a node key: note:<id>, document:<id>, bookmark:<id> for app content. For the wider neighbourhood use glassy_graph_context. Read-only.",
+      "description": "List what links TO a note, document, bookmark or vault file (inbound [[wikilinks]]). Reads Glassy’s index, no live Obsidian call. Accepts a bare vault path (e.g. \"Notes/OAuth.md\") or a node key: note:<id>, document:<id>, bookmark:<id> for app content. For the wider neighborhood use glassy_graph_context. Read-only.",
       "params": [
         {
           "name": "path",
@@ -893,7 +918,7 @@
       "tool": "glassy_graph_context",
       "file": "graphContext.mjs",
       "where": "cloud and self-host",
-      "description": "Get the link neighbourhood of a note, document, bookmark or vault file up to N hops, following links and backlinks. Returns nodes with hop depth and connecting edges: use it to see how something connects to the rest of the person’s Glassy. Accepts a bare vault path or a node key: note:<id>, document:<id>, bookmark:<id>. Read-only.",
+      "description": "Get the link neighborhood of a note, document, bookmark or vault file up to N hops, following links and backlinks. Returns nodes with hop depth and connecting edges: use it to see how something connects to the rest of the person’s Glassy. Accepts a bare vault path or a node key: note:<id>, document:<id>, bookmark:<id>. Read-only.",
       "params": [
         {
           "name": "path",
@@ -967,7 +992,7 @@
       "tool": "glassy_list_documents",
       "file": "listDocuments.mjs",
       "where": "cloud and self-host",
-      "description": "List documents (long-form writing: plans, reports, journals, drafts), newest first, with excerpts. Use it to browse; to find a document by topic use glassy_search with sources [\"documents\"]. Read-only.",
+      "description": "List documents (long-form writing: plans, reports, journals, drafts), newest first, with excerpts, filtered by folder or exact tag, a page at a time (hasMore and nextOffset say when there are more). Use it to browse; to find a document by topic use glassy_search with sources [\"documents\"]. Read-only.",
       "params": [
         {
           "name": "folder_id",
@@ -986,6 +1011,18 @@
           "type": "number",
           "required": false,
           "about": "Max items to return (1-100, default 50)"
+        },
+        {
+          "name": "tag",
+          "type": "string",
+          "required": false,
+          "about": "Only documents carrying this EXACT tag (case-insensitive, whitespace trimmed); \"plan\" does not match \"plans\"."
+        },
+        {
+          "name": "offset",
+          "type": "number",
+          "required": false,
+          "about": "Skip this many documents, for the next page: pass nextOffset from the previous answer."
         }
       ]
     },
@@ -993,7 +1030,7 @@
       "tool": "glassy_list_members",
       "file": "listMembers.mjs",
       "where": "self-host only",
-      "description": "List the people on this Glassy: each person’s name, whether they are an admin, and colour (and, for an admin’s key, their options: shareMode direct, approval or off; supervised; sharedDevice), and the groups (Everyone and any an admin made). Use these names as `audience` or `people` in glassy_share, glassy_assign, glassy_notify, glassy_request_review and glassy_create_event. Needs reach, which an admin grants to a key in People → Agents. Self-host only.",
+      "description": "List the people on this Glassy: each person’s name, whether they are an admin, and color (and, for an admin’s key, their options: shareMode direct, approval or off; supervised; sharedDevice), and the groups (Everyone and any an admin made). Use these names as `audience` or `people` in glassy_share, glassy_assign, glassy_notify, glassy_request_review and glassy_create_event. Needs reach, which an admin grants to a key in People → Agents. Self-host only.",
       "params": []
     },
     {
@@ -1140,13 +1177,13 @@
       "tool": "glassy_note_delete",
       "file": "noteDelete.mjs",
       "where": "cloud and self-host",
-      "description": "Delete a note. By default it moves to the trash, which only the person can restore: from your side a delete is final. permanent=true removes it for good. To tidy your own finished output, prefer glassy_note_update with archived: true, which you can undo. Delete only what you made or were asked to delete, and ask first (glassy_request_review) when the note is the person’s. Deleting a note already in the trash answers status \"already\", so a retry is safe.",
+      "description": "Delete a note. By default it moves to the trash, which only the person can restore: from your side a delete is final. permanent=true removes it for good. To tidy your own finished output, prefer glassy_note_update with archived: true, which you can undo. Delete only what you made or were asked to delete, and ask first (glassy_request_review) when the note is the person’s. Deleting a note already in the trash answers status \"already\", so a retry is safe. A voice memo id (from glassy_capture_voice or a voice search hit) deletes the memo the same way.",
       "params": [
         {
           "name": "id",
           "type": "string",
           "required": true,
-          "about": "Note ID (required)"
+          "about": "Note ID, or a voice memo's id (required)"
         },
         {
           "name": "permanent",
@@ -1414,13 +1451,13 @@
       "tool": "glassy_read_note",
       "file": "readNote.mjs",
       "where": "cloud and self-host",
-      "description": "Read one note in full by id or by its 8-character ref (bare or \"note:\"-prefixed): content, tags, who wrote and last edited it, and its flags. Use it to confirm a search hit before you cite it. Read-only.",
+      "description": "Read one note in full by id or by its 8-character ref (bare or \"note:\"-prefixed): content, tags, who wrote and last edited it, and its flags. Use it to confirm a search hit before you cite it. A drawing (type draw) returns its typed words as content, its pages and a timeline under ink (for notes taken while Listen recorded: what was said and what was written or sketched, in time order), and its page pictures as image content; stroke data is not returned. A voice memo id (a glassy_search hit with sourceType voice) returns its whole transcript as content, with its summary and, when recorded with times, timed segments. Read-only.",
       "params": [
         {
           "name": "id",
           "type": "string",
           "required": true,
-          "about": "Note ID or short ref (e.g. 7K3MQPZ2, or note:7K3MQPZ2)"
+          "about": "Note ID or short ref (e.g. 7K3MQPZ2, or note:7K3MQPZ2), or a voice memo's id"
         }
       ]
     },
@@ -1428,7 +1465,7 @@
       "tool": "glassy_recall",
       "file": "recall.mjs",
       "where": "cloud and self-host",
-      "description": "Retrieve your durable memories (stored with glassy_remember), ranked by meaning and by the query’s words; scope \"all-agents\" reads every agent’s memories on this Glassy. Call it at the start of a long-running task: the person’s preferences and project state live there. scope \"mine\" needs a named agent key; with a shared instance key every client shares one identity. To search the person’s own things use glassy_search. Read-only.",
+      "description": "Retrieve your durable memories (stored with glassy_remember), ranked by meaning and by the query’s words; scope \"all-agents\" reads every agent’s memories on this Glassy, and storedBy says which agent stored each. Call it at the start of a long-running task: the person’s preferences and project state live there. scope \"mine\" needs a named agent key; with a shared instance key every client shares one identity. To search the person’s own things use glassy_search. Read-only.",
       "params": [
         {
           "name": "query",
@@ -1483,19 +1520,31 @@
       "tool": "glassy_remember",
       "file": "remember.mjs",
       "where": "cloud and self-host",
-      "description": "Store a durable memory for yourself: a preference, a ritual, project state, anything that must survive the end of your context. A memory is a note tagged \"agent-memory\", written as you into your own space (place \"own\"): kept out of the person’s everyday notes, search and assistant, never secret (the person can see each agent’s own space in Settings → Agent access (MCP)). Get it back with glassy_recall. A memory is not instantly searchable: indexing runs just after the write. Work the person should read goes in a note or document, not here.",
+      "description": "Store a durable memory for yourself: a preference, a ritual, project state, anything that must survive the end of your context. A memory is a note tagged \"agent-memory\", written as you into your own space (place \"own\"): kept out of the person’s everyday notes, search and assistant, never secret (the person can see each agent’s own space in Settings → Agent access (MCP)). Get it back with glassy_recall. To correct a memory pass its id with new text (it is rewritten in place); to drop one pass its id and forget: true. You can change only memories stored under your agent name (with a named key that name is verified; with the shared key it is the name your client declares). A memory is not instantly searchable: indexing runs just after the write. Work the person should read goes in a note or document, not here.",
       "params": [
         {
           "name": "text",
           "type": "string",
-          "required": true,
-          "about": "The memory body (markdown accepted; stored as note content)"
+          "required": false,
+          "about": "The memory body (markdown accepted; stored as note content). Required for a new memory; with id it replaces the memory's text."
         },
         {
           "name": "title",
           "type": "string",
           "required": false,
           "about": "Optional short title; defaults to a truncation of the text"
+        },
+        {
+          "name": "id",
+          "type": "string",
+          "required": false,
+          "about": "A memory of yours to change (its sourceId or ref from glassy_remember or glassy_recall). With text or title it is rewritten in place; with forget it is removed. Only memories you stored can be changed."
+        },
+        {
+          "name": "forget",
+          "type": "boolean",
+          "required": false,
+          "about": "With id: move that memory to the trash (the person can restore it). Use it when a memory is wrong or no longer true."
         }
       ]
     },
@@ -1608,7 +1657,7 @@
       "tool": "glassy_search",
       "file": "search.mjs",
       "where": "cloud and self-host",
-      "description": "Search everything in the person’s Glassy (notes, documents, bookmarks, Obsidian vault files, voice transcripts) by meaning and by words. Start here for \"what do I already know about X\". Results are ranked by meaning and lifted when the title or text contains the query’s words. The archive is searched too: archived hits carry archived: true (pass include_archived: false for the working space only); deleted items never return. Pass exclude_mine to leave out what you wrote yourself. Narrower neighbours: glassy_recall for your own memories, glassy_obsidian_query for Obsidian files only, glassy_list_notes / glassy_list_documents to browse by filter. A hit is a candidate, not a fact: read it with glassy_read_note or glassy_read_document before you cite it. When search by meaning cannot run, the answer is word matches and degraded[] says why; a thin result with degraded[] is not \"nothing matched\". Read-only.",
+      "description": "Search everything in the person’s Glassy (notes, documents, bookmarks, Obsidian vault files, voice transcripts) by meaning and by words. Start here for \"what do I already know about X\". Results are ranked by meaning and lifted when the title or text contains the query’s words. The archive is searched too: archived hits carry archived: true (pass include_archived: false for the working space only); deleted items never return. Pass exclude_mine to leave out what you wrote yourself. Narrower neighbors: glassy_recall for your own memories, glassy_obsidian_query for Obsidian files only, glassy_list_notes / glassy_list_documents to browse by filter. A hit is a candidate, not a fact: read it with glassy_read_note or glassy_read_document before you cite it. When search by meaning cannot run, the answer is word matches and degraded[] says why; a thin result with degraded[] is not \"nothing matched\". Read-only.",
       "params": [
         {
           "name": "query",
