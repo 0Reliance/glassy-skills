@@ -12,7 +12,7 @@ Use the route that matches the source I name. Do not widen the move beyond the s
 
 ## Capabilities to use
 
-- Export notes as JSON and export an Obsidian vault as a zip from the import and export settings.
+- Use Export notes (JSON backup) and Export as Markdown vault (.zip) in the import and export settings.
 - Import notes from JSON, import Markdown files, and import bookmarks into Keep.
 - Read the import result: how many arrived and how many failed.
 - Read a note in full, including its tags and date, to spot-check it.
