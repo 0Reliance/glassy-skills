@@ -16,7 +16,7 @@ Start with what you want to finish. Leave with something you can check.</p>
   <a href="docs/with-an-agent.md">Use with an agent</a>
 </p>
 
-> **Preview library.** Every workflow is in draft while its evidence is collected. The catalog shows the status, and each card says what has run and what has not.
+> **Preview library.** The 40 workflow cards are drafts while their evidence is collected. The 14 templates have been run end to end by an agent on a test Glassy, with made-up data; no person has yet tried one on their own data. The catalog shows each status, and each page says what has run and what has not.
 
 ![A Glassy board titled Twenty minutes, Sunday — and the week plans itself](assets/showcase/sunday-plan.webp)
 
@@ -54,7 +54,7 @@ adds anything to your calendar, and never stores a password or an account number
 | Be ready for anything | [Continuity file](templates/continuity-file/README.md) · [AI provider switch](templates/ai-provider-switch/README.md) | [Ready for anything](kits/ready-for-anything/README.md) |
 
 They work the same on the Glassy cloud, a self-hosted Glassy and the Zero Reliance Pair.
-[All templates and how they are built →](templates/README.md)
+[All templates and how they are built →](templates/README.md) · [Templates on Glassy Learn →](https://learn.glassy.fyi/templates)
 
 ## Choose by what you need
 
@@ -141,10 +141,12 @@ The workflow keeps you in charge of publication, deletion, spending, shared stat
 
 A workflow’s status is not decoration.
 
-- **Draft:** written and source-reviewed; not yet proven end to end.
+- **Draft:** written and source-reviewed; not yet proven end to end. The 40 workflow cards are drafts.
 - **Agent-tested:** an agent ran the claimed route and left a trace, artifact, permission check, and cleanup record.
 - **Human-tested:** an independent person completed a realistic task and could explain the result.
 - **Published:** all claimed gates pass and the evidence is linked.
+
+The 14 templates sit between the first two: an agent has run each one on a test Glassy (each `TESTED.md` says what was run and what was not), and each stays a draft until a person uses it on their own data.
 
 A draft can be useful. It is not a promise that the loop has been proven for your setup. [How evidence works →](docs/evidence.md)
 
@@ -175,7 +177,7 @@ No real personal data, account chips, API keys, private notes, or internal infra
 
 ## Glassy
 
-- [Start for Free](https://app.glassy.fyi/register)
+- [Start free](https://app.glassy.fyi/#/register)
 - [glassy.fyi](https://glassy.fyi): what Glassy is, and where to get it
 - [Learn Glassy](https://learn.glassy.fyi): guided lessons and short films
 - [Documentation](https://docs.glassy.fyi)

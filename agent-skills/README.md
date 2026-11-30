@@ -4,7 +4,8 @@ Skills an AI agent installs so it can do a Glassy job well. Each is one folder w
 They work with any agent that connects to Glassy; how each app connects is at
 https://docs.glassy.fyi/02-core-features/integrations/mcp-server/ .
 
-**Preview.** Drafts: written against Glassy's own tool list, not yet run end to end. Each skill's
+**Preview.** Drafts: written against Glassy's own tool list and not yet run end to end. A studio run
+on a test Glassy checked part of `agent-review-day`; the full review has not been run. Each skill's
 `TESTED.md` says what has and has not been run.
 
 | Skill | Use it when |

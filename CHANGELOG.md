@@ -1,5 +1,23 @@
 # Changelog
 
+## Content review — 2026-11-30
+
+- The catalogs (`catalog.json`, `llms.txt`, `INDEX.md`) now list the 14 templates and the agent skill, with each one's status copied from its `TESTED.md`. A repository check fails if a `templates/` or `agent-skills/` folder is missing from them.
+- The README says plainly what has been tested: the workflow cards are drafts; the 14 templates have been run by an agent on a real Glassy, and no person has yet tried one on their own data.
+- Sign-up links go to `https://app.glassy.fyi/#/register`, and each template page links to the [templates page on Glassy Learn](https://learn.glassy.fyi/templates).
+- Prose now uses American spelling throughout. Field names, file names, links and quoted product text are unchanged.
+
+## Public release — 2026-11-29
+
+- The repository is public. Words (the Markdown files: cards, templates, prompts, guides) are under CC BY 4.0, and code (the board pages, the scripts and the generated data files) is under MIT. Both are copyright Poziverse, LLC. The Glassy name, wordmark and pictures are not covered; see [assets/LICENSE.md](assets/LICENSE.md).
+- 14 self-reliance templates: overwhelm triage, return path, second opinion, decision journal, paperwork inbox, paper trail, renewals watch, access map, career evidence locker, interview story bank, first 90 days, learn anything map, continuity file and AI provider switch. Each has notes, a board, a filled example with made-up data, and the prompt an agent uses to set it up.
+- 4 template kits that bundle them: ready for anything, taking control of the paperwork, starting something new, and steady when overwhelmed.
+- The capability map (`capabilities.json`) is read from Glassy v2.67.4. The tool claims in each template were checked against it.
+- Studio run on Glassy 2.67.4: all 14 templates were run end to end by an agent on a test Glassy with made-up data. Each `TESTED.md` records the result, "AGENT RUN, PASS WITH NOTES, 2026-11-29", and what was not run. No person has yet used a template on their own data.
+- Fixes from the studio run and the independent review: reviews whose choices say "change" now carry a required comment; `glassy_recall` calls in the templates now always pass a query; learn anything map names saved pages without double square brackets and re-sends an earlier note so a late link resolves; renewals watch removes its example line during set-up and shows notice periods on the board; first 90 days offers only stage dates still ahead; away briefs stay in the agent's own space until approved; write results are checked for the place they landed.
+- The agent skill `agent-review-day` now reviews only the agent's own memories, because recall across all agents returns no field naming who stored a memory. Its full review has not been run; see its `TESTED.md`.
+- The front door gained a "Templates for steadier days" section, an install guide for agent skills, and links to Glassy, Learn, the docs, the films, self-hosting and Glassy Capture. Internal paths and ports were removed from public records.
+
 ## Local v0.2 — 2026-11-28
 
 - Premium user-facing front door: branded wordmark, three real board examples, outcome-based routing, starter paths, and visible evidence status.
