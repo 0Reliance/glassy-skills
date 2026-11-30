@@ -1,8 +1,10 @@
 # Changelog
 
-## Links — 2026-11-30
+## Listen and links — 2026-11-30
 
 - The front door links the new Glassy Learn lesson that walks through setting up a template with your agent.
+- New workflow card: **lecture to study notes**, from a lecture recorded with Listen to a study page with key points, open questions, links to your notes and a self-test. Draft, source-reviewed.
+- **Meeting to movement** now starts from a Listen recording too, with the time where each decision was made.
 - Glassy's own agent instructions (the MCP server's and the self-host AGENTS.md) now point agents to the templates here, from the next Glassy release.
 
 ## Content review — 2026-11-30

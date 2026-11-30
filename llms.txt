@@ -169,6 +169,17 @@
 - Prompt: skills/learning/course-from-your-notes/prompt.md
 - Use when: Build a small course outline and first lesson from your own linked notes. Use when your archive contains a subject you want to teach or revisit.
 
+### lecture-to-study-notes
+- Path: skills/learning/lecture-to-study-notes/SKILL.md
+- Family: learning
+- Status: draft
+- Works with: cloud, self-host
+- Requires: agent-optional
+- Capabilities: listen, notes, documents, search, links
+- Evidence: skills/learning/lecture-to-study-notes/TESTED.md
+- Prompt: skills/learning/lecture-to-study-notes/prompt.md
+- Use when: Turn a lecture or class you recorded with Listen into study notes you can revise from, with questions to test yourself and links to what you already know. Use after a lecture, a seminar, a talk or a training session recorded in Glassy.
+
 ### recall-that-comes-back
 - Path: skills/learning/recall-that-comes-back/SKILL.md
 - Family: learning
@@ -186,7 +197,7 @@
 - Status: draft
 - Works with: cloud, self-host
 - Requires: agent-optional
-- Capabilities: notes, decisions, calendar, people
+- Capabilities: notes, decisions, calendar, people, listen
 - Evidence: skills/meetings-decisions/meeting-to-movement/TESTED.md
 - Prompt: skills/meetings-decisions/meeting-to-movement/prompt.md
 - Use when: Turn meeting notes into decisions, owners, and a reviewable next step. Use when a meeting ends with talk but no movement.

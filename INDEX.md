@@ -2,7 +2,7 @@
 
 > **Preview catalog.** Every card is in draft while its evidence is collected. Open the card's `TESTED.md` to see what has run and what has not.
 
-**40 workflows**, grouped by what you want to finish. New here? Start with [START-HERE.md](START-HERE.md) or the [guide](docs/README.md).
+**41 workflows**, grouped by what you want to finish. New here? Start with [START-HERE.md](START-HERE.md) or the [guide](docs/README.md).
 
 ## Content Publishing
 
@@ -32,6 +32,7 @@
 | Workflow | Use it for | Environment | Needs | Status |
 |---|---|---|---|---|
 | [course-from-your-notes](skills/learning/course-from-your-notes/SKILL.md) | My notes become an ordered lesson path I can actually use. | cloud, self-host | agent-optional | draft |
+| [lecture-to-study-notes](skills/learning/lecture-to-study-notes/SKILL.md) | The lecture I sat through is now a page I can revise from: what mattered, what I still don't get, and questions to test myself, linked to the notes I already have. | cloud, self-host | agent-optional | draft |
 | [recall-that-comes-back](skills/learning/recall-that-comes-back/SKILL.md) | I have a simple way to meet important material again. | cloud, self-host | none | draft |
 
 ## Meetings Decisions

@@ -2,7 +2,7 @@
   "schema": "glassy-skills.catalog/v1",
   "audience": "public preview and agent discovery",
   "publication": "Preview library. The workflow cards are drafts. Templates and agent skills carry the status their own TESTED.md records. No person has yet used a template on their own data. Status is not evidence of a successful run: read each TESTED.md.",
-  "card_count": 40,
+  "card_count": 41,
   "cards": [
     {
       "name": "capture-to-lesson",
@@ -397,6 +397,35 @@
       "evidence": "skills/learning/course-from-your-notes/TESTED.md"
     },
     {
+      "name": "lecture-to-study-notes",
+      "description": "Turn a lecture or class you recorded with Listen into study notes you can revise from, with questions to test yourself and links to what you already know. Use after a lecture, a seminar, a talk or a training session recorded in Glassy.",
+      "promise": "The lecture I sat through is now a page I can revise from: what mattered, what I still don't get, and questions to test myself, linked to the notes I already have.",
+      "path": "skills/learning/lecture-to-study-notes/SKILL.md",
+      "family": "learning",
+      "status": "draft",
+      "works_with": [
+        "cloud",
+        "self-host"
+      ],
+      "requires": [
+        "agent-optional"
+      ],
+      "capabilities": [
+        "listen",
+        "notes",
+        "documents",
+        "search",
+        "links"
+      ],
+      "time_minutes": 20,
+      "risk": "low",
+      "owner": "Glassy contributors",
+      "reviewer": "unassigned",
+      "last_verified": "2026-11-30",
+      "prompt": "skills/learning/lecture-to-study-notes/prompt.md",
+      "evidence": "skills/learning/lecture-to-study-notes/TESTED.md"
+    },
+    {
       "name": "recall-that-comes-back",
       "description": "Create a deliberate review loop using look-backs, notes, and reminders. Use when you want to revisit material instead of letting it disappear.",
       "promise": "I have a simple way to meet important material again.",
@@ -440,13 +469,14 @@
         "notes",
         "decisions",
         "calendar",
-        "people"
+        "people",
+        "listen"
       ],
       "time_minutes": 15,
       "risk": "medium",
       "owner": "Glassy contributors",
       "reviewer": "unassigned",
-      "last_verified": "2026-11-27",
+      "last_verified": "2026-11-30",
       "prompt": "skills/meetings-decisions/meeting-to-movement/prompt.md",
       "evidence": "skills/meetings-decisions/meeting-to-movement/TESTED.md"
     },

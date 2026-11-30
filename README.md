@@ -11,12 +11,12 @@ Start with what you want to finish. Leave with something you can check.</p>
 <p align="center">
   <a href="START-HERE.md">Start here</a> ·
   <a href="templates/README.md">14 self-reliance templates</a> ·
-  <a href="INDEX.md">Browse 40 workflows</a> ·
+  <a href="INDEX.md">Browse 41 workflows</a> ·
   <a href="docs/showcase.md">See real examples</a> ·
   <a href="docs/with-an-agent.md">Use with an agent</a>
 </p>
 
-> **Preview library.** The 40 workflow cards are drafts while their evidence is collected. The 14 templates have been run end to end by an agent on a test Glassy, with made-up data; no person has yet tried one on their own data. The catalog shows each status, and each page says what has run and what has not.
+> **Preview library.** The 41 workflow cards are drafts while their evidence is collected. The 14 templates have been run end to end by an agent on a test Glassy, with made-up data; no person has yet tried one on their own data. The catalog shows each status, and each page says what has run and what has not.
 
 ![A Glassy board titled Twenty minutes, Sunday — and the week plans itself](assets/showcase/sunday-plan.webp)
 
@@ -63,6 +63,7 @@ They work the same on the Glassy cloud, a self-hosted Glassy and the Zero Relian
 | A place for everything you keep meaning to sort | [Capture without sorting](skills/personal-knowledge/capture-without-sorting/SKILL.md) | A capture you can find again by description |
 | A week that reflects real commitments | [Plan your week](skills/projects-tasks/plan-your-week/SKILL.md) | Three outcomes, next actions, and a weekly review |
 | One current picture of a project | [One board for one project](skills/projects-tasks/one-board-for-one-project/SKILL.md) | A linked project board over real notes |
+| Study notes from a lecture you recorded | [Lecture to study notes](skills/learning/lecture-to-study-notes/SKILL.md) | Key points with times, your questions, and a self-test |
 | A draft that still sounds like you | [Idea to draft](skills/content-publishing/idea-to-draft/SKILL.md) | A structured draft with its source trail |
 | A decision made once, with a receipt | [Run a decision queue](skills/meetings-decisions/run-a-decision-queue/SKILL.md) | A recorded choice and what follows from it |
 | An agent with a name, a job, and limits | [Give your agent a desk](skills/working-with-agents/give-your-agent-a-desk/SKILL.md) | A named agent whose work you can verify |
@@ -130,7 +131,7 @@ The workflow keeps you in charge of publication, deletion, spending, shared stat
 | Collection | What it gives you |
 |---|---|
 | **[14 self-reliance templates](templates/README.md)** | Notes, a board, a filled example and an agent prompt for one part of your life admin or work |
-| **[40 workflows](INDEX.md)** | Complete loops for knowledge, projects, content, learning, People, decisions, and agents |
+| **[41 workflows](INDEX.md)** | Complete loops for knowledge, projects, content, learning, People, decisions, and agents |
 | **[14 context kits](kits/README.md)** | A small ordered route for a current situation, including four that bundle the templates |
 | **[Agent skills](agent-skills/README.md)** | Skills an agent installs, with an install guide for each kind of agent |
 | **[14 universal helpers](helpers/README.md)** | Reusable steps such as capability checks, evidence, memory hygiene, and cleanup |
@@ -145,7 +146,7 @@ The [Templates and skills page in the Glassy docs](https://docs.glassy.fyi/02-co
 
 A workflow’s status is not decoration.
 
-- **Draft:** written and source-reviewed; not yet proven end to end. The 40 workflow cards are drafts.
+- **Draft:** written and source-reviewed; not yet proven end to end. The 41 workflow cards are drafts.
 - **Agent-tested:** an agent ran the claimed route and left a trace, artifact, permission check, and cleanup record.
 - **Human-tested:** an independent person completed a realistic task and could explain the result.
 - **Published:** all claimed gates pass and the evidence is linked.

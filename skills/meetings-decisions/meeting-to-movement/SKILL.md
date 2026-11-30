@@ -7,12 +7,12 @@ metadata:
   family: meetings-decisions
   works_with: cloud,self-host
   requires: agent-optional
-  capabilities: notes,decisions,calendar,people
+  capabilities: notes,decisions,calendar,people,listen
   time_minutes: "15"
   risk: medium
   owner: Glassy contributors
   reviewer: unassigned
-  last_verified: "2026-11-27"
+  last_verified: "2026-11-30"
 ---
 # Meeting to movement
 
@@ -26,7 +26,7 @@ A solo worker or group whose meetings produce vague follow-through. If there is 
 Cloud or self-host for notes and decisions. Assigning other people requires a self-host People setup, sharing, and appropriate reach.
 
 ## Where in Glassy
-Notes · Decisions · Calendar · Today · People
+Listen · Notes · Decisions · Calendar · Today · People
 
 ## Choose your way
 | Situation | Route |
@@ -35,11 +35,12 @@ Notes · Decisions · Calendar · Today · People
 | Group with sharing/assign permission | Share the outcome and assign accepted jobs |
 | A choice is unresolved | Ask a decision with labeled consequences before assigning |
 | Agent assists | Agent drafts the record; humans confirm decisions and assignments |
+| You recorded the meeting with Listen | Start from the Listen note; the agent reads what was said and what you wrote, in time order |
 
 **Default:** use the shortest safe route that produces the promised artifact. Ask only for missing context that changes feasibility, safety, or route; do not infer user types.
 
 ## Before you start
-1. Real notes or a short account of what happened.
+1. Real notes or a short account of what happened, or a Listen recording of the meeting with your notes beside it. Record only with everyone's agreement.
 2. The actual decision, open choices, and candidate actions.
 3. For other people: correct seats, sharing, and agent reach.
 
@@ -67,6 +68,7 @@ A participant can read one record and say what changed, what they own, and when 
 - **Solo:** one action and one reminder.
 - **Group:** shared record plus accepted assignments.
 - **Text-only:** no board is required; the linked record is enough.
+- **From a Listen recording:** the outcome note links the recording and gives the time where each decision was made, so anyone can play the moment back. Quote what people said only with their agreement.
 
 ## If it didn't work
 - **Nobody accepted the job:** leave it proposed; do not mark it assigned.
