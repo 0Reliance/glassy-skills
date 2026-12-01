@@ -26,6 +26,8 @@ A student, or anyone learning from talks, who records a lecture with Listen and 
 ## Works with
 Our cloud, your machine, or your own server. Listen is free on every Glassy. With a transcription set up (your own key, or on your device), the recording's words carry their times, and an agent reading the Listen note gets what was said and what you wrote, in time order, with your handwritten pages as pictures. Without a transcription you still have the recording and your notes, and the base loop works by hand.
 
+Watch Listen at work first: [Record a lecture or meeting with Listen](https://www.youtube.com/watch?v=XdMi1rx_ndY) (1:41), with the steps on [Glassy Learn](https://learn.glassy.fyi/lessons/getting-started/12-listen-record-and-take-notes).
+
 ## Where in Glassy
 Listen · Notes · Documents · Search · Links
 

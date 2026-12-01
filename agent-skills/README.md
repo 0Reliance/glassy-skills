@@ -22,7 +22,8 @@ from. On Windows, `~` below means your user folder (`C:\Users\<you>`).
 | Claude Code | `~/.claude/skills/`, or `.claude/skills/` inside a project |
 | Codex, Copilot CLI, Gemini CLI | `~/.agents/skills/` |
 | The Claude app | Add the folder as a skill in the app's settings |
-| Hermes and other agents | The agent's own skills folder (check its documentation) |
+| Hermes | `~/.hermes/skills/<category>/`, for example `~/.hermes/skills/productivity/` |
+| Other agents | The agent's own skills folder (check its documentation) |
 
 Each skill names the exact Glassy tools it uses, so it works the same on our cloud and on a
 Glassy you run; any step that needs a Glassy you run says so and is skipped elsewhere.

@@ -5,7 +5,7 @@
 <h1 align="center">Skills &amp; Workflows</h1>
 
 <p align="center"><strong>Useful loops for people and their agents.</strong><br>
-A practical library for Glassy — notes, bookmarks, documents, calendars, and the agents that help with them.<br>
+Workflows, templates and agent skills for an AI second brain you share with Hermes, Claude, ChatGPT or any MCP agent, in Glassy.<br>
 Start with what you want to finish. Leave with something you can check.</p>
 
 <p align="center">
