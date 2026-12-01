@@ -37,7 +37,7 @@ You do not need to answer all of these. The default is the **shortest no-agent, 
 
 ## For agents
 
-Read the card's `metadata`, then read only the route that matches the user's stated context. Check the running Glassy's `/api/capabilities` before using a capability. Do not infer disability, diagnosis, family structure, expertise, or willingness to delegate from writing style. Ask about the missing fact that changes the work; otherwise proceed with the default.
+Read the card's `metadata`, then read only the route that matches the user's stated context. Before using a capability, read `glassy://status` (who you are here, which Glassy this is, your limits) and, if you can make web requests, the running Glassy's `/api/capabilities`. Install the [glassy-agent](agent-skills/README.md#start-with-the-core-four) skill for the house rules. Do not infer disability, diagnosis, family structure, expertise, or willingness to delegate from writing style. Ask about the missing fact that changes the work; otherwise proceed with the default.
 
 A preference for text, video, or voice is a presentation choice, not evidence that the user learns better through that format. Offer alternatives without turning them into a user classification.
 

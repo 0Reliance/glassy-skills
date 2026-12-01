@@ -41,9 +41,9 @@ stage I am in, what this week is for, what I have promised and what I still want
 - My conversation notes, with `glassy_list_notes` (`tag: "first-90-days-conversation"`) and
   `glassy_read_note` for each one.
 - A voice memo I point you to: find it with `glassy_search` (`query`: its title or words I give
-  you, `sources: ["voice"]`). A search result may carry only the start of the transcript; if it
-  does not carry the whole memo, ask me to paste the rest. Never work from part of a memo without
-  saying so.
+  you, `sources: ["voice"]`). A search result carries only the start of the transcript: read the
+  whole memo with `glassy_read_note` and the hit's id, and if that is refused, ask me to paste it.
+  Never work from part of a memo without saying so.
 - Nothing else of mine unless I point you to it.
 
 ## What you may write, and where

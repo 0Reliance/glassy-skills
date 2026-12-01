@@ -22,7 +22,7 @@ Other directions:
 
 ## Choose an integration safely
 
-1. **Check the running Glassy.** Read `/api/capabilities`; cloud and self-host do not expose identical tools.
+1. **Check the running Glassy.** Read `glassy://status` over MCP, or `/api/capabilities` on the Glassy's address; cloud and self-host do not expose identical tools.
 2. **Name the job.** Use an integration because a workflow needs it, not because a logo is available.
 3. **Choose the actor.** Use a named key with the least scope needed. Dispatch credentials and Glassy keys are different credentials.
 4. **Verify reachability from the actor that makes the call.** A browser, the Glassy container, and a hosted service have different network positions.

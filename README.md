@@ -117,10 +117,11 @@ These are examples of a result, not templates you must match. Your notes, names,
 
 An agent is optional. When you use one:
 
-1. Open the workflow and copy its **Agent prompt**.
-2. Tell the agent your current goal, starting material, environment, time, and what it may read or change.
-3. Make it check the running Glassy’s capabilities before acting.
-4. Require the artifact and a short receipt: what changed, what it checked, what it did not check, and what is still open.
+1. Give your agent the [glassy-agent skill](agent-skills/README.md#start-with-the-core-four) once, so it knows how to work in Glassy.
+2. Open the workflow and copy its **Agent prompt**.
+3. Tell the agent your current goal, starting material, environment, time, and what it may read or change.
+4. Make it check the running Glassy’s capabilities before acting.
+5. Require the artifact and a short receipt: what changed, what it checked, what it did not check, and what is still open.
 
 The workflow keeps you in charge of publication, deletion, spending, shared state, and anything sent outside Glassy.
 
@@ -133,7 +134,7 @@ The workflow keeps you in charge of publication, deletion, spending, shared stat
 | **[14 self-reliance templates](templates/README.md)** | Notes, a board, a filled example and an agent prompt for one part of your life admin or work |
 | **[41 workflows](INDEX.md)** | Complete loops for knowledge, projects, content, learning, People, decisions, and agents |
 | **[14 context kits](kits/README.md)** | A small ordered route for a current situation, including four that bundle the templates |
-| **[Agent skills](agent-skills/README.md)** | Skills an agent installs, with an install guide for each kind of agent |
+| **[Agent skills](agent-skills/README.md)** | Skills an agent installs, starting with glassy-agent (the house rules for working in Glassy), with an install guide for each kind of agent |
 | **[14 universal helpers](helpers/README.md)** | Reusable steps such as capability checks, evidence, memory hygiene, and cleanup |
 | **[31 integrations](integrations/README.md)** | Supported connections, their direction, prerequisites, and limits |
 | **Agent prompts and evidence** | Every card carries an exact `prompt.md` and a `TESTED.md` record |

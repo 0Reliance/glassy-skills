@@ -101,3 +101,14 @@ One agent run on a test Glassy with the made-up data above, answering open quest
 ## Studio run, 2026-11-29 (Glassy 2.67.4, a test Glassy, agent "Claude", made-up data, cleaned up after)
 - Finding: `glassy_recall` with `scope: "all-agents"` returns memories with no field naming the agent that stored them. The skill could not keep the person's agents apart from other people's, so it now reviews only its own memories (`scope: "mine"`) and asks each other agent to run the skill for its own.
 - Not run: the full review.
+
+## Re-check against Glassy 2.68.2, 2026-12-01 (claude-pm2, source and capabilities.json only, nothing run)
+- `glassy_recall` results carry `storedBy` (the agent name a memory was stored under) since #419, and
+  `scope: "all-agents"` is limited to the agents of the key's own person (`user_id` and `account_id`
+  in `server/mcp/tools/recall.mjs`). Open questions 3 and 7 are answered; the skill now lists every
+  agent's memories, grouped by `storedBy`, and still changes only its own.
+- `glassy_remember` rewrites one of the agent's own memories in place (`id` with `text`) or moves it
+  to the trash (`id` with `forget: true`), since 2.68.0. Open question 1 is answered for the agent's
+  own memories; open question 2 stands (it cannot change another agent's).
+- The 2026-11-29 finding above was true of 2.67.4 and is superseded.
+- Not run: the full review on a test Glassy. The gate stays draft.

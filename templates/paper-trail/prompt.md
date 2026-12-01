@@ -43,8 +43,9 @@ done.
 - My contact notes: `glassy_list_notes` with `tag: "paper-trail-contact"`, or with a problem's own
   `matter-` tag, and `glassy_read_note` for each one.
 - A voice memo I point you to: find it with `glassy_search` (`query`: the memo's title or words I
-  give you, `sources: ["voice"]`). If the result does not carry the whole transcript, ask me to
-  paste it. Never work from part of a transcript without saying so.
+  give you, `sources: ["voice"]`), then read the whole transcript with `glassy_read_note` and the
+  hit's id. If that is refused, ask me to paste it. Never work from part of a transcript without
+  saying so.
 - Nothing else of mine unless I point you to it. If I say an email, photo or note belongs to a
   problem, read only that one.
 

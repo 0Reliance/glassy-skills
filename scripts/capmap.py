@@ -2,7 +2,7 @@
 
 Usage: python3 scripts/capmap.py <path to glassy checkout> > capabilities.json
 """
-import glob, json, re, subprocess, sys
+import glob, json, os, re, subprocess, sys
 
 root = sys.argv[1]
 idx = open(f'{root}/server/mcp/index.js').read()
@@ -20,7 +20,11 @@ def js_string(src, start):
         if i >= len(src) or src[i] not in "'\"`": break
         q = src[i]; i += 1; buf = []
         while i < len(src) and src[i] != q:
-            if src[i] == '\\' and i + 1 < len(src): buf.append(src[i + 1]); i += 2; continue
+            if src[i] == '\\' and i + 1 < len(src):
+                nxt = src[i + 1]
+                if nxt == 'u' and re.match(r'[0-9a-fA-F]{4}', src[i + 2:i + 6]):
+                    buf.append(chr(int(src[i + 2:i + 6], 16))); i += 6; continue
+                buf.append({'n': '\n', 't': '\t'}.get(nxt, nxt)); i += 2; continue
             buf.append(src[i]); i += 1
         out.append(''.join(buf)); i += 1
         j = i
@@ -55,6 +59,48 @@ def params_of(s):
     return out
 
 
+def constants():
+    """Named values the tool texts interpolate (`${REACH_NOTE}`, `${MAX_PER_WINDOW}`), so the
+    descriptions agents read here carry the words and numbers, not the placeholders."""
+    vals = {}
+    policy = json.load(open(f'{root}/shared/agentPolicy.json'))
+    files = glob.glob(f'{root}/server/mcp/**/*.mjs', recursive=True) + glob.glob(f'{root}/server/mcp/*.js') \
+        + glob.glob(f'{root}/server/utils/noteTags.js')
+    for f in files:
+        src = open(f).read()
+        for m in re.finditer(r"(?:export\s+)?const\s+([A-Z][A-Z0-9_]+)\s*=\s*", src):
+            rest = src[m.end():]
+            num = re.match(r"(\d+)\b", rest)
+            if num:
+                vals.setdefault(m.group(1), num.group(1)); continue
+            if rest[:1] in "'\"`":
+                vals.setdefault(m.group(1), js_string(src, m.end())); continue
+            shared = re.match(r"(\w+)\.(\w+)\b(?!\.)", rest)
+            if shared and os.path.exists(f'{root}/shared/{shared.group(1)}.json'):
+                v = json.load(open(f'{root}/shared/{shared.group(1)}.json')).get(shared.group(2))
+                if isinstance(v, (int, float, str)): vals.setdefault(m.group(1), str(v)); continue
+            pol = re.match(r"agentPolicyRows\.(\w+)\.(\w+)", rest)
+            if pol:
+                rows = policy.get('rows', policy)
+                v = rows.get(pol.group(1), {}).get(pol.group(2))
+                if v is not None: vals.setdefault(m.group(1), str(v))
+    return vals
+
+
+CONST = None
+
+
+def fill(text):
+    global CONST
+    if CONST is None: CONST = constants()
+    def sub(m):
+        name = m.group(1).split('.')[-1]
+        if name in CONST: return CONST[name]
+        print(f'capmap: left unresolved: ${{{m.group(1)}}}', file=sys.stderr)
+        return m.group(0)
+    return re.sub(r"\$\{([A-Za-z_][\w.]*)\}", sub, text)
+
+
 tools, seen = [], set()
 for f in sorted(glob.glob(f'{root}/server/mcp/tools/*.mjs')):
     s = open(f).read()
@@ -67,7 +113,7 @@ for f in sorted(glob.glob(f'{root}/server/mcp/tools/*.mjs')):
         tools.append({
             'tool': name, 'file': f.split('/')[-1],
             'where': 'self-host only' if name in gated else ('needs a connected Obsidian vault' if name in vault else 'cloud and self-host'),
-            'description': desc, 'params': params_of(s)})
+            'description': fill(desc), 'params': [dict(p, about=fill(p['about'])) if 'about' in p else p for p in params_of(s)]})
 
 try:
     ver = subprocess.run(['git', '-C', root, 'describe', '--tags', '--always'], capture_output=True, text=True).stdout.strip()

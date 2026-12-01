@@ -6,6 +6,7 @@ This guide applies to any agent that can read the workflow and call Glassy tools
 
 ## Before you start
 
+- Give the agent the [glassy-agent skill](../agent-skills/README.md#start-with-the-core-four) once. It carries the house rules for working in anyone's Glassy, so each prompt can stay about its own job.
 - Open the workflow card and find its **Agent prompt** link.
 - Know whether you are on hosted Glassy or a self-hosted Glassy.
 - Know what the agent may read and what it may write.
@@ -43,8 +44,8 @@ If the card has its own `prompt.md`, use that instead of writing a prompt from s
 
 A useful agent begins with a capability preflight, not a confident answer:
 
-1. Read the current capability manifest.
-2. Read its own named identity and permissions.
+1. Read `glassy://status`: its own name (and whether it is verified), which Glassy this is, and its limits there.
+2. If it can make web requests, read the full capability manifest at `/api/capabilities`.
 3. Check the environment: hosted, self-hosted, or both.
 4. Notice anything degraded or unavailable.
 5. State the limits in plain language.

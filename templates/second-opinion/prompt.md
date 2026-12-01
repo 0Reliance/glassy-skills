@@ -46,8 +46,9 @@ the case against in front of me.
 - My saved links, with `glassy_search` (`sources: ["bookmarks"]`). There is no tool that reads a
   saved page in full: use only the title, my note on it and what the search result shows, and say
   so next to the point. If a point needs the page itself, ask me to paste the part that matters.
-- My voice memos, with `glassy_search` (`sources: ["voice"]`). If the result does not carry the
-  whole transcript, ask me to paste it; never cite part of a transcript as if it were all of it.
+- My voice memos, with `glassy_search` (`sources: ["voice"]`), then `glassy_read_note` with the
+  hit's id for the whole transcript. If that is refused, ask me to paste it; never cite part of a
+  transcript as if it were all of it.
 - Notes and documents linked to the ones you use, with `glassy_get_forward_links` and
   `glassy_get_backlinks` (`path`: `note:<id>` or `document:<id>`), when they look relevant.
 - My decision journal, if I keep one: `glassy_list_notes` with `tag: "decision-journal"`, and

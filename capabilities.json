@@ -1,6 +1,6 @@
 {
   "schema": "glassy-skills.capabilities/v1",
-  "glassy_version_read": "v2.68.1",
+  "glassy_version_read": "v2.68.2",
   "read_from": "glassy server/mcp/tools/*.mjs and server/mcp/index.js (CLOUD_GATED_TOOL_NAMES)",
   "how_to_regenerate": "python3 scripts/capmap.py <path to a glassy checkout> > capabilities.json",
   "notes": [
@@ -14,7 +14,7 @@
       "tool": "glassy_admin_audit",
       "file": "adminAudit.mjs",
       "where": "self-host only",
-      "description": "Read the activity log for the people on this Glassy, newest first: who did what, each as a plain sentence. What an agent did names the agent and the admin it worked for. ${REACH_NOTE}",
+      "description": "Read the activity log for the people on this Glassy, newest first: who did what, each as a plain sentence. What an agent did names the agent and the admin it worked for. Needs admin reach: an admin allows it for an admin’s agent key in People → Agents. Self-host only.",
       "params": [
         {
           "name": "limit",
@@ -28,7 +28,7 @@
       "tool": "glassy_admin_devices",
       "file": "adminDevices.mjs",
       "where": "self-host only",
-      "description": "Run shared devices and shared screens as an admin would: make a device one people sign in to with a PIN, put a board on a shared screen, list both and turn either off. ${REACH_NOTE}",
+      "description": "Run shared devices and shared screens as an admin would: make a device one people sign in to with a PIN, put a board on a shared screen, list both and turn either off. Needs admin reach: an admin allows it for an admin’s agent key in People → Agents. Self-host only.",
       "params": [
         {
           "name": "label",
@@ -60,7 +60,7 @@
       "tool": "glassy_admin_groups",
       "file": "adminGroups.mjs",
       "where": "self-host only",
-      "description": "Run the groups on this Glassy as an admin would: list them, make, rename and remove groups, and set exactly who is in each. Everyone holds every person and can't be changed. ${REACH_NOTE}",
+      "description": "Run the groups on this Glassy as an admin would: list them, make, rename and remove groups, and set exactly who is in each. Everyone holds every person and can't be changed. Needs admin reach: an admin allows it for an admin’s agent key in People → Agents. Self-host only.",
       "params": [
         {
           "name": "groupId",
@@ -92,7 +92,7 @@
       "tool": "glassy_admin_invites",
       "file": "adminInvites.mjs",
       "where": "self-host only",
-      "description": "Invite people to this Glassy as members, with starting options, groups and a starting setup, and list or withdraw open invites. create returns link: the join link to send the person (APP_URL plus path; path alone when APP_URL is not set). They choose their own password, or a PIN for a shared device. An agent can’t invite an admin, and never joins with an invite. Each invite holds a seat until it is used or withdrawn. ${REACH_NOTE}",
+      "description": "Invite people to this Glassy as members, with starting options, groups and a starting setup, and list or withdraw open invites. create returns link: the join link to send the person (APP_URL plus path; path alone when APP_URL is not set). They choose their own password, or a PIN for a shared device. An agent can’t invite an admin, and never joins with an invite. Each invite holds a seat until it is used or withdrawn. Needs admin reach: an admin allows it for an admin’s agent key in People → Agents. Self-host only.",
       "params": [
         {
           "name": "name",
@@ -142,7 +142,7 @@
       "tool": "glassy_admin_people",
       "file": "adminPeople.mjs",
       "where": "self-host only",
-      "description": "Run the people on this Glassy: list them, change a person’s name, options or color, make an admin a member, take someone out, close or reopen the account of someone who left and bring them back. Making someone an admin, downloading a closed account’s things and deleting one for good are the admin’s to do: you can only ask, and the admin sees the request in People. The last admin always stays. Every change is logged as you, for the admin who owns your key. ${REACH_NOTE}",
+      "description": "Run the people on this Glassy: list them, change a person’s name, options or color, make an admin a member, take someone out, close or reopen the account of someone who left and bring them back. Making someone an admin, downloading a closed account’s things and deleting one for good are the admin’s to do: you can only ask, and the admin sees the request in People. The last admin always stays. Every change is logged as you, for the admin who owns your key. Needs admin reach: an admin allows it for an admin’s agent key in People → Agents. Self-host only.",
       "params": [
         {
           "name": "name",
@@ -186,14 +186,14 @@
       "tool": "glassy_admin_seats",
       "file": "adminSeats.mjs",
       "where": "self-host only",
-      "description": "Read the seats on this Glassy: how many are in use, the cap (null when there is none), how many are free and how many are held for open invites. ${REACH_NOTE}",
+      "description": "Read the seats on this Glassy: how many are in use, the cap (null when there is none), how many are free and how many are held for open invites. Needs admin reach: an admin allows it for an admin’s agent key in People → Agents. Self-host only.",
       "params": []
     },
     {
       "tool": "glassy_admin_settings",
       "file": "adminSettings.mjs",
       "where": "self-host only",
-      "description": "Read or set the name of the group on this Glassy, the way an admin names it in People. ${REACH_NOTE}",
+      "description": "Read or set the name of the group on this Glassy, the way an admin names it in People. Needs admin reach: an admin allows it for an admin’s agent key in People → Agents. Self-host only.",
       "params": [
         {
           "name": "name",
@@ -207,7 +207,7 @@
       "tool": "glassy_admin_setups",
       "file": "adminSetups.mjs",
       "where": "self-host only",
-      "description": "Run starting setups as an admin would: save a person’s look, and optionally one board, as a named setup, give a setup to someone, list and delete setups. ${REACH_NOTE}",
+      "description": "Run starting setups as an admin would: save a person’s look, and optionally one board, as a named setup, give a setup to someone, list and delete setups. Needs admin reach: an admin allows it for an admin’s agent key in People → Agents. Self-host only.",
       "params": [
         {
           "name": "setupId",
@@ -379,7 +379,7 @@
           "name": "tags",
           "type": "array",
           "required": false,
-          "about": "Optional tags (max ${noteTags.MAX_TAGS}, each max ${noteTags.MAX_TAG_LENGTH} chars)"
+          "about": "Optional tags (max 20, each max 64 chars)"
         },
         {
           "name": "duration",
@@ -1338,7 +1338,7 @@
       "tool": "glassy_notify",
       "file": "notify.mjs",
       "where": "cloud and self-host",
-      "description": "Send the owner a low-stakes awareness notification (at most ${MAX_PER_WINDOW} a minute on a self-hosted Glassy; fewer on a free cloud account). Use for \"this happened\" pings that need no decision — anything needing a choice goes through glassy_request_review. With `audience`, send to people instead (\"everyone\", a group or a name; needs reach; 20 an hour); each can tap Seen.",
+      "description": "Send the owner a low-stakes awareness notification (at most 10 a minute on a self-hosted Glassy; fewer on a free cloud account). Use for \"this happened\" pings that need no decision — anything needing a choice goes through glassy_request_review. With `audience`, send to people instead (\"everyone\", a group or a name; needs reach; 20 an hour); each can tap Seen.",
       "params": [
         {
           "name": "message",
@@ -1487,7 +1487,7 @@
             "mine",
             "all-agents"
           ],
-          "about": "mine: only this agentu0027s memories (default). all-agents: every agentu0027s memories on this instance."
+          "about": "mine: only this agent's memories (default). all-agents: every agent's memories on this instance."
         }
       ]
     },

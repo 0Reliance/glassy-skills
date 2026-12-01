@@ -28,7 +28,8 @@ live or work unless I ask.
   `glassy_list_notes` (`tag: "overwhelm-triage-dump"`).
 - A voice memo saved in my Glassy, when I tell you to use it: find it with `glassy_search`
   (`sources: ["voice"]`, `query`: words I give you, or "head emptied"), and use only the one I
-  mean. If you cannot get its full words, tell me and ask me to paste them.
+  mean, and read its full words with `glassy_read_note` and the hit's id. If you cannot get them,
+  tell me and ask me to paste them.
 - The document "Overwhelm triage: how I use it", with `glassy_read_document`, for my rules (how
   many things go on Today).
 - Nothing else of mine unless I point you to it.

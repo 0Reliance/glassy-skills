@@ -21,8 +21,8 @@ my own win notes, matched to the questions I am likely to be asked, and never sh
   proof links are not in that list.
 - A voice memo or saved link a win points to under **Proof**, with `glassy_search`
   (`sources: ["voice"]` or `["bookmarks"]`, its title or link as `query`), only to check what the
-  proof says. A voice hit carries only about the first 300 characters of the memo; if it is cut
-  short, ask me to paste the rest.
+  proof says. A voice hit carries only the start of the memo: read the rest with `glassy_read_note`
+  and the hit's id, and if that is refused, ask me to paste it.
 - My tags, with `glassy_get_tags`, and my document folders, with `glassy_get_folders`, to find a
   folder I name.
 - The Story bank document, with `glassy_read_document`. To find it: your memory of its id

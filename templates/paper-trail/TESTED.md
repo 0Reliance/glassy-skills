@@ -156,3 +156,8 @@ letter, and answer open questions 1 to 5 and 7.
 ## Fixed after the studio run, 2026-11-29
 
 From the studio-run findings: the person is told a voice memo cannot be removed before one is saved; a new person in a contact gets a Who is who line; a deadline from the problem document leaves out `note_id`; the board says "1 day ago" (run in Node with the review harness). Across the library: the place is checked in the write's result, not the read-back; placeholders in square brackets and a blank line between field lines in TEMPLATE.md; every calendar `start_at` named as a local date. These edits have not been run on the studio again.
+
+## Re-check, 2026-12-01 (claude-pm2, source only, not run)
+- Since Glassy 2.68.0, `glassy_read_note` with a voice hit's id returns the whole transcript
+  (capabilities.json read from v2.68.2). The prompt now reads the memo in full that way, and asks the
+  person to paste it only if the read is refused. Not run on a test Glassy.

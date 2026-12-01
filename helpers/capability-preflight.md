@@ -17,14 +17,15 @@ Do not use it to explore. It is a short confirmation step whose output feeds the
 
 | Input | Where it comes from | If absent |
 |---|---|---|
-| The instance's capability manifest | `GET /api/capabilities` on the running instance | Stop and ask which instance to use. Guessing an instance's capabilities is the failure this helper prevents. |
+| What this Glassy is and who you are on it | `glassy://status` over MCP: `agent` (your name, verified or not) and `instance` (cloud or self-host, your plan's limits, how publishing works, what Cloud Sync carries) | Use the full manifest below. If neither can be read, stop and ask which Glassy to use. Guessing an instance's capabilities is the failure this helper prevents. |
+| The instance's full capability manifest | `GET /api/capabilities` on the Glassy's address (public, no key needed) when you can make web requests | Rely on `glassy://status`, the instructions Glassy sent when you connected, and the tool list your client shows. |
 | The capabilities the workflow needs | The card's `metadata.capabilities` and the surfaces named in its route | Read the card again. A workflow with no declared capability cannot be preflighted; that is a card defect. |
 | The acting identity | Named agent key, person's session, or shared key | A shared key collapses per-agent attribution and memory; note it and prefer a named key for anything that writes. |
 | The plan row that applies | The manifest's `agentPolicy.rows` and its `rowRule` | Assume the most restrictive row until the manifest names one. |
 
 ## Procedure
 
-1. **Read the manifest, once.** Fetch `/api/capabilities`. Note the `version` and the `deploymentLocality`. Do not quote a remembered tool count — the manifest is the count.
+1. **Read the status, then the manifest, once.** Read `glassy://status`; then, if you can, fetch `/api/capabilities` and note the `version` and the `deploymentLocality`. Do not quote a remembered tool count — the manifest is the count.
 2. **Read what is mounted, not what is enabled.** A feature can be enabled in configuration and still have failed to attach. Where the manifest reports both a `mounted` flag and an `enabled` flag, the mounted one decides.
 3. **Check the capability the step needs.** Read the specific block — notes, documents, search, uploads, reviews, agent identity, sync lane, People, vault, notifications. Do not scan the whole manifest and hope the needed fact was in it.
 4. **Separate withheld from broken.** A capability the instance reports as withheld by design is a normal condition; write the card's fallback instead of trying to force it. A capability that reports an error is a fault: say so plainly and do the part of the step that does not need it.

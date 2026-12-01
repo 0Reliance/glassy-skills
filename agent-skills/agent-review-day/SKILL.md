@@ -10,8 +10,8 @@ they made, decide what stays, and stop their memories drifting.
 
 **You end with:** one review document in your working space listing each agent's work from the month
 with a proposed keep, archive or delete beside each item; your answers to a short set of decisions;
-those answers carried out; a tidy list for your own memories, and a note asking each other agent to review its own; and a short session record signed
-by this agent.
+those answers carried out; a tidy list for every agent's memories, applied to this agent's own and
+handed to each other agent; and a short session record signed by this agent.
 
 **Private by default:** the review names your notes and documents and quotes what agents remember
 about you. It lists titles and one-line summaries, never whole items, and it never copies another
@@ -37,7 +37,8 @@ should match what you decided on review day.
 ### 1. Goal
 
 In one sitting, show the person what every agent wrote since the last review, carry out only the
-keep, archive and delete choices they make, and tidy your own memories (each other agent tidies its own).
+keep, archive and delete choices they make, and tidy the memories: you change your own, and hand
+each other agent its list.
 
 ### 2. What you may read
 
@@ -52,10 +53,10 @@ keep, archive and delete choices they make, and tidy your own memories (each oth
 - On a Glassy you run only: `glassy_admin_audit` (`limit`) for the activity log, and, with Obsidian
   connected, `glassy_vault_read` with `path` for vault files an agent appended to. Check whether these
   answer before relying on them; if they are refused, carry on without them and say so.
-- Memories: your own only, with `glassy_recall` and `scope: "mine"`, a `query` and a generous
-  `limit`. Do not use `scope: "all-agents"`: on Glassy 2.67.4 its results do not say which agent
-  stored each memory, so you cannot keep the person's agents apart from anyone else's. Each other
-  agent reviews its own memories by running this skill itself; say so in the review document.
+- Memories: `glassy_recall` with a `query` and a generous `limit` (up to 100). `scope: "all-agents"`
+  returns the memories of every agent working for this person, and each result's `storedBy` names
+  the agent that stored it; `scope: "mine"` returns only yours. Read other agents' memories only to
+  list them for the person. You can change only your own.
 - Last month's review: `glassy_list_documents`, then the newest document tagged `agent-review`.
 
 Read only. Reading never changes anything, so no step in this section needs a question.
@@ -74,8 +75,10 @@ Read only. Reading never changes anything, so no step in this section needs a qu
   - send back to its agent: no change to the item; write the person's comment into the review
     document under that agent. That comment is the hand-off. (`needs_review` flags a note for the
     person, not for an agent, so do not use it for this.)
-- **Your own memory**, in your own space: `glassy_remember` with `text` and `title`. Keep at most two
-  memories for this job: when the last review ran and which document it is, and any standing rule the
+- **Your own memories**, in your own space, after the person's answer: `glassy_remember` with `id`
+  and new `text` rewrites one in place; with `id` and `forget: true` it goes to the trash, where the
+  person can restore it. For this job keep at most two memories, each stored with `text` and
+  `title`: when the last review ran and which document it is, and any standing rule the
   person gave (for example "always keep meeting notes"). Write each as a rule, not as an event.
 - **The session record** at the end: `glassy_create_digest` with `title` and `sections`.
 - **One notice** that the review is ready: `glassy_notify` with a `message` that names the review
@@ -86,7 +89,7 @@ You write nothing else. You never edit the words of an item another agent or the
 
 ### 4. What you ask first
 
-Ask before every archive, delete or send-back, before any change to another agent's memory, and
+Ask before every archive, delete or send-back, before you rewrite or forget any memory, and
 before anything shared, published, scheduled or about another person. Ask in chat when the person
 is here; when they are away, use `glassy_request_review` as below. Do the harmless half first:
 write the review document, then ask about it.
@@ -128,20 +131,22 @@ withdraw it with `glassy_withdraw_review` (`id`).
    summary, proposal, reason. Lead with one line: how many agents, how many items, how many
    proposed for deletion. Read it back with `glassy_read_document` before asking anything.
 5. **Ask, wait, act** as in section 4, one agent at a time.
-6. **Gather your own memories.** `glassy_recall` with `scope: "mine"` needs a `query`, so run
-   several: "prefers", "always", "never", "project", and the main topics of this month's work. For
-   each other agent, add a line in the review document: "<agent> reviews its own memories: ask it to
-   run agent-review-day."
+6. **Gather the memories.** `glassy_recall` with `scope: "all-agents"` needs a `query`, so run
+   several: "prefers", "always", "never", "project", and the main topics of this month's work.
+   Group what comes back by `storedBy`, dropping repeats by `sourceId`. A query finds what matches
+   it, so say in the review document that the list may not be every memory.
 7. **Make your tidy list.** Mark each memory: keep; rewrite (give the new wording, as a rule);
    merge (two that say the same thing); remove (stale, about finished work, a transcript rather than
    a rule, or contradicting what the person decided today). Put the lists in the review document
    under a "Memories" heading per agent. If a memory holds a password, key, ID number, or full card or account number, put
    that first, name the agent and the memory's title only, never the value, and ask about it before
    anything else.
-8. **Apply what you can.** For your own memories, store the rewritten rules with `glassy_remember`.
-   For other agents, the tidy list in the review document is the hand-off: that agent, or the person
-   in that agent's settings, makes the change. Do not claim a memory was removed unless a later
-   `glassy_recall` shows it gone.
+8. **Apply what you can.** For your own memories, after the person's answer: rewrite with
+   `glassy_remember` (`id`, `text`), merge by rewriting one and forgetting the other, remove with
+   `id` and `forget: true`. For each other agent, its tidy list in the review document is the
+   hand-off: add the line "<agent>: apply this list with glassy_remember (id and text, or id and
+   forget), or run agent-review-day yourself." Do not claim another agent's memory changed unless a
+   later `glassy_recall` shows it.
 9. **Close the day.** Update the review document with what was done and what stays open, store your
    "last review" memory, post the digest, send the one notice.
 
@@ -152,8 +157,8 @@ withdraw it with `glassy_withdraw_review` (`id`).
   After a delete, a read should fail or show the item as deleted.
 - Re-list the window once at the end and confirm only the chosen changes happened.
 - Count: items proposed, items answered, items changed, items left open. The four must reconcile.
-- A memory you just stored may not come back from `glassy_recall` straight away. Say that it is not
-  yet confirmed rather than calling it lost or working.
+- Recall each memory you rewrote or forgot. A change made a moment ago may take a moment to be
+  found by meaning; if it does not show yet, say it is not yet confirmed rather than lost or done.
 
 ### 6. When you stop and report
 

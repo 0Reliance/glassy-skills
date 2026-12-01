@@ -140,3 +140,8 @@ The board, filled with the made-up data from `example.md`, was rendered in Chrom
 **PASS WITH NOTES.** Run end to end from `prompt.md` with the data in `example.md`. Every write said `place: "shared"` (or `"own"` where the prompt asks), every board was accepted as a canvas with no warnings, every read-back matched what was sent, and every calendar step went proposal, confirm, then `glassy_get_schedule` read-back. The person's answers to Decisions questions cannot be played by an agent, so each review request was created, checked and withdrawn.
 
 Fixed after the run: "needs changes" no longer forces a comment, and the remaining `glassy_recall` call now passes a `query`.
+
+## Re-check, 2026-12-01 (claude-pm2, source only, not run)
+- Since Glassy 2.68.0, `glassy_read_note` with a voice hit's id returns the whole transcript
+  (capabilities.json read from v2.68.2). The prompt now reads the memo in full that way, and asks the
+  person to paste it only if the read is refused. Not run on a test Glassy.

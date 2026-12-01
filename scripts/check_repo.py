@@ -25,6 +25,12 @@ def main(root: Path | None = None) -> int:
         if not ok:
             failures.append(name)
 
+    # capabilities.json is what agents read for every tool: its texts must be the words the
+    # server sends, not source placeholders (`${REACH_NOTE}`) or half-decoded escapes (`u0027`).
+    caps_text = (root / "capabilities.json").read_text(encoding="utf-8")
+    leftovers = sorted(set(re.findall(r"\$\{[^}]+\}|u00(?:27|22|5[cC])", caps_text)))
+    check("capabilities.json carries finished tool texts", not leftovers, ", ".join(leftovers))
+
     cards = sorted(root.glob("skills/**/SKILL.md"))
     card_errors = {str(p.relative_to(root)): validate_card(p) for p in cards}
     bad_cards = {p: e for p, e in card_errors.items() if e}

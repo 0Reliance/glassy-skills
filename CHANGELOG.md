@@ -1,5 +1,26 @@
 # Changelog
 
+## Agents get the house rules — 2026-12-01
+
+- **Start with the core four.** The agent skills page and the front door now send every agent to
+  **glassy-agent** first (how to work in anyone's Glassy, on our cloud or one you run), and list
+  glassy-install, glassy-setup and glassy-troubleshoot. They stay in the self-host repository,
+  beside the guides they summarize, and are linked from here, not copied.
+- **Agents check where they are with `glassy://status`.** Start here, the agent guide, the
+  capability helper and the integrations page now read `glassy://status` first (name, which Glassy,
+  limits), with `/api/capabilities` as the full manifest for agents that can make web requests.
+- **agent-review-day covers every agent's memories again.** Since Glassy 2.68.0 recall says which
+  agent stored each memory (`storedBy`) and `glassy_remember` can rewrite or forget the agent's own
+  ones. The skill lists every agent's memories for the person, changes only its own, and hands each
+  other agent its list. Still a draft; the full review has not been run.
+- **Voice memos are read whole.** Five template prompts (paper trail, overwhelm triage, interview
+  story bank, second opinion, first 90 days) now read a memo's full transcript with
+  `glassy_read_note`, and ask the person to paste it only if that read is refused.
+- **capabilities.json carries the words agents see.** `capmap.py` now fills in named values
+  (`${REACH_NOTE}` became "Needs admin reach: …", `${MAX_PER_WINDOW}` became 10) and decodes
+  escapes (`agentu0027s` became "agent's"). Read from Glassy v2.68.2. A repository check fails if
+  a placeholder or a half-decoded escape is left.
+
 ## Listen and links — 2026-11-30
 
 - The front door links the new Glassy Learn lesson that walks through setting up a template with your agent.
