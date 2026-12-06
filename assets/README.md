@@ -32,4 +32,4 @@ The screenshots illustrate a possible result. They are not evidence that a reade
 
 ## Rights
 
-The media belongs to the Glassy project. Public-repository publication requires the owner’s release decision; see [`../LICENSE`](../LICENSE). Do not add third-party or personal imagery without a documented permission class and owner review.
+The media belongs to the Glassy project. Public-repository publication requires the owner’s release decision; see [`../LICENSING.md`](../LICENSING.md). Do not add third-party or personal imagery without a documented permission class and owner review.

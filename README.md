@@ -16,6 +16,8 @@ Start with what you want to finish. Leave with something you can check.</p>
   <a href="docs/with-an-agent.md">Use with an agent</a>
 </p>
 
+<p align="center">New to Glassy? <a href="https://www.youtube.com/watch?v=2ZkxaVQ7yVs">Watch the ten-minute introduction</a>.</p>
+
 > **Preview library.** The 41 workflow cards are drafts while their evidence is collected. The 14 templates have been run end to end by an agent on a test Glassy, with made-up data; no person has yet tried one on their own data. The catalog shows each status, and each page says what has run and what has not.
 
 ![A Glassy board titled Twenty minutes, Sunday — and the week plans itself](assets/showcase/sunday-plan.webp)
@@ -125,6 +127,8 @@ An agent is optional. When you use one:
 
 The workflow keeps you in charge of publication, deletion, spending, shared state, and anything sent outside Glassy.
 
+[![Watch a 49-second film on Glassy Learn: an assistant keeps a board of open decisions up to date while you watch, and every change says who made it](assets/films/watch-agent-drives-a-board.webp)](https://learn.glassy.fyi/lessons/agents/agent-drives-a-board)
+
 [The full agent guide, including cloud and self-host differences →](docs/with-an-agent.md)
 
 ## What is inside
@@ -153,6 +157,10 @@ A workflow’s status is not decoration.
 - **Published:** all claimed gates pass and the evidence is linked.
 
 The 14 templates sit between the first two: an agent has run each one on a test Glassy (each `TESTED.md` says what was run and what was not), and each stays a draft until a person uses it on their own data.
+
+Each `TESTED.md` names the Glassy version it was last run on. Cards are not run again for every
+release, so an agent checks the running Glassy's capabilities before it acts (step 4 above), and
+the card's open questions say what might have changed.
 
 A draft can be useful. It is not a promise that the loop has been proven for your setup. [How evidence works →](docs/evidence.md)
 
@@ -195,4 +203,4 @@ No real personal data, account chips, API keys, private notes, or internal infra
 
 <p align="center"><em>Keep it Glassy.</em></p>
 
-<p align="center"><sub>Copyright © 2026 Poziverse, LLC. Shared with everyone: words under <a href="LICENSE">CC BY 4.0</a>, code under <a href="LICENSE-CODE">MIT</a>. The Glassy name, wordmark and pictures are not covered (see <a href="assets/LICENSE.md">assets/LICENSE.md</a>).</sub></p>
+<p align="center"><sub>Copyright © 2026 Poziverse, LLC. Shared with everyone: words under <a href="LICENSE">CC BY 4.0</a>, code under <a href="LICENSE-CODE">MIT</a> (<a href="LICENSING.md">which files are which</a>). The Glassy name, wordmark and pictures are not covered (see <a href="assets/LICENSE.md">assets/LICENSE.md</a>).</sub></p>

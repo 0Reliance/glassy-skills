@@ -1,5 +1,21 @@
 # Changelog
 
+## Sharper examples, clear licences, and a place to report — 2026-12-06
+
+- **Showcase boards rendered again.** The three examples on the front page are now 3200 px wide and
+  set in Inter, from the same board sources, so they stay sharp on large screens. The media manifest
+  records the new files.
+- **A film where an agent does the upkeep.** The agent section links the 49-second Learn film of an
+  assistant keeping a board up to date, with every change signed.
+- **Licences GitHub can read.** `LICENSE` is now the full CC BY 4.0 text, so the repository shows its
+  licence; which files are words and which are code is in `LICENSING.md`. Nothing about the terms
+  changed.
+- **Code of conduct, security policy and forms.** A correction form for cards that got something
+  wrong, a pull request checklist, and a private address for anything that could hurt someone who
+  follows a card.
+- **"Tested on" explained.** The front page says that each `TESTED.md` names the Glassy version it
+  was last run on, and that agents check capabilities before acting.
+
 ## Agents get the house rules — 2026-12-01
 
 - **Start with the core four.** The agent skills page and the front door now send every agent to
