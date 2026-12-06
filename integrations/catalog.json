@@ -1,7 +1,7 @@
 {
   "schema": "glassy-skills.integrations/v1",
   "meaning": "Source-backed Glassy support; not individual endorsement or proof of a configured connection.",
-  "entry_count": 31,
+  "entry_count": 32,
   "entries": [
     {
       "slug": "glassy-capture",
@@ -248,7 +248,8 @@
         "A reachable Ollama server and chosen models"
       ],
       "capabilities": [
-        "Local generation and search embeddings"
+        "Local generation and search embeddings",
+        "Voice note transcription with a model that hears audio (Glassy 2.69.0 and later, with a recent Ollama)"
       ],
       "status": "self-host-only",
       "notes": "The model used for the search index is explicit; adding a server does not silently rewrite the index.",
@@ -511,6 +512,23 @@
       "status": "operator-only",
       "notes": "A fresh file is not a restore. Verify artifact age/integrity and exercise recovery; full-data export is not implied.",
       "source": "docs/BACKUP_RESTORE_DRILL.md"
+    },
+    {
+      "slug": "transcription-sidecar",
+      "name": "Your own Whisper transcription server",
+      "category": "ai",
+      "direction": "local",
+      "availability": "self-host",
+      "prerequisites": [
+        "Docker on the machine that runs Glassy",
+        "Glassy 2.69.0 or later"
+      ],
+      "capabilities": [
+        "Voice note transcription with timed lines, including long recordings, with no key and no cloud"
+      ],
+      "status": "self-host-only",
+      "notes": "Optional backup. A key a person saved comes first, then this server, then Ollama with an audio model. Recipe: integrations/transcription-sidecar.",
+      "source": "glassy deploy/selfhost/docs/ai.md; server/ai/init.js (TRANSCRIPTION_SERVER_URL)"
     }
   ]
 }

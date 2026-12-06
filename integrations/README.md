@@ -54,6 +54,7 @@ Useful workflows: [Give your agent a desk](../skills/working-with-agents/give-yo
 
 - On-device browser AI
 - Ollama on the owner's server
+- Where voice notes get their words on a Glassy you run, and an optional Whisper server: [transcription](transcription-sidecar/README.md)
 - User-supplied OpenAI, Anthropic, Gemini, MiniMax, or compatible endpoints
 - Explicitly configured hosted AI for operators who sell it
 
