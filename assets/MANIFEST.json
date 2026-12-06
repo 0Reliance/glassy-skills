@@ -14,17 +14,17 @@
       "demonstrates": "Planning a week as a visible board instead of a list that goes stale.",
       "workflow": "skills/projects-tasks/plan-your-week/SKILL.md",
       "file": "assets/showcase/sunday-plan.webp",
-      "source": "glassy-boards/masters/glassy-board-sunday-plan-20261117.png",
+      "source": "glassy-boards/source/glassy-board-sunday-plan-20261117.html",
       "source_provenance": "P2",
-      "source_bytes": 609044,
-      "source_sha256": "fddee583e26c529ab6747c205d6ac7ccbecbfbee4b6881b1fdf997dffde5732d",
-      "output_bytes": 26462,
-      "output_sha256": "6e6ef4e722317e9ae119abe28aefc31bac32988df01de5c17bf145af1292098e",
+      "source_bytes": 16306,
+      "source_sha256": "27b9d6b37485b8af78788a819a8ce9ae8290bd03e44aaa907e77ad62981f0517",
+      "output_bytes": 62234,
+      "output_sha256": "ca43f436516b7c51867492a8d3206f1699ae234f90c81bb580a1ab06b1f1f841",
       "output_dimensions": [
-        1600,
-        500
+        3200,
+        986
       ],
-      "processing": "cropped bottom capture footer and unused board margin; resized to 1600 px wide; final 1600x500; WebP quality 84"
+      "processing": "rendered again from the board source at 2x (3200 px wide) with Inter, 6 Dec 2026; cropped below the note line, footer removed; WebP quality 86"
     },
     {
       "slug": "solo-founder",
@@ -34,17 +34,17 @@
       "demonstrates": "A single project picture for someone coordinating work with agent support.",
       "workflow": "skills/projects-tasks/solo-founder-command/SKILL.md",
       "file": "assets/showcase/solo-founder.webp",
-      "source": "glassy-boards/masters/glassy-board-solo-founder-command-20261117.png",
+      "source": "glassy-boards/source/glassy-board-solo-founder-command-20261117.html",
       "source_provenance": "P2",
-      "source_bytes": 601759,
-      "source_sha256": "e8a08b0daff820a5b1c8af432c1f2a371dcd0c02ed5b295b82c48e31d5f5b87d",
-      "output_bytes": 26750,
-      "output_sha256": "4e62aa2f791b74680fb649690bf7ef91ca7e616fca385af08ec6cba8fc5f5725",
+      "source_bytes": 16689,
+      "source_sha256": "d1410f8732bb4410b80e7a3f46f40e23ae9029b26d8b0b133248cd03a658c167",
+      "output_bytes": 70548,
+      "output_sha256": "a3826203b3dd6ad101158f406db32e811b678c3f9a7069719c89c5023fd40881",
       "output_dimensions": [
-        1600,
-        500
+        3200,
+        1162
       ],
-      "processing": "cropped bottom capture footer and unused board margin; resized to 1600 px wide; final 1600x500; WebP quality 84"
+      "processing": "rendered again from the board source at 2x (3200 px wide) with Inter, 6 Dec 2026; cropped below the note line, footer removed; WebP quality 86"
     },
     {
       "slug": "course-from-notes",
@@ -54,17 +54,17 @@
       "demonstrates": "Turning existing notes into a course outline and a first teachable lesson.",
       "workflow": "skills/learning/course-from-your-notes/SKILL.md",
       "file": "assets/showcase/course-from-notes.webp",
-      "source": "glassy-boards/masters/glassy-board-a-course-from-your-notes-20261117.png",
+      "source": "glassy-boards/source/glassy-board-a-course-from-your-notes-20261117.html",
       "source_provenance": "P2",
-      "source_bytes": 572172,
-      "source_sha256": "76cb2ff56771f1def9670b2fe7bf9e997788e6abf3fa99752a0ca1efdd11ea14",
-      "output_bytes": 23634,
-      "output_sha256": "f483dad9570bd30bd533051e8ec9b864f7935071bf0d06344774ff68f227abd7",
+      "source_bytes": 16234,
+      "source_sha256": "eeb4bc771e82c92a0c60e3ba12438f462bf035013f7127d85dd0ccfad3d18d5e",
+      "output_bytes": 56648,
+      "output_sha256": "7bb6cc97734253d31305a1da6decf7b13ebf0bf65542db355824ecb39ee0bcb1",
       "output_dimensions": [
-        1600,
-        500
+        3200,
+        986
       ],
-      "processing": "cropped bottom capture footer and unused board margin; resized to 1600 px wide; final 1600x500; WebP quality 84"
+      "processing": "rendered again from the board source at 2x (3200 px wide) with Inter, 6 Dec 2026; cropped below the note line, footer removed; WebP quality 86"
     },
     {
       "slug": "decision-journal",
@@ -569,6 +569,24 @@
         1106
       ],
       "processing": "rendered from the template page with made-up example data; empty margin trimmed; WebP quality 84"
+    },
+    {
+      "slug": "watch-agent-drives-a-board",
+      "title": "Watch an agent drive a board",
+      "alt": "Watch a 49-second film on Glassy Learn: an assistant keeps a board of open decisions up to date while you watch, and every change says who made it",
+      "caption": "A board kept up to date by an agent, with every change signed.",
+      "demonstrates": "What it looks like when an agent does the upkeep on a board you can check.",
+      "workflow": "skills/projects-tasks/one-board-for-one-project/SKILL.md",
+      "file": "assets/films/watch-agent-drives-a-board.webp",
+      "source": "project-glassy/scratch/films/intro/clip-board.mp4 at 0:30 (28 Nov 2026 intro clips)",
+      "source_provenance": "P2",
+      "output_bytes": 55146,
+      "output_sha256": "817772d4e4d34f04d30deedf706bfe5e3e38a11b6ad8250a882422ec6cdc8a8d",
+      "output_dimensions": [
+        1280,
+        720
+      ],
+      "processing": "one frame, 1280x720, dark lower band with title and play mark in Inter; WebP quality 88"
     }
   ],
   "brand": [

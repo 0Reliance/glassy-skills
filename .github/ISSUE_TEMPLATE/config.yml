@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: A problem with Glassy itself, on a Glassy you run
+    url: https://github.com/0Reliance/glassy-selfhost/issues/new/choose
+    about: Installing, running or updating Glassy yourself.
+  - name: Learn Glassy step by step
+    url: https://learn.glassy.fyi
+    about: Lessons and short films.
