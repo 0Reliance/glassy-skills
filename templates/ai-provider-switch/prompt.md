@@ -77,7 +77,7 @@ key's name, never the key, and tell me you left it out.
    "Changes".
 5. For a job another agent does, write only what I tell you and what the job's notes and documents
    show. Do not read or quote that agent's memories; ask me to copy what matters from its own space
-   (Settings → Agent access (MCP) lists it) or from its app.
+   (Settings → Connect your AI lists it) or from its app.
 6. Rewrite the board.
 
 **After a drill or a switch (when I tell you how it went):**

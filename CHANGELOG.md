@@ -1,5 +1,16 @@
 # Changelog
 
+## Up to date with Glassy 2.80.3 — 2026-12-16
+
+- **Capability map read from Glassy 2.80.3.** Still 55 tools, the same names. Seven changed since
+  the map was last read from 2.68.2: `glassy_note_create` takes checklist `items`, and the
+  descriptions of `glassy_create_document`, `glassy_update_document`, `glassy_read_document`,
+  `glassy_read_note`, `glassy_get_tags` and `glassy_search` were updated in the app.
+- **The page is called Connect your AI.** The know-the-limits skill and the ai-provider-switch
+  template sent people to "Settings → Agent access (MCP)", renamed in Glassy 2.73.0.
+- **Glassy Desktop is named.** The front door says the cards work on Glassy Desktop, which is a
+  Glassy on your own computer, and links it.
+
 ## Sharper examples, clear licences, and a place to report — 2026-12-06
 
 - **Showcase boards rendered again.** The three examples on the front page are now 3200 px wide and

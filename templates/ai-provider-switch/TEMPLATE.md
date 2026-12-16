@@ -39,7 +39,7 @@ the old one, follow part 4.
 
 ## 2. Where each agent's instructions and memories live
 <!-- In Glassy: the job's hand-off brief, and the agent's own space (its memories and working
-     notes; Settings → Agent access (MCP) lists each agent's own space).
+     notes; Settings → Connect your AI lists each agent's own space).
      Outside Glassy: whatever the agent's app holds in its own settings (instructions, a profile,
      files you gave it, its own memory). Anything that exists only outside Glassy goes with that
      app if you leave it.
@@ -63,7 +63,7 @@ the old one, follow part 4.
 5. Change the agents table in part 1: the new key name and the app and AI it uses.
 
 ## 4. Turning off the old agent
-1. First, look at the old agent's own space in Glassy (Settings → Agent access (MCP)). Anything in
+1. First, look at the old agent's own space in Glassy (Settings → Connect your AI). Anything in
    it that the job needs and the brief does not yet say: add it to the brief.
 2. In Glassy, where you made the old agent's key, turn that key off. With two Glassys in sync,
    turn it off on each.

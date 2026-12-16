@@ -94,7 +94,7 @@ Our cloud and a Glassy you run, the same way. Nothing in this template needs a G
    [TEMPLATE.md](TEMPLATE.md). Fill in the agents table first.
 2. For each job, make a document called **Hand-off brief: [job]** and paste in the brief part.
    Copy into it what you told the agent in its app's settings, and what you can see the agent keeps
-   in its own space in Glassy (Settings → Agent access (MCP) lists each agent's own space).
+   in its own space in Glassy (Settings → Connect your AI lists each agent's own space).
 3. Make a note called **Switch drill**, paste in the drill part, and tag the plan, the briefs and
    the note `ai-provider-switch`.
 4. Put the next drill date in your calendar yourself, three months from today.
