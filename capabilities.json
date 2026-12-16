@@ -1,6 +1,6 @@
 {
   "schema": "glassy-skills.capabilities/v1",
-  "glassy_version_read": "v2.68.2",
+  "glassy_version_read": "v2.80.3",
   "read_from": "glassy server/mcp/tools/*.mjs and server/mcp/index.js (CLOUD_GATED_TOOL_NAMES)",
   "how_to_regenerate": "python3 scripts/capmap.py <path to a glassy checkout> > capabilities.json",
   "notes": [
@@ -568,7 +568,7 @@
       "tool": "glassy_create_document",
       "file": "documentCreate.mjs",
       "where": "cloud and self-host",
-      "description": "Create a document: long-form writing such as a report, plan, journal or draft. Notes hold short captures; documents hold the longer work. It is recorded as written by you (your agent key) and filed in the \"Agent work\" folder unless you pass folder_id, so the person’s own documents stay in front; name their folder when it belongs with their work. place \"own\" keeps it in your own space. Archive working papers (plans, receipts, reports) with glassy_update_document once their job is done.",
+      "description": "Create a document: long-form writing such as a report, plan, journal or draft. Notes hold short captures; documents hold the longer work. It is recorded as written by you (your agent key) and filed in the \"Agent work\" folder unless you pass folder_id, so the person’s own documents stay in front; name their folder when it belongs with their work. place \"own\" keeps it in your own space. If the person set your key to share what you write, the document must carry a project tag (project/<name>; glassy_get_tags lists the studio’s): without one it is refused, and with one it is shared as they set. Archive working papers (plans, receipts, reports) with glassy_update_document once their job is done.",
       "params": [
         {
           "name": "title",
@@ -598,7 +598,7 @@
           "name": "is_public",
           "type": "boolean",
           "required": false,
-          "about": "Publish into the owner's Public Window (paid feature)."
+          "about": "Publish into the owner's Public Window (paid feature). A public document has its own link: #/w/<slug>/doc/<id>."
         },
         {
           "name": "place",
@@ -608,7 +608,7 @@
             "shared",
             "own"
           ],
-          "about": "Where it lives: \"shared\" (default, the working space the person sees) or \"own\" (your own space: hidden from the person's everyday views, search and assistant, but listed for them in Settings → Agent access (MCP)). Use own for scratch, run state and notes to yourself."
+          "about": "Where it lives: \"shared\" (default, the working space the person sees) or \"own\" (your own space: hidden from the person's everyday views, search and assistant, but listed for them in Settings → Connect your AI). Use own for scratch, run state and notes to yourself."
         },
         {
           "name": "content_format",
@@ -698,7 +698,7 @@
           "name": "is_public",
           "type": "boolean",
           "required": false,
-          "about": "Publish or unpublish the Public Window copy (paid feature)"
+          "about": "Publish or unpublish the Public Window copy (paid feature). A public document has its own link: #/w/<slug>/doc/<id>."
         },
         {
           "name": "excerpt",
@@ -739,7 +739,7 @@
             "archive",
             "own"
           ],
-          "about": "Move the document: \"shared\" (the working space the person sees), \"archive\" (filed away, still searchable), or \"own\" (your own space: hidden from the person's everyday views, search and assistant, but listed for them in Settings → Agent access (MCP)). Do not send together with archived. Absent = unchanged."
+          "about": "Move the document: \"shared\" (the working space the person sees), \"archive\" (filed away, still searchable), or \"own\" (your own space: hidden from the person's everyday views, search and assistant, but listed for them in Settings → Connect your AI). Do not send together with archived. Absent = unchanged."
         },
         {
           "name": "archived",
@@ -869,7 +869,7 @@
       "tool": "glassy_get_tags",
       "file": "getTags.mjs",
       "where": "cloud and self-host",
-      "description": "List every tag in use across notes, bookmarks, documents and voice recordings, with its count and the kinds of item it appears on. Check it before you tag, so you reuse the person’s tags instead of inventing near-duplicates, and before filtering glassy_list_notes by tag. Read-only.",
+      "description": "List every tag in use across notes, bookmarks, documents and voice recordings, with its count and the kinds of item it appears on. Check it before you tag, so you reuse the person’s tags instead of inventing near-duplicates, and before filtering glassy_list_notes by tag. On a Glassy with people it also returns projectTags and, under sharing, whether your writes are shared and need a project tag. Read-only.",
       "params": [
         {
           "name": "source_type",
@@ -1092,7 +1092,7 @@
       "tool": "glassy_note_create",
       "file": "note.mjs",
       "where": "cloud and self-host",
-      "description": "Create a note: a short capture, a checklist or a board (a canvas note), recorded as written by you. Types: text, checklist, draw, youtube, music, rss, spotify, vimeo and canvas. Unknown types default to text. It lands in the person’s working space (place \"shared\", the default) where they see it; place \"own\" keeps it in your own space. For long-form writing use glassy_create_document; for a memory only you need, glassy_remember; for an end-of-session record, glassy_create_digest. A board or dashboard is a canvas note: set type \"canvas\" and put one self-contained HTML page in content (inline CSS and inline script are allowed; content_format is ignored for a canvas). Content with no HTML in it (markdown, plain words) shows as plain text, not a board, and the result carries a CANVAS_NOT_HTML warning. A canvas renders in a sandboxed frame: scripts and forms run, but it cannot open pop-ups or reach the app. A plain <a href> is opened by Glassy on click (a link into this Glassy, such as /#/notes/<id>, opens in the same window; another site opens a new tab). Every absolute URL in the page (src, href) must be on this instance's canvas origin allowlist, or the whole canvas refuses to render; the result then carries a CANVAS_ORIGIN_BLOCKED warning naming the origin. Relative and same-origin URLs are always allowed. To show a picture stored in this Glassy on a board, use /widget/image/<path under uploads>, e.g. <img src=\"/widget/image/images/abc.webp\"> (an upload returns it as canvasUrl); a /uploads/... path is rewritten to that lane when the board renders. Change a board later with glassy_note_update; a board the person has open redraws.",
+      "description": "Create a note: a short capture, a checklist or a board (a canvas note), recorded as written by you. Types: text, checklist, draw, youtube, music, rss, spotify, vimeo and canvas. Unknown types default to text. It lands in the person’s working space (place \"shared\", the default) where they see it; place \"own\" keeps it in your own space. For long-form writing use glassy_create_document; for a memory only you need, glassy_remember; for an end-of-session record, glassy_create_digest. If the person set your key to share what you write, a note in their space must carry a project tag (project/<name>; glassy_get_tags lists the studio’s): without one it is refused, and with one it is shared as they set. A board or dashboard is a canvas note: set type \"canvas\" and put one self-contained HTML page in content (inline CSS and inline script are allowed; content_format is ignored for a canvas). The board is drawn on a white page: a dark design must set its own background (for example on body), or light text will not show. Content with no HTML in it (markdown, plain words) shows as plain text, not a board, and the result carries a CANVAS_NOT_HTML warning. A canvas renders in a sandboxed frame: scripts and forms run, but it cannot open pop-ups or reach the app. A plain <a href> is opened by Glassy on click (a link into this Glassy, such as /#/notes/<id>, opens in the same window; another site opens a new tab). Every absolute URL in the page (src, href) must be on this instance's canvas origin allowlist, or the whole canvas refuses to render; the result then carries a CANVAS_ORIGIN_BLOCKED warning naming the origin. Relative and same-origin URLs are always allowed. To show a picture stored in this Glassy on a board, use /widget/image/<path under uploads>, e.g. <img src=\"/widget/image/images/abc.webp\"> (an upload returns it as canvasUrl); a /uploads/... path is rewritten to that lane when the board renders. Change a board later with glassy_note_update; a board the person has open redraws.",
       "params": [
         {
           "name": "title",
@@ -1127,6 +1127,12 @@
           "about": "Optional tags (max 20, each max 64 chars)"
         },
         {
+          "name": "items",
+          "type": "array",
+          "required": false,
+          "about": "For a checklist: its items, one string each (max 500). For type checklist these ARE the body; given only content, each line becomes an item."
+        },
+        {
           "name": "place",
           "type": "enum",
           "required": false,
@@ -1134,7 +1140,7 @@
             "shared",
             "own"
           ],
-          "about": "Where it lives: \"shared\" (default, the working space the person sees) or \"own\" (your own space: hidden from the person's everyday views, search and assistant, but listed for them in Settings → Agent access (MCP)). Use own for scratch, run state and notes to yourself."
+          "about": "Where it lives: \"shared\" (default, the working space the person sees) or \"own\" (your own space: hidden from the person's everyday views, search and assistant, but listed for them in Settings → Connect your AI). Use own for scratch, run state and notes to yourself."
         },
         {
           "name": "type",
@@ -1256,7 +1262,7 @@
             "archive",
             "own"
           ],
-          "about": "Move the note: \"shared\" (the working space the person sees), \"archive\" (filed away, still searchable), or \"own\" (your own space: hidden from the person's everyday views, search and assistant, but listed for them in Settings → Agent access (MCP)). Do not send together with archived. Absent = unchanged."
+          "about": "Move the note: \"shared\" (the working space the person sees), \"archive\" (filed away, still searchable), or \"own\" (your own space: hidden from the person's everyday views, search and assistant, but listed for them in Settings → Connect your AI). Do not send together with archived. Absent = unchanged."
         },
         {
           "name": "archived",
@@ -1427,7 +1433,7 @@
       "tool": "glassy_read_document",
       "file": "readDocument.mjs",
       "where": "cloud and self-host",
-      "description": "Read one document in full by id or by its 8-character ref (bare or \"doc:\"-prefixed): content, tags, folder and who wrote it. Read-only.",
+      "description": "Read one document in full by id or by its 8-character ref (bare or \"doc:\"-prefixed): content, tags, folder and who wrote it. A document someone shared with the person you work for carries sharedBy and access. Read-only.",
       "params": [
         {
           "name": "id",
@@ -1451,7 +1457,7 @@
       "tool": "glassy_read_note",
       "file": "readNote.mjs",
       "where": "cloud and self-host",
-      "description": "Read one note in full by id or by its 8-character ref (bare or \"note:\"-prefixed): content, tags, who wrote and last edited it, and its flags. Use it to confirm a search hit before you cite it. A drawing (type draw) returns its typed words as content, its pages and a timeline under ink (for notes taken while Listen recorded: what was said and what was written or sketched, in time order), and its page pictures as image content; stroke data is not returned. A voice memo id (a glassy_search hit with sourceType voice) returns its whole transcript as content, with its summary and, when recorded with times, timed segments. Read-only.",
+      "description": "Read one note in full by id or by its 8-character ref (bare or \"note:\"-prefixed): content, tags, who wrote and last edited it, and its flags. Use it to confirm a search hit before you cite it. A note someone shared with the person you work for reads the same way and carries sharedBy and access. A drawing (type draw) returns its typed words as content, its pages and a timeline under ink (for notes taken while Listen recorded: what was said and what was written or sketched, in time order), and its page pictures as image content; stroke data is not returned. A voice memo id (a glassy_search hit with sourceType voice) returns its whole transcript as content, with its summary and, when recorded with times, timed segments. Read-only.",
       "params": [
         {
           "name": "id",
@@ -1520,7 +1526,7 @@
       "tool": "glassy_remember",
       "file": "remember.mjs",
       "where": "cloud and self-host",
-      "description": "Store a durable memory for yourself: a preference, a ritual, project state, anything that must survive the end of your context. A memory is a note tagged \"agent-memory\", written as you into your own space (place \"own\"): kept out of the person’s everyday notes, search and assistant, never secret (the person can see each agent’s own space in Settings → Agent access (MCP)). Get it back with glassy_recall. To correct a memory pass its id with new text (it is rewritten in place); to drop one pass its id and forget: true. You can change only memories stored under your agent name (with a named key that name is verified; with the shared key it is the name your client declares). A memory is not instantly searchable: indexing runs just after the write. Work the person should read goes in a note or document, not here.",
+      "description": "Store a durable memory for yourself: a preference, a ritual, project state, anything that must survive the end of your context. A memory is a note tagged \"agent-memory\", written as you into your own space (place \"own\"): kept out of the person’s everyday notes, search and assistant, never secret (the person can see each agent’s own space in Settings → Connect your AI). Get it back with glassy_recall. To correct a memory pass its id with new text (it is rewritten in place); to drop one pass its id and forget: true. You can change only memories stored under your agent name (with a named key that name is verified; with the shared key it is the name your client declares). A memory is not instantly searchable: indexing runs just after the write. Work the person should read goes in a note or document, not here.",
       "params": [
         {
           "name": "text",
@@ -1657,7 +1663,7 @@
       "tool": "glassy_search",
       "file": "search.mjs",
       "where": "cloud and self-host",
-      "description": "Search everything in the person’s Glassy (notes, documents, bookmarks, Obsidian vault files, voice transcripts) by meaning and by words. Start here for \"what do I already know about X\". Results are ranked by meaning and lifted when the title or text contains the query’s words. The archive is searched too: archived hits carry archived: true (pass include_archived: false for the working space only); deleted items never return. Pass exclude_mine to leave out what you wrote yourself. Narrower neighbors: glassy_recall for your own memories, glassy_obsidian_query for Obsidian files only, glassy_list_notes / glassy_list_documents to browse by filter. A hit is a candidate, not a fact: read it with glassy_read_note or glassy_read_document before you cite it. When search by meaning cannot run, the answer is word matches and degraded[] says why; a thin result with degraded[] is not \"nothing matched\". Read-only.",
+      "description": "Search everything in the person’s Glassy (notes, documents, bookmarks, Obsidian vault files, voice transcripts) by meaning and by words. Start here for \"what do I already know about X\". Results are ranked by meaning and lifted when the title or text contains the query’s words. The archive is searched too: archived hits carry archived: true (pass include_archived: false for the working space only); deleted items never return. Pass exclude_mine to leave out what you wrote yourself. On a Glassy with people, what others shared with the person you work for is searched too: such hits carry sharedBy (who shared it) and access (read or edit). Another person’s workspace is searched by meaning only when its model runs locally, otherwise by words. Narrower neighbors: glassy_recall for your own memories, glassy_obsidian_query for Obsidian files only, glassy_list_notes / glassy_list_documents to browse by filter. A hit is a candidate, not a fact: read it with glassy_read_note or glassy_read_document before you cite it. When search by meaning cannot run, the answer is word matches and degraded[] says why; a thin result with degraded[] is not \"nothing matched\". On Glassy’s cloud, a workspace whose search model runs in the person’s browser (no AI key of their own) answers agents with word matches only (degraded[] code SEARCH_ON_DEVICE): search with the words the item would contain, and tell the person if they want meaning search for you, it needs their own AI key as the workspace’s search model. Read-only.",
       "params": [
         {
           "name": "query",

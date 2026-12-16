@@ -55,7 +55,7 @@ adds anything to your calendar, and never stores a password or an account number
 | Grow at work or in something new | [Career evidence locker](templates/career-evidence-locker/README.md) · [Interview story bank](templates/interview-story-bank/README.md) · [First 90 days](templates/first-90-days/README.md) · [Learn anything map](templates/learn-anything-map/README.md) | [Starting something new](kits/starting-something-new/README.md) |
 | Be ready for anything | [Continuity file](templates/continuity-file/README.md) · [AI provider switch](templates/ai-provider-switch/README.md) | [Ready for anything](kits/ready-for-anything/README.md) |
 
-They work the same on the Glassy cloud, a self-hosted Glassy and the Zero Reliance Pair.
+They work the same on the Glassy cloud, a self-hosted Glassy (Glassy Desktop on Windows is one too) and the Zero Reliance Pair.
 [All templates and how they are built →](templates/README.md) · [Templates on Glassy Learn →](https://learn.glassy.fyi/templates) · [Set one up with your agent, step by step →](https://learn.glassy.fyi/lessons/second-brain/08-start-from-a-template)
 
 ## Choose by what you need
@@ -197,6 +197,7 @@ No real personal data, account chips, API keys, private notes, or internal infra
 - [Documentation](https://docs.glassy.fyi)
 - [Films on YouTube](https://www.youtube.com/@ZeroReliance)
 - [Self-host Glassy](https://github.com/0Reliance/glassy-selfhost): run it on your own machine
+- [Glassy Desktop](https://www.glassy.fyi/desktop): Glassy as a Windows app, no Docker; your agents connect on the same computer
 - [Glassy Capture](https://github.com/0Reliance/glassy-companion): the browser extension for saving pages
 
 ---

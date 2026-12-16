@@ -23,7 +23,7 @@ metadata:
 
 **Works with** — any Glassy, hosted or self-hosted. The manifest is published by the instance and is the authoritative answer about that instance. **No agent and no AI is needed** to read it: a person can check the same facts in Settings → Connections & data.
 
-**Where in Glassy** — Settings → Connections & data → Agent access · the instance's capabilities manifest · the agent's own status resource · the Agents timeline
+**Where in Glassy** — Settings → Connections & data → Connect your AI · the instance's capabilities manifest · the agent's own status resource · the Agents timeline
 
 ## Choose your way
 
