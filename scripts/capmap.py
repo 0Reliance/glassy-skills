@@ -116,7 +116,7 @@ for f in sorted(glob.glob(f'{root}/server/mcp/tools/*.mjs')):
             'description': fill(desc), 'params': [dict(p, about=fill(p['about'])) if 'about' in p else p for p in params_of(s)]})
 
 try:
-    ver = subprocess.run(['git', '-C', root, 'describe', '--tags', '--always'], capture_output=True, text=True).stdout.strip()
+    ver = subprocess.run(['git', '-C', root, 'describe', '--tags', '--match', 'v*', '--always'], capture_output=True, text=True).stdout.strip()
 except Exception:
     ver = 'unknown'
 print(json.dumps({
