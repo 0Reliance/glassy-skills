@@ -1,5 +1,12 @@
 # Changelog
 
+## Up to date with Glassy 2.81.0 — 2026-12-17
+
+- **Capability map read from Glassy 2.81.0.** Same 55 tools, names and descriptions as 2.80.3; only
+  the version it was read from changes.
+- **The map names the app release it was read from.** `capmap.py` now reads the newest `v*` tag,
+  so a Glassy Desktop tag on the same commit (`desktop-v1.0.3`) no longer lands in the file.
+
 ## Up to date with Glassy 2.80.3 — 2026-12-16
 
 - **Capability map read from Glassy 2.80.3.** Still 55 tools, the same names. Seven changed since
