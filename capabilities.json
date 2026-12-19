@@ -1,6 +1,6 @@
 {
   "schema": "glassy-skills.capabilities/v1",
-  "glassy_version_read": "v2.81.0",
+  "glassy_version_read": "v2.82.0",
   "read_from": "glassy server/mcp/tools/*.mjs and server/mcp/index.js (CLOUD_GATED_TOOL_NAMES)",
   "how_to_regenerate": "python3 scripts/capmap.py <path to a glassy checkout> > capabilities.json",
   "notes": [
