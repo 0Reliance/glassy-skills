@@ -1,5 +1,11 @@
 # Changelog
 
+## Up to date with Glassy 2.82.0 — 2026-12-19
+
+- **Capability map read from Glassy 2.82.0.** Same 55 tools, names and descriptions as 2.81.0; only
+  the version it was read from changes. 2.82.0 shows Free its five workspaces and adds an owner-only
+  Admin Sales page on the cloud, neither of which is an agent tool.
+
 ## Up to date with Glassy 2.81.0 — 2026-12-17
 
 - **Capability map read from Glassy 2.81.0.** Same 55 tools, names and descriptions as 2.80.3; only
