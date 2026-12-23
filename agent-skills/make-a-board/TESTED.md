@@ -50,6 +50,9 @@
 | No notes in the week asked about | Said so and made nothing. Asked to go ahead, it used older notes, dated them, and drew the kitchen wall from a measured sketch in them |
 | Two notes that disagree about a date | NOT RUN |
 
+The kitchen board said four of its six items were in the kitchen. Three were. The agent did not notice, and an
+independent reader did. DESIGN.md now asks for every number to be counted again.
+
 These runs used one agent and one model. In the second case the first, plain page was written as a file outside
 Glassy, because the request did not say where the board should go.
 

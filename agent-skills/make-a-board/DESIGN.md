@@ -50,7 +50,7 @@ each heading. They are what every dashboard looks like, so nobody remembers them
 
 ## The press
 
-One is enough. Good ones: play the morning, let the days go by and see what is missed, find what I forgot, slide the delay, show one person, turn
+One is enough. Good ones: play the morning, find what I forgot, slide the delay, show one person, turn
 the card over. It should answer the next question the person would ask.
 
 - The board makes sense before anything is pressed.
@@ -77,6 +77,8 @@ phone).
       don't, shorten the headline and move the extra facts behind the press.
 - [ ] Nothing overlaps, runs off the edge, or leaves a large empty area.
 - [ ] The smallest text is easy to read on a phone.
+- [ ] Every number in the headline, the summary and the drawing is counted again from the data, including
+      how many things sit in one place or belong to one person.
 - [ ] Every press works, and each thing can be put back.
 - [ ] A long title and an empty list don't break it.
 - [ ] Every number matches its note.
