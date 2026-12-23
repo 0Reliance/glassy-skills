@@ -3,6 +3,7 @@
 
   board.py build  BOARD.html DATA.json OUT.html     put the data into the page
   board.py check  OUT.html                          look for what stops a board, or misleads
+  board.py look   OUT.html                          take pictures at three sizes, with Chrome or Edge
   board.py notes  [--tag TAG] [--out notes.json]    list notes: id, title, tags, author, dates
   board.py publish OUT.html --title T --id-file F   first time: create. After that: update its page, keep title and tags
 
@@ -16,7 +17,10 @@ import argparse
 import json
 import os
 import re
+import shutil
+import subprocess
 import sys
+import tempfile
 import urllib.error
 import urllib.request
 from pathlib import Path
@@ -78,6 +82,41 @@ def check(page: str, example: bool = False) -> tuple[list[str], list[str]]:
     if ":focus-visible" not in page and re.search(r"<button|onclick", page):
         warn.append("no visible keyboard focus")
     return bad, warn
+
+
+def browser() -> str | None:
+    """A Chrome, Edge or Chromium already on this computer. BOARD_BROWSER wins if it is set."""
+    names = ["google-chrome", "chromium", "chromium-browser", "microsoft-edge", "chrome", "msedge"]
+    paths = ["/Applications/Google Chrome.app/Contents/MacOS/Google Chrome", "/Applications/Microsoft Edge.app/Contents/MacOS/Microsoft Edge"]
+    for root in filter(None, (os.environ.get(k) for k in ("PROGRAMFILES", "PROGRAMFILES(X86)", "LOCALAPPDATA"))):
+        paths += [os.path.join(root, "Google", "Chrome", "Application", "chrome.exe"), os.path.join(root, "Microsoft", "Edge", "Application", "msedge.exe")]
+    found = [os.environ.get("BOARD_BROWSER")] + [shutil.which(n) for n in names] + [p for p in paths if os.path.isfile(p)]
+    return next((f for f in found if f), None)
+
+
+def look(page: Path) -> int:
+    exe = browser()
+    if not exe:
+        print("No Chrome or Edge found. Open the page yourself, or tell the person you have not seen it.")
+        return 1
+    page = page.resolve()
+    made = 0
+    for name, w, h in (("full-screen", 1440, 900), ("note-window", 1015, 710), ("phone", 390, 1600)):
+        out = page.with_name(f"{page.stem}-{name}.png")
+        out.unlink(missing_ok=True)
+        with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as tmp:
+            # A frame of the exact size, because browsers refuse very narrow windows.
+            frame = Path(tmp) / "frame.html"
+            frame.write_text(f'<body style="margin:0;background:#888"><iframe src="{page.as_uri()}" style="border:0;width:{w}px;height:{h}px"></iframe>', encoding="utf-8")
+            subprocess.run([exe, "--headless=new", "--disable-gpu", "--hide-scrollbars", "--no-first-run", f"--user-data-dir={tmp}/profile",
+                            "--virtual-time-budget=4000", f"--window-size={max(w, 600)},{h}", f"--screenshot={out}", frame.as_uri()],
+                           stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=90, check=False)
+        if out.is_file():
+            made += 1
+            print(f"look at {out}  ({w} by {h})")
+    if made < 3:
+        print("Some pictures were not made. Tell the person which sizes you have not seen.")
+    return 0 if made == 3 else 1
 
 
 class Glassy:
@@ -144,6 +183,7 @@ def main() -> int:
     sub = p.add_subparsers(dest="do", required=True)
     b = sub.add_parser("build"); b.add_argument("page"); b.add_argument("data"); b.add_argument("out")
     c = sub.add_parser("check"); c.add_argument("page"); c.add_argument("--example", action="store_true", help="allow example data")
+    k = sub.add_parser("look"); k.add_argument("page")
     n = sub.add_parser("notes"); n.add_argument("--tag"); n.add_argument("--out", default="notes.json")
     u = sub.add_parser("publish"); u.add_argument("page"); u.add_argument("--title", required=True); u.add_argument("--id-file", required=True)
     u.add_argument("--tags", default="board"); u.add_argument("--example", action="store_true", help="allow example data")
@@ -154,6 +194,8 @@ def main() -> int:
         Path(a.out).write_text(page, encoding="utf-8")
         print(f"built {a.out}, {len(page)} characters")
         return 0
+    if a.do == "look":
+        return look(Path(a.page))
     if a.do == "notes":
         rows = notes(Glassy(), a.tag)
         Path(a.out).write_text(json.dumps(rows, ensure_ascii=False, indent=1), encoding="utf-8")

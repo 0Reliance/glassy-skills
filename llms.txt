@@ -609,7 +609,7 @@
 ### make-a-board
 - Path: agent-skills/make-a-board/SKILL.md
 - Kind: agent skill
-- Status: the boards and the script ran on a test Glassy on 2026-12-23
+- Status: on 2026-12-23 the boards and the script ran on a test Glassy, and an agent (Claude Code) followed the skill from a plain request to a finished board and refreshed it
 - Works with: our cloud and a Glassy you run.
 - Evidence: agent-skills/make-a-board/TESTED.md
 - Use when: the person asks for a board, dashboard, standup, countdown, map or picture of what is in their Glassy, or asks you to improve or refresh a board they have.

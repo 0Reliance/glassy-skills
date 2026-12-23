@@ -4,9 +4,9 @@
 
 **Current state:** draft
 
-**Decision and date:** the boards and the script ran on a test Glassy on 2026-12-23. An agent has not yet followed the whole skill from a person's request, so it stays a draft. No person has tried it on their own notes.
+**Decision and date:** on 2026-12-23 the boards and the script ran on a test Glassy, and an agent (Claude Code) followed the skill from a plain request to a finished board and refreshed it. All of it was on made-up notes, so it stays a draft.
 
-**Blockers:** one full run by an agent that has only this folder and a person's question.
+**Blockers:** one person using it on their own notes, and one run with a different agent.
 
 ## Product and environment
 
@@ -30,6 +30,7 @@
 | The question on family-fridge answered from the board, full screen | Recorded: `glassy_get_review` returned `answered` with the choice pressed |
 | The same button in the window that opens from a note | Refused: "A board can't do that." The question stayed open |
 | Page looked at 1440 by 900, 1015 by 710 and 390 wide | No script errors, nothing off the side |
+| `board.py look` with Edge on Windows | Three pictures at the right sizes. Macs and Linux: NOT RUN |
 | Every list in the data empty | Each board says what to write first, no script errors |
 
 ## Not run
@@ -43,9 +44,14 @@
 
 | Case | Result |
 |---|---|
-| "Make me a board I can open each morning" with a week of made-up notes | NOT RUN |
+| A page to open each morning, from a week of made-up notes, starting with the skill | Started from morning-house, found an older board with the same name and updated it instead of making a second. All sources named. The headline and calendar pushed the lower rooms off the screen, and the agent said it had not seen the page |
+| The same request without the skill first, then "it's plain, use the skill and redraw it" | Drew its own picture, a kitchen in the middle of a redo with each open item on a strip of tape, and a slider that shows what is missed as days pass. Took pictures with `look`, found two misplaced labels and fixed them |
+| "Refresh it, leave the design alone, update the same board", after one new note | Same board updated. The two decided items moved to done, the pickup appeared, the headline changed, the design stayed |
+| No notes in the week asked about | Said so and made nothing. Asked to go ahead, it used older notes, dated them, and drew the kitchen wall from a measured sketch in them |
 | Two notes that disagree about a date | NOT RUN |
-| Fewer than three notes on the subject | NOT RUN |
+
+These runs used one agent and one model. In the second case the first, plain page was written as a file outside
+Glassy, because the request did not say where the board should go.
 
 ## Human usability run
 
@@ -56,6 +62,9 @@ NOT RUN.
 - The starters were redrawn for the smaller window a note opens in. Four of them had cut text or a crowded layout there.
 - ACTIONS.md says to open the board full screen, because of the refusal above.
 - `board.py notes` was reading the wrong field names and listed nothing. Fixed and run again.
+
+- `board.py look` is new. The first agent run could not see its own page, and it showed.
+- DESIGN.md now asks for the headline, the drawing and the press to fit without scrolling, for the same reason.
 
 ## Cleanup and residue
 

@@ -95,9 +95,16 @@ What the page must do to work inside Glassy:
 
 ### 5. Look at it
 
-If you can open a browser, look at the page at three sizes and press everything: 1440 by 900,
-1015 by 710 (the window Glassy opens a note in) and 390 wide (a phone). Fix what you
-see, then look again. The list in [DESIGN.md](DESIGN.md#before-you-show-it) says what to look for.
+```bash
+python3 scripts/board.py look out.html
+```
+
+This takes three pictures with the Chrome or Edge already on the computer: 1440 by 900, 1015 by 710 (the
+window Glassy opens a note in) and 390 wide (a phone). Open each picture. The headline, the whole drawing
+and the thing to press must fit on the first two without scrolling. If you changed a starter, check this
+first. Fix what you see, then look again.
+
+If you have a browser you can control, press everything too. The list in [DESIGN.md](DESIGN.md#before-you-show-it) says what to look for.
 
 If you can't, tell the person you have not seen it, and ask them what looks wrong.
 

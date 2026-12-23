@@ -50,7 +50,7 @@ each heading. They are what every dashboard looks like, so nobody remembers them
 
 ## The press
 
-One is enough. Good ones: play the morning, find what I forgot, slide the delay, show one person, turn
+One is enough. Good ones: play the morning, let the days go by and see what is missed, find what I forgot, slide the delay, show one person, turn
 the card over. It should answer the next question the person would ask.
 
 - The board makes sense before anything is pressed.
@@ -73,6 +73,8 @@ Look at it at 1440 by 900 (full screen), 1015 by 710 (the window Glassy opens a 
 phone).
 
 - [ ] The first thing you see answers the question.
+- [ ] At the two larger sizes, the headline, the whole drawing and the press fit without scrolling. If they
+      don't, shorten the headline and move the extra facts behind the press.
 - [ ] Nothing overlaps, runs off the edge, or leaves a large empty area.
 - [ ] The smallest text is easy to read on a phone.
 - [ ] Every press works, and each thing can be put back.

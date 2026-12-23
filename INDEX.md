@@ -113,7 +113,7 @@ Skills an agent installs. Status is copied from each skill's `TESTED.md`.
 | Skill | Use it when | Works with | Status |
 |---|---|---|---|
 | [agent-review-day](agent-skills/agent-review-day/SKILL.md) | the person asks for their monthly agent review, an "agent review day", or a check of what their agents wrote and remember in Glassy, or when a monthly schedule they set up for this review comes round. | our cloud and a Glassy you run. | NOT RUN. Checked in part in a studio run on 2026-11-29. Not run: the full review. ([TESTED.md](agent-skills/agent-review-day/TESTED.md)) |
-| [make-a-board](agent-skills/make-a-board/SKILL.md) | the person asks for a board, dashboard, standup, countdown, map or picture of what is in their Glassy, or asks you to improve or refresh a board they have. | our cloud and a Glassy you run. | the boards and the script ran on a test Glassy on 2026-12-23 ([TESTED.md](agent-skills/make-a-board/TESTED.md)) |
+| [make-a-board](agent-skills/make-a-board/SKILL.md) | the person asks for a board, dashboard, standup, countdown, map or picture of what is in their Glassy, or asks you to improve or refresh a board they have. | our cloud and a Glassy you run. | on 2026-12-23 the boards and the script ran on a test Glassy, and an agent (Claude Code) followed the skill from a plain request to a finished board and refreshed it ([TESTED.md](agent-skills/make-a-board/TESTED.md)) |
 
 ## Adjacent collections
 
