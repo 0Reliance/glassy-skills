@@ -5,12 +5,14 @@ They work with any agent that connects to Glassy; how each app connects is at
 https://docs.glassy.fyi/02-core-features/integrations/mcp-server/ .
 
 **Preview.** Drafts: written against Glassy's own tool list and not yet run end to end. A studio run
-on a test Glassy checked part of `agent-review-day`; the full review has not been run. Each skill's
+on a test Glassy checked part of `agent-review-day`; the full review has not been run. The boards and
+script in `make-a-board` ran on a test Glassy; the whole skill has not. Each skill's
 `TESTED.md` says what has and has not been run.
 
 | Skill | Use it when |
 |---|---|
 | [agent-review-day](agent-review-day/SKILL.md) | The person wants their monthly look at what their agents wrote and remember |
+| [make-a-board](make-a-board/SKILL.md) | The person wants a board, dashboard, countdown or map made from their notes, or a better one than they have |
 
 ## Start with the core four
 

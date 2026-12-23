@@ -1,0 +1,17 @@
+{"title":"A map of what I know","line":"Every island is a topic. Every house is a note. The red routes are the links between them.",
+"lineSmall":"Every island is a topic, sized by its notes. The red routes are the links between them.",
+"topics":[
+{"name":"Kitchen redo","notes":21,"say":"The biggest island, and it grew the most this month.","top":[{"name":"Counter samples","link":"/#/notes/EXAMPLE"},{"name":"Budget call, 30 October","link":"/#/notes/EXAMPLE"},{"name":"Rui the tiler","link":"/#/notes/EXAMPLE"}]},
+{"name":"Lisbon","notes":14,"say":"Five links to Family, because everyone has an opinion about the apartment.","top":[{"name":"Lisbon trip","link":"/#/notes/EXAMPLE"},{"name":"Packing list","link":"/#/notes/EXAMPLE"}]},
+{"name":"Family","notes":12,"say":"Mostly camp, choir and who is doing the school run.","top":[{"name":"Camp for Leo","link":"/#/notes/EXAMPLE"},{"name":"Maya","link":"/#/notes/EXAMPLE"}]},
+{"name":"Reading","notes":9,"say":"Three books started. One of them is Maya's.","top":[{"name":"Reading list","link":"/#/notes/EXAMPLE"}]},
+{"name":"Running","notes":5,"say":"Small, and quiet since October.","top":[{"name":"Runs with Jo","link":"/#/notes/EXAMPLE"}]},
+{"name":"Work","notes":7,"say":"One chapter a week of the data book, with notes.","top":[{"name":"Data book notes","link":"/#/notes/EXAMPLE"}]}],
+"links":[["Kitchen redo","Family",6],["Lisbon","Family",5],["Kitchen redo","Reading",1],["Lisbon","Reading",2],["Reading","Work",3]],
+"lostLine":"Nothing links to these four, and none has changed since summer.",
+"forgotten":[
+{"name":"Bread that worked","say":"Written on 4 May. The recipe you keep trying to remember.","link":"/#/notes/EXAMPLE"},
+{"name":"Gift ideas for Sam","say":"Written on 19 June. Sam's birthday is in three weeks.","link":"/#/notes/EXAMPLE"},
+{"name":"The shed key","say":"Written on 2 July. It says where you put it.","link":"/#/notes/EXAMPLE"},
+{"name":"A name for the boat","say":"Written on 11 July. You don't have a boat.","link":"/#/notes/EXAMPLE"}],
+"source":"Written by Claude on 3 December, from 68 of Alex's notes. Alex is made up."}

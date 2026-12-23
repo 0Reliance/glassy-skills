@@ -587,6 +587,126 @@
         720
       ],
       "processing": "one frame, 1280x720, dark lower band with title and play mark in Inter; WebP quality 88"
+    },
+    {
+      "slug": "morning-house",
+      "title": "Morning house",
+      "alt": "A house at sunrise, cut open to show five rooms, with three marked as needing an answer",
+      "caption": "What happened, and what needs me?",
+      "demonstrates": "A starter board for the make-a-board agent skill, with made-up data.",
+      "workflow": "agent-skills/make-a-board/SKILL.md",
+      "file": "assets/boards/morning-house.webp",
+      "source": "agent-skills/make-a-board/boards/morning-house/board.html",
+      "source_provenance": "P2",
+      "source_bytes": 15755,
+      "source_sha256": "5ab6dd6b4a701b7af0b3d32e017d4be14d597f6a71db88031856ec9cc6dc976a",
+      "output_bytes": 67128,
+      "output_sha256": "275fca5548fed44fade3ae925fc2b728168164723a76016e040d14efb94a036f",
+      "output_dimensions": [
+        1440,
+        900
+      ],
+      "processing": "rendered from the board source and its example data at 1440x900, 23 Dec 2026; WebP quality 86"
+    },
+    {
+      "slug": "note-map",
+      "title": "Note map",
+      "alt": "A sea chart with six islands named after topics, small houses on each, and bottles floating between them",
+      "caption": "What is in my notes, and what did I forget?",
+      "demonstrates": "A starter board for the make-a-board agent skill, with made-up data.",
+      "workflow": "agent-skills/make-a-board/SKILL.md",
+      "file": "assets/boards/note-map.webp",
+      "source": "agent-skills/make-a-board/boards/note-map/board.html",
+      "source_provenance": "P2",
+      "source_bytes": 12053,
+      "source_sha256": "e0c4f24b96ae51651e8831fd8928e0c5e12ab231a86ac932e00ddf43e0447491",
+      "output_bytes": 162894,
+      "output_sha256": "41e02149c7324d7b6021d3f62ef92d766cca5d099791d027c47e87c0a1906534",
+      "output_dimensions": [
+        1440,
+        900
+      ],
+      "processing": "rendered from the board source and its example data at 1440x900, 23 Dec 2026; WebP quality 86"
+    },
+    {
+      "slug": "trip-mural",
+      "title": "Trip mural",
+      "alt": "A blue and yellow tile mural of a tram in Lisbon, with four tiles not yet painted",
+      "caption": "Are we ready to go?",
+      "demonstrates": "A starter board for the make-a-board agent skill, with made-up data.",
+      "workflow": "agent-skills/make-a-board/SKILL.md",
+      "file": "assets/boards/trip-mural.webp",
+      "source": "agent-skills/make-a-board/boards/trip-mural/board.html",
+      "source_provenance": "P2",
+      "source_bytes": 12508,
+      "source_sha256": "2dd02f4111d923da1f5f0007306a99d4d9f557e9b18ecd6d54c50826720c3151",
+      "output_bytes": 113846,
+      "output_sha256": "1ef4ca01bad1c2df17ae8eb4a81dc46ad611fdb4327cbd52b21d6330181634a6",
+      "output_dimensions": [
+        1440,
+        900
+      ],
+      "processing": "rendered from the board source and its example data at 1440x900, 23 Dec 2026; WebP quality 86"
+    },
+    {
+      "slug": "family-fridge",
+      "title": "Family fridge",
+      "alt": "A fridge door with a week's calendar, two lists, a child's drawing and a question, held up by magnets",
+      "caption": "Who is doing what this week?",
+      "demonstrates": "A starter board for the make-a-board agent skill, with made-up data.",
+      "workflow": "agent-skills/make-a-board/SKILL.md",
+      "file": "assets/boards/family-fridge.webp",
+      "source": "agent-skills/make-a-board/boards/family-fridge/board.html",
+      "source_provenance": "P2",
+      "source_bytes": 12085,
+      "source_sha256": "949d290597465917c3fb0fdb43f8665ec805413cddaebfd4069ce3b735f98204",
+      "output_bytes": 109368,
+      "output_sha256": "f49ab7c42933d5d29fa956217a39c1cd913768e6d49a8b9d5a525ace4850b54a",
+      "output_dimensions": [
+        1440,
+        900
+      ],
+      "processing": "rendered from the board source and its example data at 1440x900, 23 Dec 2026; WebP quality 86"
+    },
+    {
+      "slug": "crew-cards",
+      "title": "Crew cards",
+      "alt": "Four trading cards with drawn characters: a builder, a runner, an owl and a person in a crown",
+      "caption": "What did each agent do?",
+      "demonstrates": "A starter board for the make-a-board agent skill, with made-up data.",
+      "workflow": "agent-skills/make-a-board/SKILL.md",
+      "file": "assets/boards/crew-cards.webp",
+      "source": "agent-skills/make-a-board/boards/crew-cards/board.html",
+      "source_provenance": "P2",
+      "source_bytes": 11333,
+      "source_sha256": "13fdea25fa54b0c3d71fd9249bbe15c6ebc9c9abfad3c8d49486f61f7506dee0",
+      "output_bytes": 148174,
+      "output_sha256": "10bac0951dcde241ac664f2f40e6dce9918b6654a33f855a95247b55169316f7",
+      "output_dimensions": [
+        1440,
+        900
+      ],
+      "processing": "rendered from the board source and its example data at 1440x900, 23 Dec 2026; WebP quality 86"
+    },
+    {
+      "slug": "project-dominoes",
+      "title": "Project dominoes",
+      "alt": "Seven dominoes on green felt, six of them falling, with new dates under each",
+      "caption": "What happens if this one thing is late?",
+      "demonstrates": "A starter board for the make-a-board agent skill, with made-up data.",
+      "workflow": "agent-skills/make-a-board/SKILL.md",
+      "file": "assets/boards/project-dominoes.webp",
+      "source": "agent-skills/make-a-board/boards/project-dominoes/board.html",
+      "source_provenance": "P2",
+      "source_bytes": 10149,
+      "source_sha256": "39ca414f2963885c0fb22c9a8b69e5379fabf1cccb2651f973525bd21acc39b0",
+      "output_bytes": 85242,
+      "output_sha256": "5a90546aafa57287fe68e9ea07913e2af724121006ac1c510d965818f08bc2f7",
+      "output_dimensions": [
+        1440,
+        900
+      ],
+      "processing": "rendered from the board source and its example data at 1440x900, 23 Dec 2026; WebP quality 86"
     }
   ],
   "brand": [

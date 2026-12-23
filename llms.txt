@@ -596,7 +596,7 @@
 - Use when: you are about to take a big step (a move, a purchase, a job change, a commitment) and you want to see the strongest honest case against your plan, from your own notes and sources, before you commit.
 
 ## Agent skills
-1 skill an agent installs. Status is copied from each TESTED.md.
+2 skills an agent installs. Status is copied from each TESTED.md.
 
 ### agent-review-day
 - Path: agent-skills/agent-review-day/SKILL.md
@@ -605,6 +605,14 @@
 - Works with: our cloud and a Glassy you run.
 - Evidence: agent-skills/agent-review-day/TESTED.md
 - Use when: the person asks for their monthly agent review, an "agent review day", or a check of what their agents wrote and remember in Glassy, or when a monthly schedule they set up for this review comes round.
+
+### make-a-board
+- Path: agent-skills/make-a-board/SKILL.md
+- Kind: agent skill
+- Status: the boards and the script ran on a test Glassy on 2026-12-23
+- Works with: our cloud and a Glassy you run.
+- Evidence: agent-skills/make-a-board/TESTED.md
+- Use when: the person asks for a board, dashboard, standup, countdown, map or picture of what is in their Glassy, or asks you to improve or refresh a board they have.
 
 ## Adjacent collections
 - helpers/README.md — reusable procedures for capability checks, evidence, safety, accessibility, and cleanup

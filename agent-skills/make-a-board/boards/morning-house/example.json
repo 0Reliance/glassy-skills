@@ -1,0 +1,8 @@
+{"title":"Good morning, Alex.","date":"Thursday, 3 December","colors":{"Claude":"#c8643c","Hermes":"#3a6fd8"},
+"reports":[
+{"room":"books","topic":"Reading","who":"Hermes","did":"I put the three books you have started at the top of your list. The Overstory is Maya's copy, and it's three months overdue.","source":"Reading list","link":"/#/notes/EXAMPLE"},
+{"room":"kitchen","topic":"Kitchen redo","who":"Claude","did":"Counters and sink are settled. Rui still hasn't sent the second tile quote, and Marta's start date depends on it.","needs":"Call Rui today, or go with his first quote of 2,800 €?","source":"Kitchen redo","link":"/#/notes/EXAMPLE"},
+{"room":"travel","topic":"Lisbon","who":"Claude","did":"Flights are held. The apartment in Alfama is still open, and Maya only comes if it has a balcony.","needs":"Pick one of the two apartments Rita sent.","source":"Lisbon trip","link":"/#/notes/EXAMPLE"},
+{"room":"camp","topic":"Leo's camp","who":"Hermes","did":"I put both camps side by side, with dates and prices.","needs":"Choose one, and I'll get the forms ready.","source":"Camp for Leo","link":"/#/notes/EXAMPLE"},
+{"room":"mail","topic":"Receipts","who":"Claude","did":"The November receipts went to Sam yesterday. Nothing is left on that list.","source":"Wednesday, 2 December","link":"/#/notes/EXAMPLE"}],
+"source":"Written by Claude on 3 December at 6:40, from six of Alex's notes. Alex is made up."}

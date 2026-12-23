@@ -1341,7 +1341,7 @@
       "evidence": "templates/second-opinion/TESTED.md"
     }
   ],
-  "agent_skill_count": 1,
+  "agent_skill_count": 2,
   "agent_skills": [
     {
       "name": "agent-review-day",
@@ -1353,6 +1353,17 @@
       "use_when": "the person asks for their monthly agent review, an \"agent review day\", or a check of what their agents wrote and remember in Glassy, or when a monthly schedule they set up for this review comes round.",
       "prompt": null,
       "evidence": "agent-skills/agent-review-day/TESTED.md"
+    },
+    {
+      "name": "make-a-board",
+      "kind": "agent-skill",
+      "path": "agent-skills/make-a-board/SKILL.md",
+      "status": "the boards and the script ran on a test Glassy on 2026-12-23",
+      "evidence_note": "",
+      "works_with": "our cloud and a Glassy you run.",
+      "use_when": "the person asks for a board, dashboard, standup, countdown, map or picture of what is in their Glassy, or asks you to improve or refresh a board they have.",
+      "prompt": null,
+      "evidence": "agent-skills/make-a-board/TESTED.md"
     }
   ],
   "kit_count": 14,

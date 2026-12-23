@@ -10,6 +10,7 @@ The repository uses a small set of real Glassy media so the examples show the pr
 | [`showcase/sunday-plan.webp`](showcase/sunday-plan.webp) | Weekly-planning example |
 | [`showcase/solo-founder.webp`](showcase/solo-founder.webp) | Project-command example |
 | [`showcase/course-from-notes.webp`](showcase/course-from-notes.webp) | Learning/course example |
+| `boards/` | The six starter boards of the make-a-board skill, rendered from the board files with made-up data |
 
 ## Provenance
 
