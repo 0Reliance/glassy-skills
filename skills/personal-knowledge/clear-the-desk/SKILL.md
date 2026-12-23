@@ -51,7 +51,7 @@ Notes · Keep (saved links) · Documents · Archive · Trash · Tags · Search
 
 1. **Scope it.** Write down what "the desk" means this time: one tag, one week, or one app surface. Default: the last 30 days of your own notes and saved links.
 2. **Pick where kept items live.** Default: tag them `keep`. Pin at most three.
-3. **Know where deletion goes.** Deleted notes land in Trash, and Trash empties itself automatically after 30 days unless you turn that switch off in **Settings → Connections & data → Import & export**. If an item might matter later, file it away instead.
+3. **Know where deletion goes.** Deleted notes land in Trash, and Trash empties itself automatically after 30 days unless you turn that switch off in **Settings → Data and search → Import & export**. If an item might matter later, file it away instead.
 
 ## The loop
 
@@ -74,7 +74,7 @@ A dated sweep note (kept, filed away, deleted, and anything to reconsider) · th
 - **The keep word** — `keep` by default; `current` or `active` also work. One word, not a scheme.
 - **Delete or file away** — default file away; delete only what you would not miss.
 - **The sweep record** — one rolling note, or one note per sweep. Default: one dated note per sweep.
-- **Trash safety** — turn off the automatic emptying of Trash in **Settings → Connections & data → Import & export** if you want a longer recovery window.
+- **Trash safety** — turn off the automatic emptying of Trash in **Settings → Data and search → Import & export** if you want a longer recovery window.
 - **With an agent** — it assembles the list and drafts the decisions; you confirm every item.
 - **Access / presentation:** state any current typing, reading, vision, hearing, motor, attention, or language needs. Offer plain text, shorter chunks, fewer choices, or a non-visual/non-speaking alternative where relevant; keep the same artifact and check it with the person using it.
 

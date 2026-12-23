@@ -1,7 +1,7 @@
 ---
 name: move-in-with-your-notes
 description: Bring existing notes into Glassy — from a JSON export, loose Markdown files, a browser bookmark file, or an Obsidian vault you already use — keeping tags and dates, and recording exactly what arrived. Use when starting Glassy with an existing library, moving between Glassy instances, or deciding what to keep in Obsidian and what to work on in Glassy. Not for capturing new material and not for reorganizing what is already in Glassy.
-compatibility: Glassy cloud or self-host; no agent or AI required for the base loop. Import and export live in Settings → Connections & data → Import & export. Obsidian routes need the Local REST API plugin (or the Glassy Capture bridge) running against the same machine; the bulk zip route needs no live Obsidian connection.
+compatibility: Glassy cloud or self-host; no agent or AI required for the base loop. Import and export live in Settings → Data and search → Import & export. Obsidian routes need the Local REST API plugin (or the Glassy Capture bridge) running against the same machine; the bulk zip route needs no live Obsidian connection.
 metadata:
   status: draft
   family: personal-knowledge
@@ -33,7 +33,7 @@ Cloud or self-host. **No agent and no AI is needed** for the base loop. Four sou
 
 ## Where in Glassy
 
-Settings → Connections & data → Import & export · Notes · Keep · Vault Browser · Search
+Settings → Data and search → Import & export · Notes · Keep · Vault Browser · Search
 
 ## Choose your way
 
@@ -59,7 +59,7 @@ Settings → Connections & data → Import & export · Notes · Keep · Vault Br
 1. **Choose the route and say it out loud.** Obsidian (read the vault, copy what you choose) · JSON export/import (round-trip between Glassy instances) · Markdown files · Keep bookmark file. The rest of the loop differs only in step 3. *Artifact: one named route.*
 2. **Make the copy first.** If the source is Obsidian: **Export as Markdown vault (.zip)** — all your notes as Obsidian-flavoured Markdown with YAML frontmatter. If the source is another Glassy: **Export notes (JSON backup)**. If the source is files on disk, copy the folder. *Artifact: a copy of the source that exists outside the system you are about to change.*
 3. **Bring the material in.**
-   - *Obsidian, whole vault:* in **Settings → Connections & data → Import & export**, use **Import a Markdown vault (.zip)** with a zip of your markdown files. Glassy parses the frontmatter and recreates the notes with tags, dates, and metadata preserved.
+   - *Obsidian, whole vault:* in **Settings → Data and search → Import & export**, use **Import a Markdown vault (.zip)** with a zip of your markdown files. Glassy parses the frontmatter and recreates the notes with tags, dates, and metadata preserved.
    - *Obsidian, selected files:* open the **Vault Browser**, open a file, click **Pull to Glassy**. The file becomes a Glassy note with its frontmatter converted to note properties.
    - *Another Glassy:* use **Import a JSON backup** with the exported JSON file.
    - *Loose markdown files:* zip them and use the vault-zip import above. The help center also lists a Markdown import under Import data — if your build shows that button, use it; if it does not, the zip route and Pull to Glassy are the ones that exist.

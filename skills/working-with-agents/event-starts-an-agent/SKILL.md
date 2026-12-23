@@ -23,7 +23,7 @@ metadata:
 
 **Works with** — your own Glassy server. Event-triggered dispatch is a self-host capability with three prerequisites, all of them yours to set: the instance's agent gateway flag on (`ENABLE_AGENT_GATEWAY=true`), its calendar automation flag on (`ENABLE_CALENDAR_AUTOMATION=true`), and one dispatch connection whose transport answers. Every automation flag defaults to off, so an untouched instance skips the dispatch silently rather than failing loudly. A hosted instance refuses the local agent transports outright, so there is no cloud-only path to this card.
 
-**Where in Glassy** — Calendar (the event editor) · Settings → Connections & data → Agent dispatch · Agents (the session timeline) · the activity feed
+**Where in Glassy** — Calendar (the event editor) · Settings → Connections → Connect your AI → Agent dispatch · Agents (the session timeline) · the activity feed
 
 ## Choose your way
 
@@ -47,7 +47,7 @@ metadata:
 
 ## The loop
 
-1. **Settings → Connections & data → Agent dispatch → add the target.** Choose the harness first; the form then offers only that harness's transports and placements. Fill in what the transport needs, save, and leave it reachable from the instance — not only from the machine you are sitting at.
+1. **Settings → Connections → Connect your AI → Agent dispatch → add the target.** Choose the harness first; the form then offers only that harness's transports and placements. Fill in what the transport needs, save, and leave it reachable from the instance — not only from the machine you are sitting at.
 2. **Test the connection by hand.** Start a session and send one turn. Read the reply. A connection that cannot answer now will fail silently later. *Artifact: one session with a reply.*
 3. **Calendar → open the event you care about and find "When this event starts, run an agent".** The task lives on the event, so it travels with the event to whichever device opens it.
 4. **Write the task as one instruction with one output.** Say what to read and what to produce. The agent receives your task text, not the event's own description, so anything it needs must be in the task. *Artifact: the event carrying the task.*

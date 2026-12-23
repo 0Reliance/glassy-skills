@@ -74,7 +74,7 @@ A calendar event on each review date is optional, and your agent asks before add
    without it.
 
 You can also bring several entries in at once as a zip of Markdown files from Settings →
-Connections & data → Import & export. That brings in notes only: make the document by hand, and
+Data and search → Import & export. That brings in notes only: make the document by hand, and
 check that each imported note carries the `decision-journal` tag, adding it if not.
 
 ## After a week

@@ -95,7 +95,7 @@ link checks (central ideas, unlinked ideas) work on both, and they need an agent
 6. The board is the one part that needs an agent or a pasted page; the map works without it.
 
 You can also bring several idea notes in at once as a zip of Markdown files from Settings →
-Connections & data → Import & export. That brings in notes only: make the Map by hand, and check
+Data and search → Import & export. That brings in notes only: make the Map by hand, and check
 that each imported note carries the `learn-idea` tag, adding it if not.
 
 ## After a week
