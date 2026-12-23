@@ -1,5 +1,12 @@
 # Changelog
 
+## Up to date with Glassy 2.83.0 — 2026-12-23
+
+- **Settings paths match the new menu.** Glassy 2.83.0 splits "Connections & data" into
+  **Connections** and **Data and search**, and Agent dispatch opens from **Connect your AI**. Skills
+  and templates that send you to those pages now name them. Test records keep the names they saw.
+- **Capability map read from Glassy 2.83.0.** Same 55 tools as 2.82.0.
+
 ## Up to date with Glassy 2.82.0 — 2026-12-19
 
 - **Capability map read from Glassy 2.82.0.** Same 55 tools, names and descriptions as 2.81.0; only

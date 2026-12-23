@@ -99,7 +99,7 @@ A calendar event on a deadline is optional, and your agent asks before adding on
    that needs an agent or a pasted page; the paper trail works without it.
 
 You can also bring several contact notes in at once as a zip of Markdown files from Settings →
-Connections & data → Import & export. That brings in notes only: make the document by hand, and
+Data and search → Import & export. That brings in notes only: make the document by hand, and
 check that each imported note carries its tags, adding them if not.
 
 ## After a week

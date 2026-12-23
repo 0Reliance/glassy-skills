@@ -21,9 +21,9 @@ metadata:
 
 **For** — anyone about to let an agent act on a Glassy — a person running an agent session, or an agent about to write, publish, ask, or notify. The instinct to do this is right, and doing it in the wrong way (probing until something succeeds) is what produces writes nobody asked for. If you only need one specific action performed, use the card for that action instead of running a whole preflight.
 
-**Works with** — any Glassy, hosted or self-hosted. The manifest is published by the instance and is the authoritative answer about that instance. **No agent and no AI is needed** to read it: a person can check the same facts in Settings → Connections & data.
+**Works with** — any Glassy, hosted or self-hosted. The manifest is published by the instance and is the authoritative answer about that instance. **No agent and no AI is needed** to read it: a person can check the same facts in Settings → Connections → Connect your AI.
 
-**Where in Glassy** — Settings → Connections & data → Connect your AI · the instance's capabilities manifest · the agent's own status resource · the Agents timeline
+**Where in Glassy** — Settings → Connections → Connect your AI · the instance's capabilities manifest · the agent's own status resource · the Agents timeline
 
 ## Choose your way
 

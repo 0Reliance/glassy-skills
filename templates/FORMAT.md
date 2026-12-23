@@ -26,7 +26,7 @@ templates/<slug>/
 |---|---|---|---|
 | **An agent builds it** (default) | `prompt.md` with the person's named key: `glassy_create_document`, `glassy_note_create` (type `canvas` for the board), tags, links | Almost always | Needs a connected agent. Writes are signed by the agent and indexed for search right away. Works on our cloud and on a Glassy you run. |
 | **By hand** | Copy each section of `TEMPLATE.md` into a new note or document | No agent, or the person wants to type it themselves | The board needs an agent or a pasted HTML page. |
-| **Import a Markdown zip** | Settings → Connections & data → Import & export, a zip of `.md` files | Bringing the notes in at once | Notes only; no board, no document. |
+| **Import a Markdown zip** | Settings → Data and search → Import & export, a zip of `.md` files | Bringing the notes in at once | Notes only; no board, no document. |
 
 The notes JSON import (`POST /api/notes/import`) keeps boards but does not index the imported
 notes for search by meaning until a reindex runs, so templates do not use it as a route.

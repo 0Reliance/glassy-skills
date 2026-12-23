@@ -94,7 +94,7 @@ with no agent at all.
    it easy. The board is the one part that needs an agent or a pasted page; the list works without
    it.
 
-You can also bring the note in as a Markdown file in a zip from Settings → Connections & data →
+You can also bring the note in as a Markdown file in a zip from Settings → Data and search →
 Import & export. Check afterwards that it carries the `renewals-watch` tag, and add it if not.
 
 ## After a week
