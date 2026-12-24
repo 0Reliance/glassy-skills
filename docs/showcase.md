@@ -40,6 +40,38 @@ The boards are examples, not templates or testimonials. The workflow cards expla
 
 ---
 
+## One shared household hub
+
+![A Glassy household home hub board showing tonight's dinner, active jobs, next check-in, and each person's shared daily snapshot](../assets/showcase/family-home-hub.webp)
+
+**What it shows:** tonight's dinner, active family jobs, the next Sunday check-in, and one shared snapshot per person while personal workspaces stay private.
+
+**What it replaces:** twenty scattered group-chat messages asking who has the car, what is for dinner, and what happens next.
+
+**Use it with:** [Family home hub](../templates/family-home-hub/README.md) · [Group admin kit](../kits/group-admin/README.md)
+
+---
+
+## A kitchen wall display with zero private leaks
+
+![A logged-out Glassy kitchen display showing This Week's Family Jobs checklist with one item completed and an add-item bar](../assets/showcase/family-kitchen-display.webp)
+
+**What it shows:** a touch-friendly shared checklist running on a kitchen tablet without signing into anyone's personal workspace.
+
+**Use it with:** [The shared screen](../skills/household-family/shared-screen/SKILL.md) · [Family meal plan and chores](../templates/family-meal-and-chores/README.md)
+
+---
+
+## Scoped agent permissions for groups
+
+![Glassy People Agents panel contrasting a reach-only household helper key with an admin-reach assistant key](../assets/showcase/family-admin-permissions.webp)
+
+**What it shows:** a household helper key with `reach` enabled and `admin reach` turned off beside an admin assistant key with explicit controls.
+
+**Use it with:** [Give an agent reach](../skills/household-family/give-an-agent-reach/SKILL.md)
+
+---
+
 ## About the media
 
 The images are project-owned Glassy board captures. They have been cropped to remove the internal capture footer, resized for the repository, and screened for account chips, email addresses, credentials, personal names, and internal host data. The source file, checksums, dimensions, and processing record are in [`assets/MANIFEST.json`](../assets/MANIFEST.json).

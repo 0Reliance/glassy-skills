@@ -1156,7 +1156,7 @@
       "evidence": "skills/working-with-agents/work-here-answer-there/TESTED.md"
     }
   ],
-  "template_count": 14,
+  "template_count": 17,
   "templates": [
     {
       "name": "access-map",
@@ -1222,6 +1222,32 @@
       "use_when": "you are making a decision you will want to look back on, and you want a record of your reasons and expectations from before you knew the outcome.",
       "prompt": "templates/decision-journal/prompt.md",
       "evidence": "templates/decision-journal/TESTED.md"
+    },
+    {
+      "name": "family-home-hub",
+      "title": "Family home hub",
+      "kind": "template",
+      "path": "templates/family-home-hub/README.md",
+      "status": "AGENT RUN, PASS WITH NOTES, 2026-12-23",
+      "evidence_note": "Checked in part in a studio run on 2026-12-23. Not run: a real household trying this template on their own data.",
+      "not_yet_used_by_a_person": true,
+      "works_with": "Both our cloud and a self-hosted Glassy.",
+      "use_when": "a household, shared home, or small team keeps asking the same four questions (\"what's for dinner?\", \"who has the car?\", \"who is handling that job?\", \"when is our next check-in?\") across scattered texts.",
+      "prompt": "templates/family-home-hub/prompt.md",
+      "evidence": "templates/family-home-hub/TESTED.md"
+    },
+    {
+      "name": "family-meal-and-chores",
+      "title": "Family meal plan and chores",
+      "kind": "template",
+      "path": "templates/family-meal-and-chores/README.md",
+      "status": "AGENT RUN, PASS WITH NOTES, 2026-12-23",
+      "evidence_note": "Checked in part in a studio run on 2026-12-23. Not run: a real household trying this template on their own data.",
+      "not_yet_used_by_a_person": true,
+      "works_with": "Both our cloud and a self-hosted Glassy.",
+      "use_when": "a household or shared home wants dinners and routine chores off everyone's mental load, with zero \"what's for dinner?\" or \"whose turn is it?\" messages.",
+      "prompt": "templates/family-meal-and-chores/prompt.md",
+      "evidence": "templates/family-meal-and-chores/TESTED.md"
     },
     {
       "name": "first-90-days",
@@ -1339,6 +1365,19 @@
       "use_when": "you are about to take a big step (a move, a purchase, a job change, a commitment) and you want to see the strongest honest case against your plan, from your own notes and sources, before you commit.",
       "prompt": "templates/second-opinion/prompt.md",
       "evidence": "templates/second-opinion/TESTED.md"
+    },
+    {
+      "name": "weekly-family-checkin",
+      "title": "Weekly family check-in",
+      "kind": "template",
+      "path": "templates/weekly-family-checkin/README.md",
+      "status": "AGENT RUN, PASS WITH NOTES, 2026-12-23",
+      "evidence_note": "Checked in part in a studio run on 2026-12-23. Not run: a real household trying this template on their own data.",
+      "not_yet_used_by_a_person": true,
+      "works_with": "Both our cloud and a self-hosted Glassy.",
+      "use_when": "a household or small team wants a low-friction weekly check-in where everyone answers the same short question and reads the answers together without chasing group chats.",
+      "prompt": "templates/weekly-family-checkin/prompt.md",
+      "evidence": "templates/weekly-family-checkin/TESTED.md"
     }
   ],
   "agent_skill_count": 1,

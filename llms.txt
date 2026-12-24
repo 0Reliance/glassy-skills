@@ -467,7 +467,7 @@
 - Use when: Answer an agent's publish question on either your home or hosted Glassy and have the originating instance carry out your choice. Use when Cloud Sync links the two and the agent has prepared something private to publish.
 
 ## Templates
-14 self-reliance templates (notes, a board, a filled example and an agent prompt). Status is copied from each TESTED.md. No person has yet used a template on their own data.
+17 self-reliance templates (notes, a board, a filled example and an agent prompt). Status is copied from each TESTED.md. No person has yet used a template on their own data.
 
 ### access-map
 - Path: templates/access-map/README.md
@@ -513,6 +513,24 @@
 - Evidence: templates/decision-journal/TESTED.md
 - Prompt: templates/decision-journal/prompt.md
 - Use when: you are making a decision you will want to look back on, and you want a record of your reasons and expectations from before you knew the outcome.
+
+### family-home-hub
+- Path: templates/family-home-hub/README.md
+- Kind: template
+- Status: AGENT RUN, PASS WITH NOTES, 2026-12-23. Checked in part in a studio run on 2026-12-23. Not run: a real household trying this template on their own data.
+- Works with: Both our cloud and a self-hosted Glassy.
+- Evidence: templates/family-home-hub/TESTED.md
+- Prompt: templates/family-home-hub/prompt.md
+- Use when: a household, shared home, or small team keeps asking the same four questions ("what's for dinner?", "who has the car?", "who is handling that job?", "when is our next check-in?") across scattered texts.
+
+### family-meal-and-chores
+- Path: templates/family-meal-and-chores/README.md
+- Kind: template
+- Status: AGENT RUN, PASS WITH NOTES, 2026-12-23. Checked in part in a studio run on 2026-12-23. Not run: a real household trying this template on their own data.
+- Works with: Both our cloud and a self-hosted Glassy.
+- Evidence: templates/family-meal-and-chores/TESTED.md
+- Prompt: templates/family-meal-and-chores/prompt.md
+- Use when: a household or shared home wants dinners and routine chores off everyone's mental load, with zero "what's for dinner?" or "whose turn is it?" messages.
 
 ### first-90-days
 - Path: templates/first-90-days/README.md
@@ -594,6 +612,15 @@
 - Evidence: templates/second-opinion/TESTED.md
 - Prompt: templates/second-opinion/prompt.md
 - Use when: you are about to take a big step (a move, a purchase, a job change, a commitment) and you want to see the strongest honest case against your plan, from your own notes and sources, before you commit.
+
+### weekly-family-checkin
+- Path: templates/weekly-family-checkin/README.md
+- Kind: template
+- Status: AGENT RUN, PASS WITH NOTES, 2026-12-23. Checked in part in a studio run on 2026-12-23. Not run: a real household trying this template on their own data.
+- Works with: Both our cloud and a self-hosted Glassy.
+- Evidence: templates/weekly-family-checkin/TESTED.md
+- Prompt: templates/weekly-family-checkin/prompt.md
+- Use when: a household or small team wants a low-friction weekly check-in where everyone answers the same short question and reads the answers together without chasing group chats.
 
 ## Agent skills
 1 skill an agent installs. Status is copied from each TESTED.md.

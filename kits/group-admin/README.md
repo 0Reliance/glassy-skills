@@ -58,4 +58,21 @@ One member joins through the starting setup without manual fixing, one check-in 
 
 If a member had to be "fixed" after joining, the starting setup is not finished — that is the first thing to correct.
 
+## Starter templates for this kit
+
+Ready structures you can keep and share with your group (each includes `TEMPLATE.md`, `example.md`, a responsive `board.html`, `prompt.md`, and `TESTED.md`):
+
+- **[Family home hub](../../templates/family-home-hub/README.md)** — one shared starting board for tonight's dinner, this week's schedule, active jobs, and next check-in while everyone's personal workspace stays private.
+- **[Weekly family check-in](../../templates/weekly-family-checkin/README.md)** — one Sunday question gathering highlights, ride/help asks, and dinner votes onto one board.
+- **[Family meal plan and chores](../../templates/family-meal-and-chores/README.md)** — weekly dinners beside Today-assigned jobs and a kitchen-screen-ready checklist.
+
+## Studio run, 2026-12-23
+
+Exercised on a self-hosted test Glassy (Glassy 2.82.2) with a made-up four-person household: three
+groups (`Fenton Family`, `Parents`, `Kids & Chores`), five shared boards with restricted `Parents`
+isolation verified, one recurring Sunday check-in answered by all four seats, five native Today
+assignments (one completed), one logged-out kitchen wall display checklist, one saved starting
+setup, and two scoped agent keys (`reach` vs. `admin reach`). Not yet run by a real household on
+their own data.
+
 Back to [kits](../README.md).
