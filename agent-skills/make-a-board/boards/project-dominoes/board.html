@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What holds everything up</title>
+<style>
+:root{--ink:#10243a;--felt:#0f6b52;--ivory:#fdf6e3;--red:#e5402f;--disp:"Rockwell","Roboto Slab","Georgia",serif;--txt:"Segoe UI",system-ui,sans-serif}
+*{box-sizing:border-box}html,body{margin:0;min-height:100%}
+body{font:17px/1.42 var(--txt);color:var(--ivory);background:radial-gradient(120% 90% at 50% 40%,#17916d,#0f6b52 45%,#07402f);overflow-x:hidden}
+main{min-height:100vh;display:grid;grid-template-rows:auto 1fr auto;padding:clamp(18px,3vw,46px)}
+header{display:grid;grid-template-columns:1.25fr 1fr;gap:20px 60px;align-items:start}
+.eye{margin:0 0 8px;font-weight:600;color:#ffd98a}
+h1{font:800 clamp(34px,4.3vw,66px)/.98 var(--disp);letter-spacing:-.025em;margin:0;text-wrap:balance}
+.ctl{background:var(--ivory);color:var(--ink);border-radius:18px;padding:18px 22px;box-shadow:0 18px 40px #02231955}
+.ctl label{display:block;font-weight:700;font-size:20px}.ctl output{white-space:nowrap;color:var(--red);font:800 30px var(--disp)}
+input[type=range]{appearance:none;-webkit-appearance:none;width:100%;height:44px;background:linear-gradient(#cfc3a2,#cfc3a2) center/100% 8px no-repeat;cursor:grab;margin:0}input[type=range]:focus-visible{outline-offset:-4px}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:30px;height:44px;border-radius:7px;background:var(--red);box-shadow:0 4px 0 #9f2417}
+input[type=range]::-moz-range-thumb{width:30px;height:44px;border:0;border-radius:7px;background:var(--red)}
+:focus-visible{outline:4px solid #ffd98a;outline-offset:4px}
+#res{margin:4px 0 0;font-size:18px;min-height:3em}
+.table{position:relative;perspective:2600px;perspective-origin:50% 0;min-height:360px;display:grid;place-items:center}
+.row{position:relative;transform-style:preserve-3d;transform:translate(0,-30px) scale(.9) rotateX(-17deg) rotateY(-40deg);width:0;height:0}
+.dom{position:absolute;transform-style:preserve-3d;left:0;top:0;cursor:pointer}
+.tilt{transform-style:preserve-3d;transform-origin:0 0;transition:transform .55s cubic-bezier(.55,.05,.85,.4)}
+.up .tilt{transition:transform .5s cubic-bezier(.2,.8,.3,1)}
+.p{position:absolute;backface-visibility:hidden}
+.face{background:linear-gradient(160deg,#fffdf4,#f1e5c6);border-radius:14px;border:2px solid #dccb9f;display:grid;grid-template-rows:1fr 5px 1fr;color:var(--ink);place-items:center;overflow:hidden}
+.face svg{width:74%;height:auto}.face i{width:84%;height:5px;border-radius:3px;background:var(--red)}
+.face b{font:800 46px/1 var(--disp)}
+.edge{background:linear-gradient(90deg,#d9c693,#efe0b6)}.top{background:#fff8e2;border-radius:3px}
+.sh{position:absolute;background:#02231966;filter:blur(9px);border-radius:10px}
+.done .face{background:linear-gradient(160deg,#c6e8d2,#96cfae);border-color:#7dbb98}
+.sel .face{box-shadow:inset 0 0 0 7px #ffb92e}
+ol{position:relative;list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(var(--n),1fr);gap:10px}
+li button{all:unset;box-sizing:border-box;width:100%;height:100%;cursor:pointer;background:#07402fcc;border-radius:12px;padding:12px 14px;border-top:6px solid #58b592;transition:.3s}
+li.fall button{border-color:var(--red);background:#5b1d14e0}li.done button{opacity:.8}li button:focus-visible{outline:4px solid #ffd98a}
+li.sel button{background:var(--ivory);color:var(--ink)}
+li strong{display:block;font-size:18px;line-height:1.15}li span{display:block;font-size:16px;margin-top:4px}li s{opacity:.65}li em{font-style:normal;font-weight:700;color:#ffb3a6}li.sel em{color:#b32a1b}
+#note{margin:12px 0 0;font-size:18px;min-height:1.5em}#note a{color:#ffd98a;font-weight:700}
+small{display:block;margin-top:8px;font-size:14px;color:#cfe9dc}
+@media(max-height:800px) and (min-width:901px){main{padding:20px 28px}h1{font-size:clamp(30px,3.6vw,46px)}.table{min-height:300px}.row{transform:translate(-20px,-28px) rotateX(-17deg) rotateY(-40deg) scale(.74)}.ctl{padding:12px 18px}#res{min-height:2.8em;font-size:16px}li button{padding:8px 10px}li strong{font-size:16px}li span{font-size:15px}#note{margin-top:8px;font-size:16px}small{margin-top:3px}}
+@media(max-width:900px){header{grid-template-columns:1fr}ol{grid-template-columns:1fr}.table{min-height:300px}.row{transform:translate(-22px,0) rotateX(-17deg) rotateY(-40deg)}.ctl output{display:block}li button{display:block}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body><main><header><div><p class="eye" id="e"></p><h1 id="t"></h1></div><div class="ctl" id="ctl"><label for="r"><span id="q"></span> <output id="v"></output></label><input id="r" type="range" min="0" max="21" value="0"><p id="res" aria-live="polite"></p></div></header>
+<div class="table" aria-hidden="true"><div class="row" id="row"></div></div>
+<footer><ol id="l"></ol><p id="note" aria-live="polite"></p><small id="foot"></small></footer></main>
+<script type="application/json" id="data">/*DATA*/</script>
+<script>
+const D=JSON.parse(document.getElementById('data').textContent),$=i=>document.getElementById(i);
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const J=(D.jobs||[]).slice(0,8),N=J.length,day=864e5,at=s=>new Date(s+'T12:00');
+const fmt=d=>d.toLocaleDateString('en-GB',{day:'numeric',month:'short'}),add=(s,n)=>new Date(+at(s)+n*day);
+const I='fill="none" stroke="#10243a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"';
+// ---- pictures for the domino faces, 80 x 80. Draw one for each kind of job.
+const pic={quote:`<path d="M18 8h34l12 12v52H18z" fill="#fff" ${I}/><path d="M28 32h26M28 45h26M28 58h14" ${I}/>`,wall:`<path d="M8 14h64v52H8zM8 31h64M8 48h64M30 14v17M52 31v17M30 48v18" ${I}/><path d="M56 14l-8 10 9 7" ${I} stroke="#e5402f" style="stroke:#e5402f"/>`,dish:`<rect x="12" y="8" width="56" height="64" rx="6" fill="#bfe3ea" ${I}/><path d="M12 24h56" ${I}/><circle cx="40" cy="48" r="14" fill="#fff" ${I}/>`,counter:`<path d="M6 26h68v12H6z" fill="#b9b3a8" ${I}/><path d="M12 38v34M68 38v34M40 38v34" ${I}/>`,tiles:`<path d="M10 10h27v27H10zM43 43h27v27H43z" fill="#ffb92e" ${I}/><path d="M43 10h27v27H43zM10 43h27v27H10z" fill="#58a8d6" ${I}/>`,light:`<path d="M40 6v14M18 46q0-26 22-26t22 26z" fill="#ffd64f" ${I}/><path d="M40 56v14M22 58l-7 10M58 58l7 10" ${I} style="stroke:#ffb92e"/>`,cook:`<path d="M14 34h52v24q0 12-12 12H26q-12 0-12-12z" fill="#e5402f" ${I}/><path d="M4 40h10M66 40h10M8 30h64M30 18q-6-7 0-14M48 18q-6-7 0-14" ${I}/>`,person:`<circle cx="40" cy="24" r="15" fill="#f3b58d" ${I}/><path d="M12 74q2-28 28-28t28 28z" fill="#58a8d6" ${I}/>`};
+const small=innerWidth<=900,w=small?78:134,h=small?124:204,d=small?15:26,gap=small?40:(N>6?122:138),x0=-(N-1)*gap/2;
+const art=(j,i)=>`<svg viewBox="0 0 80 80">${pic[j.pic]||pic.quote}</svg><i></i><b>${i+1}</b>`;
+$('row').innerHTML=J.map((j,i)=>`<div class="dom ${j.done?'done':''}" data-i="${i}" style="transform:translate3d(${x0+i*gap}px,${h*.52}px,0)"><div class="sh" style="width:${d+(small?20:46)}px;height:${w}px;left:-6px;top:${-w/2}px;transform:rotateX(90deg)"></div><div class="tilt" id="d${i}"><div class="p face" style="width:${w}px;height:${h}px;left:${-w/2}px;top:${-h}px;transform:translateX(${d}px) rotateY(90deg)">${art(j,i)}</div><div class="p face" style="width:${w}px;height:${h}px;left:${-w/2}px;top:${-h}px;transform:rotateY(-90deg)">${art(j,i)}</div><div class="p edge" style="width:${d}px;height:${h}px;left:0;top:${-h}px;transform:translateZ(${w/2}px)"></div><div class="p top" style="width:${d}px;height:${w}px;left:0;top:${-h-w/2}px;transform:rotateX(90deg)"></div></div></div>`).join('');
+$('l').style.setProperty('--n',N||1);$('l').innerHTML=J.map((j,i)=>`<li id="l${i}" class="${j.done?'done':''}"><button data-i="${i}"><strong>${i+1}. ${esc(j.name)}</strong><span></span></button></li>`).join('');
+$('t').textContent=D.title||'What holds everything up';$('e').textContent=D.project||'';$('foot').textContent=D.source||'';$('q').textContent=D.question||'If the first one is late by';
+// ---- the sum: a delay moves down the line, and each job's spare days soak some of it up
+const first=Math.max(0,J.findIndex(j=>!j.done));
+function run(late){let s=0;const out=J.map((j,i)=>{if(i<first)return 0;s=i===first?late:Math.max(0,s-(j.spare||0));return s});
+const moved=out.filter((v,i)=>v>0&&i>first).length,last=N?out[N-1]:0;$('v').textContent=late===1?'1 day':late+' days';
+const ang=i=>{const next=i<N-1&&out[i+1]>0;return next?Math.asin(Math.min(1,(gap-d)/h))*180/Math.PI+7:(i===N-1?90:Math.asin(Math.min(1,(gap-d)/h))*180/Math.PI-4)};
+out.forEach((v,i)=>{const f=v>0,el=$('d'+i);el.style.transitionDelay=(f?(i-first)*110:0)+'ms';el.parentNode.classList.toggle('up',!f);el.style.transformOrigin=`${d}px 0`;el.style.transform=f?`rotateZ(${ang(i)}deg)`:'none';
+$('l'+i).classList.toggle('fall',f);$('l'+i).querySelector('span').innerHTML=J[i].done?'Done':f?`<s>${fmt(at(J[i].date))}</s> <em>${fmt(add(J[i].date,v))}</em>`:fmt(at(J[i].date))});
+if(!N)return;const end=add(J[N-1].date,last),dl=D.deadline&&at(D.deadline);
+$('res').innerHTML=late===0?`Everything stands. ${esc(J[N-1].name)} on ${fmt(end)}.`:moved===0?`Nothing else moves. The spare days take it.`:`<b>${moved} more ${moved>1?'jobs move':'job moves'}.</b> ${last?`${esc(J[N-1].name)} becomes ${fmt(end)}${dl&&end>dl?`, past your ${fmt(dl)} deadline`:''}.`:`${esc(J[N-1].name)} still holds for ${fmt(end)}.`}`}
+function pick(i){document.querySelectorAll('.sel').forEach(e=>e.classList.remove('sel'));$('l'+i).classList.add('sel');document.querySelector(`.dom[data-i="${i}"]`).classList.add('sel');const j=J[i];$('note').innerHTML=`${esc(j.note||'')} ${j.link?`<a href="${esc(j.link)}">Open ${esc(j.source||'the note')}</a>`:''}`}
+document.querySelectorAll('[data-i]').forEach(e=>e.addEventListener('click',()=>pick(+e.dataset.i)));$('r').oninput=()=>run(+$('r').value);
+if(N){run(0);pick(first)}else{$('ctl').remove();$('note').textContent='No jobs yet. Write them down in the order they must happen, with a date and any spare days, then build this board again.'}
+</script></body></html>

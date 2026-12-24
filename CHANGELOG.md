@@ -1,5 +1,19 @@
 # Changelog
 
+## Boards worth opening — 2026-12-23
+
+- **A skill for making boards.** [make-a-board](agent-skills/make-a-board/SKILL.md) takes an agent from a
+  question to a finished board: read the notes, find a picture that carries the answer, build, look,
+  publish, and refresh the same board later.
+- **Six boards to start from,** each with example data: a morning standup, a map of your notes, a trip, a
+  family week, an agent crew, and a project where one late job knocks over the next.
+- **A design guide,** a button that answers a question on a Glassy you run, and words to paste.
+- **A script with nothing to install.** `board.py` puts data in a board, checks it, takes pictures of it
+  with the Chrome or Edge you have so the agent can see its own work, publishes it, and
+  updates the same board next time.
+- **Tested in part.** The boards and script ran on a test Glassy 2.84.0, and one agent followed the skill
+  from a request to a refreshed board, on made-up notes. Its `TESTED.md` says what was run.
+
 ## Up to date with Glassy 2.83.0 — 2026-12-23
 
 - **Settings paths match the new menu.** Glassy 2.83.0 splits "Connections & data" into

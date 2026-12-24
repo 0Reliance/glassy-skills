@@ -72,8 +72,20 @@ The boards are examples, not templates or testimonials. The workflow cards expla
 
 ---
 
+## Six boards your agent can start from
+
+![A sea chart with six islands named after topics, small houses on each, and bottles floating between them](../assets/boards/note-map.webp)
+
+**What it shows:** topics as islands, notes as houses, links as routes, and the notes nothing points to, floating in bottles. The data is made up.
+
+**What it answers:** what is in my notes, and what did I forget?
+
+**Use it with:** [Make a board](../agent-skills/make-a-board/SKILL.md), which has [five more](../agent-skills/make-a-board/boards/README.md)
+
+---
+
 ## About the media
 
-The images are project-owned Glassy board captures. They have been cropped to remove the internal capture footer, resized for the repository, and screened for account chips, email addresses, credentials, personal names, and internal host data. The source file, checksums, dimensions, and processing record are in [`assets/MANIFEST.json`](../assets/MANIFEST.json).
+The six starter boards were rendered from the files in this repository with made-up data. The other images are project-owned Glassy board captures. They have been cropped to remove the internal capture footer, resized for the repository, and screened for account chips, email addresses, credentials, personal names, and internal host data. The source file, checksums, dimensions, and processing record are in [`assets/MANIFEST.json`](../assets/MANIFEST.json).
 
 [Media provenance](../assets/README.md) · [Browse workflows](../INDEX.md)

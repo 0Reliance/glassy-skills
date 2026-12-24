@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trip countdown</title>
+<style>
+:root{--b:#12358f;--m:#2f62c9;--l:#a9c3f2;--p:#eef3fd;--y:#f6b81a;--cream:#fbf8ef;--disp:"Iowan Old Style",Georgia,serif;--txt:"Segoe UI",system-ui,sans-serif}
+*{box-sizing:border-box}html,body{margin:0;min-height:100%}
+body{font:17px/1.45 var(--txt);color:var(--b);background:var(--cream)}
+.wrap{min-height:100vh;display:grid;grid-template-columns:minmax(300px,4fr) 9fr}
+aside{padding:clamp(22px,3.4vw,52px);display:flex;flex-direction:column;justify-content:center;gap:20px}
+h1{font:400 clamp(34px,3.3vw,52px)/1 var(--disp);margin:0}
+.when{margin:6px 0 0;font-size:17px}
+.big{display:flex;align-items:flex-end;gap:14px;font:400 clamp(110px,13.5vw,208px)/.78 var(--disp);letter-spacing:-.05em;font-variant-numeric:lining-nums;margin:14px 0 8px}
+.big span{font:600 21px/1.2 var(--txt);letter-spacing:0;padding-bottom:4px}
+.bar{font-size:19px;margin:0}.bar b{font-weight:700}
+#card{background:#fff;border-radius:16px;padding:18px 20px;box-shadow:0 2px 0 #cbd8f3,0 18px 40px #12358f1f;min-height:164px}
+#card h2{font:400 26px/1.1 var(--disp);margin:0 0 8px}#card p{margin:0 0 10px;font-size:18px}
+#card .s{display:inline-block;font-weight:700;font-size:15px;border-radius:99px;padding:3px 12px;margin-bottom:10px;background:var(--p)}
+#card .s.no{background:var(--y);color:#402a00}
+#card a{color:var(--m);font-weight:700}
+button.go{font:700 18px var(--txt);background:var(--b);color:#fff;border:0;border-radius:12px;padding:14px 20px;cursor:pointer;align-self:flex-start}
+button.go:hover{background:var(--m)}:focus-visible{outline:4px solid var(--y);outline-offset:2px}
+small{font-size:14px;line-height:1.4;color:#3f569a}
+.panel{background:var(--b);padding:clamp(14px,2vw,30px);display:grid;place-items:center;background-image:radial-gradient(circle at 50% 50%,#2f62c9 0 3px,transparent 4px);background-size:22px 22px}
+#mural{width:100%;max-height:calc(100vh - clamp(28px,4vw,60px));display:block;filter:drop-shadow(0 18px 40px #0006)}
+.tile{cursor:pointer;outline:0}
+.tile .paint{opacity:0;transition:opacity .9s}.tile.done .paint,.all .tile .paint{opacity:1}
+.tile .blank{transition:opacity .9s}.tile.done .blank,.all .tile .blank{opacity:0}
+.tile .edge{fill:none;stroke:#fff;stroke-opacity:.85;stroke-width:3}
+.tile .pick{fill:none;stroke:var(--y);stroke-width:0;transition:stroke-width .15s}
+.tile.sel .pick,.tile:focus-visible .pick{stroke-width:12}.tile:hover .pick{stroke-width:7}
+.tram{animation:tr 5s ease-in-out infinite alternate}@keyframes tr{from{transform:translateX(-7px)}to{transform:translateX(9px)}}
+.boat{animation:bo 4s ease-in-out infinite alternate}@keyframes bo{from{transform:translateY(-3px) rotate(-1deg)}to{transform:translateY(4px) rotate(1.5deg)}}
+@media(max-height:800px) and (min-width:901px){aside{padding:16px 24px;gap:11px}.big{font-size:112px;margin:8px 0 2px}#card{padding:12px 16px;min-height:0}#card p{font-size:16px}.bar{font-size:17px}button.go{padding:10px 16px}small{font-size:14px}}
+@media(max-width:900px){.wrap{grid-template-columns:1fr}.big{font-size:128px}aside{justify-content:start}#mural{max-height:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body><div class="wrap">
+<aside><header><h1 id="t"></h1><p class="when" id="w"></p></header><div class="big"><b id="n" style="font-weight:400"></b><span id="u"></span></div><p class="bar" id="bar"></p><div id="card" aria-live="polite"></div><button class="go" id="go">Show it finished</button><small id="foot"></small></aside>
+<div class="panel"><svg id="mural" viewBox="0 0 1200 900" role="group" aria-label="A tile mural. Each finished job paints one tile."></svg></div></div>
+<script type="application/json" id="data">/*DATA*/</script>
+<script>
+const D=JSON.parse(document.getElementById('data').textContent),$=i=>document.getElementById(i);
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let seed=11;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;const C={b:'#12358f',m:'#2f62c9',l:'#a9c3f2',p:'#e3ebfb',w:'#fdfdf8',y:'#f6b81a'};
+// ---- the picture. Redraw this for your own place: same size, 1200 x 900.
+function scene(){let s=`<rect width="1200" height="900" fill="${C.w}"/>`;
+// sun with rays and brushed sky
+for(let i=0;i<24;i++){const a=i*Math.PI/12;s+=`<path d="M${930+Math.cos(a)*96} ${158+Math.sin(a)*96}L${930+Math.cos(a+.07)*(i%2?168:136)} ${158+Math.sin(a+.07)*(i%2?168:136)}L${930+Math.cos(a+.14)*96} ${158+Math.sin(a+.14)*96}z" fill="${i%2?C.y:C.m}"/>`}
+s+=`<circle cx="930" cy="158" r="84" fill="${C.y}" stroke="${C.b}" stroke-width="6"/><circle cx="930" cy="158" r="62" fill="none" stroke="${C.b}" stroke-width="3" stroke-dasharray="3 9" stroke-linecap="round"/>`;
+const curl=(x,y,k)=>`<path d="M${x} ${y}h${150*k}q${44*k} 0 ${44*k} ${-34*k}t${-36*k} ${-30*k}q${-24*k} 0 ${-24*k} ${22*k}t${20*k} ${14*k}M${x+40*k} ${y}q${-10*k} ${-52*k} ${40*k} ${-50*k}q${30*k} 0 ${34*k} ${26*k}" fill="none" stroke="${C.m}" stroke-width="${7*k}" stroke-linecap="round"/><path d="M${x-30*k} ${y+18*k}h${170*k}M${x+20*k} ${y+34*k}h${90*k}" stroke="${C.l}" stroke-width="${6*k}" stroke-linecap="round"/>`;
+s+=curl(70,150,1.1)+curl(500,120,.85)+curl(330,235,.6);
+for(const [x,y] of [[640,215],[690,190],[735,222],[250,64]])s+=`<path d="M${x-20} ${y}q10-14 20 0q10-14 20 0" fill="none" stroke="${C.b}" stroke-width="5" stroke-linecap="round"/>`;
+// castle hill
+s+=`<path d="M0 420Q200 250 420 330T900 390T1200 330V700H0z" fill="${C.l}"/><g fill="${C.m}"><path d="M150 330v-96h16v14h16v-14h16v14h16v-14h16v96zM330 330v-120h18v16h18v-16h18v16h18v-16h18v120z"/><path d="M220 340v-60h12v10h12v-10h12v10h12v-10h12v10h12v-10h12v10h12v-10h12v60z"/></g><path d="M374 210v-50l44 14-44 14" fill="${C.y}" stroke="${C.b}" stroke-width="4"/>${[180,374].map(x=>`<path d="M${x-9} 300v-24q9-14 18 0v24z" fill="${C.w}"/>`).join('')}`;
+// houses in rows
+for(let r=0;r<3;r++){let x=-20;while(x<1220){const w=62+rnd()*48,h=78+rnd()*56,y=470+r*72+Math.sin(x*.006+r)*20,f=[C.w,C.p,C.w,C.l,C.w][rnd()*5|0];
+s+=`<rect x="${x|0}" y="${y-h|0}" width="${w|0}" height="${h+90|0}" fill="${f}" stroke="${C.b}" stroke-width="4"/>`;
+s+=rnd()<.62?`<path d="M${x-7|0} ${y-h|0}L${x+w/2|0} ${y-h-30|0}L${x+w+7|0} ${y-h|0}z" fill="${C.m}" stroke="${C.b}" stroke-width="4" stroke-linejoin="round"/>`:`<rect x="${x-5|0}" y="${y-h-10|0}" width="${w+10|0}" height="13" fill="${C.b}"/>`;
+for(let k=0;k<2;k++)for(let j=0;j<2;j++)s+=`<path d="M${x+w*(.2+.42*j)|0} ${y-h+42+k*42|0}v-20q${w*.09} -9 ${w*.18|0} 0v20z" fill="${rnd()<.1?C.y:C.b}"/>`;
+if(rnd()<.3)s+=`<path d="M${x+6|0} ${y-h+52|0}h${w-12|0}" stroke="${C.m}" stroke-width="5" stroke-dasharray="4 4"/>`;x+=w+1}}
+// river, boat, wall
+s+=`<rect y="660" width="1200" height="240" fill="${C.m}"/>`;for(let i=0;i<5;i++)s+=`<path d="M0 ${682+i*13}${'q20-13 40 0t40 0'.repeat(15)}" fill="none" stroke="${i%2?C.l:C.w}" stroke-width="4" opacity=".75"/>`;
+s+=`<g class="boat" style="transform-origin:1040px 720px"><path d="M950 706q90 46 190-4l-22 46H976z" fill="${C.b}"/><path d="M1040 706V560" stroke="${C.b}" stroke-width="8"/><path d="M1050 566q84 58 70 126h-70z" fill="${C.w}" stroke="${C.b}" stroke-width="5"/><path d="M1030 590q-58 46-54 102h54z" fill="${C.y}" stroke="${C.b}" stroke-width="5"/></g>`;
+// street of calcada stones and the tram
+s+=`<rect y="764" width="1200" height="136" fill="${C.w}"/><path d="M0 764h1200" stroke="${C.b}" stroke-width="8"/>`;for(let i=0;i<13;i++)s+=`<path d="M${i*100-20} 900q0-50 50-50t50-50q0 50 50 50t50 50" fill="none" stroke="${C.l}" stroke-width="15"/>`;
+s+=`<path d="M0 838h1200M0 860h1200" stroke="${C.b}" stroke-width="6"/><path d="M0 470L1200 430" stroke="${C.b}" stroke-width="3"/>
+<g class="tram"><path d="M520 548L586 456" stroke="${C.b}" stroke-width="7"/><path d="M280 548h470l26 34H254z" fill="${C.w}" stroke="${C.b}" stroke-width="7" stroke-linejoin="round"/><rect x="254" y="580" width="522" height="226" rx="16" fill="${C.y}" stroke="${C.b}" stroke-width="8"/><path d="M254 706h522v36H254z" fill="${C.w}" stroke="${C.b}" stroke-width="6"/>
+${[0,1,2,3,4].map(i=>`<rect x="${276+i*97}" y="602" width="82" height="84" rx="9" fill="${C.b}"/><path d="M${286+i*97} 672l34-60h16l-34 60z" fill="${C.m}"/>`).join('')}
+<circle cx="321" cy="654" r="15" fill="${C.w}"/><path d="M298 686q23-34 46 0z" fill="${C.l}"/><circle cx="515" cy="652" r="16" fill="${C.w}"/><path d="M490 686q25-36 50 0z" fill="${C.w}"/><circle cx="612" cy="660" r="13" fill="${C.p}"/><path d="M592 686q20-28 40 0z" fill="${C.l}"/>
+<rect x="466" y="520" width="98" height="46" rx="6" fill="${C.b}"/><text x="515" y="555" text-anchor="middle" font-size="36" font-weight="800" fill="${C.w}" font-family="Segoe UI,sans-serif">${esc(D.badge||'28')}</text><circle cx="284" cy="772" r="14" fill="${C.w}" stroke="${C.b}" stroke-width="5"/><circle cx="746" cy="772" r="14" fill="${C.w}" stroke="${C.b}" stroke-width="5"/>
+<path d="M300 806h430v22H300z" fill="${C.b}"/>${[380,650].map(x=>`<circle cx="${x}" cy="830" r="29" fill="${C.w}" stroke="${C.b}" stroke-width="9"/><circle cx="${x}" cy="830" r="8" fill="${C.b}"/>`).join('')}</g>`;return s}
+const jobs=(D.jobs||[]).slice(0,12),done=jobs.filter(j=>j.done).length;
+const days=D.start?Math.max(0,Math.round((new Date(D.start+'T12:00')-new Date((D.asOf||'')+'T12:00'))/864e5)):null;
+$('t').textContent=D.title||'Your trip';$('w').textContent=D.when||'';$('n').textContent=days??'–';$('u').innerHTML=days===1?'day<br>to go':'days<br>to go';
+$('bar').innerHTML=jobs.length?`<b>${done} of ${jobs.length}</b> jobs done. Each one paints a tile.`:'';$('foot').textContent=D.source||'';
+const cols=jobs.length>9||!jobs.length?4:3,rows=Math.max(1,Math.ceil((jobs.length||12)/cols)),W=1200/cols,H=900/rows;
+const orn=(x,y)=>`<g transform="translate(${x} ${y})" fill="none" stroke="#b9c9ea" stroke-width="4"><path d="M0-52C18-22 22-18 52 0C22 18 18 22 0 52C-18 22-22 18-52 0C-22-18-18-22 0-52z"/><circle r="13"/></g>`;
+let g=`<defs><g id="sc">${scene()}</g><linearGradient id="gl" x2="1" y2="1"><stop stop-color="#fff" stop-opacity=".45"/><stop offset=".28" stop-color="#fff" stop-opacity="0"/></linearGradient>`;
+for(let i=0;i<cols*rows;i++)g+=`<clipPath id="k${i}"><rect x="${(i%cols)*W+3}" y="${(i/cols|0)*H+3}" width="${W-6}" height="${H-6}" rx="7"/></clipPath>`;g+='</defs>';
+for(let i=0;i<cols*rows;i++){const j=jobs[i],x=(i%cols)*W,y=(i/cols|0)*H,on=j?.done||(jobs.length&&!j);
+g+=`<g class="tile ${on?'done':''}" id="j${i}" ${j?`tabindex="0" role="button" aria-label="${esc(j.name)}, ${j.done?'done':'still to do'}"`:''}><rect x="${x}" y="${y}" width="${W}" height="${H}" fill="#cfd8ea"/><g clip-path="url(#k${i})"><g class="blank"><rect x="${x}" y="${y}" width="${W}" height="${H}" fill="#f3efe2"/><use href="#sc" opacity=".13" style="filter:grayscale(1)"/>${[[x,y],[x+W,y],[x,y+H],[x+W,y+H]].map(p=>orn(...p)).join('')}${j?`<foreignObject x="${x+14}" y="${y+30}" width="${W-28}" height="${H-60}"><div xmlns="http://www.w3.org/1999/xhtml" style="height:100%;display:grid;place-items:center;text-align:center;font:400 ${innerWidth<600?50:33}px/1.04 var(--disp);color:#12358f">${esc(j.name)}</div></foreignObject>`:''}</g><g class="paint"><use href="#sc"/><rect x="${x}" y="${y}" width="${W}" height="${H}" fill="url(#gl)"/></g></g><rect class="edge" x="${x+3}" y="${y+3}" width="${W-6}" height="${H-6}" rx="7"/><rect class="pick" x="${x+9}" y="${y+9}" width="${W-18}" height="${H-18}" rx="6"/></g>`}
+$('mural').innerHTML=g;
+function pick(i){const j=jobs[i];document.querySelectorAll('.tile').forEach((e,k)=>e.classList.toggle('sel',k===i));$('card').innerHTML=`<span class="s ${j.done?'':'no'}">${j.done?'Done':esc(j.need||'Still to do')}</span><h2>${esc(j.name)}</h2><p>${esc(j.note)}</p>${j.link?`<a href="${esc(j.link)}">Open ${esc(j.source||'the note')}</a>`:''}`}
+jobs.forEach((_,i)=>{$('j'+i).onclick=()=>pick(i);$('j'+i).onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();pick(i)}}});
+$('go').onclick=()=>{const on=$('mural').classList.toggle('all');$('go').textContent=on?'Back to where we are':'Show it finished'};
+if(jobs.length)pick(Math.max(0,jobs.findIndex(j=>j.need)>=0?jobs.findIndex(j=>j.need):jobs.findIndex(j=>!j.done)));else{$('go').remove();$('card').innerHTML='<h2>Nothing planned yet</h2><p>Write a note with the dates and a list of jobs. Your agent turns each job into a tile.</p>'}
+</script></body></html>

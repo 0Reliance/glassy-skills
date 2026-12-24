@@ -1,0 +1,15 @@
+{"title":"Our week","people":[{"name":"Alex","color":"#2f6fd0","hair":"#4a2c22"},{"name":"Sam","color":"#2a9d6f","hair":"#1f1a26","skin":"#c98a62"},{"name":"Leo","color":"#e9553b","hair":"#2c1b1e","skin":"#d69a72"},{"name":"Ivy","color":"#8a4fc4","hair":"#5b3222","skin":"#d69a72"}],
+"days":[
+{"day":"Mon","date":"30","events":[{"who":"Sam","time":"8:15","what":"School run"},{"who":"Leo","time":"4:00","what":"Swimming"}]},
+{"day":"Tue","date":"1","events":[{"who":["Leo","Ivy"],"time":"3:30","what":"Maya's house"},{"who":"Alex","time":"7:00","what":"Run with Jo"}]},
+{"day":"Wed","date":"2","events":[{"who":"Sam","time":"8:15","what":"School run"},{"who":"Ivy","time":"5:00","what":"Choir"}]},
+{"day":"Thu","date":"3","today":true,"events":[{"who":["Leo","Ivy"],"time":"3:30","what":"Maya's house"},{"who":"Alex","time":"6:00","what":"Call Rui about the tiles"}]},
+{"day":"Fri","date":"4","events":[{"who":"Ivy","what":"Bring a hat for the play"},{"who":["Alex","Sam"],"time":"7:30","what":"Dinner out"}]},
+{"day":"Sat","date":"5","events":[{"who":"Leo","time":"10:00","what":"Match, away"},{"who":"Sam","what":"Fix the back gate"}]},
+{"day":"Sun","date":"6","events":[{"who":["Alex","Sam","Leo","Ivy"],"time":"1:00","what":"Lunch at Maya's"}]}],
+"notes":[
+{"title":"Dinners","color":"yellow","items":[{"what":"Mon: soup","who":"Sam","done":true},{"what":"Tue: at Maya's","done":true},{"what":"Wed: pasta","who":"Alex","done":true},{"what":"Thu: tacos","who":"Leo"},{"what":"Fri: pizza, sitter"}]},
+{"title":"Jobs","color":"blue","items":[{"what":"Feed the fish","who":"Ivy","done":true},{"what":"Bins out","who":"Leo"},{"what":"Return Maya's book","who":"Alex"},{"what":"Gate hinge","who":"Sam"}]},
+{"kind":"art","art":"trip","title":"Lisbon, by Ivy"},
+{"kind":"ask","title":"Which camp for Leo?","text":"Answer by Sunday lunch.","options":["Pinecrest, by the lake","Riverbend, near home"],"source":"Camp for Leo","link":"/#/notes/EXAMPLE"}],
+"source":"Written by Hermes on 3 December, from the family calendar and four notes. This family is made up."}

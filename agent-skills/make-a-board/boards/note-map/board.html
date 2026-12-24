@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A map of my notes</title>
+<style>
+:root{--ink:#3a2a1c;--disp:"Hoefler Text","Palatino Linotype",Palatino,Georgia,serif}
+*{box-sizing:border-box}html,body{margin:0;height:100%}
+body{font:18px/1.4 var(--disp);color:var(--ink);background:#7fb0ad}
+#map{position:relative;width:100%;min-height:100vh;overflow:hidden}
+#c,#o{position:absolute;inset:0;width:100%;height:100%}
+#dark{position:absolute;inset:0;background:#0a1a36;opacity:0;transition:opacity 1.1s;pointer-events:none;mix-blend-mode:multiply}
+.night #dark{opacity:.86}
+#o text{font-family:var(--disp)}
+.isle{cursor:pointer;outline:0}.isle .nm{font-size:30px;font-style:italic;paint-order:stroke;stroke:#fbf0d2;stroke-width:7px;stroke-linejoin:round;fill:var(--ink)}
+.isle .ct{font-size:19px;paint-order:stroke;stroke:#fbf0d2;stroke-width:6px;stroke-linejoin:round;fill:var(--ink)}
+.isle .ring{fill:none;stroke:#b3271e;stroke-width:0;stroke-dasharray:12 9}.isle:hover .ring,.isle:focus-visible .ring{stroke-width:3}.isle.sel .ring{stroke-width:5}
+.night .isle,.night .route{opacity:.28;transition:opacity 1s}.isle,.route{transition:opacity 1s}
+.route{fill:none;stroke:#a3281f;stroke-dasharray:3 13;stroke-linecap:round}
+.bottle{cursor:pointer;outline:0}.bottle .b{animation:bob 4s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center}
+@keyframes bob{from{transform:rotate(-9deg) translateY(-3px)}to{transform:rotate(8deg) translateY(4px)}}
+.bottle .glow,.bottle .lab{opacity:0;transition:opacity 1s}.night .bottle .glow,.night .bottle .lab{opacity:1}
+.bottle .lab{font-size:23px;fill:#ffe9a8;text-anchor:middle}
+.bottle:focus-visible circle.hit,.bottle:hover circle.hit{stroke:#ffe9a8;stroke-width:3}
+.panel{position:absolute;z-index:2;background:#fbf0d2;border:2px solid var(--ink);box-shadow:inset 0 0 0 5px #fbf0d2,inset 0 0 0 6px var(--ink),0 14px 34px #0c2b3a66;padding:24px 26px}
+#title{left:clamp(12px,2.6vw,40px);top:clamp(12px,2.6vw,40px);max-width:390px}
+h1{font-weight:400;font-size:clamp(34px,3.2vw,48px);line-height:1;margin:0 0 10px;text-wrap:balance}#title p{margin:0 0 16px}
+button{font:19px var(--disp);background:#a3281f;color:#fff5dc;border:0;padding:12px 18px;cursor:pointer}button:hover{background:#7e1c15}button:focus-visible,a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+#info{right:clamp(12px,2.6vw,40px);bottom:clamp(12px,2.6vw,40px);width:min(390px,calc(100% - 24px))}
+#info h2{font-weight:400;font-style:italic;font-size:31px;line-height:1;margin:0 0 8px}#info p{margin:0 0 10px}#info ul{margin:0 0 10px;padding:0;list-style:none}#info li{padding:5px 0;border-top:1px dotted #8a6d4a}
+a{color:#8d1f17}small{display:block;font-size:14.5px;line-height:1.35;border-top:1px solid var(--ink);padding-top:8px}
+@media(max-width:860px){#map{display:flex;flex-direction:column}.panel{position:relative;inset:auto!important;width:auto!important;max-width:none!important;margin:12px}#sea{position:relative;width:100%;aspect-ratio:1/1.12;order:1}#info{order:2}.isle .nm{font-size:84px;stroke-width:16px}.isle .ct{font-size:58px;stroke-width:14px}.bottle .lab{font-size:62px}}
+@media(min-width:1201px){#sea{position:absolute;inset:0}}
+@media(min-width:861px) and (max-width:1200px){#map{display:grid;grid-template:auto 1fr/310px 1fr}.panel{position:relative;inset:auto!important;width:auto!important;max-width:none!important;margin:12px 0 0 12px;padding:18px 20px;font-size:16px}#info{align-self:start;margin-bottom:12px}#title h1{font-size:33px}#sea{position:relative;grid-area:1/2/3/3}.isle .nm{font-size:52px;stroke-width:11px}.isle .ct{font-size:35px;stroke-width:9px}.bottle .lab{font-size:39px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body><div id="map"><div id="title" class="panel"><h1 id="t"></h1><p id="s"></p><button id="go">Find what I forgot</button></div>
+<div id="sea"><canvas id="c" aria-hidden="true"></canvas><div id="dark"></div><svg id="o" role="group" aria-label="Map. Each island is a topic, sized by its notes."></svg></div><div id="info" class="panel" aria-live="polite"></div></div>
+<script type="application/json" id="data">/*DATA*/</script>
+<script>
+const D=JSON.parse(document.getElementById('data').textContent),$=i=>document.getElementById(i);
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const T=(D.topics||[]).slice(0,7),F=(D.forgotten||[]).slice(0,5),small=innerWidth<=1200,phone=innerWidth<=860;
+// where islands sit, as parts of the map. Big topics take the first places.
+const S=small?[[.3,.3],[.72,.24],[.7,.58],[.26,.66],[.5,.86],[.87,.83],[.1,.88]]:[[.5,.35],[.79,.25],[.345,.72],[.585,.76],[.9,.5],[.125,.62],[.46,.95]];
+const B=small?[[.5,.425],[.5,.08],[.9,.42],[.1,.49],[.7,.74]]:[[.665,.5],[.375,.1],[.17,.875],[.47,.6],[.65,.09]];
+T.sort((a,b)=>b.notes-a.notes);const W=1600,H=small?1792:1000,max=Math.max(1,...T.map(t=>t.notes));
+T.forEach((t,i)=>{t.x=S[i][0]*W;t.y=S[i][1]*H;t.r=(small?118:78)+(small?150:112)*Math.sqrt(t.notes/max)});
+// ---- terrain: soft hills plus noise, coloured by height, with contour lines
+const perm=[...Array(512)].map((_,i)=>{let v=Math.sin((i%256)*127.1+31.7)*43758.5453;return v-Math.floor(v)});
+const vn=(x,y)=>{const X=Math.floor(x),Y=Math.floor(y),f=x-X,g=y-Y,u=f*f*(3-2*f),v=g*g*(3-2*g),h=(a,b)=>perm[((a&255)*57+(b&255)*131)&511];return (h(X,Y)*(1-u)+h(X+1,Y)*u)*(1-v)+(h(X,Y+1)*(1-u)+h(X+1,Y+1)*u)*v};
+const fbm=(x,y)=>vn(x,y)*.52+vn(x*2.1+9,y*2.1+4)*.27+vn(x*4.3+2,y*4.3+7)*.14+vn(x*9+5,y*9+1)*.07;
+const height=(x,y)=>{let h=0;for(const t of T){const dx=(x-t.x)/t.r,dy=(y-t.y)/(t.r*.8),d=dx*dx+dy*dy;if(d<5)h+=Math.exp(-d*1.25)}return h*(.62+.8*fbm(x/88,y/88))+(fbm(x/60+40,y/60)-.5)*.2-.3};
+function paint(){const w=Math.round(W*.75),h=Math.round(H*.75),c=$('c');c.width=w;c.height=h;const g=c.getContext('2d'),im=g.createImageData(w,h),A=new Float32Array((w+1)*(h+1));
+for(let y=0;y<=h;y++)for(let x=0;x<=w;x++)A[y*(w+1)+x]=height(x*W/w,y*H/h);
+const mix=(a,b,t)=>a.map((v,i)=>v+(b[i]-v)*t),stops=[[0,[240,220,160]],[.045,[216,208,130]],[.13,[150,184,104]],[.27,[100,153,86]],[.42,[170,146,92]],[.58,[150,112,82]],[.74,[250,246,236]]];
+for(let y=0;y<h;y++)for(let x=0;x<w;x++){const i=y*(w+1)+x,v=A[i],dx=A[i+1]-v,dy=A[i+w+1]-v;let k;
+if(v<0){const d=Math.min(1,-v/.3);k=mix([176,218,204],[108,164,168],Math.sqrt(d));const wv=(-v*30)%1;if(v>-.115&&wv<.13)k=mix(k,[245,250,236],.6)}
+else{let j=0;while(j<stops.length-2&&v>stops[j+1][0])j++;k=mix(stops[j][1],stops[j+1][1],Math.min(1,(v-stops[j][0])/(stops[j+1][0]-stops[j][0])));const sh=Math.max(-46,Math.min(46,-(dx+dy)*2300));k=k.map(q=>q+sh);const L=.075;if(Math.floor(v/L)!==Math.floor(A[i+1]/L)||Math.floor(v/L)!==Math.floor(A[i+w+1]/L))k=mix(k,[70,48,28],.42)}
+if((v<0)!==(A[i+1]<0)||(v<0)!==(A[i+w+1]<0))k=[62,44,30];
+const n=(perm[(x*7+y*13)&511]-.5)*7,q=(y*w+x)*4;im.data[q]=k[0]+n;im.data[q+1]=k[1]+n;im.data[q+2]=k[2]+n;im.data[q+3]=255}g.putImageData(im,0,0)}
+paint();
+// ---- ink on top: grid, routes, huts, names, bottles, compass, sea monster
+let g='';for(let i=1;i<8;i++)g+=`<path d="M${i*200} 0V${H}M0 ${i*200}H${W}" stroke="#2f6468" stroke-opacity=".18" stroke-width="1.5"/>`;
+const by=n=>T.find(t=>t.name===n);
+for(const [a,b,n] of D.links||[]){const p=by(a),q=by(b);if(!p||!q)continue;const mx=(p.x+q.x)/2+(q.y-p.y)*.2,my=(p.y+q.y)/2-(q.x-p.x)*.2;g+=`<path class="route" d="M${p.x} ${p.y}Q${mx} ${my} ${q.x} ${q.y}" stroke-width="${Math.min(9,3.5+n*.7)}"/>`}
+if(!small)g+=`<g transform="translate(110 800) scale(.8)" fill="none" stroke="#24585e" stroke-width="5" stroke-linecap="round" opacity=".8"><path d="M-60 0q24-60 58-8t56 0 50 2" /><path d="M-60 0q-8-44 18-62 30-10 34 14-14 14-30 10" fill="#5f9c9c"/><circle cx="-26" cy="-50" r="2.5" fill="#24585e"/><path d="M-84 8q20 10 40 0t40 0 40 0 40 0 40 0"/></g>
+<g transform="translate(1500 118) scale(.85)"><circle r="66" fill="#fbf0d2" fill-opacity=".85" stroke="#3a2a1c" stroke-width="3"/>${[0,45,90,135,180,225,270,315].map(a=>`<path transform="rotate(${a})" d="M0 ${a%90?-42:-62}L9 -9 0 0z" fill="#a3281f"/><path transform="rotate(${a})" d="M0 ${a%90?-42:-62}L-9 -9 0 0z" fill="#3a2a1c"/>`).join('')}<text y="-74" text-anchor="middle" font-size="25" fill="#3a2a1c">N</text></g>`;
+T.forEach((t,i)=>{let huts='';const n=phone?0:Math.min(t.notes,22),q=small?1.7:1;let made=0;for(let k=0;k<400&&made<n;k++){const a=k*2.399,r=t.r*.78*Math.sqrt((k+.5)/(n*1.7));const x=t.x+Math.cos(a)*r,y=t.y+Math.sin(a)*r*.72;if(r>t.r||height(x,y)<.05)continue;if(Math.abs(y-t.y)<34*q+8&&Math.abs(x-t.x)<(t.name.length*8+6)*q)continue;made++;huts+=`<path transform="translate(${x|0} ${y|0}) scale(${q})" d="M-8 0v-9l8-8 8 8v9z" fill="${made%4?'#fff3d6':'#e2583f'}" stroke="#3a2a1c" stroke-width="2.2" stroke-linejoin="round"/>`}
+g+=`<g class="isle" id="i${i}" tabindex="0" role="button" aria-label="${esc(t.name)}, ${t.notes} notes"><ellipse class="ring" cx="${t.x}" cy="${t.y}" rx="${t.r*1.16}" ry="${t.r*.95}"/><ellipse cx="${t.x}" cy="${t.y}" rx="${t.r}" ry="${t.r*.8}" fill="#0000"/>${huts}<text class="nm" x="${t.x}" y="${t.y+4}" text-anchor="middle">${esc(t.name)}</text><text class="ct" x="${t.x}" y="${t.y+(phone?64:small?42:28)}" text-anchor="middle">${t.notes} notes</text></g>`});
+F.forEach((f,i)=>{const x=B[i][0]*W,y=B[i][1]*H,s=small?1.7:1.1;g+=`<g class="bottle" id="b${i}" tabindex="0" role="button" aria-label="Forgotten note: ${esc(f.name)}" transform="translate(${x} ${y})"><circle class="glow" r="${120*s}" fill="url(#gl)"/><circle class="hit" r="${36*s}" fill="#0000"/><g transform="scale(${s})"><g class="b"><path d="M-30 6l8-13h30l9 5h11v9H17l-9 6h-30z" fill="#d6f2dc" fill-opacity=".9" stroke="#28483f" stroke-width="3" stroke-linejoin="round"/><path d="M-19 1h20" stroke="#c99a4a" stroke-width="7"/><path d="M28-3h7v10h-7z" fill="#8a5a30"/></g><path d="M-42 17q10-7 21 0t21 0 21 0 21 0" fill="none" stroke="#f2fbf2" stroke-width="3"/></g><text class="lab" x="${(h=>Math.max(h,Math.min(W-h,x))-x)(f.name.length*(phone?15:small?10:6)+20)}" y="${phone?106:small?92:59}">${esc(f.name)}</text></g>`});
+$('o').setAttribute('viewBox',`0 0 ${W} ${H}`);$('o').setAttribute('preserveAspectRatio','none');
+$('o').innerHTML=`<defs><radialGradient id="gl"><stop stop-color="#ffe08a" stop-opacity=".9"/><stop offset=".35" stop-color="#ffc552" stop-opacity=".35"/><stop offset="1" stop-color="#ffc552" stop-opacity="0"/></radialGradient></defs>${g}`;
+$('t').textContent=D.title||'A map of my notes';$('s').textContent=(phone&&D.lineSmall)||D.line||'';
+const src=`<small>${esc(D.source||'')}</small>`,li=(n,l)=>`<li>${l?`<a href="${esc(l)}">${esc(n)}</a>`:esc(n)}</li>`;
+const clear=()=>document.querySelectorAll('.sel').forEach(e=>e.classList.remove('sel'));
+function topic(i){const t=T[i];clear();$('i'+i).classList.add('sel');$('info').innerHTML=`<h2>${esc(t.name)}</h2><p>${esc(t.say)}</p><ul>${(t.top||[]).map(n=>li(n.name||n,n.link)).join('')}</ul>${src}`}
+function lost(i){const f=F[i];clear();$('info').innerHTML=`<h2>${esc(f.name)}</h2><p>${esc(f.say)}</p>${f.link?`<p><a href="${esc(f.link)}">Open the note</a></p>`:''}${src}`}
+const act=(id,fn)=>{const e=$(id);e.onclick=fn;e.onkeydown=k=>{if(k.key==='Enter'||k.key===' '){k.preventDefault();fn()}}};
+T.forEach((_,i)=>act('i'+i,()=>topic(i)));F.forEach((_,i)=>act('b'+i,()=>{if(!$('map').classList.contains('night'))flip();lost(i)}));
+function flip(){const n=$('map').classList.toggle('night');$('go').textContent=n?'Back to daylight':'Find what I forgot';return n}
+$('go').onclick=()=>{if(flip()){clear();$('info').innerHTML=`<h2>${F.length} notes adrift</h2><p>${esc(D.lostLine||'Nothing links to these.')}</p><ul>${F.map(f=>li(f.name,f.link)).join('')}</ul>${src}`}else topic(0)};
+if(T.length)topic(0);else{$('go').remove();$('info').innerHTML='<h2>Open sea</h2><p>No topics yet. Write a few notes, then ask your agent to draw this map again.</p>'}
+if(!F.length&&T.length)$('go').remove();
+</script></body></html>

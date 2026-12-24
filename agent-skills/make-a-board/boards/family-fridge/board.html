@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Family week</title>
+<style>
+:root{--ink:#2d2a3a;--hand:"Segoe Print","Bradley Hand","Chalkboard SE","Comic Sans MS",cursive;--txt:"Segoe UI",system-ui,sans-serif}
+*{box-sizing:border-box}html,body{margin:0;min-height:100%}
+body{font:17px/1.35 var(--txt);color:var(--ink);background:#f0a48c}
+.fridge{position:relative;min-height:100vh;margin:0 auto;max-width:1560px;background:linear-gradient(97deg,#0000 78%,#ffffff40 84%,#0000 90%),linear-gradient(90deg,#7fcab6,#a6e0cf 12%,#9bdac8 70%,#6fbba7);box-shadow:inset 0 0 0 5px #5ba592,inset 0 0 60px #2f806d55,0 0 90px #7a33224d;padding:26px clamp(18px,4vw,64px) 60px clamp(18px,6.5vw,104px)}
+.fridge:before{content:"";position:absolute;left:clamp(5px,1.7vw,30px);top:24vh;width:clamp(8px,1.7vw,27px);height:44vh;border-radius:20px;background:linear-gradient(90deg,#fff,#c9d6d6 45%,#7f9797);box-shadow:5px 9px 14px #1c5a4b80}
+header{display:flex;flex-wrap:wrap;gap:14px 34px;align-items:center;justify-content:space-between}
+h1{margin:0;display:flex;flex-wrap:wrap;gap:0 14px;font-size:0}
+h1 span{display:inline-flex}h1 i{font:900 clamp(38px,4.6vw,68px)/1 var(--txt);font-style:normal;color:var(--c);transform:rotate(var(--r)) translateY(var(--y));text-shadow:0 1px 0 #fff8,2px 4px 0 #0002,4px 8px 8px #1c5a4b66}
+.who{display:flex;gap:10px;flex-wrap:wrap}
+.who button{font:800 17px var(--txt);border:0;background:none;color:var(--ink);cursor:pointer;display:grid;justify-items:center;gap:3px;padding:4px}
+.who svg{width:62px;height:62px;border-radius:50%;box-shadow:0 5px 9px #1c5a4b66;transition:.2s;border:4px solid #fff}
+.who button:hover svg{transform:translateY(-3px) rotate(-4deg)}.who [aria-pressed=true] svg{border-color:var(--ink);transform:scale(1.1)}
+:focus-visible{outline:4px solid var(--ink);outline-offset:3px;border-radius:12px}
+.paper{position:relative;background:#fffdf5;box-shadow:0 1px 1px #0002,0 12px 18px #1c5a4b4d}
+.week{margin:24px 0 32px;transform:rotate(-.5deg);border-radius:3px;padding:14px 16px 20px;background:#fffdf5 linear-gradient(#e9553b,#e9553b) 0 0/100% 17px no-repeat;padding-top:32px}
+.days{display:grid;grid-template-columns:repeat(7,1fr);gap:0}
+.day{padding:4px 10px 6px;border-left:2px dashed #e6dcc5;min-height:max(236px,26vh)}.day:first-child{border:0}
+.day h2{font:800 17px var(--txt);margin:0;display:flex;justify-content:space-between;align-items:baseline}.day h2 b{font:700 34px/1 var(--hand)}
+.day.now{background:#fff0a8;border-radius:12px;border-color:transparent}
+.ev{font:700 21px/1.05 var(--hand);margin:9px 0 0;padding:6px 8px 7px;border-radius:6px 10px 7px 11px;background:color-mix(in srgb,var(--k) 27%,#fff);border-left:6px solid var(--k);transition:.3s}
+.ev small{font:700 14px var(--txt);display:block;opacity:.75}
+.stuff{display:grid;grid-template-columns:1.05fr 1fr 1fr 1.1fr;gap:30px;align-items:start}
+.note{padding:28px 20px 20px;transition:.3s;transform:rotate(var(--r,0deg));cursor:grab;touch-action:pan-y;user-select:none}
+.note:active{cursor:grabbing}.note h2{font:700 31px/1 var(--hand);margin:0 0 10px}
+.mag{position:absolute;top:-15px;left:50%;margin-left:-19px;width:38px;height:38px;border-radius:50%;background:radial-gradient(circle at 34% 28%,#fff 0 9%,var(--c) 32%,color-mix(in srgb,var(--c) 70%,#000));box-shadow:0 5px 6px #0005}
+.note ul{list-style:none;margin:0;padding:0}.note li{font:700 23px/1.1 var(--hand);padding:6px 0 6px 31px;position:relative;transition:.3s}
+.note li:before{content:"";position:absolute;left:0;top:8px;width:19px;height:19px;border:3px solid var(--k,#999);border-radius:6px}
+.note li.done{opacity:.55;text-decoration:line-through}.note li.done:before{background:var(--k)}
+.note li small{font:700 14px var(--txt);opacity:.7}
+.yellow{background:#ffe469}.blue{background:#cfe6ff}.pink{background:#ffd3dc}
+.ask{background:#fff;border:7px solid #e9553b}.ask p{font:700 25px/1.1 var(--hand);margin:0 0 12px}.ask div{display:grid;gap:9px}
+.ask button{border:0;text-align:left;cursor:pointer}.ask button:hover{outline:3px solid var(--ink)}.ask button.yes{background:#2a9d6f;color:#fff}.ask a,.ask .o{font:800 17px var(--txt);background:#fff0a8;border-radius:10px;padding:10px 12px;color:var(--ink)}
+.art{padding:14px 14px 10px}.art svg{width:100%;display:block}.art p{font:700 22px var(--hand);margin:8px 0 0;text-align:center}
+.dim{opacity:.16!important;filter:saturate(.2)}
+footer{margin-top:26px;font-size:14px;font-weight:600;color:#174f41}
+@media(max-width:1200px) and (min-width:901px){.fridge{padding-top:14px}h1 i{font-size:42px}.who svg{width:46px;height:46px}.week{margin:12px 0 24px;padding:26px 8px 10px}.day{min-height:200px;padding:2px 6px}.day h2 b{font-size:27px}.ev{font-size:18px;margin-top:6px}.stuff{gap:16px}.note{padding:22px 13px 12px}.note h2{font-size:24px}.note li{font-size:18px;padding-left:26px}.note li:before{width:15px;height:15px;top:7px}.ask p{font-size:19px}.ask a,.ask .o{font-size:14px;padding:7px 9px}footer{margin-top:14px}}
+@media(max-width:900px){.stuff{grid-template-columns:1fr 1fr}.days{grid-template-columns:1fr}.day{min-height:0;border-left:0;border-top:2px dashed #e6dcc5;padding:10px}}
+@media(max-width:560px){.stuff{grid-template-columns:1fr}.fridge{padding-left:30px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body><div class="fridge"><header><h1 id="t"></h1><div class="who" id="who" role="group" aria-label="Show one person's week"></div></header>
+<section class="paper week"><div class="days" id="days"></div></section><section class="stuff" id="stuff"></section><footer id="foot"></footer></div>
+<script type="application/json" id="data">/*DATA*/</script>
+<script>
+const D=JSON.parse(document.getElementById('data').textContent),$=i=>document.getElementById(i);
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const P=D.people||[],col=n=>(P.find(p=>p.name===n)||{}).color||'#8a8a9a',mags=['#e9553b','#2f6fd0','#f5b51f','#8a4fc4','#2a9d6f','#ef7bA6'];
+let n=0;$('t').setAttribute('aria-label',D.title||'Our week');$('t').innerHTML=(D.title||'Our week').split(' ').map(w=>`<span aria-hidden="true">${[...w].map(c=>`<i style="--c:${mags[n++%6]};--r:${[-7,4,-3,8,-5,3,6][n%7]}deg;--y:${[0,3,-2,4,1][n%5]}px">${esc(c)}</i>`).join('')}</span>`).join('');
+const face=(p,i)=>`<svg viewBox="0 0 80 80" aria-hidden="true"><rect width="80" height="80" fill="${p.color}"/><path d="M10 84q2-24 30-24t30 24z" fill="#fff" opacity=".85"/><rect x="33" y="50" width="14" height="16" fill="${p.skin||'#e3a47c'}"/><circle cx="40" cy="38" r="20" fill="${p.skin||'#e3a47c'}"/>${[`<path d="M19 38q-3-25 21-25t21 25q-6-13-15-14-14 5-27 14z" fill="${p.hair||'#3a2430'}"/>`,`<path d="M18 56q-6-44 22-44t22 44q-7 2-8-6 2-16-6-24-14 6-22 8-1 14-1 18-2 6-7 4z" fill="${p.hair||'#3a2430'}"/>`,`<path d="M20 34q-6-14 6-16 2-9 14-6 14-5 17 6 10 4 4 17-8-10-20-11-13 1-21 10z" fill="${p.hair||'#3a2430'}"/>`,`<circle cx="18" cy="26" r="10" fill="${p.hair||'#3a2430'}"/><circle cx="62" cy="26" r="10" fill="${p.hair||'#3a2430'}"/><path d="M20 36q-1-22 20-22t20 22q-10-12-20-12t-20 12z" fill="${p.hair||'#3a2430'}"/>`][i%4]}<circle cx="33" cy="40" r="2.6" fill="#2d2a3a"/><circle cx="47" cy="40" r="2.6" fill="#2d2a3a"/><path d="M33 47q7 7 14 0" fill="none" stroke="#2d2a3a" stroke-width="2.6" stroke-linecap="round"/></svg>`;
+$('who').innerHTML=P.map((p,i)=>`<button aria-pressed="false" data-n="${esc(p.name)}">${face(p,i)}${esc(p.name)}</button>`).join('');
+const names=w=>{w=[].concat(w||[]);return P.length>2&&w.length===P.length?'Everyone':w.join(' and ')};
+const own=x=>`data-w="${esc([].concat(x.who||[]).join('|'))}" style="--k:${col([].concat(x.who||[])[0])}"`;
+$('days').innerHTML=(D.days||[]).map(d=>`<div class="day ${d.today?'now':''}"><h2>${esc(d.day)}<b>${esc(d.date)}</b></h2>${(d.events||[]).map(e=>`<div class="ev" ${own(e)}><small>${esc(names(e.who))}${e.time?', '+esc(e.time):''}</small>${esc(e.what)}</div>`).join('')}</div>`).join('')||'<p style="font:700 28px var(--hand);padding:20px">Nothing on the calendar yet. Ask your agent to read the family calendar and fill in the week.</p>';
+// kids' drawings, in crayon
+const art={trip:`<svg viewBox="0 0 300 210"><rect width="300" height="210" fill="#fff"/><g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="7"><path d="M10 180q30-9 60 0t60 0 60 0 60 0 40-2" stroke="#2f6fd0"/><path d="M14 196q40-9 80 0t80 0 110 0" stroke="#5b9be8"/><circle cx="252" cy="44" r="22" stroke="#f5b51f"/><path d="M252 8v-4M288 44h6M280 18l6-6M224 18l-6-6M280 70l6 6M216 44h-8" stroke="#f5b51f"/><path d="M50 150V84h150v66z" stroke="#f0a11b"/><path d="M54 100l140-10M54 116l142-12M54 132l142-12M54 144l142-10" stroke="#f9cc57" stroke-width="6"/><path d="M66 96h26v24H66zM108 96h26v24h-26zM150 96h28v24h-28z" stroke="#2d2a3a" stroke-width="5"/><circle cx="84" cy="156" r="12" stroke="#2d2a3a"/><circle cx="166" cy="156" r="12" stroke="#2d2a3a"/><path d="M124 84l28-48" stroke="#2d2a3a" stroke-width="5"/><path d="M4 40l290-12" stroke="#2d2a3a" stroke-width="3"/><circle cx="79" cy="106" r="4" stroke="#e9553b"/><circle cx="121" cy="106" r="4" stroke="#2a9d6f"/><circle cx="164" cy="106" r="4" stroke="#8a4fc4"/></g></svg>`};
+$('stuff').innerHTML=(D.notes||[]).map((x,i)=>{const m=`<span class="mag" style="--c:${mags[(i*2+1)%6]}"></span>`,r=[-2.2,1.6,-1.2,2.3][i%4];
+if(x.kind==='art')return `<article class="paper note art" style="--r:${r}deg" ${''}>${m}${art[x.art]||''}<p>${esc(x.title)}</p></article>`;
+if(x.kind==='ask')return `<article class="paper note ask" style="--r:${r}deg">${m}<h2>${esc(x.title)}</h2><p>${esc(x.text)}</p><div>${(x.options||[]).map(o=>x.reviewId?`<button class="o" data-r="${esc(x.reviewId)}" data-c="${esc(o)}">${esc(o)}</button>`:`<span class="o">${esc(o)}</span>`).join('')}${x.link?`<a href="${esc(x.link)}" style="background:none;padding:2px">Open ${esc(x.source||'the note')}</a>`:''}</div></article>`;
+return `<article class="paper note ${x.color||''}" style="--r:${r}deg">${m}<h2>${esc(x.title)}</h2><ul>${(x.items||[]).map(t=>`<li class="${t.done?'done':''}" ${own(t)}>${esc(t.what)}${t.who?` <small>${esc([].concat(t.who).join(', '))}</small>`:''}</li>`).join('')}</ul></article>`}).join('');
+let cur='';$('who').onclick=e=>{const b=e.target.closest('button');if(!b)return;cur=cur===b.dataset.n?'':b.dataset.n;[...$('who').children].forEach(x=>x.setAttribute('aria-pressed',x.dataset.n===cur));document.querySelectorAll('[data-w]').forEach(x=>x.classList.toggle('dim',!!cur&&x.dataset.w!==''&&!x.dataset.w.split('|').includes(cur)))};
+// papers can be pushed around, like on a real fridge (nothing is saved)
+document.querySelectorAll('.note').forEach(el=>{let sx,sy,x=0,y=0,on=false;el.onpointerdown=e=>{if(e.pointerType==='touch'||e.target.closest('a,button'))return;on=true;sx=e.clientX-x;sy=e.clientY-y;el.setPointerCapture(e.pointerId);el.style.transition='none';el.style.zIndex=5};el.onpointermove=e=>{if(on){x=e.clientX-sx;y=e.clientY-sy;el.style.translate=`${x}px ${y}px`}};el.onpointerup=()=>{on=false;el.style.zIndex=''}});
+// a real answer: Glassy records it as the person who pressed (needs a question linked to this board)
+document.querySelectorAll('[data-r]').forEach(b=>b.onclick=()=>{const say=(t,ok)=>{const p=b.closest('.ask').querySelector('p');p.textContent=t;if(ok){b.classList.add('yes');b.parentNode.querySelectorAll('button').forEach(x=>x.disabled=true)}},id='a'+Date.now();
+const done=e=>{const d=e.data;if(e.source!==parent||d?.type!=='glassy-canvas-action-result'||d.requestId!==id)return;removeEventListener('message',done);clearTimeout(t);say(d.ok?'Answered. Thank you.':d.error||'That did not go through.',d.ok)},t=setTimeout(()=>{removeEventListener('message',done);say('No reply. Answer it under Decisions on Today.')},8000);
+addEventListener('message',done);parent.postMessage({type:'glassy-canvas-action',requestId:id,action:'answer',reviewId:b.dataset.r,choice:b.dataset.c},'*')});
+$('foot').textContent=D.source||'';
+</script></body></html>

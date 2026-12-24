@@ -1,0 +1,10 @@
+{"project":"Kitchen redo, Thursday 3 December","title":"One tile quote is holding up the whole kitchen.","question":"If Rui's quote is late by","deadline":"2027-01-31",
+"jobs":[
+{"name":"Counters chosen","pic":"counter","date":"2026-10-30","done":true,"note":"Quartz, 3 cm, warm grey. Settled on the budget call.","source":"Counter samples","link":"/#/notes/EXAMPLE"},
+{"name":"Rui's second quote","pic":"quote","date":"2026-12-07","note":"Chased twice. His first quote was 2,800 €, with a two-week wait.","source":"Rui the tiler","link":"/#/notes/EXAMPLE"},
+{"name":"Marta opens the wall","pic":"wall","date":"2026-12-14","spare":3,"note":"Marta looks behind the sink before anyone starts.","source":"Kitchen redo","link":"/#/notes/EXAMPLE"},
+{"name":"Dishwasher ordered","pic":"dish","date":"2026-12-18","spare":0,"note":"Before the counters are measured. Getting this wrong cost three weeks last time.","source":"Kitchen redo","link":"/#/notes/EXAMPLE"},
+{"name":"Counters measured","pic":"tiles","date":"2027-01-06","spare":4,"note":"Needs the dishwasher's real size.","source":"Kitchen redo","link":"/#/notes/EXAMPLE"},
+{"name":"Lights in","pic":"light","date":"2027-01-18","spare":2,"note":"Under-cabinet strip. Warm or neutral is still open.","source":"Kitchen redo","link":"/#/notes/EXAMPLE"},
+{"name":"First dinner","pic":"cook","date":"2027-01-27","spare":3,"note":"Everyone at ours for once.","source":"Kitchen redo","link":"/#/notes/EXAMPLE"}],
+"source":"Written by Claude on 3 December, from three of Alex's notes. Spare days are Alex's own guesses. Alex is made up."}

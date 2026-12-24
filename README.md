@@ -59,6 +59,16 @@ adds anything to your calendar, and never stores a password or an account number
 They work the same on the Glassy cloud, a self-hosted Glassy (Glassy Desktop on Windows is one too) and the Zero Reliance Pair.
 [All templates and how they are built →](templates/README.md) · [Templates on Glassy Learn →](https://learn.glassy.fyi/templates) · [Set one up with your agent, step by step →](https://learn.glassy.fyi/lessons/second-brain/08-start-from-a-template)
 
+## Boards worth opening
+
+A board is one page your agent makes from your notes to answer one question. The
+[make-a-board](agent-skills/make-a-board/SKILL.md) skill gives your agent a design guide, six boards to
+start from, and a script that checks a board and updates the same one each time.
+
+![A house at sunrise, cut open to show five rooms, with three marked as needing an answer](assets/boards/morning-house.webp)
+
+*Morning house, with made-up data: each report lights a room. [See all six →](agent-skills/make-a-board/boards/README.md)*
+
 ## Choose by what you need
 
 | What you need now | Start with | What you leave with |
