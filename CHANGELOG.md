@@ -1,5 +1,12 @@
 # Changelog
 
+## PDF and Word files, and safer edits by agents — for Glassy 2.85.0 — 2026-12-24
+
+- **Move in with your notes** has a way in for PDF and Word files.
+- **An agent reads before it replaces.** The agent review day skill, the appointment card, the read-back
+  helper and the template format say to send the `version` the agent read, or to use `append`.
+- **The tool list** (`capabilities.json`) is read from Glassy v2.85.0.
+
 ## Boards worth opening — 2026-12-23
 
 - **A skill for making boards.** [make-a-board](agent-skills/make-a-board/SKILL.md) takes an agent from a

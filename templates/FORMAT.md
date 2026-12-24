@@ -52,6 +52,13 @@ notes for search by meaning until a reindex runs, so templates do not use it as 
 - A [[link]] to a saved page (bookmark) never resolves, and a link written before its target note
   existed stays unresolved until the note holding it is sent again.
 
+## Before an agent replaces a text
+
+`content` replaces the whole note, board or document. The prompt has the agent read the item first and
+send the `version` it got as `base_version`, or use `append` to add to a document. If Glassy says the text
+changed, nothing was saved: read again, then write. The steps are in
+[helpers/artifact-read-back.md](../helpers/artifact-read-back.md).
+
 ## What every template must show
 
 1. **For:** the situation, in one sentence. Not a type of person.

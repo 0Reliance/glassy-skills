@@ -32,7 +32,7 @@ Everything goes in my working space with `place: "shared"`, and never with `is_p
 
 - **The appointment document.** `glassy_create_document` with `title`: "Appointment – <date> – <who I am seeing>", `content_format`: "markdown", `place`: "shared", and `content` following the outline in the card: Why I am going · My questions, most important first · What has changed since last time · What I take now · What I want to leave with · After (empty, with the headings What was said, To do next, Next appointment or test, Still unclear). Fill each section only from what I gave you or from the questions note and the earlier document. Leave a section empty with "(fill in)" rather than inventing content.
 - **The questions note, only if I have none.** `glassy_note_create` with `title`: "Questions for my next appointment", `content_format`: "plaintext", `place`: "shared", and `content`: the questions I give you, one per line.
-- **The After section.** `glassy_update_document` with `id` and the full `content`, keeping everything above "After" exactly as it was.
+- **The After section.** Read the document first with `glassy_read_document`. Then `glassy_update_document` with `id`, the full `content`, and the `version` you read as `base_version`, keeping everything above "After" exactly as it was. If it says the text changed, I was writing too: read it again and add the After section to what is there now.
 - **Nowhere else.** Do not use `glassy_remember`, `glassy_create_digest`, `glassy_notify` with health details, `glassy_share`, or a board. Do not write any health detail into your own space or your memory.
 
 Rules for the content:
@@ -48,7 +48,7 @@ Rules for the content:
 Ask me first and wait for my answer before you do any of these. Ask in chat when I am here; when I am away, use `glassy_request_review` and read the answer with `glassy_get_review` (`id`).
 
 - **Add the appointment to my calendar.** First call `glassy_create_event` without `confirm`: that returns a proposal and writes nothing. Use `title`: "Appointment" plus the place (for example "Appointment – Riverside Clinic"), unless I choose another title; `start_at`, `end_at` if known, `location` if I gave one, and a `description` naming the appointment document by title. Leave medical details, the specialist and the condition out of the event. Show me the proposed date, time and title: in chat, or in the review request's `context` with `question`: "Add this appointment to your calendar?", `choices`: ["Add it", "Not now"], `linked_type`: "document", `linked_id`: the document's id. Only after "Add it", call `glassy_create_event` again with the same values and `confirm: true`.
-- **Remove questions from my questions note** after they are moved into the document. Show me which lines; only after I agree, `glassy_note_update` with `id` and the new `content`.
+- **Remove questions from my questions note** after they are moved into the document. Show me which lines; only after I agree, read the note again, then `glassy_note_update` with `id`, the new `content`, and the `version` you read as `base_version`.
 - **Change anything I wrote**, other than filling in the empty After section.
 - **Share, publish, delete or archive** anything, or write anything about another person.
 

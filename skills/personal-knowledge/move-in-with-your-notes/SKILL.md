@@ -29,7 +29,7 @@ If you are saving new material as it happens, use **capture-without-sorting** in
 
 ## Works with
 
-Cloud or self-host. **No agent and no AI is needed** for the base loop. Four sources are supported and they have different prerequisites, so the route table decides which one you use.
+Cloud or self-host. **No agent and no AI is needed** for the base loop. Five sources are supported and they have different prerequisites, so the route table decides which one you use.
 
 ## Where in Glassy
 
@@ -41,6 +41,7 @@ Settings → Data and search → Import & export · Notes · Keep · Vault Brows
 |---|---|
 | Your notes are in another Glassy | JSON export → import route below |
 | Your notes are loose `.md` files on disk | Markdown route: zip them, then the vault-zip import |
+| You have PDF or Word files (.docx) | Files route: **Documents → Add files** |
 | Your links are in a browser's bookmark export | Keep import route |
 | You use Obsidian and want to keep using it | Obsidian route: Glassy reads the vault, you choose what to copy |
 | You want a full copy of an Obsidian vault in Glassy | Bulk zip export → import route |
@@ -63,6 +64,7 @@ Settings → Data and search → Import & export · Notes · Keep · Vault Brows
    - *Obsidian, selected files:* open the **Vault Browser**, open a file, click **Pull to Glassy**. The file becomes a Glassy note with its frontmatter converted to note properties.
    - *Another Glassy:* use **Import a JSON backup** with the exported JSON file.
    - *Loose markdown files:* zip them and use the vault-zip import above. The help center also lists a Markdown import under Import data — if your build shows that button, use it; if it does not, the zip route and Pull to Glassy are the ones that exist.
+   - *PDF and Word files:* open **Documents** and choose **Add files**, or drop the files or a whole folder on any page. A PDF opens page by page and is not changed; a .docx becomes a document you can edit, and the original is kept. Search finds the words in both. A scanned page is kept, but search knows only the file’s name. Glassy names any file it can’t take and says what to do with it.
    - *Bookmarks:* in Keep, import a Glassy Keep JSON export, a browser's HTML bookmark file, or a plain list of URLs, one per line.
    *Artifact: the notes, in Glassy, with their tags and dates.*
 4. **Read the count, not the green tick.** The vault-zip import tells you how many arrived and how many could not be read; a JSON-backup import tells you how many arrived, and a rejected file stops that whole file rather than arriving half-copied. Files that could not be read are usually the ones that were too large or not text. *Artifact: a number you have actually read, and the list of failures if there were any.*

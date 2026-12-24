@@ -38,6 +38,17 @@ After a pure read, or after a write whose response already contains the exact bo
 7. **Confirm the count.** If the workflow said three items, count three. A partial write leaves two and an error you did not read.
 8. **Record the read-back** in the run record: what you fetched, which fields matched, which warnings came back, and what you could not verify.
 
+
+## Before you replace a text
+
+`content` replaces the whole body of a note or document, and the person may have typed since you read it.
+
+1. Read the item just before you change it. Keep the `version` that comes back.
+2. Send your whole new text with that `version` as `base_version`.
+3. If Glassy says the text changed or that you have not read it, nothing was saved. Read it again and make the change in the words that are there now. Never send the old text a second time.
+4. To add to a document, send `append` instead. It keeps everything already there.
+
+Renaming, tagging or adding a line does not count as reading. A board is a note, so the same steps apply before you rewrite its page.
 ## Output
 
 A read-back record stating, per artifact: identifier, shape and type, lane, whether the stored content matches the promise, whether links resolve, warnings returned, and how it was confirmed findable.

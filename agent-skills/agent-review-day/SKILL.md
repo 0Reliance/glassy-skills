@@ -66,7 +66,9 @@ Read only. Reading never changes anything, so no step in this section needs a qu
 - **The review document**, once per month: `glassy_create_document` with
   `title: "Agent review — <Month YYYY>"`, `content_format: "markdown"`, `tags: ["agent-review"]`,
   `place: "shared"` (the person's working space, because they read and answer it). Update it as
-  answers come in with `glassy_update_document` (`id`, `content`).
+  answers come in with `glassy_update_document`: `append` to add a part at the end; to change what is
+  already there, read it first and send the whole text as `content` with the `version` you read as
+  `base_version`. If it says the text changed, read it again and redo the change.
 - **Carrying out an answered choice**, and nothing before the answer:
   - archive: `glassy_note_update` with `id` and `archived: true`, or `glassy_update_document` with
     `id` and `archived: true`;
