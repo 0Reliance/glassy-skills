@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scoped AI boundary map</title>
+<style>
+  :root {
+    --bg: #0c1320;
+    --panel: #131d2f;
+    --ink: #f1f5f9;
+    --muted: #9fb0c9;
+    --line: #27354d;
+    --cyan: #22d3ee;
+    --cyan-soft: rgba(34, 211, 238, 0.16);
+    --red: #f87171;
+    --red-soft: rgba(248, 113, 113, 0.16);
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.45;
+  }
+  .wrap {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 20px 20px 18px;
+  }
+  header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 14px;
+    margin-bottom: 14px;
+  }
+  .eyebrow {
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--cyan);
+    margin: 0 0 4px;
+  }
+  h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(1.5rem, 3vw, 2.2rem);
+    line-height: 1.12;
+    margin: 0;
+  }
+  .controls {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .seg {
+    display: inline-flex;
+    background: #172338;
+    padding: 4px;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+    flex-wrap: wrap;
+  }
+  .seg button {
+    appearance: none;
+    border: 0;
+    background: transparent;
+    color: var(--muted);
+    font: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    padding: 8px 14px;
+    border-radius: 999px;
+    cursor: pointer;
+  }
+  .seg button[aria-pressed="true"] {
+    background: var(--cyan);
+    color: #082f49;
+  }
+  .seg button:focus-visible, .ghost:focus-visible {
+    outline: 3px solid var(--cyan);
+    outline-offset: 2px;
+  }
+  .ghost {
+    appearance: none;
+    border: 1px solid var(--line);
+    background: var(--panel);
+    color: var(--muted);
+    font: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 8px 12px;
+    border-radius: 10px;
+    cursor: pointer;
+  }
+  .stage {
+    background: var(--panel);
+    border: 2px solid var(--line);
+    border-radius: 18px;
+    padding: 14px 14px 10px;
+  }
+  .stage svg {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+  .row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    margin-top: 14px;
+  }
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 14px 16px;
+  }
+  .card h2 {
+    font-size: 15px;
+    margin: 0 0 8px;
+  }
+  .chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .chip {
+    font-size: 14px;
+    font-weight: 700;
+    padding: 5px 12px;
+    border-radius: 999px;
+  }
+  .chip.allow { background: var(--cyan-soft); color: #67e8f9; border: 1px solid rgba(34, 211, 238, 0.5); }
+  .chip.block { background: var(--red-soft); color: #fca5a5; border: 1px solid rgba(248, 113, 113, 0.5); }
+  .empty-box {
+    text-align: center;
+    padding: 36px 20px;
+    border: 2px dashed var(--line);
+    border-radius: 14px;
+    background: #101929;
+  }
+  .empty-box h2 { margin: 0 0 8px; font-family: Georgia, serif; }
+  .empty-box p { margin: 0; color: var(--muted); }
+  footer {
+    margin-top: 12px;
+    font-size: 14px;
+    color: var(--muted);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  @media (max-width: 820px) {
+    .row { grid-template-columns: 1fr; }
+    .wrap { padding: 14px; }
+    .stage { padding: 10px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    * { transition: none !important; animation: none !important; }
+  }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <header>
+    <div>
+      <p class="eyebrow">6 / 6 · Scoped AI Boundary</p>
+      <h1 id="headline">Agency helper reads only 2 work spaces — 4 personal spaces stay locked out.</h1>
+    </div>
+    <div class="controls">
+      <div class="seg" role="group" aria-label="Select AI helper mode">
+        <button id="btnAgency" type="button" aria-pressed="true">Agency helper</button>
+        <button id="btnFamily" type="button" aria-pressed="false">Family helper</button>
+        <button id="btnOff" type="button" aria-pressed="false">AI off</button>
+      </div>
+      <button id="btnEmpty" type="button" class="ghost" aria-pressed="false">Preview empty</button>
+    </div>
+  </header>
+
+  <section class="stage" aria-label="Six-chamber circuit map showing allowed AI signal lines and tripped breakers">
+    <div id="svgHost"></div>
+  </section>
+
+  <section class="row" id="detailsRow">
+    <div class="card">
+      <h2 id="allowTitle">Open to this helper (2)</h2>
+      <div class="chips" id="allowChips"></div>
+    </div>
+    <div class="card">
+      <h2 id="blockTitle">Blocked at the wall (4)</h2>
+      <div class="chips" id="blockChips"></div>
+    </div>
+  </section>
+
+  <footer>
+    <span>Written from sample note "AI access rules" (2026-12-25) · Fictional agency &amp; family permissions.</span>
+    <span>Flip to “AI off” to confirm every board still works with zero helpers.</span>
+  </footer>
+</main>
+
+<script>
+(function () {
+  var SPACES = [
+    { id: "agency", label: "Agency Core", sub: "Team pulse & briefs", color: "#38bdf8", x: 64, y: 40 },
+    { id: "pod", label: "Client Pods", sub: "Single-sprint files", color: "#a78bfa", x: 64, y: 186 },
+    { id: "home", label: "Household", sub: "Dinner & rides", color: "#34d399", x: 686, y: 40 },
+    { id: "club", label: "Wine & Books", sub: "Club votes & nights", color: "#f43f5e", x: 686, y: 186 },
+    { id: "study", label: "Students", sub: "School & study notes", color: "#fbbf24", x: 375, y: 218 },
+    { id: "vault", label: "Private Vault", sub: "Legal & IDs (never AI)", color: "#f87171", x: 375, y: 14 }
+  ];
+  var MODES = {
+    agency: {
+      headline: "Agency helper reads only 2 work spaces — 4 personal spaces stay locked out.",
+      coreLabel: "AGENCY HELPER",
+      allow: ["agency", "pod"]
+    },
+    family: {
+      headline: "Family helper reads only home and study — work and private vault stay locked out.",
+      coreLabel: "FAMILY HELPER",
+      allow: ["home", "study"]
+    },
+    off: {
+      headline: "AI is off — all 6 spaces work by hand with zero signal lines active.",
+      coreLabel: "AI OFF",
+      allow: []
+    }
+  };
+  var state = { mode: "agency", empty: false };
+
+  var btnAgency = document.getElementById("btnAgency");
+  var btnFamily = document.getElementById("btnFamily");
+  var btnOff = document.getElementById("btnOff");
+  var btnEmpty = document.getElementById("btnEmpty");
+  var headline = document.getElementById("headline");
+  var svgHost = document.getElementById("svgHost");
+  var allowTitle = document.getElementById("allowTitle");
+  var blockTitle = document.getElementById("blockTitle");
+  var allowChips = document.getElementById("allowChips");
+  var blockChips = document.getElementById("blockChips");
+  var detailsRow = document.getElementById("detailsRow");
+
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+
+  function renderSvg(mode) {
+    var hubX = 490;
+    var hubY = 152;
+    var lines = SPACES.map(function (s) {
+      var sx = s.x + 115;
+      var sy = s.y + 42;
+      var open = mode.allow.indexOf(s.id) !== -1;
+      var mx = (hubX + sx) / 2;
+      var my = (hubY + sy) / 2;
+      return (
+        '<g>' +
+          '<line x1="' + hubX + '" y1="' + hubY + '" x2="' + sx + '" y2="' + sy + '" stroke="' + (open ? '#22d3ee' : '#475569') + '" stroke-width="' + (open ? '5' : '3') + '" stroke-dasharray="' + (open ? '0' : '8 7') + '"></line>' +
+          (open
+            ? '<circle cx="' + mx + '" cy="' + my + '" r="10" fill="#083344" stroke="#22d3ee" stroke-width="2.5"></circle><text x="' + mx + '" y="' + (my + 4) + '" text-anchor="middle" font-size="13" font-weight="800" fill="#67e8f9">✓</text>'
+            : '<circle cx="' + mx + '" cy="' + my + '" r="12" fill="#450a0a" stroke="#f87171" stroke-width="2.5"></circle><text x="' + mx + '" y="' + (my + 4) + '" text-anchor="middle" font-size="13" font-weight="800" fill="#fca5a5">×</text>') +
+        '</g>'
+      );
+    }).join("");
+
+    var nodes = SPACES.map(function (s) {
+      var open = mode.allow.indexOf(s.id) !== -1;
+      var border = open ? s.color : "#334155";
+      var bg = open ? "#17253a" : "#0f172a";
+      var tag = open ? "● ALLOWED" : "■ BLOCKED";
+      var tagColor = open ? "#67e8f9" : "#fca5a5";
+      return (
+        '<g opacity="' + (open ? '1' : '0.68') + '">' +
+          '<rect x="' + s.x + '" y="' + s.y + '" width="230" height="84" rx="14" fill="' + bg + '" stroke="' + border + '" stroke-width="' + (open ? '3' : '2') + '"></rect>' +
+          '<text x="' + (s.x + 16) + '" y="' + (s.y + 28) + '" font-size="16" font-weight="800" fill="#f8fafc">' + esc(s.label) + '</text>' +
+          '<text x="' + (s.x + 16) + '" y="' + (s.y + 49) + '" font-size="14" fill="#9fb0c9">' + esc(s.sub) + '</text>' +
+          '<text x="' + (s.x + 16) + '" y="' + (s.y + 70) + '" font-size="13" font-weight="800" fill="' + tagColor + '">' + tag + '</text>' +
+        '</g>'
+      );
+    }).join("");
+
+    var aiActive = mode.allow.length > 0;
+    return (
+      '<svg viewBox="0 0 980 316" role="img" aria-label="Six-chamber circuit map showing which spaces the selected AI helper can read and which stay blocked">' +
+        '<rect x="0" y="0" width="980" height="316" rx="14" fill="#0d1524"></rect>' +
+        lines +
+        nodes +
+        '<g>' +
+          '<rect x="404" y="120" width="172" height="64" rx="32" fill="' + (aiActive ? '#083344' : '#1e293b') + '" stroke="' + (aiActive ? '#22d3ee' : '#64748b') + '" stroke-width="3.5"></rect>' +
+          '<text x="490" y="150" text-anchor="middle" font-size="14" font-weight="800" fill="' + (aiActive ? '#67e8f9' : '#cbd5e1') + '">' + esc(mode.coreLabel) + '</text>' +
+          '<text x="490" y="170" text-anchor="middle" font-size="13" fill="#94a3b8">' + (aiActive ? mode.allow.length + ' open · ' + (6 - mode.allow.length) + ' locked' : '0 open · manual only') + '</text>' +
+        '</g>' +
+      '</svg>'
+    );
+  }
+
+  function render() {
+    var mode = MODES[state.mode];
+    btnAgency.setAttribute("aria-pressed", String(state.mode === "agency"));
+    btnFamily.setAttribute("aria-pressed", String(state.mode === "family"));
+    btnOff.setAttribute("aria-pressed", String(state.mode === "off"));
+    btnEmpty.setAttribute("aria-pressed", String(state.empty));
+    btnEmpty.textContent = state.empty ? "Show sample rules" : "Preview empty";
+
+    if (state.empty) {
+      headline.textContent = "No AI helpers recorded yet — every space is manual only.";
+      svgHost.innerHTML =
+        '<div class="empty-box">' +
+          '<h2>List your boundaries before adding a key</h2>' +
+          '<p>Write down which groups a helper may touch and which folders stay off-limits in your <strong>AI access rules</strong> note.</p>' +
+        '</div>';
+      detailsRow.style.display = "none";
+      return;
+    }
+
+    detailsRow.style.display = "grid";
+    headline.textContent = mode.headline;
+    svgHost.innerHTML = renderSvg(mode);
+
+    var allowed = SPACES.filter(function (s) { return mode.allow.indexOf(s.id) !== -1; });
+    var blocked = SPACES.filter(function (s) { return mode.allow.indexOf(s.id) === -1; });
+    allowTitle.textContent = "Open to this helper (" + allowed.length + ")";
+    blockTitle.textContent = "Blocked at the wall (" + blocked.length + ")";
+
+    allowChips.innerHTML = allowed.length
+      ? allowed.map(function (s) { return '<span class="chip allow">✓ ' + esc(s.label) + '</span>'; }).join("")
+      : '<span style="color:#9fb0c9;font-size:15px;">None — all work happens by hand.</span>';
+    blockChips.innerHTML = blocked.map(function (s) { return '<span class="chip block">× ' + esc(s.label) + '</span>'; }).join("");
+  }
+
+  btnAgency.addEventListener("click", function () { state.mode = "agency"; render(); });
+  btnFamily.addEventListener("click", function () { state.mode = "family"; render(); });
+  btnOff.addEventListener("click", function () { state.mode = "off"; render(); });
+  btnEmpty.addEventListener("click", function () { state.empty = !state.empty; render(); });
+  render();
+})();
+</script>
+</body>
+</html>
