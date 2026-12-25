@@ -99,10 +99,11 @@ What the page must do to work inside Glassy:
 python3 scripts/board.py look out.html
 ```
 
-This takes three pictures with the Chrome or Edge already on the computer: 1440 by 900, 1015 by 710 (the
-window Glassy opens a note in) and 390 wide (a phone). Open each picture. The headline, the whole drawing
-and the thing to press must fit on the first two without scrolling. If you changed a starter, check this
-first. Fix what you see, then look again.
+This takes four pictures with the Chrome or Edge already on the computer, at the room a board really gets:
+1320 by 735 (the full view on a laptop), 2440 by 1140 (the full view on a large monitor), 1015 by 710 (a
+small window) and 390 wide (a phone). Open each picture. The headline, the whole drawing and the thing to
+press must fit on the first three without scrolling, and on the monitor the drawing must use the room, not
+sit small in the middle. If you changed a starter, check this first. Fix what you see, then look again.
 
 If you have a browser you can control, press everything too. The list in [DESIGN.md](DESIGN.md#before-you-show-it) says what to look for.
 
@@ -122,7 +123,9 @@ python3 scripts/board.py publish out.html --title "Morning standup" --id-file st
 It reads `GLASSY_URL` and `GLASSY_KEY` from the environment. Use your own named key, never the person's
 sign-in, and never print it.
 
-Give the person the full-screen address, `/#/canvas/<id>`. It shows the board at its best.
+Give the person the address of the full view, `/#/canvas/<id>`, added to the address they use for Glassy. The
+board fills their window there. On a phone it works too. Show or film a board at this address, never in the
+smaller window that opens over the notes.
 
 Open two of the links on the finished board and check that they reach the right notes.
 

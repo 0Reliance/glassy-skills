@@ -3,7 +3,7 @@
 
   board.py build  BOARD.html DATA.json OUT.html     put the data into the page
   board.py check  OUT.html                          look for what stops a board, or misleads
-  board.py look   OUT.html                          take pictures at three sizes, with Chrome or Edge
+  board.py look   OUT.html                          take pictures at four sizes, with Chrome or Edge
   board.py notes  [--tag TAG] [--out notes.json]    list notes: id, title, tags, author, dates
   board.py publish OUT.html --title T --id-file F   first time: create. After that: update its page, keep title and tags
 
@@ -94,6 +94,11 @@ def browser() -> str | None:
     return next((f for f in found if f), None)
 
 
+# The room a board really gets: the full view in a 1440 and a 2560 pixel wide window, a small
+# window, and a phone.
+LOOKS = (("laptop", 1320, 735), ("monitor", 2440, 1140), ("small-window", 1015, 710), ("phone", 390, 1600))
+
+
 def look(page: Path) -> int:
     exe = browser()
     if not exe:
@@ -101,7 +106,7 @@ def look(page: Path) -> int:
         return 1
     page = page.resolve()
     made = 0
-    for name, w, h in (("full-screen", 1440, 900), ("note-window", 1015, 710), ("phone", 390, 1600)):
+    for name, w, h in LOOKS:
         out = page.with_name(f"{page.stem}-{name}.png")
         out.unlink(missing_ok=True)
         with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as tmp:
@@ -114,9 +119,9 @@ def look(page: Path) -> int:
         if out.is_file():
             made += 1
             print(f"look at {out}  ({w} by {h})")
-    if made < 3:
+    if made < len(LOOKS):
         print("Some pictures were not made. Tell the person which sizes you have not seen.")
-    return 0 if made == 3 else 1
+    return 0 if made == len(LOOKS) else 1
 
 
 class Glassy:

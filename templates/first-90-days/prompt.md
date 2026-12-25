@@ -172,6 +172,8 @@ document). Check that:
 
 Stop when the job I asked for is done and checked, or as soon as something fails or needs my
 choice. Then tell me, in a few short lines:
+- for a board you made or changed: the address of its full view, `/#/canvas/<id>`, where it fills
+  my window;
 - what you made or changed, by title;
 - the day and stage, and this week's focuses;
 - anything waiting for my answer under Decisions on Today, or anything you could not check.

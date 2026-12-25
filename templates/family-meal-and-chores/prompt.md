@@ -27,6 +27,7 @@ dinners and routine jobs stay visible without constant check-in texts.
 4. When refreshing, preserve completed/done states on existing checklist items.
 5. Note that a self-hosted Glassy **Kitchen wall display** renders checklist notes directly with
    touch-friendly checkboxes and an add-item field.
+6. Give me the address of the board's full view, `/#/canvas/<id>`, where it fills my window.
 
 ## What you never do
 

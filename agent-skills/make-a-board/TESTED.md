@@ -30,7 +30,8 @@
 | The question on family-fridge answered from the board, full screen | Recorded: `glassy_get_review` returned `answered` with the choice pressed |
 | The same button in the window that opens from a note | Refused: "A board can't do that." The question stayed open |
 | Page looked at 1440 by 900, 1015 by 710 and 390 wide | No script errors, nothing off the side |
-| `board.py look` with Edge on Windows | Three pictures at the right sizes. Macs and Linux: NOT RUN |
+| `board.py look` with Edge on Windows | Three pictures at the right sizes. Macs: NOT RUN |
+| `board.py look` with Chromium on Linux, now four sizes (25 December 2026) | Four pictures of each starter at 1320 by 735, 2440 by 1140, 1015 by 710 and 390 wide. Three starters were changed to fit the full view and looked at again. The four sizes on Windows: NOT RUN |
 | Every list in the data empty | Each board says what to write first, no script errors |
 
 ## Not run

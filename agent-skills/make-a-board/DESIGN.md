@@ -69,12 +69,13 @@ Every board ends with one line: who wrote it, when, and from what. "Written by C
 
 ## Before you show it
 
-Look at it at 1440 by 900 (full screen), 1015 by 710 (the window Glassy opens a note in) and 390 wide (a
-phone).
+Design for the full view first: that is where a board is seen on a computer. Look at it at 1320 by 735 (a
+laptop), 2440 by 1140 (a large monitor), 1015 by 710 (a small window) and 390 wide (a phone).
 
 - [ ] The first thing you see answers the question.
-- [ ] At the two larger sizes, the headline, the whole drawing and the press fit without scrolling. If they
+- [ ] At the three larger sizes, the headline, the whole drawing and the press fit without scrolling. If they
       don't, shorten the headline and move the extra facts behind the press.
+- [ ] On the large monitor the drawing and the words have grown, and no line of text runs across the drawing.
 - [ ] Nothing overlaps, runs off the edge, or leaves a large empty area.
 - [ ] The smallest text is easy to read on a phone.
 - [ ] Every number in the headline, the summary and the drawing is counted again from the data, including

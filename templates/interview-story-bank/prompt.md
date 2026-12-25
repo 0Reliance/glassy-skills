@@ -154,6 +154,8 @@ each Before this interview note and for the board. Check that:
 
 Stop when the job I asked for is done and checked, or as soon as something fails, is unclear or
 needs my choice. Tell me:
+- for a board you made or changed: the address of its full view, `/#/canvas/<id>`, where it fills
+  my window;
 - what you made or changed, by title, and where to find it;
 - the kinds of question with no story yet, and what kind of win would fill each;
 - every `[ask: ...]` still open;

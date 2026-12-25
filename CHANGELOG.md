@@ -1,5 +1,14 @@
 # Changelog
 
+## Boards made for the full view
+
+- **make-a-board** designs for the full view first, `/#/canvas/<id>`, and hands over that address.
+- **`board.py look`** takes four pictures at the room a board really gets: a laptop, a large monitor, a small
+  window and a phone.
+- **Three starters fit better.** The morning house keeps its greeting clear of the sun on a large monitor, the
+  family week fits a laptop and fills a monitor, and the dominoes are larger on a monitor.
+- **The template format** says the same for every template's board.
+
 ## PDF and Word files, and safer edits by agents — for Glassy 2.85.0 — 2026-12-24
 
 - **Move in with your notes** has a way in for PDF and Word files.

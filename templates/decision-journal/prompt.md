@@ -94,6 +94,8 @@ on the board.
 
 Stop when the job I asked for is done and checked, or as soon as something fails or needs my
 choice. Tell me:
+- for a board you made or changed: the address of its full view, `/#/canvas/<id>`, where it fills
+  my window;
 - what you made or changed, by title, and where to find it;
 - what is due for review now, if anything;
 - anything you could not check, and why;

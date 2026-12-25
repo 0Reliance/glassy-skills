@@ -163,6 +163,8 @@ next pass, so the board is never half updated.
 
 Stop when the job I asked for is done and checked, or as soon as something fails or needs my
 choice. Tell me:
+- for a board you made or changed: the address of its full view, `/#/canvas/<id>`, where it fills
+  my window;
 - what you made or changed, by title, and where to find it;
 - how many ideas have no links yet, and which areas are thin;
 - any link that does not resolve;

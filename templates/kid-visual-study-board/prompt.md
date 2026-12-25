@@ -23,6 +23,7 @@ sprint timer, a 3-thing mission list, visual fraction bars, and click-to-reveal 
    max on the mission card, `3` reveal checks max).
 4. Remind me to add YouTube lessons as **native `type="youtube"` Glassy notes** (because nested
    YouTube iframes are blocked inside Canvas opaque-origin sandboxes).
+5. Give me the address of the board's full view, `/#/canvas/<id>`, where it fills my window.
 
 ## What you never do
 

@@ -26,6 +26,7 @@ vote onto one shared board.
    `place: "shared"`) from [board.html](board.html).
 4. Update the round summary when new answers arrive; call out any ride or schedule conflicts.
 5. Propose calendar reminders or assignments **only after asking first**.
+6. Give me the address of the board's full view, `/#/canvas/<id>`, where it fills my window.
 
 ## What you never do
 

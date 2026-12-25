@@ -37,9 +37,10 @@ h1 span{display:inline-flex}h1 i{font:900 clamp(38px,4.6vw,68px)/1 var(--txt);fo
 .art{padding:14px 14px 10px}.art svg{width:100%;display:block}.art p{font:700 22px var(--hand);margin:8px 0 0;text-align:center}
 .dim{opacity:.16!important;filter:saturate(.2)}
 footer{margin-top:26px;font-size:14px;font-weight:600;color:#174f41}
-@media(max-width:1200px) and (min-width:901px){.fridge{padding-top:14px}h1 i{font-size:42px}.who svg{width:46px;height:46px}.week{margin:12px 0 24px;padding:26px 8px 10px}.day{min-height:200px;padding:2px 6px}.day h2 b{font-size:27px}.ev{font-size:18px;margin-top:6px}.stuff{gap:16px}.note{padding:22px 13px 12px}.note h2{font-size:24px}.note li{font-size:18px;padding-left:26px}.note li:before{width:15px;height:15px;top:7px}.ask p{font-size:19px}.ask a,.ask .o{font-size:14px;padding:7px 9px}footer{margin-top:14px}}
+@media(min-width:901px) and (max-width:1200px),(min-width:901px) and (max-height:800px){.fridge{padding-top:14px}h1 i{font-size:42px}.who svg{width:46px;height:46px}.week{margin:12px 0 24px;padding:26px 8px 10px}.day{min-height:200px;padding:2px 6px}.day h2 b{font-size:27px}.ev{font-size:18px;margin-top:6px}.stuff{gap:16px}.note{padding:22px 13px 12px}.note h2{font-size:24px}.note li{font-size:18px;padding-left:26px}.note li:before{width:15px;height:15px;top:7px}.ask p{font-size:19px}.ask a,.ask .o{font-size:14px;padding:7px 9px}footer{margin-top:14px}}
 @media(max-width:900px){.stuff{grid-template-columns:1fr 1fr}.days{grid-template-columns:1fr}.day{min-height:0;border-left:0;border-top:2px dashed #e6dcc5;padding:10px}}
 @media(max-width:560px){.stuff{grid-template-columns:1fr}.fridge{padding-left:30px}}
+@media(min-width:2000px) and (min-height:1000px){.fridge{zoom:1.25;min-height:79vh;max-width:none}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style></head><body><div class="fridge"><header><h1 id="t"></h1><div class="who" id="who" role="group" aria-label="Show one person's week"></div></header>
 <section class="paper week"><div class="days" id="days"></div></section><section class="stuff" id="stuff"></section><footer id="foot"></footer></div>

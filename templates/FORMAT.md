@@ -37,6 +37,9 @@ notes for search by meaning until a reindex runs, so templates do not use it as 
 - No absolute URLs to outside sites: a URL not on the canvas allowlist stops the whole board rendering.
 - A link into the person's Glassy (`/#/notes/<id>`, `/#/documents/<id>`) opens in place.
 - A picture stored in Glassy uses `/widget/image/<path>` (self-host: `glassy_upload_image` returns it as `canvasUrl`).
+- It is made for the full view, `/#/canvas/<id>`, where a board fills the person's window: about 1320 pixels
+  wide on a laptop and 2440 on a large monitor. Columns follow the width, and a phone gets one column.
+- The agent hands over that address when the board is ready.
 - The board reads well with no data yet and says what to add first.
 - A board reads back with `contentFormat: "plaintext"`, even though the whole HTML page was sent
   and stored (seen on the studio, Glassy 2.67.4). That is not a failed write: compare the content
@@ -91,7 +94,7 @@ its `prompt.md` must follow them:
   agent reads and quotes only what belongs to the person it works for.
 - **Any computer or phone.** No step depends on an operating system: no file paths, shell
   commands or keyboard shortcuts in person-facing text. Boards fit a phone screen
-  (`<meta name="viewport">` and a narrow-screen layout).
+  (`<meta name="viewport">` and a narrow-screen layout) and use the room on a large monitor.
 - **Any agent that connects to Glassy.** No step depends on one AI company. How each app
   connects: https://docs.glassy.fyi/02-core-features/integrations/mcp-server/ . The template works
   with no agent at all.

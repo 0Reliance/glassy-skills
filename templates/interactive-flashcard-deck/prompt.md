@@ -26,6 +26,7 @@ Turn one unit of my own notes into an **Active-recall deck** note and an interac
    facts.
 5. Remind me honestly that this board uses **chosen review loops**, not an automated
    spaced-repetition algorithm.
+6. Give me the address of the board's full view, `/#/canvas/<id>`, where it fills my window.
 
 ## What you never do
 

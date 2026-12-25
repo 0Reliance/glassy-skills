@@ -141,6 +141,8 @@ calendar event, read the schedule back with `glassy_get_schedule` for that day.
 
 Stop when the job I asked for is done and checked, or as soon as something fails or needs my
 choice. Tell me:
+- for a board you made or changed: the address of its full view, `/#/canvas/<id>`, where it fills
+  my window;
 - what you made or changed, by title;
 - what renews or ends in the next 14 days, and what in the next 60;
 - which dates have passed and need a next date from me;

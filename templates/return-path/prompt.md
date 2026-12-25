@@ -151,6 +151,8 @@ that it says `place: "shared"`. After each write, read it back: `glassy_read_doc
 
 Stop when the page and board are written and checked and I have chosen (or said "not yet"), or as
 soon as something fails or needs my choice. Then tell me, in three short lines at most:
+- for a board you made or changed: the address of its full view, `/#/canvas/<id>`, where it fills
+  my window;
 - my first thing, or that it is not chosen yet and that is fine;
 - where the page and the board are;
 - anything waiting for my answer under Decisions on Today, or anything you could not check.

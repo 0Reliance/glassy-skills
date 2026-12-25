@@ -27,6 +27,7 @@ all current classes, grade-weight bars, a 4-week Crunch Radar highlighting colli
    `radar`, and `kanban`.
 4. Flag any date or grade weight you were unsure about instead of inventing it.
 5. Confirm zero `CANVAS_NOT_HTML` or `CANVAS_ORIGIN_BLOCKED` warnings.
+6. Give me the address of the board's full view, `/#/canvas/<id>`, where it fills my window.
 
 ## What you never do
 

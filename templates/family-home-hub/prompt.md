@@ -28,6 +28,7 @@ dinner, open shared jobs, the next check-in, and this week's shared schedule.
 4. Confirm there are zero `CANVAS_NOT_HTML` or `CANVAS_ORIGIN_BLOCKED` warnings in the response.
 5. On a self-hosted Glassy with People enabled, remind me to share the note and board only with the
    household group (and keep bills/renewals in a separate restricted group).
+6. Give me the address of the board's full view, `/#/canvas/<id>`, where it fills my window.
 
 ## What you never do
 

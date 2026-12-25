@@ -126,6 +126,8 @@ out anything you cannot point to.
 
 Stop when the job I asked for is done and checked, or as soon as something fails or needs my
 choice. Tell me:
+- for a board you made or changed: the address of its full view, `/#/canvas/<id>`, where it fills
+  my window;
 - what you made or changed, by title, and where to find it;
 - how many wins still have no proof, and which;
 - for a stories document, the gaps I need to fill before I use it;

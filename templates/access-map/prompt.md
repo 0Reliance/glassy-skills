@@ -127,6 +127,8 @@ warning, and that the number of accounts on the board matches the number of acco
 
 Stop when the job I asked for is done and checked, or as soon as something fails or needs my
 choice. Tell me:
+- for a board you made or changed: the address of its full view, `/#/canvas/<id>`, where it fills
+  my window;
 - what you made or changed, by title;
 - what the board shows under "Could lock you out", in my words, and for each key what would have no
   other way back if I lost it;
