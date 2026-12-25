@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book and supper club night</title>
+<style>
+  :root {
+    --bg: #fdf5f6;
+    --paper: #ffffff;
+    --ink: #2b141b;
+    --muted: #6e4550;
+    --line: #f0d3d9;
+    --rose: #e11d48;
+    --rose-deep: #9f1239;
+    --rose-soft: #ffe4e6;
+    --walnut: #5c3a28;
+    --cream: #fffaf0;
+    --sage: #0f766e;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.45;
+  }
+  .wrap {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 20px 20px 18px;
+  }
+  header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 14px;
+    margin-bottom: 14px;
+  }
+  .eyebrow {
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--rose);
+    margin: 0 0 4px;
+  }
+  h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(1.5rem, 3vw, 2.2rem);
+    line-height: 1.12;
+    margin: 0;
+  }
+  .controls {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .seg {
+    display: inline-flex;
+    background: #fae4e8;
+    padding: 4px;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+  }
+  .seg button {
+    appearance: none;
+    border: 0;
+    background: transparent;
+    color: var(--muted);
+    font: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    padding: 8px 15px;
+    border-radius: 999px;
+    cursor: pointer;
+  }
+  .seg button[aria-pressed="true"] {
+    background: var(--rose-deep);
+    color: #ffffff;
+  }
+  .seg button:focus-visible, .ghost:focus-visible, .vote-btn:focus-visible {
+    outline: 3px solid var(--rose);
+    outline-offset: 2px;
+  }
+  .ghost {
+    appearance: none;
+    border: 1px solid var(--line);
+    background: var(--paper);
+    color: var(--muted);
+    font: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 8px 12px;
+    border-radius: 10px;
+    cursor: pointer;
+  }
+  .stage {
+    background: var(--paper);
+    border: 2px solid #ecc6ce;
+    border-radius: 18px;
+    padding: 16px 16px 12px;
+    box-shadow: 0 10px 28px rgba(159, 18, 57, 0.06);
+  }
+  .stage svg {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+  .row {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 14px;
+    margin-top: 14px;
+  }
+  .panel {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 14px 16px;
+  }
+  .panel h2 {
+    font-size: 15px;
+    margin: 0 0 8px;
+  }
+  .vote-row {
+    display: grid;
+    gap: 8px;
+  }
+  .vote-btn {
+    appearance: none;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    text-align: left;
+    padding: 10px 12px;
+    border-radius: 12px;
+    background: #fff9fa;
+    border: 2px solid var(--line);
+    color: var(--ink);
+    font: inherit;
+    font-size: 15px;
+    cursor: pointer;
+    transition: border-color 180ms ease, background 180ms ease;
+  }
+  .vote-btn[aria-pressed="true"] {
+    border-color: var(--rose);
+    background: var(--rose-soft);
+  }
+  .vote-count {
+    font-weight: 800;
+    color: var(--rose-deep);
+    white-space: nowrap;
+  }
+  .dishes {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 7px;
+  }
+  .dishes li {
+    background: var(--cream);
+    border: 1px solid #f2e2c4;
+    border-radius: 10px;
+    padding: 7px 10px;
+    font-size: 14px;
+  }
+  .empty-box {
+    text-align: center;
+    padding: 36px 20px;
+    border: 2px dashed var(--line);
+    border-radius: 14px;
+    background: #fff9fa;
+  }
+  .empty-box h2 { margin: 0 0 8px; font-family: Georgia, serif; }
+  .empty-box p { margin: 0; color: var(--muted); }
+  footer {
+    margin-top: 12px;
+    font-size: 14px;
+    color: var(--muted);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  @media (max-width: 820px) {
+    .row { grid-template-columns: 1fr; }
+    .dishes { grid-template-columns: 1fr; }
+    .wrap { padding: 14px; }
+    .stage { padding: 10px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    * { transition: none !important; animation: none !important; }
+  }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <header>
+    <div>
+      <p class="eyebrow">4 / 6 · Wine &amp; Books Club · Sat Jan 9 · 7:00 PM</p>
+      <h1 id="headline">Hannah hosts on Saturday — 7 neighbors confirmed and “Salt on the Cedar” leads next vote.</h1>
+    </div>
+    <div class="controls">
+      <div class="seg" role="group" aria-label="Club view">
+        <button id="btnNight" type="button" aria-pressed="true">This month’s night</button>
+        <button id="btnVote" type="button" aria-pressed="false">Next month’s vote</button>
+      </div>
+      <button id="btnEmpty" type="button" class="ghost" aria-pressed="false">Preview empty</button>
+    </div>
+  </header>
+
+  <section class="stage" aria-label="Bookshelf voting wall and round supper table">
+    <div id="svgHost"></div>
+  </section>
+
+  <section class="row" id="detailsRow">
+    <div class="panel">
+      <h2>Press a book spine to cast or undo your vote</h2>
+      <div class="vote-row" id="voteButtons"></div>
+    </div>
+    <div class="panel">
+      <h2>Table plan (8 listed · 7 confirmed)</h2>
+      <ul class="dishes" id="dishList"></ul>
+    </div>
+  </section>
+
+  <footer>
+    <span>Written from sample note "Club night notes" (2026-12-25) · Fictional 12-person neighborhood club.</span>
+    <span>Click any shortlist button below to watch the bookshelf tally shift.</span>
+  </footer>
+</main>
+
+<script>
+(function () {
+  var BOOKS = [
+    { id: "cedar", title: "Salt on the Cedar", short: "Salt / Cedar", author: "M. Hale", pages: 288, base: 4, color: "#be123c" },
+    { id: "pier", title: "Letters from Pier 4", short: "Pier 4", author: "K. Sato", pages: 342, base: 3, color: "#0f766e" },
+    { id: "bakery", title: "The Winter Bakery", short: "Winter Bakery", author: "R. Alvarez", pages: 256, base: 2, color: "#b45309" }
+  ];
+  var DISHES = [
+    { who: "Hannah (host)", item: "Rosemary focaccia", ok: true },
+    { who: "Claire", item: "Pinot noir & seltzer", ok: true },
+    { who: "Naomi", item: "Citrus fennel salad", ok: true },
+    { who: "Tessa", item: "Pear tart", ok: true },
+    { who: "Malik", item: "Baked brie", ok: true },
+    { who: "Renee", item: "Herbal tea & figs", ok: true },
+    { who: "Denise", item: "Chocolate bark", ok: true },
+    { who: "Owen (maybe)", item: "Cheese board", ok: false }
+  ];
+  var state = { tab: "night", myVote: null, empty: false };
+
+  var btnNight = document.getElementById("btnNight");
+  var btnVote = document.getElementById("btnVote");
+  var btnEmpty = document.getElementById("btnEmpty");
+  var headline = document.getElementById("headline");
+  var svgHost = document.getElementById("svgHost");
+  var voteButtons = document.getElementById("voteButtons");
+  var dishList = document.getElementById("dishList");
+  var detailsRow = document.getElementById("detailsRow");
+
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+
+  function counts() {
+    return BOOKS.map(function (b) {
+      return { book: b, total: b.base + (state.myVote === b.id ? 1 : 0) };
+    });
+  }
+
+  function renderSvg() {
+    var voteData = counts();
+    var maxVotes = Math.max.apply(null, voteData.map(function (d) { return d.total; }).concat([1]));
+    var focusVote = state.tab === "vote";
+
+    var seatsSvg = DISHES.map(function (d, idx) {
+      var angle = (idx / DISHES.length) * Math.PI * 2 - Math.PI / 2;
+      var cx = 248 + Math.cos(angle) * 116;
+      var cy = 172 + Math.sin(angle) * 96;
+      var fill = d.ok ? "#e11d48" : "#cbd5e1";
+      var firstName = d.who.split(" ")[0];
+      return (
+        '<g>' +
+          '<circle cx="' + cx.toFixed(1) + '" cy="' + cy.toFixed(1) + '" r="28" fill="#ffffff" stroke="' + fill + '" stroke-width="3"></circle>' +
+          '<text x="' + cx.toFixed(1) + '" y="' + (cy + 4).toFixed(1) + '" text-anchor="middle" font-size="11.5" font-weight="800" fill="#2b141b">' + esc(firstName) + '</text>' +
+        '</g>'
+      );
+    }).join("");
+
+    var shelvesSvg = voteData.map(function (d, i) {
+      var b = d.book;
+      var x = 550 + i * 134;
+      var h = Math.round(58 + (d.total / maxVotes) * 114);
+      var y = 252 - h;
+      var isMine = state.myVote === b.id;
+      return (
+        '<g>' +
+          '<rect x="' + x + '" y="' + y + '" width="102" height="' + h + '" rx="8" fill="' + b.color + '" stroke="' + (isMine ? '#111827' : '#ffffff') + '" stroke-width="' + (isMine ? '4' : '2') + '"></rect>' +
+          '<rect x="' + (x + 12) + '" y="' + (y + 12) + '" width="78" height="28" rx="6" fill="#fffaf0"></rect>' +
+          '<text x="' + (x + 51) + '" y="' + (y + 31) + '" text-anchor="middle" font-size="15" font-weight="800" fill="#2b141b">' + d.total + ' vote' + (d.total === 1 ? '' : 's') + '</text>' +
+          '<text x="' + (x + 51) + '" y="274" text-anchor="middle" font-size="13" font-weight="700" fill="#2b141b">' + esc(b.short) + '</text>' +
+          (isMine ? '<text x="' + (x + 51) + '" y="' + (y - 10) + '" text-anchor="middle" font-size="12.5" font-weight="800" fill="#9f1239">YOUR PICK</text>' : '') +
+        '</g>'
+      );
+    }).join("");
+
+    return (
+      '<svg viewBox="0 0 980 322" role="img" aria-label="Round supper table with guest place settings beside a walnut bookshelf showing next-month book votes">' +
+        '<rect x="0" y="0" width="980" height="322" rx="14" fill="#fffaf6"></rect>' +
+        '<!-- Left: Supper table -->' +
+        '<g opacity="' + (focusVote ? '0.52' : '1') + '">' +
+          '<text x="248" y="34" text-anchor="middle" font-size="15" font-weight="800" fill="#9f1239">THIS MONTH · SAT JAN 9 TABLE</text>' +
+          '<ellipse cx="248" cy="172" rx="70" ry="56" fill="#f3dfc8" stroke="#5c3a28" stroke-width="5"></ellipse>' +
+          '<circle cx="248" cy="160" r="9" fill="#fbbf24" stroke="#92400e" stroke-width="2"></circle>' +
+          '<text x="248" y="186" text-anchor="middle" font-size="12.5" font-weight="800" fill="#5c3a28">7 IN · 1 MAYBE</text>' +
+          seatsSvg +
+        '</g>' +
+        '<!-- Divider -->' +
+        '<line x1="494" y1="32" x2="494" y2="288" stroke="#ecd0d5" stroke-width="2" stroke-dasharray="6 6"></line>' +
+        '<!-- Right: Bookshelf vote -->' +
+        '<g opacity="' + (focusVote ? '1' : '0.88') + '">' +
+          '<text x="738" y="34" text-anchor="middle" font-size="15" font-weight="800" fill="#9f1239">NEXT MONTH · BOOKSHELF VOTE</text>' +
+          '<rect x="526" y="252" width="424" height="14" rx="5" fill="#5c3a28"></rect>' +
+          shelvesSvg +
+          '<text x="738" y="298" text-anchor="middle" font-size="13" fill="#6e4550">Taller book spine = more votes (press buttons below to vote)</text>' +
+        '</g>' +
+      '</svg>'
+    );
+  }
+
+  function render() {
+    btnNight.setAttribute("aria-pressed", String(state.tab === "night"));
+    btnVote.setAttribute("aria-pressed", String(state.tab === "vote"));
+    btnEmpty.setAttribute("aria-pressed", String(state.empty));
+    btnEmpty.textContent = state.empty ? "Show sample club" : "Preview empty";
+
+    if (state.empty) {
+      headline.textContent = "No club night scheduled yet.";
+      svgHost.innerHTML =
+        '<div class="empty-box">' +
+          '<h2>Add this month’s pick and host</h2>' +
+          '<p>Enter a gathering date, host first name, potluck list, and three shortlist books in your <strong>Club night notes</strong> page.</p>' +
+        '</div>';
+      detailsRow.style.display = "none";
+      return;
+    }
+
+    detailsRow.style.display = "grid";
+    var voteData = counts().slice().sort(function (a, b) { return b.total - a.total; });
+    var leader = voteData[0];
+    var tie = voteData.length > 1 && voteData[0].total === voteData[1].total;
+    headline.textContent = tie
+      ? "Tie at " + leader.total + " votes — press a spine below to break the draw before Saturday."
+      : "Hannah hosts Saturday — “" + leader.book.title + "” leads next vote with " + leader.total + ".";
+
+    svgHost.innerHTML = renderSvg();
+
+    voteButtons.innerHTML = counts().map(function (d) {
+      var pressed = state.myVote === d.book.id;
+      return (
+        '<button type="button" class="vote-btn" data-book="' + d.book.id + '" aria-pressed="' + pressed + '">' +
+          '<span><strong>' + esc(d.book.title) + '</strong><br><span style="font-size:14px;color:#6e4550;">' + esc(d.book.author) + ' · ' + d.book.pages + ' pages' + (pressed ? ' · Your vote added' : '') + '</span></span>' +
+          '<span class="vote-count">' + d.total + '</span>' +
+        '</button>'
+      );
+    }).join("");
+
+    Array.prototype.forEach.call(voteButtons.querySelectorAll(".vote-btn"), function (btn) {
+      btn.addEventListener("click", function () {
+        var id = btn.getAttribute("data-book");
+        state.myVote = (state.myVote === id) ? null : id;
+        state.tab = "vote";
+        render();
+      });
+    });
+
+    dishList.innerHTML = DISHES.map(function (d) {
+      return '<li><strong>' + esc(d.who) + '</strong><br>' + esc(d.item) + '</li>';
+    }).join("");
+  }
+
+  btnNight.addEventListener("click", function () { state.tab = "night"; render(); });
+  btnVote.addEventListener("click", function () { state.tab = "vote"; render(); });
+  btnEmpty.addEventListener("click", function () { state.empty = !state.empty; render(); });
+  render();
+})();
+</script>
+</body>
+</html>

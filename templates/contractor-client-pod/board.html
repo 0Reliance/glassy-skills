@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contractor client pod</title>
+<style>
+  :root {
+    --bg: #f6f4fb;
+    --paper: #ffffff;
+    --ink: #1e1730;
+    --muted: #564c6e;
+    --line: #dcd4f0;
+    --violet: #6d28d9;
+    --violet-soft: #ede9fe;
+    --violet-mid: #a78bfa;
+    --sky-soft: #e0f2fe;
+    --emerald-soft: #d1fae5;
+    --lock: #b91c1c;
+    --lock-soft: #fee2e2;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.45;
+  }
+  .wrap {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 20px 20px 18px;
+  }
+  header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 14px;
+    margin-bottom: 14px;
+  }
+  .eyebrow {
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--violet);
+    margin: 0 0 4px;
+  }
+  h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(1.5rem, 3vw, 2.2rem);
+    line-height: 1.12;
+    margin: 0;
+    letter-spacing: -0.015em;
+  }
+  .controls {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .seg {
+    display: inline-flex;
+    background: #ebe4fa;
+    padding: 4px;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+  }
+  .seg button {
+    appearance: none;
+    border: 0;
+    background: transparent;
+    color: var(--muted);
+    font: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    padding: 8px 16px;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: background 180ms ease, color 180ms ease;
+  }
+  .seg button[aria-pressed="true"] {
+    background: var(--violet);
+    color: #ffffff;
+  }
+  .seg button:focus-visible, .ghost:focus-visible {
+    outline: 3px solid var(--violet);
+    outline-offset: 2px;
+  }
+  .ghost {
+    appearance: none;
+    border: 1px solid var(--line);
+    background: var(--paper);
+    color: var(--muted);
+    font: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 8px 12px;
+    border-radius: 10px;
+    cursor: pointer;
+  }
+  .stage {
+    background: var(--paper);
+    border: 2px solid #d4c9ee;
+    border-radius: 18px;
+    padding: 16px 16px 12px;
+    box-shadow: 0 10px 28px rgba(46, 16, 101, 0.06);
+  }
+  .stage svg {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+  .wall-group {
+    transition: transform 380ms cubic-bezier(0.22, 1, 0.36, 1), opacity 240ms ease;
+  }
+  .private-room {
+    transition: opacity 280ms ease;
+  }
+  .row {
+    display: grid;
+    grid-template-columns: 1.35fr 1fr;
+    gap: 14px;
+    margin-top: 14px;
+  }
+  .panel {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 14px 16px;
+  }
+  .panel h2 {
+    font-size: 15px;
+    margin: 0 0 8px;
+  }
+  .list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 8px;
+  }
+  .item {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 10px;
+    border-radius: 10px;
+    background: #faf9fd;
+    border: 1px solid #eae4f7;
+    font-size: 15px;
+  }
+  .pill {
+    font-size: 14px;
+    font-weight: 700;
+    padding: 2px 10px;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+  .pill.approved { background: #d1fae5; color: #065f46; }
+  .pill.review { background: #fef3c7; color: #92400e; }
+  .pill.todo { background: var(--violet-soft); color: #5b21b6; }
+  .locked-card {
+    background: #f5f3fa;
+    border-style: dashed;
+    border-color: #c4b5fd;
+  }
+  .empty-box {
+    text-align: center;
+    padding: 36px 20px;
+    border: 2px dashed var(--line);
+    border-radius: 14px;
+    background: #faf9fd;
+  }
+  .empty-box h2 { margin: 0 0 8px; font-family: Georgia, serif; }
+  .empty-box p { margin: 0; color: var(--muted); }
+  footer {
+    margin-top: 12px;
+    font-size: 14px;
+    color: var(--muted);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  @media (max-width: 820px) {
+    .row { grid-template-columns: 1fr; }
+    .wrap { padding: 14px; }
+    .stage { padding: 10px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    * { transition: none !important; animation: none !important; }
+  }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <header>
+    <div>
+      <p class="eyebrow">2 / 6 · Client Pods · Cider Mill Sprint</p>
+      <h1 id="headline">One login opens the project pod — leadership and home stay visible only to founders.</h1>
+    </div>
+    <div class="controls">
+      <div class="seg" role="group" aria-label="Preview login perspective">
+        <button id="btnFounder" type="button" aria-pressed="true">Founder login</button>
+        <button id="btnContractor" type="button" aria-pressed="false">Contractor login</button>
+      </div>
+      <button id="btnEmpty" type="button" class="ghost" aria-pressed="false">Preview empty</button>
+    </div>
+  </header>
+
+  <section class="stage" aria-label="Partition floorplan showing what each login can reach">
+    <div id="svgHost"></div>
+  </section>
+
+  <section class="row" id="detailsRow">
+    <div class="panel">
+      <h2>Project deliverables (visible in both logins)</h2>
+      <ul class="list" id="delivList"></ul>
+    </div>
+    <div class="panel" id="sidePanel">
+      <h2 id="sideTitle">Visible outside this pod</h2>
+      <div id="sideBody"></div>
+    </div>
+  </section>
+
+  <footer>
+    <span>Written from sample note "Client pod brief" (2026-12-25) · Fictional agency &amp; freelancer data.</span>
+    <span>Switch to Contractor login to slide the frosted wall shut.</span>
+  </footer>
+</main>
+
+<script>
+(function () {
+  var SAMPLE_DELIVERABLES = [
+    { name: "Pencil thumbnails (3 flavors)", due: "Mon Dec 21", state: "approved", mark: "✓", label: "Approved", note: "Orchard theme approved" },
+    { name: "Color roughs (print check)", due: "Thu Dec 24", state: "review", mark: "▲", label: "In review", note: "Waiting on press proof" },
+    { name: "Final print layers", due: "Wed Dec 30", state: "todo", mark: "○", label: "To do", note: "Outline fonts before export" }
+  ];
+  var state = { role: "founder", empty: false };
+
+  var btnFounder = document.getElementById("btnFounder");
+  var btnContractor = document.getElementById("btnContractor");
+  var btnEmpty = document.getElementById("btnEmpty");
+  var headline = document.getElementById("headline");
+  var svgHost = document.getElementById("svgHost");
+  var delivList = document.getElementById("delivList");
+  var sidePanel = document.getElementById("sidePanel");
+  var sideTitle = document.getElementById("sideTitle");
+  var sideBody = document.getElementById("sideBody");
+  var detailsRow = document.getElementById("detailsRow");
+
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+
+  function renderFloorplan(locked) {
+    var privateOpacity = locked ? "0.18" : "1";
+    var wallTranslate = locked ? "translate(0, 0)" : "translate(0, -192)";
+    var badgeFill = locked ? "#fee2e2" : "#ede9fe";
+    var badgeInk = locked ? "#991b1b" : "#5b21b6";
+    var badgeText = locked ? "WALL LOCKED · BLOCKED" : "OPEN TO FOUNDER";
+    var leftContent = locked
+      ? '<text x="190" y="156" text-anchor="middle" font-size="18" font-weight="800" fill="#5b21b6">Hidden from contractor</text>' +
+        '<text x="190" y="182" text-anchor="middle" font-size="14" fill="#475569">0 notes · 0 files · 0 chats visible</text>'
+      : '<text x="58" y="112" font-size="15" font-weight="800" fill="#075985">AGENCY LEADERSHIP</text>' +
+        '<text x="58" y="136" font-size="14" fill="#1e293b">• Payroll &amp; staff rates</text>' +
+        '<text x="58" y="158" font-size="14" fill="#1e293b">• Client margin ($12,500)</text>' +
+        '<text x="58" y="180" font-size="14" fill="#1e293b">• 9 other active clients</text>';
+    var rightContent = locked
+      ? '<text x="798" y="156" text-anchor="middle" font-size="18" font-weight="800" fill="#065f46">Hidden from contractor</text>' +
+        '<text x="798" y="182" text-anchor="middle" font-size="14" fill="#475569">Family space completely off-limits</text>'
+      : '<text x="676" y="112" font-size="15" font-weight="800" fill="#065f46">FAMILY HOUSEHOLD</text>' +
+        '<text x="676" y="136" font-size="14" fill="#1e293b">• Dinner &amp; ride schedule</text>' +
+        '<text x="676" y="158" font-size="14" fill="#1e293b">• Kids’ school boards</text>' +
+        '<text x="676" y="180" font-size="14" fill="#1e293b">• Emergency binder</text>';
+
+    return (
+      '<svg viewBox="0 0 988 320" role="img" aria-label="Architectural cutaway floorplan showing the isolated contractor pod between agency leadership and family household">' +
+        '<defs>' +
+          '<pattern id="frost" width="12" height="12" patternUnits="userSpaceOnUse">' +
+            '<path d="M0 12 L12 0" stroke="#94a3b8" stroke-width="1.5" opacity="0.45"></path>' +
+          '</pattern>' +
+        '</defs>' +
+        '<rect x="0" y="0" width="988" height="320" rx="14" fill="#faf9fd"></rect>' +
+        '<!-- Left room: Agency Leadership -->' +
+        '<rect x="28" y="64" width="320" height="214" rx="14" fill="#e0f2fe" stroke="#0284c7" stroke-width="2.5" opacity="' + privateOpacity + '"></rect>' +
+        '<g class="private-room">' + leftContent + '</g>' +
+        '<!-- Right room: Household -->' +
+        '<rect x="640" y="64" width="320" height="214" rx="14" fill="#d1fae5" stroke="#059669" stroke-width="2.5" opacity="' + privateOpacity + '"></rect>' +
+        '<g class="private-room">' + rightContent + '</g>' +
+        '<!-- Sliding frosted partition walls (only slide down when locked) -->' +
+        '<g class="wall-group" style="transform:' + wallTranslate + ';opacity:' + (locked ? '0.96' : '0.18') + ';">' +
+          '<rect x="342" y="60" width="16" height="222" rx="6" fill="#475569"></rect>' +
+          '<rect x="344" y="62" width="12" height="218" rx="4" fill="url(#frost)"></rect>' +
+          '<rect x="630" y="60" width="16" height="222" rx="6" fill="#475569"></rect>' +
+          '<rect x="632" y="62" width="12" height="218" rx="4" fill="url(#frost)"></rect>' +
+          '<circle cx="350" cy="171" r="13" fill="#b91c1c" stroke="#ffffff" stroke-width="3"></circle>' +
+          '<rect x="345" y="167" width="10" height="9" rx="2" fill="#ffffff"></rect>' +
+          '<circle cx="638" cy="171" r="13" fill="#b91c1c" stroke="#ffffff" stroke-width="3"></circle>' +
+          '<rect x="633" y="167" width="10" height="9" rx="2" fill="#ffffff"></rect>' +
+        '</g>' +
+        '<!-- Center room: Client Pod (always active) -->' +
+        '<rect x="366" y="54" width="256" height="234" rx="16" fill="#ede9fe" stroke="#6d28d9" stroke-width="3.5"></rect>' +
+        '<rect x="394" y="34" width="200" height="32" rx="16" fill="#6d28d9"></rect>' +
+        '<text x="494" y="55" text-anchor="middle" font-size="14" font-weight="800" fill="#ffffff">CLIENT POD · MARCUS</text>' +
+        '<text x="494" y="106" text-anchor="middle" font-size="16" font-weight="800" fill="#2e1065">Cider Mill Labels</text>' +
+        '<rect x="390" y="122" width="208" height="36" rx="8" fill="#ffffff" stroke="#a78bfa" stroke-width="1.5"></rect>' +
+        '<text x="404" y="145" font-size="14" font-weight="600" fill="#1e1730">✓ Pencil thumbnails</text>' +
+        '<rect x="390" y="166" width="208" height="36" rx="8" fill="#ffffff" stroke="#a78bfa" stroke-width="1.5"></rect>' +
+        '<text x="404" y="189" font-size="14" font-weight="600" fill="#1e1730">▲ Color roughs (review)</text>' +
+        '<rect x="390" y="210" width="208" height="36" rx="8" fill="#ffffff" stroke="#a78bfa" stroke-width="1.5"></rect>' +
+        '<text x="404" y="233" font-size="14" font-weight="600" fill="#1e1730">○ Final print layers</text>' +
+        '<rect x="382" y="254" width="224" height="24" rx="12" fill="' + badgeFill + '"></rect>' +
+        '<text x="494" y="271" text-anchor="middle" font-size="13" font-weight="800" fill="' + badgeInk + '">' + badgeText + '</text>' +
+        '<!-- Top status strip -->' +
+        '<text x="188" y="42" text-anchor="middle" font-size="14" font-weight="700" fill="' + (locked ? '#991b1b' : '#075985') + '">' + (locked ? 'LOCKED OFF' : 'FOUNDER ACCESS') + '</text>' +
+        '<text x="798" y="42" text-anchor="middle" font-size="14" font-weight="700" fill="' + (locked ? '#991b1b' : '#065f46') + '">' + (locked ? 'LOCKED OFF' : 'FAMILY ACCESS') + '</text>' +
+      '</svg>'
+    );
+  }
+
+  function render() {
+    var locked = state.role === "contractor";
+    btnFounder.setAttribute("aria-pressed", String(!locked));
+    btnContractor.setAttribute("aria-pressed", String(locked));
+    btnEmpty.setAttribute("aria-pressed", String(state.empty));
+    btnEmpty.textContent = state.empty ? "Show sample pod" : "Preview empty";
+
+    if (state.empty) {
+      headline.textContent = "No contractor sprint active yet.";
+      svgHost.innerHTML =
+        '<div class="empty-box">' +
+          '<h2>Create one isolated group first</h2>' +
+          '<p>Add only the project lead and contractor, then write the brief and 3–5 deliverables in <strong>Client pod brief</strong> before sending a login.</p>' +
+        '</div>';
+      detailsRow.style.display = "none";
+      return;
+    }
+
+    detailsRow.style.display = "grid";
+    headline.textContent = locked
+      ? "Contractor login sees only Cider Mill Labels — leadership and family vanish."
+      : "Founder login sees the pod plus internal agency and household spaces.";
+
+    svgHost.innerHTML = renderFloorplan(locked);
+
+    delivList.innerHTML = SAMPLE_DELIVERABLES.map(function (d) {
+      return (
+        '<li class="item">' +
+          '<div><strong>' + esc(d.name) + '</strong> · ' + esc(d.due) + '<br><span style="color:#564c6e;font-size:14px;">' + esc(d.note) + '</span></div>' +
+          '<span class="pill ' + d.state + '">' + esc(d.mark + " " + d.label) + '</span>' +
+        '</li>'
+      );
+    }).join("");
+
+    if (locked) {
+      sidePanel.classList.add("locked-card");
+      sideTitle.textContent = "What the partition blocks";
+      sideBody.innerHTML =
+        '<p style="margin:0 0 8px;font-size:15px;"><strong>Blocked groups:</strong> Agency Leadership, Main Staff, Family Household, Book Club.</p>' +
+        '<p style="margin:0;font-size:15px;color:#564c6e;">No payroll, no client fees, no family calendars, and no search results outside this single project folder.</p>';
+    } else {
+      sidePanel.classList.remove("locked-card");
+      sideTitle.textContent = "Boundary checklist (founder only)";
+      sideBody.innerHTML =
+        '<ul style="margin:0;padding-left:18px;font-size:15px;">' +
+          '<li style="margin-bottom:6px;">Marcus belongs only to <strong>Pod — Cider Mill</strong>.</li>' +
+          '<li style="margin-bottom:6px;">Client budget ($12,500) stays in your private agency note.</li>' +
+          '<li>Reminder set to close login after Dec 30 handoff.</li>' +
+        '</ul>';
+    }
+  }
+
+  btnFounder.addEventListener("click", function () { state.role = "founder"; render(); });
+  btnContractor.addEventListener("click", function () { state.role = "contractor"; render(); });
+  btnEmpty.addEventListener("click", function () { state.empty = !state.empty; render(); });
+  render();
+})();
+</script>
+</body>
+</html>

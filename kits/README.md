@@ -20,5 +20,6 @@ Choose a kit only after checking its stated goal, environment, time, permissions
 - [Taking control of the paperwork](paperwork-and-rights/README.md) — letters, bills, renewals and disputes, in order and on the record
 - [Starting something new](starting-something-new/README.md) — a new job, course, role or place, found on purpose
 - [Steady when overwhelmed](steady-when-overwhelmed/README.md) — a short list for today, a forgiving way back, and a second look before big steps
+- [Small agency and family](small-agency-and-family/README.md) — six separated spaces for a small studio, freelancers, household, club, students, and scoped AI helpers
 
 A kit's “first proof” is the smallest combined artifact that shows the pieces worked together. It is not a testimonial or a completed evaluation.
