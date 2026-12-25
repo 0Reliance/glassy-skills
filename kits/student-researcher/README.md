@@ -58,4 +58,21 @@ One brief you can open, containing at least two sources you actually read and on
 
 If you cannot point at the sources, the loop did not run — and the brief is not evidence that you studied.
 
+## Starter templates for this kit
+
+Ready structures you can keep in your own private login (each includes `TEMPLATE.md`, `example.md`, a responsive `board.html`, `prompt.md`, and `TESTED.md`):
+
+- **[Student semester hub](../../templates/student-semester-hub/README.md)** — five-class syllabus weights, 4-week Crunch Radar collision detector, and 4-column project Kanban.
+- **[Interactive flashcard deck](../../templates/interactive-flashcard-deck/README.md)** — filterable active-recall flip cards with shuffle, direction toggle, and chosen review loops (not an automated spaced-repetition scheduler).
+- **[Kid visual study board](../../templates/kid-visual-study-board/README.md)** — 15-minute sprint timer, 3-thing mission checklist, SVG fraction bars, and native `type="youtube"` lesson note guidance.
+
+## Studio run, 2026-12-24
+
+Exercised on a self-hosted test Glassy (Glassy 2.82.2) with two made-up student logins (high school
+and middle school): syllabus hub with Crunch Radar collision detection, APUSH and Chemistry
+active-recall flip decks, Listen-format lecture study notes, mistake log, live Spotify focus
+playlists, native `type="youtube"` lesson notes (zero Shorts sidebar), and multi-seat privacy
+isolation verified (`0` private student boards visible to parent logins). Not yet run by a real
+student on their own data.
+
 Back to [kits](../README.md).

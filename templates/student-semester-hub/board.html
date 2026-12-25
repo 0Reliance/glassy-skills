@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Student semester hub</title>
+<style>
+  :root { --bg:#080b14; --ink:#eef2f8; --dim:#94a3b8; --line:rgba(255,255,255,.12);
+          --card:rgba(15,21,36,.88); --cyan:#22d3ee; --rose:#fb7185; --amber:#f59e0b; --violet:#a78bfa; --green:#34d399; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:system-ui,-apple-system,"Segoe UI",sans-serif; color:var(--ink);
+         background:radial-gradient(840px 440px at 6% -8%,rgba(167,139,250,.18),transparent 65%),
+                    radial-gradient(780px 420px at 96% 0%,rgba(34,211,238,.15),transparent 60%),var(--bg);
+         padding:20px; line-height:1.45; }
+  .wrap { max-width:1080px; margin:0 auto; display:grid; gap:14px; }
+  .hero { background:linear-gradient(135deg,rgba(19,25,44,.95),rgba(10,14,26,.97)); border:1px solid var(--line);
+          border-radius:18px; padding:22px 24px; display:flex; justify-content:space-between; align-items:flex-end; gap:16px; flex-wrap:wrap; }
+  .eyebrow { font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:11px; letter-spacing:.11em;
+             text-transform:uppercase; color:var(--cyan); margin-bottom:6px; }
+  h1 { font-size:clamp(22px,3vw,30px); font-weight:800; letter-spacing:-.025em; color:#fff; }
+  .sub { font-size:13.5px; color:#cbd5e1; margin-top:6px; max-width:660px; }
+  .badge { font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:11px; font-weight:700;
+           padding:6px 12px; border-radius:999px; border:1px solid rgba(167,139,250,.55); color:#fff; }
+  .panel { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:15px 17px; display:grid; gap:11px; }
+  .panel h2 { font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:11px; letter-spacing:.09em;
+              text-transform:uppercase; color:var(--cyan); }
+  .radar { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:10px; }
+  .week { border:1px solid var(--line); border-radius:12px; padding:12px; background:rgba(255,255,255,.03); display:grid; gap:5px; }
+  .week.hot { border-color:rgba(251,113,133,.6); background:rgba(251,113,133,.09); }
+  .wtag { font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:10px; letter-spacing:.08em; text-transform:uppercase; color:var(--dim); }
+  .week.hot .wtag { color:var(--rose); font-weight:700; }
+  .week h3 { font-size:14px; color:#fff; }
+  .week p { font-size:12.5px; color:#cbd5e1; }
+  .courses { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:10px; }
+  .course { border:1px solid var(--line); border-radius:12px; padding:12px; background:rgba(255,255,255,.03); display:grid; gap:6px; }
+  .cname { font-size:13.5px; font-weight:700; color:#fff; }
+  .cmeta { font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:10px; color:var(--dim); }
+  .cnext { font-size:11.5px; color:#cbd5e1; }
+  .bar { height:8px; width:100%; border-radius:999px; overflow:hidden; display:flex; background:rgba(255,255,255,.08); }
+  .kanban { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:10px; }
+  .col { border:1px solid var(--line); border-radius:12px; padding:11px; background:rgba(255,255,255,.03); display:grid; gap:8px; align-content:start; }
+  .col-h { font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:10.5px; letter-spacing:.08em; text-transform:uppercase; color:var(--violet); }
+  .task { font-size:12.5px; color:#e2e8f0; background:rgba(255,255,255,.04); border:1px solid rgba(255,255,255,.08); border-radius:9px; padding:8px 10px; }
+  .empty { background:var(--card); border:1px dashed var(--line); border-radius:14px; padding:18px; color:#cbd5e1; font-size:14px; }
+  .empty ol { margin:8px 0 0 20px; display:grid; gap:4px; }
+  .foot { font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:11px; color:var(--dim); display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px; }
+  @media (max-width:860px) { .courses { grid-template-columns:repeat(2,minmax(0,1fr)); } .radar, .kanban { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+  @media (max-width:540px) { body { padding:12px; } .courses, .radar, .kanban { grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <section class="hero">
+    <div>
+      <div class="eyebrow">Private student workspace · Zero ads · AI optional</div>
+      <h1 id="hub-title">Student semester hub</h1>
+      <p class="sub">Every class weight, upcoming collision week, and project chunk on one page — so deadlines never ambush you on Sunday night.</p>
+    </div>
+    <span class="badge" id="term-badge">TERM OVERVIEW</span>
+  </section>
+  <div id="content"></div>
+  <div class="foot">
+    <span>100% private to your login · Zero streaks or guilt badges</span>
+    <span id="foot-right">Updated from Semester syllabus notes</span>
+  </div>
+</div>
+<script>
+  const term = "Spring 2027";
+  const courses = [
+    { name: "AP US History", room: "Rm 214", weights: [[40,"#22d3ee"],[35,"#a78bfa"],[15,"#34d399"],[10,"#f59e0b"]], summary: "Exams 40 · Essays 35 · Sem 15 · HW 10", next: "DBQ Draft · Jan 22" },
+    { name: "Honors Chemistry", room: "Lab 108", weights: [[45,"#22d3ee"],[30,"#34d399"],[15,"#a78bfa"],[10,"#f59e0b"]], summary: "Exams 45 · Labs 30 · Quiz 15 · HW 10", next: "Ion Quiz · Jan 16" },
+    { name: "Pre-Calculus", room: "Rm 302", weights: [[55,"#22d3ee"],[25,"#fb7185"],[20,"#f59e0b"]], summary: "Exams 55 · Quiz 25 · Sets 20", next: "Unit Check · Jan 29" },
+    { name: "AP English Lang", room: "Rm 209", weights: [[50,"#a78bfa"],[30,"#34d399"],[20,"#f59e0b"]], summary: "Essays 50 · Read 30 · Disc 20", next: "Timed Write · Jan 20" },
+    { name: "Photo Studio", room: "Darkroom", weights: [[70,"#fb7185"],[30,"#22d3ee"]], summary: "Portfolio 70 · Critiques 30", next: "Roll 8 · Feb 2" },
+  ];
+  const radar = [
+    { week: "Week 1 · Jan 5", title: "Swap work shift", detail: "Trade Sat Jan 24 shift before finals crunch hits.", hot: false },
+    { week: "Week 2 · Jan 16", title: "Chem ion quiz", detail: "Run 10-min ion flip drill Tue-Thu after school.", hot: false },
+    { week: "Week 3 · Jan 22", title: "Collision week", detail: "DBQ essay + Chem Lab #4 + AP Lang timed write in 48 hrs.", hot: true },
+    { week: "Week 4 · Feb 2", title: "Portfolio prints", detail: "Open darkroom block for final photo sequence.", hot: false },
+  ];
+  const kanban = [
+    { col: "Sources", items: ["Pull 4 primary docs for DBQ", "Scan Lab #4 data table"] },
+    { col: "Outline & Draft", items: ["Thesis + 3 topic lines (25m)", "Write Chem error note"] },
+    { col: "Revise & Cite", items: ["Check AP Lang transitions", "Verify unit labels"] },
+    { col: "Submit", items: ["Print photo contact sheet"] },
+  ];
+
+  const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[c]));
+  document.getElementById("term-badge").textContent = term.toUpperCase();
+  const root = document.getElementById("content");
+  if (!courses.length && !radar.length && !kanban.length) {
+    root.innerHTML = `<div class="empty"><strong>Nothing on your semester hub yet.</strong>
+      <ol><li>List each class and grading weight inside <em>Semester syllabus notes</em>.</li>
+      <li>Mark any week where two big items collide on the 4-week Crunch Radar.</li>
+      <li>Split one major essay or lab into 25-minute steps inside the Kanban.</li></ol></div>`;
+  } else {
+    const rHtml = `<section class="panel"><h2>4-Week Crunch Radar · Catch collisions early</h2><div class="radar">${radar.map(w =>
+      `<div class="week ${w.hot ? "hot" : ""}"><div class="wtag">${esc(w.week)}${w.hot ? " · ACTION" : ""}</div><h3>${esc(w.title)}</h3><p>${esc(w.detail)}</p></div>`).join("")}</div></section>`;
+    const cHtml = `<section class="panel"><h2>Courses &amp; grade-weight bars</h2><div class="courses">${courses.map(c =>
+      `<div class="course"><div class="cname">${esc(c.name)}</div><div class="cmeta">${esc(c.room)}</div>` +
+      `<div class="bar">${c.weights.map(([pct,col]) => `<span style="width:${Number(pct)}%;background:${esc(col)}"></span>`).join("")}</div>` +
+      `<div class="cmeta">${esc(c.summary)}</div><div class="cnext">Next: ${esc(c.next)}</div></div>`).join("")}</div></section>`;
+    const kHtml = `<section class="panel"><h2>Project Kanban · Big work in 25-minute chunks</h2><div class="kanban">${kanban.map(k =>
+      `<div class="col"><div class="col-h">${esc(k.col)}</div>${k.items.map(i => `<div class="task">${esc(i)}</div>`).join("")}</div>`).join("")}</div></section>`;
+    root.innerHTML = rHtml + cHtml + kHtml;
+  }
+</script>
+</body>
+</html>

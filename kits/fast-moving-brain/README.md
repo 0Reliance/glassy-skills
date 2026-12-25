@@ -57,4 +57,17 @@ Seven days of captures with no filing, one item found by description instead of 
 
 If the capture count is zero after a week, the honest reading is that this route did not fit your situation — change the route, not yourself.
 
+## Starter templates for this kit
+
+- **[Kid visual study board](../../templates/kid-visual-study-board/README.md)** — low-reading-load 15-minute sprint timer, 3-thing mission checkoff, visual fraction bars, and zero broken-streak guilt.
+- **[Interactive flashcard deck](../../templates/interactive-flashcard-deck/README.md)** — short active-recall rounds you reset freely whenever you come back.
+- **[Student semester hub](../../templates/student-semester-hub/README.md)** — one page showing only what collides next so deadlines stop hiding in email.
+
+## Studio run, 2026-12-24
+
+Exercised on a self-hosted test Glassy (Glassy 2.82.2) with a made-up 6th-grade workspace designed
+for short 15-minute focus sprints: live countdown timer, 3-thing mission checkoff, inline SVG
+fraction bars, click-to-reveal worked examples, and zero streaks or overdue counters. Not yet run
+by a real student or family on their own data.
+
 Back to [kits](../README.md).

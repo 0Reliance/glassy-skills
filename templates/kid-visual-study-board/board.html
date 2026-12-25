@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kid visual study board</title>
+<style>
+  :root { --bg:#080b14; --ink:#eef2f8; --dim:#94a3b8; --line:rgba(255,255,255,.12);
+          --card:rgba(15,21,36,.9); --amber:#f59e0b; --cyan:#22d3ee; --green:#34d399; --violet:#a78bfa; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:system-ui,-apple-system,"Segoe UI",sans-serif; color:var(--ink);
+         background:radial-gradient(840px 440px at 8% -10%,rgba(245,158,11,.18),transparent 65%),
+                    radial-gradient(760px 420px at 94% 0%,rgba(34,211,238,.15),transparent 60%),var(--bg);
+         padding:20px; line-height:1.45; }
+  .wrap { max-width:1040px; margin:0 auto; display:grid; gap:14px; }
+  .hero { background:linear-gradient(135deg,rgba(28,24,18,.95),rgba(10,14,26,.97)); border:1px solid var(--line);
+          border-radius:18px; padding:20px 24px; display:flex; justify-content:space-between; align-items:flex-end; gap:14px; flex-wrap:wrap; }
+  .eyebrow { font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:11px; letter-spacing:.11em; text-transform:uppercase; color:var(--amber); margin-bottom:5px; }
+  h1 { font-size:clamp(22px,3vw,30px); font-weight:800; letter-spacing:-.025em; color:#fff; }
+  .sub { font-size:13.5px; color:#cbd5e1; margin-top:5px; max-width:620px; }
+  .badge { font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:11px; font-weight:700; padding:6px 12px; border-radius:999px; border:1px solid rgba(245,158,11,.55); color:var(--amber); }
+  .topgrid { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+  .panel { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:16px; display:grid; gap:11px; }
+  .panel h2 { font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:11px; letter-spacing:.09em; text-transform:uppercase; color:var(--amber); }
+  .clock { font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:48px; font-weight:800; color:#fff; letter-spacing:.04em; text-align:center; padding:6px 0; }
+  .tbtns { display:flex; justify-content:center; gap:8px; flex-wrap:wrap; }
+  button { font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:11px; font-weight:700; border-radius:999px;
+           padding:7px 14px; cursor:pointer; border:1px solid var(--line); background:rgba(255,255,255,.05); color:#eef2f8; }
+  button.primary { background:rgba(245,158,11,.22); border-color:var(--amber); color:#fff; }
+  .mission { display:grid; gap:8px; }
+  .mitem { display:flex; align-items:center; gap:10px; font-size:13.5px; padding:10px 12px; border-radius:10px;
+           background:rgba(255,255,255,.04); border:1px solid rgba(255,255,255,.08); cursor:pointer; }
+  .mitem.done { border-color:rgba(52,211,153,.55); background:rgba(16,42,36,.45); text-decoration:line-through; color:#94a3b8; }
+  .chk { width:18px; height:18px; border-radius:5px; border:2px solid var(--cyan); display:inline-flex; align-items:center; justify-content:center; font-size:12px; flex-shrink:0; }
+  .mitem.done .chk { background:var(--green); border-color:var(--green); color:#052e16; font-weight:900; }
+  .bars { display:grid; gap:9px; }
+  .brow { display:grid; grid-template-columns:56px 1fr; align-items:center; gap:10px; }
+  .blbl { font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:13px; font-weight:700; color:#fff; }
+  .revgrid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; }
+  .rcard { background:rgba(255,255,255,.04); border:1px solid var(--line); border-radius:12px; padding:13px; display:grid; gap:8px; }
+  .rcard b { font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:10px; letter-spacing:.08em; text-transform:uppercase; color:var(--cyan); }
+  .rcard p { font-size:13px; color:#e2e8f0; }
+  .ans { font-size:12.5px; color:var(--green); background:rgba(16,42,36,.5); border:1px solid rgba(52,211,153,.35); border-radius:8px; padding:7px 9px; display:none; }
+  .ans.show { display:block; }
+  .foot { font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:11px; color:var(--dim); display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px; }
+  @media (max-width:740px) { body { padding:12px; } .topgrid, .revgrid { grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <section class="hero">
+    <div>
+      <div class="eyebrow">Fast-moving brain friendly · Zero streaks or nagging</div>
+      <h1>Kid visual study board</h1>
+      <p class="sub">Pick one tiny mission, hit the 15-minute sprint timer, sketch with fraction bars, and reveal answers only after you try on paper.</p>
+    </div>
+    <span class="badge">15 MIN SPRINT</span>
+  </section>
+
+  <section class="topgrid">
+    <div class="panel">
+      <h2>15-minute sprint + break timer</h2>
+      <div class="clock" id="clock">15:00</div>
+      <div class="tbtns">
+        <button class="primary" id="startBtn">Start</button>
+        <button id="workBtn">15 min Work</button>
+        <button id="breakBtn">5 min Break</button>
+        <button id="resetBtn">Reset</button>
+      </div>
+    </div>
+    <div class="panel">
+      <h2>Today's 3-thing mission <span id="mCount" style="color:#34d399;float:right">1 / 3</span></h2>
+      <div class="mission" id="mission"></div>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2>Visual fraction bars · Same slice, different pieces</h2>
+    <div class="bars">
+      <div class="brow"><span class="blbl">1 / 2</span><svg viewBox="0 0 400 28" width="100%" height="28"><rect x="0" y="2" width="198" height="24" rx="5" fill="#22d3ee"/><rect x="202" y="2" width="198" height="24" rx="5" fill="rgba(255,255,255,.1)"/></svg></div>
+      <div class="brow"><span class="blbl">2 / 4</span><svg viewBox="0 0 400 28" width="100%" height="28"><rect x="0" y="2" width="97" height="24" rx="5" fill="#f59e0b"/><rect x="101" y="2" width="97" height="24" rx="5" fill="#f59e0b"/><rect x="202" y="2" width="97" height="24" rx="5" fill="rgba(255,255,255,.1)"/><rect x="303" y="2" width="97" height="24" rx="5" fill="rgba(255,255,255,.1)"/></svg></div>
+      <div class="brow"><span class="blbl">4 / 8</span><svg viewBox="0 0 400 28" width="100%" height="28"><rect x="0" y="2" width="46" height="24" rx="4" fill="#34d399"/><rect x="50" y="2" width="46" height="24" rx="4" fill="#34d399"/><rect x="100" y="2" width="46" height="24" rx="4" fill="#34d399"/><rect x="150" y="2" width="46" height="24" rx="4" fill="#34d399"/><rect x="200" y="2" width="46" height="24" rx="4" fill="rgba(255,255,255,.1)"/><rect x="250" y="2" width="46" height="24" rx="4" fill="rgba(255,255,255,.1)"/><rect x="300" y="2" width="46" height="24" rx="4" fill="rgba(255,255,255,.1)"/><rect x="350" y="2" width="46" height="24" rx="4" fill="rgba(255,255,255,.1)"/></svg></div>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2>Try on scratch paper first · Tap to reveal</h2>
+    <div class="revgrid" id="rev"></div>
+  </section>
+
+  <div class="foot">
+    <span>Pair with native type="youtube" notes for distraction-free video lessons</span>
+    <span>Zero ads · Zero spyware · AI optional</span>
+  </div>
+</div>
+<script>
+  const missions = [
+    { text: "1. Math: Compare 1/2, 2/4, and 4/8 using bars", done: true },
+    { text: "2. Science: Quiz 4 space cards out loud", done: false },
+    { text: "3. Maker: Sketch rover tire-tread test chart", done: false },
+  ];
+  const checks = [
+    { tag: "Pizza Share", q: "3 friends split 6 slices equally. What ratio per friend?", a: "6 : 3 = 2 slices per friend." },
+    { tag: "Trail Lap", q: "Rover drives 3/4 lap then 1/4 lap. Total distance?", a: "4/4 = 1 full lap." },
+    { tag: "Mix Ratio", q: "2 cups flour : 1 cup milk. For 6 cups flour, how much milk?", a: "Multiply by 3 → 3 cups milk." },
+  ];
+  const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[c]));
+
+  function renderMissions() {
+    document.getElementById("mCount").textContent = `${missions.filter(m=>m.done).length} / ${missions.length}`;
+    const el = document.getElementById("mission");
+    el.innerHTML = missions.map((m,i) => `<div class="mitem ${m.done?"done":""}" data-i="${i}"><span class="chk">${m.done?"✓":""}</span><span>${esc(m.text)}</span></div>`).join("");
+    el.querySelectorAll(".mitem").forEach(row => row.onclick = () => { const idx = Number(row.dataset.i); missions[idx].done = !missions[idx].done; renderMissions(); });
+  }
+  document.getElementById("rev").innerHTML = checks.map((c,i) =>
+    `<div class="rcard"><b>${esc(c.tag)}</b><p>${esc(c.q)}</p><button data-r="${i}">Reveal Answer</button><div class="ans" id="ans-${i}">${esc(c.a)}</div></div>`).join("");
+  document.querySelectorAll("[data-r]").forEach(btn => btn.onclick = () => {
+    const ans = document.getElementById(`ans-${btn.dataset.r}`);
+    const open = ans.classList.toggle("show");
+    btn.textContent = open ? "Hide Answer" : "Reveal Answer";
+  });
+
+  let secs = 15 * 60, timer = null, modeSecs = 15 * 60;
+  function paintClock() {
+    const m = String(Math.floor(secs / 60)).padStart(2, "0"), s = String(secs % 60).padStart(2, "0");
+    document.getElementById("clock").textContent = `${m}:${s}`;
+  }
+  document.getElementById("startBtn").onclick = () => {
+    if (timer) { clearInterval(timer); timer = null; document.getElementById("startBtn").textContent = "Start"; return; }
+    document.getElementById("startBtn").textContent = "Pause";
+    timer = setInterval(() => { if (secs > 0) { secs--; paintClock(); } else { clearInterval(timer); timer = null; document.getElementById("startBtn").textContent = "Start"; } }, 1000);
+  };
+  document.getElementById("workBtn").onclick = () => { clearInterval(timer); timer = null; modeSecs = secs = 15 * 60; document.getElementById("startBtn").textContent = "Start"; paintClock(); };
+  document.getElementById("breakBtn").onclick = () => { clearInterval(timer); timer = null; modeSecs = secs = 5 * 60; document.getElementById("startBtn").textContent = "Start"; paintClock(); };
+  document.getElementById("resetBtn").onclick = () => { clearInterval(timer); timer = null; secs = modeSecs; document.getElementById("startBtn").textContent = "Start"; paintClock(); };
+  renderMissions(); paintClock();
+</script>
+</body>
+</html>

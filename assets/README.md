@@ -14,6 +14,9 @@ The repository uses a small set of real Glassy media so the examples show the pr
 | [`showcase/family-home-hub.webp`](showcase/family-home-hub.webp) | Shared household home hub example |
 | [`showcase/family-kitchen-display.webp`](showcase/family-kitchen-display.webp) | Logged-out kitchen wall checklist display |
 | [`showcase/family-admin-permissions.webp`](showcase/family-admin-permissions.webp) | Scoped group vs. admin agent reach controls |
+| [`showcase/student-semester-hub.webp`](showcase/student-semester-hub.webp) | Private student semester hub with Crunch Radar |
+| [`showcase/student-flashcards-recall.webp`](showcase/student-flashcards-recall.webp) | Active-recall flip cards beside curated video notes |
+| [`showcase/student-kid-launchpad.webp`](showcase/student-kid-launchpad.webp) | Kid-friendly 15-min sprint timer + live Spotify embed |
 
 ## Provenance
 

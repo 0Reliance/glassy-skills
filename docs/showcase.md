@@ -84,6 +84,36 @@ The boards are examples, not templates or testimonials. The workflow cards expla
 
 ---
 
+## A private student semester hub
+
+![A Glassy student semester hub board showing five class cards with grade-weight bars and a four-week Crunch Radar](../assets/showcase/student-semester-hub.webp)
+
+**What it shows:** five courses side by side with grade weights, a 4-week Crunch Radar flagging a colliding deadline week early, and a strictly private student login.
+
+**Use it with:** [Student semester hub](../templates/student-semester-hub/README.md) · [Student researcher kit](../kits/student-researcher/README.md)
+
+---
+
+## Active-recall flashcards right beside your notes
+
+![A Glassy APUSH active-recall flashcard board with category filters, click-to-flip cards, and curated lesson links](../assets/showcase/student-flashcards-recall.webp)
+
+**What it shows:** filterable click-to-flip active-recall cards paired with thumbnail-play cards pointing to distraction-free native Glassy video notes.
+
+**Use it with:** [Interactive flashcard deck](../templates/interactive-flashcard-deck/README.md) · [Recall that comes back](../skills/learning/recall-that-comes-back/SKILL.md)
+
+---
+
+## A distraction-free homework launchpad for kids
+
+![A Glassy kid homework launchpad showing a 15-minute sprint timer, 3-thing mission checklist, and live instrumental Spotify playlist embed](../assets/showcase/student-kid-launchpad.webp)
+
+**What it shows:** short 15-minute sprints, three tiny mission steps, and a live instrumental Spotify embed — zero streaks, spyware, or autoplay Shorts.
+
+**Use it with:** [Kid visual study board](../templates/kid-visual-study-board/README.md) · [Fast-moving brain kit](../kits/fast-moving-brain/README.md)
+
+---
+
 ## About the media
 
 The six starter boards were rendered from the files in this repository with made-up data. The other images are project-owned Glassy board captures. They have been cropped to remove the internal capture footer, resized for the repository, and screened for account chips, email addresses, credentials, personal names, and internal host data. The source file, checksums, dimensions, and processing record are in [`assets/MANIFEST.json`](../assets/MANIFEST.json).

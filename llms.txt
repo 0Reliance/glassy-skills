@@ -467,7 +467,7 @@
 - Use when: Answer an agent's publish question on either your home or hosted Glassy and have the originating instance carry out your choice. Use when Cloud Sync links the two and the agent has prepared something private to publish.
 
 ## Templates
-17 self-reliance templates (notes, a board, a filled example and an agent prompt). Status is copied from each TESTED.md. No person has yet used a template on their own data.
+20 self-reliance templates (notes, a board, a filled example and an agent prompt). Status is copied from each TESTED.md.
 
 ### access-map
 - Path: templates/access-map/README.md
@@ -541,6 +541,15 @@
 - Prompt: templates/first-90-days/prompt.md
 - Use when: you are starting something new and want to find your feet on purpose: know who to ask, keep track of what you promised, and by day 90 have one thing that is yours.
 
+### interactive-flashcard-deck
+- Path: templates/interactive-flashcard-deck/README.md
+- Kind: template
+- Status: AGENT RUN, PASS WITH NOTES, 2026-12-24. Checked in part in a studio run on 2026-12-24. Not run: a real student tracking quiz scores across a full grading period.
+- Works with: Both our cloud and a self-hosted Glassy (including free Glassy Desktop on Windows).
+- Evidence: templates/interactive-flashcard-deck/TESTED.md
+- Prompt: templates/interactive-flashcard-deck/prompt.md
+- Use when: any student or self-learner memorizing dates, formulas, vocabulary, polyatomic ions, or key concepts who wants simple, honest active-recall practice without locking study modes behind a paywall.
+
 ### interview-story-bank
 - Path: templates/interview-story-bank/README.md
 - Kind: template
@@ -549,6 +558,15 @@
 - Evidence: templates/interview-story-bank/TESTED.md
 - Prompt: templates/interview-story-bank/prompt.md
 - Use when: an interview, an application or a conversation about a role is coming up, and you want a handful of true stories ready to tell, each matched to the kinds of question you are likely to be asked.
+
+### kid-visual-study-board
+- Path: templates/kid-visual-study-board/README.md
+- Kind: template
+- Status: AGENT RUN, PASS WITH NOTES, 2026-12-24. Checked in part in a studio run on 2026-12-24. Not run: a real middle schooler using the board through a full school week.
+- Works with: Both our cloud and a self-hosted Glassy (including Glassy for Families and free Glassy Desktop).
+- Evidence: templates/kid-visual-study-board/TESTED.md
+- Prompt: templates/kid-visual-study-board/prompt.md
+- Use when: parents, homeschoolers, and younger students who lose 45 minutes to YouTube Shorts or staring at a wall of text when homework starts.
 
 ### learn-anything-map
 - Path: templates/learn-anything-map/README.md
@@ -612,6 +630,15 @@
 - Evidence: templates/second-opinion/TESTED.md
 - Prompt: templates/second-opinion/prompt.md
 - Use when: you are about to take a big step (a move, a purchase, a job change, a commitment) and you want to see the strongest honest case against your plan, from your own notes and sources, before you commit.
+
+### student-semester-hub
+- Path: templates/student-semester-hub/README.md
+- Kind: template
+- Status: AGENT RUN, PASS WITH NOTES, 2026-12-24. Checked in part in a studio run on 2026-12-24. Not run: a real student entering live semester syllabuses and using it through midterms.
+- Works with: Both our cloud and a self-hosted Glassy (including free Glassy Desktop on Windows).
+- Evidence: templates/student-semester-hub/TESTED.md
+- Prompt: templates/student-semester-hub/prompt.md
+- Use when: a student juggling several syllabuses buried in email, three separate calendars, and big papers that sit on a to-do list as one intimidating line.
 
 ### weekly-family-checkin
 - Path: templates/weekly-family-checkin/README.md

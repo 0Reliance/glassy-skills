@@ -10,7 +10,7 @@ Start with what you want to finish. Leave with something you can check.</p>
 
 <p align="center">
   <a href="START-HERE.md">Start here</a> ·
-  <a href="templates/README.md">17 self-reliance templates</a> ·
+  <a href="templates/README.md">20 self-reliance templates</a> ·
   <a href="INDEX.md">Browse 41 workflows</a> ·
   <a href="docs/showcase.md">See real examples</a> ·
   <a href="docs/with-an-agent.md">Use with an agent</a>
@@ -18,7 +18,7 @@ Start with what you want to finish. Leave with something you can check.</p>
 
 <p align="center">New to Glassy? <a href="https://www.youtube.com/watch?v=2ZkxaVQ7yVs">Watch the ten-minute introduction</a>.</p>
 
-> **Preview library.** The 41 workflow cards are drafts while their evidence is collected. The 17 templates have been run end to end by an agent on a test Glassy, with made-up data; no person has yet tried one on their own data. The catalog shows each status, and each page says what has run and what has not.
+> **Preview library.** The 41 workflow cards are drafts while their evidence is collected. The 20 templates have been run end to end by an agent on a test Glassy, with made-up data; no person has yet tried one on their own data. The catalog shows each status, and each page says what has run and what has not.
 
 ![A Glassy board titled Twenty minutes, Sunday — and the week plans itself](assets/showcase/sunday-plan.webp)
 
@@ -39,7 +39,7 @@ Most workflows start without AI. When an agent helps, the workflow says exactly 
 
 ## Templates for steadier days
 
-Seventeen ready structures you keep in your own Glassy: a note or document, a board that shows the
+Twenty ready structures you keep in your own Glassy: a note or document, a board that shows the
 current picture, a filled example, and the prompt your agent uses to set it up. They help you get
 on top of your own life admin and work, on your terms. The agent never acts as you, asks before it
 adds anything to your calendar, and never stores a password or an account number.
@@ -55,6 +55,7 @@ adds anything to your calendar, and never stores a password or an account number
 | Grow at work or in something new | [Career evidence locker](templates/career-evidence-locker/README.md) · [Interview story bank](templates/interview-story-bank/README.md) · [First 90 days](templates/first-90-days/README.md) · [Learn anything map](templates/learn-anything-map/README.md) | [Starting something new](kits/starting-something-new/README.md) |
 | Be ready for anything | [Continuity file](templates/continuity-file/README.md) · [AI provider switch](templates/ai-provider-switch/README.md) | [Ready for anything](kits/ready-for-anything/README.md) |
 | Run a household or small team | [Family home hub](templates/family-home-hub/README.md) · [Weekly family check-in](templates/weekly-family-checkin/README.md) · [Family meal plan and chores](templates/family-meal-and-chores/README.md) | [Group admin](kits/group-admin/README.md) |
+| Study and run a school term | [Student semester hub](templates/student-semester-hub/README.md) · [Interactive flashcard deck](templates/interactive-flashcard-deck/README.md) · [Kid visual study board](templates/kid-visual-study-board/README.md) | [Student researcher](kits/student-researcher/README.md) · [Fast-moving brain](kits/fast-moving-brain/README.md) |
 
 They work the same on the Glassy cloud, a self-hosted Glassy (Glassy Desktop on Windows is one too) and the Zero Reliance Pair.
 [All templates and how they are built →](templates/README.md) · [Templates on Glassy Learn →](https://learn.glassy.fyi/templates) · [Set one up with your agent, step by step →](https://learn.glassy.fyi/lessons/second-brain/08-start-from-a-template)

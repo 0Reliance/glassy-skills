@@ -15,3 +15,9 @@ Three-note subject produces a real first lesson · sparse material narrows rathe
 - With-skill comparison against no skill or the previous version when the agent prompt changes behavior.
 
 No publication or user-outcome claim is attached to this draft.
+
+## Studio run, 2026-12-24
+
+- Verified supporting board structure on a self-hosted test Glassy (Glassy 2.82.2) across 9 student
+  study boards linking syllabuses, curated native `type="youtube"` lesson notes, and self-test decks.
+- Not run: real learner completing a multi-module course drafted from their own archive.

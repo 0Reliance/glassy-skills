@@ -60,3 +60,10 @@ No artifacts were created; no run occurred. Nothing to clean up.
 ## Next gate
 
 Run cases 1 and 2 first, on a test Glassy with a made-up lecture. Until then this card stays a draft.
+
+## Studio run, 2026-12-24
+
+- Format previewed on a self-hosted test Glassy (Glassy 2.82.2) inside a made-up 11th-grade student
+  workspace using a structured five-key-point, timestamped study document paired with two open
+  questions and five self-test prompts.
+- Not run: live audio recording capture via Listen + real transcript extraction end to end.

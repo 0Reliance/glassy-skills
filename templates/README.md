@@ -2,7 +2,7 @@
 
 Ready structures you keep in your Glassy: notes, a document and usually a board, each with a filled example and the prompt your agent uses to build it. They help you organize your own information. They are not medical, legal or financial advice, and everything in them is private unless you choose otherwise.
 
-**Preview.** Every template here is still a draft until a person has used it on their own data. All seventeen have been run end to end by an agent on a test Glassy (fourteen on Glassy 2.67.4, 29 November 2026; three household templates on Glassy 2.82.2, 23 December 2026), with made-up data. Each one's `TESTED.md` says what was run, what was found and fixed, and what has not been run.
+**Preview.** Every template here is still a draft until a person has used it on their own data. All twenty have been run end to end by an agent on a test Glassy (fourteen on Glassy 2.67.4, 29 November 2026; three household templates on Glassy 2.82.2, 23 December 2026; three student templates on Glassy 2.82.2, 24 December 2026), with made-up data. Each one's `TESTED.md` says what was run, what was found and fixed, and what has not been run.
 
 | Template | For |
 |---|---|
@@ -14,7 +14,9 @@ Ready structures you keep in your Glassy: notes, a document and usually a board,
 | [Family home hub](family-home-hub/README.md) | A household, shared home, or small team keeps asking the same four questions ("what's for dinner?", "who has the car?", "who is handling that job?", "when is our next check-in?") across scattered texts. |
 | [Family meal plan and chores](family-meal-and-chores/README.md) | A household or shared home wants dinners and routine chores off everyone's mental load, with zero "what's for dinner?" or "whose turn is it?" messages. |
 | [First 90 days](first-90-days/README.md) | You are starting something new and want to find your feet on purpose: know who to ask, keep track of what you promised, and by day 90 have one thing that is yours. |
+| [Interactive flashcard deck](interactive-flashcard-deck/README.md) | You are memorizing dates, formulas, vocabulary, or concepts and want simple active-recall flip cards beside your notes with zero streaks or paywalls. |
 | [Interview story bank](interview-story-bank/README.md) | An interview, an application or a conversation about a role is coming up, and you want a handful of true stories ready to tell, each matched to the kinds of question you are likely to be asked. |
+| [Kid visual study board](kid-visual-study-board/README.md) | A younger student or fast-moving brain wants a bright, low-reading-load homework launchpad with a 15-minute sprint timer, visual fraction bars, and safe video/music setup. |
 | [Learn anything map](learn-anything-map/README.md) | You are teaching yourself a new field and want what you learn to add up to something you can see, instead of a pile of pages you read once. |
 | [Overwhelm triage](overwhelm-triage/README.md) | Everything feels urgent at once, and you freeze instead of starting. |
 | [Paper trail](paper-trail/README.md) | You have a problem with an organization that is not being sorted, and you want a record that shows exactly what was said, promised and done, so you are taken seriously. |
@@ -22,6 +24,7 @@ Ready structures you keep in your Glassy: notes, a document and usually a board,
 | [Renewals watch](renewals-watch/README.md) | Subscriptions, contracts, insurance, memberships, warranties and passports renew or run out, and you keep finding out after the money has gone or the date has passed. |
 | [Return path](return-path/README.md) | You have been away from your own admin and projects for a while, and coming back feels like a wall. |
 | [Second opinion](second-opinion/README.md) | You are about to take a big step (a move, a purchase, a job change, a commitment) and you want to see the strongest honest case against your plan, from your own notes and sources, before you commit. |
+| [Student semester hub](student-semester-hub/README.md) | A high-school or college student wants every class syllabus weight, a 4-week Crunch Radar for colliding deadlines, and a simple project Kanban inside one private login. |
 | [Weekly family check-in](weekly-family-checkin/README.md) | A household or small team wants a low-friction weekly check-in where everyone answers the same short question and reads the answers together without chasing group chats. |
 
 ## Kits that bundle them
@@ -31,6 +34,7 @@ Ready structures you keep in your Glassy: notes, a document and usually a board,
 - [Starting something new](../kits/starting-something-new/README.md): first 90 days, learn-anything map, career evidence locker, interview story bank.
 - [Steady when overwhelmed](../kits/steady-when-overwhelmed/README.md): overwhelm triage, return path, second opinion, decision journal.
 - [Group admin](../kits/group-admin/README.md): family home hub, weekly family check-in, family meal plan and chores.
+- [Student researcher](../kits/student-researcher/README.md) & [Fast-moving brain](../kits/fast-moving-brain/README.md): student semester hub, interactive flashcard deck, kid visual study board.
 
 ## Wherever you run Glassy
 

@@ -1,7 +1,7 @@
 {
   "schema": "glassy-skills.catalog/v1",
   "audience": "public preview and agent discovery",
-  "publication": "Preview library. The workflow cards are drafts. Templates and agent skills carry the status their own TESTED.md records. No person has yet used a template on their own data. Status is not evidence of a successful run: read each TESTED.md.",
+  "publication": "Preview library. The workflow cards are drafts. Templates and agent skills carry the status their own TESTED.md records. Status is not evidence of a successful run: read each TESTED.md.",
   "card_count": 41,
   "cards": [
     {
@@ -1156,7 +1156,7 @@
       "evidence": "skills/working-with-agents/work-here-answer-there/TESTED.md"
     }
   ],
-  "template_count": 17,
+  "template_count": 20,
   "templates": [
     {
       "name": "access-map",
@@ -1263,6 +1263,19 @@
       "evidence": "templates/first-90-days/TESTED.md"
     },
     {
+      "name": "interactive-flashcard-deck",
+      "title": "Interactive flashcard deck",
+      "kind": "template",
+      "path": "templates/interactive-flashcard-deck/README.md",
+      "status": "AGENT RUN, PASS WITH NOTES, 2026-12-24",
+      "evidence_note": "Checked in part in a studio run on 2026-12-24. Not run: a real student tracking quiz scores across a full grading period.",
+      "not_yet_used_by_a_person": false,
+      "works_with": "Both our cloud and a self-hosted Glassy (including free Glassy Desktop on Windows).",
+      "use_when": "any student or self-learner memorizing dates, formulas, vocabulary, polyatomic ions, or key concepts who wants simple, honest active-recall practice without locking study modes behind a paywall.",
+      "prompt": "templates/interactive-flashcard-deck/prompt.md",
+      "evidence": "templates/interactive-flashcard-deck/TESTED.md"
+    },
+    {
       "name": "interview-story-bank",
       "title": "Interview story bank",
       "kind": "template",
@@ -1274,6 +1287,19 @@
       "use_when": "an interview, an application or a conversation about a role is coming up, and you want a handful of true stories ready to tell, each matched to the kinds of question you are likely to be asked.",
       "prompt": "templates/interview-story-bank/prompt.md",
       "evidence": "templates/interview-story-bank/TESTED.md"
+    },
+    {
+      "name": "kid-visual-study-board",
+      "title": "Kid visual study board",
+      "kind": "template",
+      "path": "templates/kid-visual-study-board/README.md",
+      "status": "AGENT RUN, PASS WITH NOTES, 2026-12-24",
+      "evidence_note": "Checked in part in a studio run on 2026-12-24. Not run: a real middle schooler using the board through a full school week.",
+      "not_yet_used_by_a_person": false,
+      "works_with": "Both our cloud and a self-hosted Glassy (including Glassy for Families and free Glassy Desktop).",
+      "use_when": "parents, homeschoolers, and younger students who lose 45 minutes to YouTube Shorts or staring at a wall of text when homework starts.",
+      "prompt": "templates/kid-visual-study-board/prompt.md",
+      "evidence": "templates/kid-visual-study-board/TESTED.md"
     },
     {
       "name": "learn-anything-map",
@@ -1365,6 +1391,19 @@
       "use_when": "you are about to take a big step (a move, a purchase, a job change, a commitment) and you want to see the strongest honest case against your plan, from your own notes and sources, before you commit.",
       "prompt": "templates/second-opinion/prompt.md",
       "evidence": "templates/second-opinion/TESTED.md"
+    },
+    {
+      "name": "student-semester-hub",
+      "title": "Student semester hub",
+      "kind": "template",
+      "path": "templates/student-semester-hub/README.md",
+      "status": "AGENT RUN, PASS WITH NOTES, 2026-12-24",
+      "evidence_note": "Checked in part in a studio run on 2026-12-24. Not run: a real student entering live semester syllabuses and using it through midterms.",
+      "not_yet_used_by_a_person": false,
+      "works_with": "Both our cloud and a self-hosted Glassy (including free Glassy Desktop on Windows).",
+      "use_when": "a student juggling several syllabuses buried in email, three separate calendars, and big papers that sit on a to-do list as one intimidating line.",
+      "prompt": "templates/student-semester-hub/prompt.md",
+      "evidence": "templates/student-semester-hub/TESTED.md"
     },
     {
       "name": "weekly-family-checkin",
