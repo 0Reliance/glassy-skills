@@ -467,7 +467,7 @@
 - Use when: Answer an agent's publish question on either your home or hosted Glassy and have the originating instance carry out your choice. Use when Cloud Sync links the two and the agent has prepared something private to publish.
 
 ## Templates
-20 self-reliance templates (notes, a board, a filled example and an agent prompt). Status is copied from each TESTED.md.
+24 self-reliance templates (notes, a board, a filled example and an agent prompt). Status is copied from each TESTED.md.
 
 ### access-map
 - Path: templates/access-map/README.md
@@ -477,6 +477,15 @@
 - Evidence: templates/access-map/TESTED.md
 - Prompt: templates/access-map/prompt.md
 - Use when: you are not sure how many accounts you have, which one is the key to the others, or which one would lock you out of the rest if you lost it.
+
+### agency-team-pulse
+- Path: templates/agency-team-pulse/README.md
+- Kind: template
+- Status: AGENT RUN, PASS WITH NOTES, 2026-12-25. Checked in part in a studio run on 2026-12-25. Not run: live multi-person group isolation on a real team's Glassy; a real agency using it for a.
+- Works with: Both Glassy Cloud and a self-hosted Glassy.
+- Evidence: templates/agency-team-pulse/TESTED.md
+- Prompt: templates/agency-team-pulse/prompt.md
+- Use when: a small agency or team keeps losing mornings to status meetings because no one can see what is moving this week, what is stuck, and where the team is stretched thin without mixing private money notes into the shared view.
 
 ### ai-provider-switch
 - Path: templates/ai-provider-switch/README.md
@@ -496,6 +505,15 @@
 - Prompt: templates/career-evidence-locker/prompt.md
 - Use when: a review, an application or a conversation about pay or a new role is coming, sooner or later, and you want to be able to say what you did, what changed because of it and how you know, without relying on memory.
 
+### club-book-night
+- Path: templates/club-book-night/README.md
+- Kind: template
+- Status: AGENT RUN, PASS WITH NOTES, 2026-12-25. Checked in part in a studio run on 2026-12-25. Not run: live multi-member voting inside a real club's Glassy group.
+- Works with: Both Glassy Cloud and a self-hosted Glassy.
+- Evidence: templates/club-book-night/TESTED.md
+- Prompt: templates/club-book-night/prompt.md
+- Use when: a small book club or dinner group keeps losing track of the next date, who signed up to bring wine or dessert, and which book won the vote inside long group chat threads.
+
 ### continuity-file
 - Path: templates/continuity-file/README.md
 - Kind: template
@@ -504,6 +522,15 @@
 - Evidence: templates/continuity-file/TESTED.md
 - Prompt: templates/continuity-file/prompt.md
 - Use when: you want things to keep going if you are out of reach for a while (in the hospital, traveling, out of contact), or if your phone, an account or your AI tool (if you use one) stops working.
+
+### contractor-client-pod
+- Path: templates/contractor-client-pod/README.md
+- Kind: template
+- Status: AGENT RUN, PASS WITH NOTES, 2026-12-25. Checked in part in a studio run on 2026-12-25. Not run: live contractor onboarding on a real agency's Glassy instance.
+- Works with: Both Glassy Cloud and a self-hosted Glassy.
+- Evidence: templates/contractor-client-pod/TESTED.md
+- Prompt: templates/contractor-client-pod/prompt.md
+- Use when: a small agency or founder brings a freelancer onto one client project and wants to avoid copying files into extra apps, paying per-person add-on fees, or risking leaks into internal chats and personal notes.
 
 ### decision-journal
 - Path: templates/decision-journal/README.md
@@ -621,6 +648,15 @@
 - Evidence: templates/return-path/TESTED.md
 - Prompt: templates/return-path/prompt.md
 - Use when: you have been away from your own admin and projects for a while, and coming back feels like a wall.
+
+### scoped-ai-boundary
+- Path: templates/scoped-ai-boundary/README.md
+- Kind: template
+- Status: AGENT RUN, PASS WITH NOTES, 2026-12-25. Checked in part in a studio run on 2026-12-25. Not run: live key-revocation refusal test on an external person's self-hosted Glassy.
+- Works with: Both Glassy Cloud and a self-hosted Glassy.
+- Evidence: templates/scoped-ai-boundary/TESTED.md
+- Prompt: templates/scoped-ai-boundary/prompt.md
+- Use when: a household, attorney, or small business wants help from an AI assistant inside part of their workspace — without letting that helper read private family paperwork, client matters, or other groups' folders.
 
 ### second-opinion
 - Path: templates/second-opinion/README.md
