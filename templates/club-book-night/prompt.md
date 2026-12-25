@@ -16,5 +16,6 @@ Set up the "Book and supper club night" template in my Glassy.
    `board.html` with my current pick, table plan, and clickable book-spine vote selector intact.
    Zero external URLs.
 6. Read the board back and confirm no `CANVAS_NOT_HTML` or `CANVAS_ORIGIN_BLOCKED` errors.
-7. Give me a short receipt: note link, board link, RSVP count, and leading next-month pick.
+7. Give me a short receipt: note link, the address of the board's full view
+   (`/#/canvas/<id>`, where it fills my window), RSVP count, and leading next-month pick.
 ```

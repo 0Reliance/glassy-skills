@@ -18,5 +18,6 @@ Set up the "Agency team pulse" template in my Glassy.
    Staff view / Founders view switch intact. Zero external URLs.
 6. Read the board back to confirm HTML saved cleanly without `CANVAS_NOT_HTML` or
    `CANVAS_ORIGIN_BLOCKED`.
-7. Give me a short receipt: note link, board link, what you kept private, and anything still blank.
+7. Give me a short receipt: note link, the address of the board's full view
+   (`/#/canvas/<id>`, where it fills my window), what you kept private, and anything still blank.
 ```

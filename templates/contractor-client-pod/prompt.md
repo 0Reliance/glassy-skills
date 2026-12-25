@@ -16,6 +16,7 @@ Set up the "Contractor client pod" template in my Glassy.
    `board.html` with my deliverables and the sliding partition Founder login / Contractor login
    switch intact. Zero external URLs.
 6. Read the board back and confirm no `CANVAS_NOT_HTML` or `CANVAS_ORIGIN_BLOCKED` warnings.
-7. Return a short receipt: note link, board link, which groups the contractor can reach, and a
+7. Return a short receipt: note link, the address of the board's full view
+   (`/#/canvas/<id>`, where it fills my window), which groups the contractor can reach, and a
    reminder to remove access after the sprint ends.
 ```

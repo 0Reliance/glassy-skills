@@ -15,6 +15,7 @@ Set up the "Scoped AI boundary map" template in my Glassy.
    `board.html` with the interactive Agency helper / Family helper / AI off circuit switch intact.
    Zero external URLs.
 5. Read the board back to confirm no `CANVAS_NOT_HTML` or `CANVAS_ORIGIN_BLOCKED` warnings.
-6. Give me a short receipt: note link, board link, which spaces are blocked, and one refusal test I
+6. Give me a short receipt: note link, the address of the board's full view
+   (`/#/canvas/<id>`, where it fills my window), which spaces are blocked, and one refusal test I
    can run myself.
 ```
