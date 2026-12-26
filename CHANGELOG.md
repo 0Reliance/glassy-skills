@@ -1,5 +1,11 @@
 # Changelog
 
+## Ask your own files
+
+- **Ask your library** is a new workflow: a question across your PDF and Word files, answered with the file and
+  the page. An agent ran its search and page reading on a test Glassy.
+- **Group admin kit:** a Glassy for several people is one you run. A cloud account is for one person.
+
 ## Boards made for the full view
 
 - **make-a-board** designs for the full view first, `/#/canvas/<id>`, and hands over that address.

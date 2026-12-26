@@ -2,7 +2,7 @@
 
 > **Preview catalog.** Every card is in draft while its evidence is collected. Open the card's `TESTED.md` to see what has run and what has not.
 
-**41 workflows**, grouped by what you want to finish. New here? Start with [START-HERE.md](START-HERE.md) or the [guide](docs/README.md).
+**42 workflows**, grouped by what you want to finish. New here? Start with [START-HERE.md](START-HERE.md) or the [guide](docs/README.md).
 
 ## Content Publishing
 
@@ -68,6 +68,7 @@
 
 | Workflow | Use it for | Environment | Needs | Status |
 |---|---|---|---|---|
+| [ask-your-library](skills/research-synthesis/ask-your-library/SKILL.md) | I have the answer from my own files, and I can open the page it came from. | cloud, self-host | agent-optional | draft |
 | [question-to-brief](skills/research-synthesis/question-to-brief/SKILL.md) | I have a brief I can defend, and I can see what it does not answer. | cloud, self-host | agent-optional | draft |
 
 ## Working With Agents

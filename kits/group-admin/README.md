@@ -14,7 +14,7 @@ This kit describes a **situation**, not a kind of person: you are setting up or 
 ## Confirm the current context
 
 - **People** — how many, and do you have the seats and the People capability for them?
-- **Environment** — a licensed self-host Glassy, or cloud seats? People capabilities differ between them.
+- **Environment** — a licensed self-host Glassy? A cloud account is for one person.
 - **Admin** — who is the admin, and should anyone else be? Admin-only choices stay with a human.
 - **Visibility** — what must the group never see, and does that include the shared display?
 - **Devices** — will anyone use a shared screen, and does it need a PIN?
@@ -28,7 +28,7 @@ This kit describes a **situation**, not a kind of person: you are setting up or 
 
 ## Prerequisites
 
-- A Glassy with People capabilities and enough seats for the group — self-host or cloud seats as available to you.
+- A Glassy with People capabilities and enough seats for the group, on a Glassy you run.
 - A named human admin. Admin choices are not delegated to an agent.
 - One check-in question worth asking and one job worth assigning. Start with two, not ten.
 - Freshly made-up data for testing the setup. Do not rehearse invitations on real people.
