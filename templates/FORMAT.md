@@ -39,6 +39,9 @@ notes for search by meaning until a reindex runs, so templates do not use it as 
 - A picture stored in Glassy uses `/widget/image/<path>` (self-host: `glassy_upload_image` returns it as `canvasUrl`).
 - It is made for the full view, `/#/canvas/<id>`, where a board fills the person's window: about 1320 pixels
   wide on a laptop and 2440 on a large monitor. Columns follow the width, and a phone gets one column.
+- On a large monitor the words grow too. Every template's board ends its styles with a rule such as
+  `@media (min-width: 2000px) and (min-height: 1000px) { body { zoom: 1.5; } }`. An agent that writes a
+  board from it keeps that rule.
 - The agent hands over that address when the board is ready.
 - The board reads well with no data yet and says what to add first.
 - A board reads back with `contentFormat: "plaintext"`, even though the whole HTML page was sent

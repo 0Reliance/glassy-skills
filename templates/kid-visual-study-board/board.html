@@ -44,6 +44,9 @@
   .ans.show { display:block; }
   .foot { font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:11px; color:var(--dim); display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px; }
   @media (max-width:740px) { body { padding:12px; } .topgrid, .revgrid { grid-template-columns:1fr; } }
+  /* A large monitor: larger words, so the board uses the room it gets in the full view. */
+  html { min-height: 100vh; }
+  @media (min-width: 2000px) and (min-height: 1000px) { body { zoom: 1.4; } }
 </style>
 </head>
 <body>

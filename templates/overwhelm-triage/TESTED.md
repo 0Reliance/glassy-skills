@@ -24,6 +24,13 @@ Not yet used by a person on their own data.
   (plus an optional `glassy_remember` in its own space). No `audience`, no reach needed.
 - Model(s)/harness(es) tested: none.
 
+## Agent run, 2026-12-26
+
+- An agent followed the prompt on a test Glassy (2.87.0 before its release) with made-up data, and
+  handed over the board's full view, `/#/canvas/<id>`.
+- Two runs, before and after the large-monitor rule was added to the board: the second keeps the rule and fills the monitor.
+- The board was opened at laptop, large monitor and phone size, with nothing off the side.
+
 ## Product claims and how each was checked
 
 | Claim (where) | Checked against | Result |

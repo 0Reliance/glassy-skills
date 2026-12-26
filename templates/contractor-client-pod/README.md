@@ -4,6 +4,10 @@ One isolated project space for an outside freelancer or client sprint: the brief
 deadlines stay visible to the contractor while company leadership, payroll, and household spaces sit
 behind a locked wall.
 
+![The "Contractor client pod" board, filled with made-up example data](../../assets/templates/contractor-client-pod.webp)
+
+*The board, with made-up example data. [On a phone](../../assets/templates/contractor-client-pod-phone.webp).*
+
 **For:** a small agency or founder brings a freelancer onto one client project and wants to avoid
 copying files into extra apps, paying per-person add-on fees, or risking leaks into internal chats
 and personal notes.

@@ -7,7 +7,13 @@
   window and a phone.
 - **Three starters fit better.** The morning house keeps its greeting clear of the sun on a large monitor, the
   family week fits a laptop and fills a monitor, and the dominoes are larger on a monitor.
+- **All 24 template boards use a large monitor.** Their words grow there, so a board fills the room it gets.
+  Laptop and phone sizes look as before.
 - **The template format** says the same for every template's board.
+- **Four new templates run by an agent:** agency team pulse, contractor client pod, book and supper club night,
+  and scoped AI boundary map, each with a picture on its page. The runs led to clearer words: a switch on a
+  board only hides words on the screen, and the boundary map records rules but does not enforce them. The
+  contractor board's wall now slides.
 
 ## PDF and Word files, and safer edits by agents — for Glassy 2.85.0 — 2026-12-24
 

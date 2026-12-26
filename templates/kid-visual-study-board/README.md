@@ -9,8 +9,8 @@ streaks or nagging badges.
 
 *The board, with made-up example data. [On a phone](../../assets/templates/kid-visual-study-board-phone.webp).*
 
-**For:** parents, homeschoolers, and younger students who lose 45 minutes to YouTube Shorts or
-staring at a wall of text when homework starts.
+**For:** homework time begins with short videos or a stare at a wall of text, and a younger student
+needs an easier way in.
 
 ## What is inside
 

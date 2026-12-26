@@ -204,6 +204,9 @@
   @media (prefers-reduced-motion: reduce) {
     * { transition: none !important; animation: none !important; }
   }
+  /* A large monitor: larger words, so the board uses the room it gets in the full view. */
+  html { min-height: 100vh; }
+  @media (min-width: 2000px) and (min-height: 1000px) { body { zoom: 1.19; } }
 </style>
 </head>
 <body>
@@ -239,7 +242,7 @@
 
   <footer>
     <span id="sourceLine">Written from sample note "Weekly agency pulse" (2026-12-25) · Ten-person agency example, made-up data.</span>
-    <span>Switch to Founders view to preview restricted money &amp; scope notes.</span>
+    <span>The switch only hides words on the screen. Keep real figures in the private founders note.</span>
   </footer>
 </main>
 

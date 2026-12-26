@@ -35,6 +35,10 @@
   .start { background:var(--card); border:1px dashed var(--line); border-radius:10px; padding:16px; }
   .start ol { margin:8px 0 0; padding-left:20px; }
   .foot { color:var(--soft); font-size:12px; margin-top:16px; }
+  /* A large monitor: larger words, so the board uses the room it gets in the full view. */
+  html { min-height: 100vh; }
+  @media (min-width: 1700px) and (min-height: 850px) { body { zoom: 1.25; } }
+  @media (min-width: 2000px) and (min-height: 1000px) { body { zoom: 1.5; } }
 </style>
 </head>
 <body>

@@ -3,6 +3,10 @@
 One clear map showing which folders an AI helper is allowed to read, which walls physically block
 it, and how the whole setup still works when you switch AI off completely.
 
+![The "Scoped AI boundary map" board, filled with made-up example data](../../assets/templates/scoped-ai-boundary.webp)
+
+*The board, with made-up example data. [On a phone](../../assets/templates/scoped-ai-boundary-phone.webp).*
+
 **For:** a household, attorney, or small business wants help from an AI assistant inside part of
 their workspace — without letting that helper read private family paperwork, client matters, or
 other groups' folders.

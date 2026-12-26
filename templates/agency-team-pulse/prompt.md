@@ -15,7 +15,9 @@ Set up the "Agency team pulse" template in my Glassy.
    headings in TEMPLATE.md. If it already exists, read it first and pass `base_version`.
 5. Create a canvas board titled "Agency team pulse" tagged `agency-team-pulse-board` using
    `board.html` populated with my real projects. Keep the inline SVG desk-lamp timeline and the
-   Staff view / Founders view switch intact. Zero external URLs.
+   Staff view / Founders view switch intact. Zero external URLs. The switch only hides words on the
+   screen: anyone who can open the board can press it. So write "Kept in the founders note" in place
+   of every money, margin and founder line. Real figures go only in my private note.
 6. Read the board back to confirm HTML saved cleanly without `CANVAS_NOT_HTML` or
    `CANVAS_ORIGIN_BLOCKED`.
 7. Give me a short receipt: note link, the address of the board's full view

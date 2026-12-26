@@ -41,6 +41,10 @@
   .start li { border-top:0; padding:2px 0; }
   .foot { color:var(--soft); font-size:12px; margin-top:16px; }
   @media (max-width: 480px) { body { padding:14px; } .stat { min-width:0; flex:1 1 40%; } }
+  /* A large monitor: larger words, so the board uses the room it gets in the full view. */
+  html { min-height: 100vh; }
+  @media (min-width: 1700px) and (min-height: 850px) { body { zoom: 1.25; } }
+  @media (min-width: 2000px) and (min-height: 1000px) { body { zoom: 1.5; } }
 </style>
 </head>
 <body>

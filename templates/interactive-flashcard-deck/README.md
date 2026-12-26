@@ -8,9 +8,8 @@ notes with zero subscriptions or ads.
 
 *The board, with made-up example data. [On a phone](../../assets/templates/interactive-flashcard-deck-phone.webp).*
 
-**For:** any student or self-learner memorizing dates, formulas, vocabulary, polyatomic ions, or
-key concepts who wants simple, honest active-recall practice without locking study modes behind a
-paywall.
+**For:** you are memorizing dates, formulas, vocabulary or key concepts, and you want simple, honest
+active-recall practice that is not behind a paywall.
 
 **Honest scope:** these are **interactive active-recall cards paired with your own chosen review
 loops** — they are **not** an automated spaced-repetition scheduler.

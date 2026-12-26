@@ -481,7 +481,7 @@
 ### agency-team-pulse
 - Path: templates/agency-team-pulse/README.md
 - Kind: template
-- Status: AGENT RUN, PASS WITH NOTES, 2026-12-25. Checked in part in a studio run on 2026-12-25. Not run: live multi-person group isolation on a real team's Glassy; a real agency using it for a.
+- Status: AGENT RUN, PASS WITH NOTES, 2026-12-26. Checked in part in a studio run on 2026-12-25. Not run: live multi-person group isolation on a real team's Glassy; a real agency using it for a.
 - Works with: Both Glassy Cloud and a self-hosted Glassy.
 - Evidence: templates/agency-team-pulse/TESTED.md
 - Prompt: templates/agency-team-pulse/prompt.md
@@ -508,7 +508,7 @@
 ### club-book-night
 - Path: templates/club-book-night/README.md
 - Kind: template
-- Status: AGENT RUN, PASS WITH NOTES, 2026-12-25. Checked in part in a studio run on 2026-12-25. Not run: live multi-member voting inside a real club's Glassy group.
+- Status: AGENT RUN, PASS WITH NOTES, 2026-12-26. Checked in part in a studio run on 2026-12-25. Not run: live multi-member voting inside a real club's Glassy group.
 - Works with: Both Glassy Cloud and a self-hosted Glassy.
 - Evidence: templates/club-book-night/TESTED.md
 - Prompt: templates/club-book-night/prompt.md
@@ -526,7 +526,7 @@
 ### contractor-client-pod
 - Path: templates/contractor-client-pod/README.md
 - Kind: template
-- Status: AGENT RUN, PASS WITH NOTES, 2026-12-25. Checked in part in a studio run on 2026-12-25. Not run: live contractor onboarding on a real agency's Glassy instance.
+- Status: AGENT RUN, PASS WITH NOTES, 2026-12-26. Checked in part in a studio run on 2026-12-25. Not run: live contractor onboarding on a real agency's Glassy instance.
 - Works with: Both Glassy Cloud and a self-hosted Glassy.
 - Evidence: templates/contractor-client-pod/TESTED.md
 - Prompt: templates/contractor-client-pod/prompt.md
@@ -575,7 +575,7 @@
 - Works with: Both our cloud and a self-hosted Glassy (including free Glassy Desktop on Windows).
 - Evidence: templates/interactive-flashcard-deck/TESTED.md
 - Prompt: templates/interactive-flashcard-deck/prompt.md
-- Use when: any student or self-learner memorizing dates, formulas, vocabulary, polyatomic ions, or key concepts who wants simple, honest active-recall practice without locking study modes behind a paywall.
+- Use when: you are memorizing dates, formulas, vocabulary or key concepts, and you want simple, honest active-recall practice that is not behind a paywall.
 
 ### interview-story-bank
 - Path: templates/interview-story-bank/README.md
@@ -593,7 +593,7 @@
 - Works with: Both our cloud and a self-hosted Glassy (including Glassy for Families and free Glassy Desktop).
 - Evidence: templates/kid-visual-study-board/TESTED.md
 - Prompt: templates/kid-visual-study-board/prompt.md
-- Use when: parents, homeschoolers, and younger students who lose 45 minutes to YouTube Shorts or staring at a wall of text when homework starts.
+- Use when: homework time begins with short videos or a stare at a wall of text, and a younger student needs an easier way in.
 
 ### learn-anything-map
 - Path: templates/learn-anything-map/README.md
@@ -652,7 +652,7 @@
 ### scoped-ai-boundary
 - Path: templates/scoped-ai-boundary/README.md
 - Kind: template
-- Status: AGENT RUN, PASS WITH NOTES, 2026-12-25. Checked in part in a studio run on 2026-12-25. Not run: live key-revocation refusal test on an external person's self-hosted Glassy.
+- Status: AGENT RUN, PASS WITH NOTES, 2026-12-26. Checked in part in a studio run on 2026-12-25. Not run: live key-revocation refusal test on an external person's self-hosted Glassy.
 - Works with: Both Glassy Cloud and a self-hosted Glassy.
 - Evidence: templates/scoped-ai-boundary/TESTED.md
 - Prompt: templates/scoped-ai-boundary/prompt.md
@@ -674,7 +674,7 @@
 - Works with: Both our cloud and a self-hosted Glassy (including free Glassy Desktop on Windows).
 - Evidence: templates/student-semester-hub/TESTED.md
 - Prompt: templates/student-semester-hub/prompt.md
-- Use when: a student juggling several syllabuses buried in email, three separate calendars, and big papers that sit on a to-do list as one intimidating line.
+- Use when: a student is juggling syllabuses buried in email, three separate calendars, and big papers that sit on a to-do list as one intimidating line.
 
 ### weekly-family-checkin
 - Path: templates/weekly-family-checkin/README.md

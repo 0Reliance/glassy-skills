@@ -8,8 +8,8 @@ grade-weight bars, a 4-week **Crunch Radar** that catches colliding deadlines ea
 
 *The board, with made-up example data. [On a phone](../../assets/templates/student-semester-hub-phone.webp).*
 
-**For:** a student juggling several syllabuses buried in email, three separate calendars, and big
-papers that sit on a to-do list as one intimidating line.
+**For:** a student is juggling syllabuses buried in email, three separate calendars, and big papers that
+sit on a to-do list as one intimidating line.
 
 **You end with:**
 - A private note, **Semester syllabus notes**, tagged `student-semester-hub`, listing each class,

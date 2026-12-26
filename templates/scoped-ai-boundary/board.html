@@ -165,6 +165,10 @@
   @media (prefers-reduced-motion: reduce) {
     * { transition: none !important; animation: none !important; }
   }
+  /* A large monitor: larger words, so the board uses the room it gets in the full view. */
+  html { min-height: 100vh; }
+  @media (min-width: 1700px) and (min-height: 850px) { body { zoom: 1.2; } }
+  @media (min-width: 2000px) and (min-height: 1000px) { body { zoom: 1.48; } }
 </style>
 </head>
 <body>
@@ -201,7 +205,7 @@
 
   <footer>
     <span>Written from sample note "AI access rules" (2026-12-25) · Fictional agency &amp; family permissions.</span>
-    <span>Flip to “AI off” to confirm every board still works with zero helpers.</span>
+    <span>This map records your rules. The groups and keys in Glassy are what limit a helper.</span>
   </footer>
 </main>
 

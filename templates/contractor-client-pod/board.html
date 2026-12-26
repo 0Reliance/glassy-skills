@@ -197,6 +197,9 @@
   @media (prefers-reduced-motion: reduce) {
     * { transition: none !important; animation: none !important; }
   }
+  /* A large monitor: larger words, so the board uses the room it gets in the full view. */
+  html { min-height: 100vh; }
+  @media (min-width: 2000px) and (min-height: 1000px) { body { zoom: 1.27; } }
 </style>
 </head>
 <body>
@@ -232,7 +235,7 @@
 
   <footer>
     <span>Written from sample note "Client pod brief" (2026-12-25) · Fictional agency &amp; freelancer data.</span>
-    <span>Switch to Contractor login to slide the frosted wall shut.</span>
+    <span>The switch only changes what this board shows. The group a login belongs to is what limits it.</span>
   </footer>
 </main>
 
@@ -264,7 +267,7 @@
 
   function renderFloorplan(locked) {
     var privateOpacity = locked ? "0.18" : "1";
-    var wallTranslate = locked ? "translate(0, 0)" : "translate(0, -192)";
+    var wallTranslate = locked ? "translate(0px, 0px)" : "translate(0px, -192px)";
     var badgeFill = locked ? "#fee2e2" : "#ede9fe";
     var badgeInk = locked ? "#991b1b" : "#5b21b6";
     var badgeText = locked ? "WALL LOCKED · BLOCKED" : "OPEN TO FOUNDER";
@@ -380,8 +383,21 @@
     }
   }
 
-  btnFounder.addEventListener("click", function () { state.role = "founder"; render(); });
-  btnContractor.addEventListener("click", function () { state.role = "contractor"; render(); });
+  // The drawing is made again on each press, so start the wall where it was and let it slide.
+  function slideTo(role) {
+    var was = document.querySelector(".wall-group");
+    var from = was ? was.style.transform : "";
+    state.role = role;
+    render();
+    var wall = document.querySelector(".wall-group");
+    if (!wall || !from) return;
+    var to = wall.style.transform;
+    wall.style.transform = from;
+    wall.getBoundingClientRect();
+    wall.style.transform = to;
+  }
+  btnFounder.addEventListener("click", function () { slideTo("founder"); });
+  btnContractor.addEventListener("click", function () { slideTo("contractor"); });
   btnEmpty.addEventListener("click", function () { state.empty = !state.empty; render(); });
   render();
 })();

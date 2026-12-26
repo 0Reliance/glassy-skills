@@ -44,6 +44,10 @@
     body { padding:14px; }
     .row .name { flex-basis:50%; }
   }
+  /* A large monitor: larger words, so the board uses the room it gets in the full view. */
+  html { min-height: 100vh; }
+  @media (min-width: 1700px) and (min-height: 850px) { body { zoom: 1.25; } }
+  @media (min-width: 2000px) and (min-height: 1000px) { body { zoom: 1.5; } }
 </style>
 </head>
 <body>

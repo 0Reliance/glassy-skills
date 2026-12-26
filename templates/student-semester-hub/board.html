@@ -46,6 +46,9 @@
   .foot { font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:11px; color:var(--dim); display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px; }
   @media (max-width:860px) { .courses { grid-template-columns:repeat(2,minmax(0,1fr)); } .radar, .kanban { grid-template-columns:repeat(2,minmax(0,1fr)); } }
   @media (max-width:540px) { body { padding:12px; } .courses, .radar, .kanban { grid-template-columns:1fr; } }
+  /* A large monitor: larger words, so the board uses the room it gets in the full view. */
+  html { min-height: 100vh; }
+  @media (min-width: 2000px) and (min-height: 1000px) { body { zoom: 1.45; } }
 </style>
 </head>
 <body>

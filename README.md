@@ -18,7 +18,7 @@ Start with what you want to finish. Leave with something you can check.</p>
 
 <p align="center">New to Glassy? <a href="https://www.youtube.com/watch?v=2ZkxaVQ7yVs">Watch the ten-minute introduction</a>.</p>
 
-> **Preview library.** The 41 workflow cards are drafts while their evidence is collected. The 24 templates have been exercised on a test Glassy or in headless browser checks, with made-up data; no person has yet tried one on their own data. The catalog shows each status, and each page says what has run and what has not.
+> **Preview library.** The 41 workflow cards are drafts while their evidence is collected. An agent has run each of the 24 templates on a test Glassy, with made-up data; no person has yet tried one on their own data. The catalog shows each status, and each page says what has run and what has not.
 
 ![A Glassy board titled Twenty minutes, Sunday — and the week plans itself](assets/showcase/sunday-plan.webp)
 

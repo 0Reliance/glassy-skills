@@ -4,6 +4,10 @@ One calm weekly board for a small studio or team: active projects lined up along
 who is blocked, and an optional founders-only switch that reveals budget and capacity notes without
 sending everyone into daily status meetings.
 
+![The "Agency team pulse" board, filled with made-up example data](../../assets/templates/agency-team-pulse.webp)
+
+*The board, with made-up example data. [On a phone](../../assets/templates/agency-team-pulse-phone.webp).*
+
 **For:** a small agency or team keeps losing mornings to status meetings because no one can see what
 is moving this week, what is stuck, and where the team is stretched thin without mixing private
 money notes into the shared view.

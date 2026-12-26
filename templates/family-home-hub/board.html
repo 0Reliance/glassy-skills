@@ -47,6 +47,10 @@
           display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px; padding:2px 2px 0; }
   a { color:var(--accent2); text-decoration:none; }
   @media (max-width:720px) { .stats { grid-template-columns:repeat(2,minmax(0,1fr)); } .grid, .rows { grid-template-columns:1fr; } body { padding:12px; } }
+  /* A large monitor: larger words, so the board uses the room it gets in the full view. */
+  html { min-height: 100vh; }
+  @media (min-width: 1700px) and (min-height: 850px) { body { zoom: 1.2; } }
+  @media (min-width: 2000px) and (min-height: 1000px) { body { zoom: 1.5; } }
 </style>
 </head>
 <body>
