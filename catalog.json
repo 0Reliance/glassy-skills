@@ -2,7 +2,7 @@
   "schema": "glassy-skills.catalog/v1",
   "audience": "public preview and agent discovery",
   "publication": "Preview library. The workflow cards are drafts. Templates and agent skills carry the status their own TESTED.md records. Status is not evidence of a successful run: read each TESTED.md.",
-  "card_count": 41,
+  "card_count": 42,
   "cards": [
     {
       "name": "capture-to-lesson",
@@ -840,6 +840,33 @@
       "last_verified": "2026-11-27",
       "prompt": "skills/projects-tasks/solo-founder-command/prompt.md",
       "evidence": "skills/projects-tasks/solo-founder-command/TESTED.md"
+    },
+    {
+      "name": "ask-your-library",
+      "description": "Ask a question across your own PDF and Word files, and get an answer that names the file and the page. Use when the answer is somewhere in manuals, policies, papers or project files. To bring outside sources together into a brief, use question-to-brief.",
+      "promise": "I have the answer from my own files, and I can open the page it came from.",
+      "path": "skills/research-synthesis/ask-your-library/SKILL.md",
+      "family": "research-synthesis",
+      "status": "draft",
+      "works_with": [
+        "cloud",
+        "self-host"
+      ],
+      "requires": [
+        "agent-optional"
+      ],
+      "capabilities": [
+        "search",
+        "documents",
+        "notes"
+      ],
+      "time_minutes": 10,
+      "risk": "low",
+      "owner": "Glassy contributors",
+      "reviewer": "unassigned",
+      "last_verified": "2026-12-26",
+      "prompt": "skills/research-synthesis/ask-your-library/prompt.md",
+      "evidence": "skills/research-synthesis/ask-your-library/TESTED.md"
     },
     {
       "name": "question-to-brief",

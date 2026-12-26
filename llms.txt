@@ -345,6 +345,17 @@
 - Prompt: skills/projects-tasks/solo-founder-command/prompt.md
 - Use when: Create one founder view of launch state, decisions, and next actions. Use when one person coordinates the work and agents gather the evidence.
 
+### ask-your-library
+- Path: skills/research-synthesis/ask-your-library/SKILL.md
+- Family: research-synthesis
+- Status: draft
+- Works with: cloud, self-host
+- Requires: agent-optional
+- Capabilities: search, documents, notes
+- Evidence: skills/research-synthesis/ask-your-library/TESTED.md
+- Prompt: skills/research-synthesis/ask-your-library/prompt.md
+- Use when: Ask a question across your own PDF and Word files, and get an answer that names the file and the page. Use when the answer is somewhere in manuals, policies, papers or project files. To bring outside sources together into a brief, use question-to-brief.
+
 ### question-to-brief
 - Path: skills/research-synthesis/question-to-brief/SKILL.md
 - Family: research-synthesis
